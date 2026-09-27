@@ -1621,7 +1621,7 @@
     <string name="enter_sim_pin_to_continue_attempts_left" msgid="357697486792433603">"{count,plural, =1{Weka PIN ya SIM yako ili uendelee (umebakisha jaribio #).}other{Weka PIN ya SIM yako ili uendelee (umebakisha majaribio #).}}"</string>
     <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"Weka PIN mpya ya SIM yako"</string>
     <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"Weka tena PIN yako mpya ya SIM"</string>
-    <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"Weka PIN ya SIM unayotumia sasa"</string>
+    <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"Weka PIN ya SIM ya sasa"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Nafasi ya SIM kadi ya kwanza"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Nafasi ya SIM kadi ya pili"</string>
     <string name="sim_pin_reset_to_original_success" msgid="8846298655251634781">"PIN ya SIM imerejeshwa kuwa PIN ya awali"</string>
@@ -2711,7 +2711,7 @@
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"Mipangilio ya mandhari meusi yaliyopanuliwa"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"Fungua mipangilio ya mandhari meusi yaliyopanuliwa"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_header_description" msgid="7803346084270796410">"Mandhari meusi kwa upana huweka giza kiotomatiki kwenye programu zaidi ili kuboresha usomekaji.\n\nWasha kipengele cha kugeuza cha programu ili utumie mandhari meusi kwa upana. Ikiwa programu haionekani vizuri, zima kipengele chake cha kugeuza ili utumie mandhari yake."</string>
-    <string name="accessibility_disable_animations" msgid="2993529829457179058">"Ondoa uhuishaji"</string>
+    <string name="accessibility_disable_animations" msgid="2993529829457179058">"Ondoa mijongeo"</string>
     <string name="accessibility_disable_animations_summary" msgid="5828228669556554565">"Punguza mwendo kwenye skrini"</string>
     <string name="accessibility_text_cursor_blink_rate_title" msgid="2560387611012958520">"Kumweka kwa kiteuzi cha maandishi"</string>
     <string name="accessibility_text_cursor_blink_rate_summary" msgid="6629885087638846245">"Rekebisha kasi ya kumweka kwa kiteuzi au uzime kumweka. Huenda isitumike katika programu au tovuti zote."</string>
@@ -3283,10 +3283,10 @@
     <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"Usimbaji fiche wa 3G"</string>
     <string name="cellular_4g_encryption_title" msgid="8013893044420881557">"Usimbaji fiche wa 4G"</string>
     <string name="cellular_5g_encryption_title" msgid="8594212560093019339">"Usimbaji fiche wa 5G"</string>
-    <string name="call_sms_encryption_title" msgid="7256542653650698571">"Simu na SMS (CS)"</string>
+    <string name="call_sms_encryption_title" msgid="7256542653650698571">"Upigaji Simu na SMS (CS)"</string>
     <string name="data_encryption_title" msgid="4266397614929675619">"Data (PS)"</string>
-    <string name="call_initiation_encryption_title" msgid="7526724816571961508">"Kuanzisha simu (SIP)"</string>
-    <string name="call_data_encryption_title" msgid="3706805816419381138">"Data ya simu (RTP)"</string>
+    <string name="call_initiation_encryption_title" msgid="7526724816571961508">"Kuanzisha upigaji simu (SIP)"</string>
+    <string name="call_data_encryption_title" msgid="3706805816419381138">"Data ya upigaji simu (RTP)"</string>
     <string name="emergency_call_initiation_encryption_title" msgid="1780569654336811782">"Uanzishaji wa simu ya dharura (SIP)"</string>
     <string name="emergency_call_data_encryption_title" msgid="2035288226756445953">"Data ya simu ya dharura (RTP)"</string>
     <string name="data_authentication_encryption_title" msgid="207829004187122085">"Uthibitishaji wa data (NAS)"</string>
@@ -3339,9 +3339,9 @@
     <string name="network_security_alert_attractive_cell_detected_avoided" msgid="5556157867436811931">"Shughuli inayotiliwa shaka ya mnara wa simu imetambuliwa na kuepukwa"</string>
     <string name="network_security_alert_attractive_cell_detected_resolved" msgid="3623666832997011539">"Shughuli inayotiliwa shaka ya mnara wa simu imetambuliwa na kutatuliwa"</string>
     <string name="network_security_alert_jamming_detected" msgid="8330070615231609048">"Tumetambua ukatizaji wa mtandao"</string>
-    <string name="network_security_alert_jamming_not_detected" msgid="52246259832835462">"Hatujatambua ukatizaji wa mtandao tena"</string>
-    <string name="network_security_alert_jamming_detected_blocked" msgid="4316886064218886222">"Tumetambua na kuzuia ukatizaji wa mtandao"</string>
-    <string name="network_security_alert_jamming_detected_avoided" msgid="3118362087841906326">"Tumebaini na kuepuka ukatizaji wa mtandao"</string>
+    <string name="network_security_alert_jamming_not_detected" msgid="52246259832835462">"Muingiliano wa mtandao haujatambuliwa tena"</string>
+    <string name="network_security_alert_jamming_detected_blocked" msgid="4316886064218886222">"Muingiliano wa mtandao umetambuliwa na kuzuiwa"</string>
+    <string name="network_security_alert_jamming_detected_avoided" msgid="3118362087841906326">"Muingiliano wa mtandao umetambuliwa na kuepukwa"</string>
     <string name="network_security_alert_jamming_detected_resolved" msgid="9116703271378652603">"Tumetambua na kushughulikia ukatizaji wa mtandao-"</string>
     <string name="network_security_alert_location_tracking_detected" msgid="3881425551115468872">"Shughuli ya kufuatilia mahali imetambuliwa"</string>
     <string name="network_security_alert_location_tracking_not_detected" msgid="5224990279257943047">"Shughuli ya kufuatilia mahali haitambuliwi tena"</string>
@@ -3358,7 +3358,7 @@
     <string name="network_security_alert_unauthenticated_emergency_msg_detected_blocked" msgid="8245550436785178227">"Tahadhari ya dharura ambayo haijathibitishwa imetambuliwa na kuzuiwa"</string>
     <string name="network_security_alert_unauthenticated_emergency_msg_detected_avoided" msgid="964064023981268876">"Tahadhari ya dharura ambayo haijathibitishwa imetambuliwa na kuepukwa"</string>
     <string name="network_security_alert_unauthenticated_emergency_msg_detected_resolved" msgid="5031310432595401968">"Tahadhari ya dharura ambayo haijathibitishwa imetambuliwa na kutatuliwa"</string>
-    <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"Hakuna matukio ya hivi majuzi ya usalama"</string>
+    <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"Hakuna matukio ya hivi karibuni ya usalama"</string>
     <string name="today" msgid="4745902324209127449">"Leo"</string>
     <string name="yesterday" msgid="1333394122332676491">"Jana"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"Usimbaji fiche"</string>
@@ -4154,7 +4154,7 @@
     <string name="asst_importance_reset_summary" msgid="684794589254282667">"Badilisha mipangilio ya umuhimu iliyobadilishwa na mtumiaji na uruhusu mratibu wa arifa kuweka vipaumbele"</string>
     <string name="asst_capabilities_actions_replies_title" msgid="4392470465646394289">"Vitendo na majibu yanayopendekezwa"</string>
     <string name="asst_capabilities_actions_replies_summary" msgid="416234323365645871">"Onyesha kiotomatiki vitendo na majibu yanayopendekezwa"</string>
-    <string name="notification_history_summary" msgid="5434741516307706892">"Onyesha arifa za hivi majuzi na zile ulizoahirisha"</string>
+    <string name="notification_history_summary" msgid="5434741516307706892">"Onyesha arifa za hivi karibuni na zile ulizoahirisha"</string>
     <string name="notification_history" msgid="8663811361243456201">"Historia ya arifa"</string>
     <string name="notification_history_toggle" msgid="9093762294928569030">"Tumia historia ya arifa"</string>
     <string name="notification_history_off_title_extended" msgid="853807652537281601">"Umezima historia ya arifa"</string>

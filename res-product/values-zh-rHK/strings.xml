@@ -799,8 +799,8 @@
     <string name="battery_saver_sticky_description_new" product="desktop" msgid="1277312690589020281">"在電池電量超過 <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g> 時關閉「慳電模式」"</string>
     <string name="biometric_settings_category_ways_to_unlock" product="default" msgid="4528555354529849205">"解鎖方法"</string>
     <string name="biometric_settings_category_ways_to_unlock" product="desktop" msgid="4528555354529849205">"解鎖方法"</string>
-    <string name="cellular_security_encrypted_network" product="default" msgid="165063733811731483">"已連線至已加密的網絡"</string>
-    <string name="cellular_security_encrypted_network" product="desktop" msgid="165063733811731483">"已連線至已加密的網絡"</string>
+    <string name="cellular_security_encrypted_network" product="default" msgid="165063733811731483">"連線至已加密的網絡"</string>
+    <string name="cellular_security_encrypted_network" product="desktop" msgid="165063733811731483">"連線至已加密的網絡"</string>
     <string name="flash_notifications_intro" product="default" msgid="513485861672612311">"收到通知或鬧鐘響起時，閃爍相機閃光燈或螢幕"</string>
     <string name="flash_notifications_intro" product="desktop" msgid="513485861672612311">"收到通知或鬧鐘響起時，閃爍相機閃光燈或螢幕"</string>
     <string name="keywords_screen_resolution" product="default" msgid="6686332859953408308">"全高清, 四倍高清, 解像度, 1080p, 1440p"</string>

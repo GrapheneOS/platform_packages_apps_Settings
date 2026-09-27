@@ -1616,11 +1616,11 @@
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Reintrodu codul PIN al cartelei SIM"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"Codurile PIN nu corespund"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Codul PIN este greșit. # încercare rămasă.}few{Codul PIN este greșit. # încercări rămase.}other{Codul PIN este greșit. # de încercări rămase.}}"</string>
-    <string name="enter_current_sim_pin_hint" msgid="4584217048377826423">"Introdu codul PIN al cardului SIM"</string>
+    <string name="enter_current_sim_pin_hint" msgid="4584217048377826423">"Introdu PIN-ul cardului SIM"</string>
     <string name="sim_pin_attempts_left" msgid="5941834348285316689">"{count,plural, =1{# încercare rămasă}few{# încercări rămase}other{# de încercări rămase}}"</string>
     <string name="enter_sim_pin_to_continue_attempts_left" msgid="357697486792433603">"{count,plural, =1{Introdu codul PIN al cardului SIM pentru a continua (a mai rămas # încercare).}few{Introdu codul PIN al cardului SIM pentru a continua (au mai rămas # încercări).}other{Introdu codul PIN al cardului SIM pentru a continua (au mai rămas # de încercări).}}"</string>
-    <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"Introdu noul cod PIN al cardului SIM"</string>
-    <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"Reintrodu noul PIN al cardului SIM"</string>
+    <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"Introdu noul PIN al SIM-ului"</string>
+    <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"Reintrodu noul PIN al SIM-ului"</string>
     <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"Introdu codul PIN pentru SIM"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Primul slot pentru cardul SIM"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Al doilea slot pentru cardul SIM"</string>
@@ -2714,7 +2714,7 @@
     <string name="accessibility_disable_animations" msgid="2993529829457179058">"Elimină animațiile"</string>
     <string name="accessibility_disable_animations_summary" msgid="5828228669556554565">"Redu mișcarea de pe ecran"</string>
     <string name="accessibility_text_cursor_blink_rate_title" msgid="2560387611012958520">"Clipirea cursorului de text"</string>
-    <string name="accessibility_text_cursor_blink_rate_summary" msgid="6629885087638846245">"Ajustează viteza de clipire a cursorului sau dezactivează clipirea. E posibil ca opțiunea să nu fie acceptată în toate aplicațiile sau pe toate site-urile."</string>
+    <string name="accessibility_text_cursor_blink_rate_summary" msgid="6629885087638846245">"Ajustează viteza de clipire a cursorului sau dezactivează clipirea. Opțiunea poate să nu fie acceptată în toate aplicațiile sau pe toate site-urile."</string>
     <string name="accessibility_text_cursor_blink_rate_slower_desc" msgid="5255697869959801747">"Scade viteza de clipire"</string>
     <string name="accessibility_text_cursor_blink_rate_faster_desc" msgid="5236406089575390876">"Mărește viteza de clipire"</string>
     <string name="accessibility_text_cursor_blink_rate_reset_button_label" msgid="393679766407314372">"Resetează"</string>
@@ -3300,8 +3300,8 @@
     <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"Înregistrare suspectă a codului IMEI"</string>
     <string name="cellular_identifier_suspicious_suci_recording" msgid="8736477222532114351">"Înregistrare suspectă a codului SUCI"</string>
     <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"Codul IMSI a fost înregistrat"</string>
-    <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"Codul IMEI a fost înregistrat"</string>
-    <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"Codul SUCI a fost înregistrat"</string>
+    <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"S-a înregistrat codul IMEI"</string>
+    <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"S-a înregistrat codul SUCI"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Conectat la rețeaua necriptată"</string>
     <string name="network_security_alert_downgrade_detected" msgid="8391569750180578118">"S-a detectat un downgrade de rețea"</string>
     <string name="network_security_alert_downgrade_not_detected" msgid="8366039905747834450">"Nu se mai detectează downgrade-ul de rețea"</string>
@@ -3330,14 +3330,14 @@
     <string name="network_security_alert_imprisonment_detected_resolved" msgid="7764335464602642602">"S-a detectat și s-a remediat blocarea turnului de telefonie mobilă"</string>
     <string name="network_security_alert_dos_attack_detected" msgid="3502309784353671945">"S-a detectat blocarea serviciului de date mobile"</string>
     <string name="network_security_alert_dos_attack_not_detected" msgid="9023738174931090284">"Nu se mai detectează blocarea serviciului de date mobile"</string>
-    <string name="network_security_alert_dos_attack_detected_blocked" msgid="4618336825212546459">"Blocarea serviciului de date mobile a fost detectată și blocată"</string>
-    <string name="network_security_alert_dos_attack_detected_avoided" msgid="5687996475790245901">"Blocarea serviciului de date mobile a fost detectată și evitată"</string>
-    <string name="network_security_alert_dos_attack_detected_resolved" msgid="91776527749377136">"Blocarea serviciului de date mobile a fost detectată și remediată"</string>
+    <string name="network_security_alert_dos_attack_detected_blocked" msgid="4618336825212546459">"S-a detectat și s-a împiedicat blocarea serviciului de date mobile"</string>
+    <string name="network_security_alert_dos_attack_detected_avoided" msgid="5687996475790245901">"S-a detectat și s-a evitat blocarea serviciului de date mobile"</string>
+    <string name="network_security_alert_dos_attack_detected_resolved" msgid="91776527749377136">"S-a detectat și s-a remediat blocarea serviciului de date mobile"</string>
     <string name="network_security_alert_attractive_cell_detected" msgid="2331707895890290582">"S-a detectat o activitate suspectă a turnului de telefonie mobilă"</string>
     <string name="network_security_alert_attractive_cell_not_detected" msgid="6520639980132847863">"Nu se mai detectează activitate suspectă a turnului de telefonie mobilă"</string>
-    <string name="network_security_alert_attractive_cell_detected_blocked" msgid="6286248909711957398">"Activitate suspectă a turnului de telefonie mobilă detectată și blocată"</string>
-    <string name="network_security_alert_attractive_cell_detected_avoided" msgid="5556157867436811931">"Activitate suspectă a turnului de telefonie mobilă detectată și evitată"</string>
-    <string name="network_security_alert_attractive_cell_detected_resolved" msgid="3623666832997011539">"Activitate suspectă a turnului de telefonie mobilă detectată și remediată"</string>
+    <string name="network_security_alert_attractive_cell_detected_blocked" msgid="6286248909711957398">"S-a detectat și s-a blocat activitatea suspectă a turnului de telefonie mobilă"</string>
+    <string name="network_security_alert_attractive_cell_detected_avoided" msgid="5556157867436811931">"S-a detectat și s-a evitat activitatea suspectă a turnului de telefonie mobilă"</string>
+    <string name="network_security_alert_attractive_cell_detected_resolved" msgid="3623666832997011539">"S-a detectat și s-a remediat activitatea suspectă a turnului de telefonie mobilă"</string>
     <string name="network_security_alert_jamming_detected" msgid="8330070615231609048">"S-au detectat interferențe în rețea"</string>
     <string name="network_security_alert_jamming_not_detected" msgid="52246259832835462">"Nu se mai detectează interferențe cu rețeaua"</string>
     <string name="network_security_alert_jamming_detected_blocked" msgid="4316886064218886222">"S-au detectat și s-au blocat interferențe cu rețeaua"</string>
@@ -4972,7 +4972,7 @@
     <string name="keywords_manage_assistant_audio" msgid="560527074921417030">"asistent, llm"</string>
     <string name="allow_manage_assistant_audio" msgid="3206584003951861888">"Permite gestionarea conținutului audio al asistentului"</string>
     <string name="allow_manage_assistant_audio_description" msgid="3090517177803003151">"Permite ca această aplicație să gestioneze conținutul audio de la asistent pe acest dispozitiv."</string>
-    <string name="manage_contacts_title" msgid="3597149426290234565">"Să gestioneze agenda"</string>
+    <string name="manage_contacts_title" msgid="3597149426290234565">"Gestionează agenda"</string>
     <string name="keywords_manage_contacts" msgid="646928967965510697">"persoane de contact, persoane, agendă"</string>
     <string name="allow_manage_contacts" msgid="3015575000169009697">"Permite accesul pentru a gestiona toată agenda"</string>
     <string name="allow_manage_contacts_description" msgid="9072918712533691064">"Permite aplicației să citească, să modifice și să șteargă toate persoanele de contact de pe dispozitiv, inclusiv din spațiile de stocare conectate. Aplicația poate să acceseze și informații despre persoanele conectate care au fost trimise de aplicații. Dacă acorzi permisiunea, aplicația poate accesa oricând agenda."</string>
@@ -6117,7 +6117,7 @@
     <string name="smart_forwarding_input_mdn_dialog_title" msgid="7542216086697868415">"Introdu numărul de telefon"</string>
     <string name="smart_forwarding_missing_mdn_text" msgid="2907314684242542226">"Lipsește numărul de telefon."</string>
     <string name="smart_forwarding_missing_alert_dialog_text" msgid="7870419247987316112">"OK"</string>
-    <string name="enable_2g_title" msgid="5657132300321750181">"Protecție față de rețeaua 2G"</string>
+    <string name="enable_2g_title" msgid="5657132300321750181">"Protecție împotriva rețelelor 2G"</string>
     <string name="enable_2g_summary" msgid="6194875539424151678">"Evită rețelele 2G, care sunt mai puțin sigure. Aceasta poate limita conectivitatea în unele locații. 2G este permis întotdeauna pentru apelurile de urgență, dar apelurile pot să nu se conecteze dacă folosești roamingul internațional."</string>
     <string name="enable_2g_summary_disabled_carrier" msgid="8141118453219482762">"<xliff:g id="CARRIER_NAME_2G">%1$s</xliff:g> necesită 2G pentru a fi disponibil"</string>
     <string name="require_cellular_encryption_title" msgid="6087085031703089235">"Permite numai rețele criptate"</string>

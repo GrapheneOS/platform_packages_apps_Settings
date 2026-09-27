@@ -2886,7 +2886,7 @@
     <string name="enable_quick_setting" msgid="6648073323202243604">"Pokaż w szybkich ustawieniach"</string>
     <string name="color_correction_main_switch_summary" msgid="1701659341179678156">"Dostosowuje sposób wyświetlania kolorów, aby ułatwić rozpoznawanie barw"</string>
     <string name="color_correction_type_title" msgid="4441249620682402155">"Typy korekcji"</string>
-    <string name="color_correction_footer_description" msgid="3958869461309708701">"Korekcja kolorów modyfikuje kolory ekranu, aby ułatwić rozróżnianie różnych barw. Ta funkcja jest przeznaczona dla osób mających trudności z rozpoznawaniem kolorów i nie służy do ogólnego ulepszania wyświetlania."</string>
+    <string name="color_correction_footer_description" msgid="3958869461309708701">"Korekcja kolorów modyfikuje kolory na ekranie, aby ułatwić rozróżnianie odcieni. Ta funkcja jest przeznaczona dla osób mających trudności z rozpoznawaniem kolorów i nie służy do ogólnego ulepszania wyświetlania."</string>
     <string name="color_correction_preview_photo_title" msgid="4173292346780437725">"Przykładowe zdjęcie"</string>
     <string name="color_correction_preview_map_title" msgid="7116748930246716317">"Przykładowa mapa"</string>
     <string name="color_correction_preview_email_title" msgid="6625837873194392807">"Przykładowy e-mail"</string>
@@ -2905,11 +2905,11 @@
     <string name="daltonizer_saturation_unavailable_summary" msgid="8319753055567798775">"Opcja niedostępna w trybie szarości ani przy wyłączonej korekcji kolorów"</string>
     <string name="color_correction_saturation_summary" msgid="2752944999786557187">"Dostosuj, aż przykładowe obrazy staną się wyraźne"</string>
     <string name="daltonizer_mode_deuteranomaly_summary" msgid="391621040826073327">"Deuteranomalia"</string>
-    <string name="color_correction_deuteranomaly_summary" msgid="7326255995969581916">"Rozdziel nakładające się barwy zielonego, czerwonego i brązowego"</string>
+    <string name="color_correction_deuteranomaly_summary" msgid="7326255995969581916">"Rozdziel nakładające się odcienie zieleni, czerwieni i brązu"</string>
     <string name="daltonizer_mode_protanomaly_summary" msgid="877971556622350648">"Protanomalia"</string>
-    <string name="color_correction_protanomaly_summary" msgid="4148826634585649924">"Rozjaśnij przyciemnione czerwienie i oddziel je od zieleni"</string>
+    <string name="color_correction_protanomaly_summary" msgid="4148826634585649924">"Rozjaśnij przyciemnione odcienie czerwieni i oddziel je od odcieni zieleni"</string>
     <string name="daltonizer_mode_tritanomaly_summary" msgid="2428218320118180070">"Tritanomalia"</string>
-    <string name="color_correction_tritanomaly_summary" msgid="2791971725081589145">"Rozdziel nakładające się barwy niebieskiego, zielonego i żółtego"</string>
+    <string name="color_correction_tritanomaly_summary" msgid="2791971725081589145">"Rozdziel nakładające się odcienie niebieskiego, zielonego i żółtego"</string>
     <string name="color_correction_grayscale_summary" msgid="5896613192123512654">"Usuń wszystkie kolory"</string>
     <string name="reduce_bright_colors_preference_title" msgid="2249314004651574997">"Dodatkowe przyciemnienie"</string>
     <string name="reduce_bright_colors_switch_title" msgid="1751678397884065312">"Dodatkowo przyciemniaj ekran"</string>
@@ -3277,7 +3277,7 @@
     <string name="network_security_item_timeline_summary" msgid="8963654287025742651">"Wyświetl zdarzenia związane z bezpieczeństwem połączenia z siecią komórkową"</string>
     <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"Więcej informacji o zdarzeniach związanych z bezpieczeństwem sieci"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
-    <string name="cellular_security_information_title" msgid="2597573792789527526">"Informacje o zabezpieczeniach <xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>"</string>
+    <string name="cellular_security_information_title" msgid="2597573792789527526">"<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g> – informacje o zabezpieczeniach"</string>
     <string name="cellular_security_information_summary" msgid="6431541288141393415">"Szczegóły szyfrowania i weryfikacji integralności bieżącego połączenia przez kartę SIM. Wyświetlane są tylko połączenia nawiązane od ostatniego ponownego uruchomienia."</string>
     <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"Szyfrowanie 2G"</string>
     <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"Szyfrowanie 3G"</string>
@@ -4176,20 +4176,20 @@
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"Zarządzaj ikonami systemowymi i powiadomieniami na pasku stanu"</string>
     <string name="digital_assistant_category" msgid="2490362569798235944">"Asystent cyfrowy"</string>
     <string name="status_bar_agent_icon_title" msgid="3016174710167098611">"Asystent cyfrowy na pasku stanu"</string>
-    <string name="status_bar_agent_icon_summary" msgid="4560844055289839351">"Pokaż lub ukryj ikonę i aktualizacje domyślnego asystenta cyfrowego u góry ekranu"</string>
+    <string name="status_bar_agent_icon_summary" msgid="4560844055289839351">"Pokazuj lub ukrywaj ikonę domyślnego asystenta cyfrowego oraz informacje od niego u góry ekranu"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"Wszystkie"</string>
     <string name="status_bar_notification_icons_hide_silent" msgid="6975412228123743355">"Tylko priorytetowe"</string>
     <string name="status_bar_notification_icons_show_none" msgid="9208562166597915836">"Brak"</string>
-    <string name="status_bar_notification_icons_show_all_summary" msgid="7657814667987597765">"Pokaż wszystkie ikony powiadomień"</string>
+    <string name="status_bar_notification_icons_show_all_summary" msgid="7657814667987597765">"Pokazuj wszystkie ikony powiadomień"</string>
     <string name="status_bar_notification_icons_hide_silent_summary" msgid="8458442813922883870">"Pokazuj tylko najważniejsze powiadomienia"</string>
     <string name="status_bar_notification_icons_show_none_summary" msgid="7361303283275468051">"Nie pokazuj żadnych ikon powiadomień"</string>
     <string name="notification_icons_category" msgid="8289751970713488602">"Ikony powiadomień"</string>
     <string name="system_icons_category" msgid="6383912646003882949">"Ikony systemowe"</string>
-    <string name="battery_percentage_summary_status_bar" msgid="3626401752228924701">"Pokaż poziom baterii"</string>
+    <string name="battery_percentage_summary_status_bar" msgid="3626401752228924701">"Pokazuj poziom baterii"</string>
     <string name="mute_icon_title_status_bar" msgid="3473214880947118067">"Wyciszenie"</string>
     <string name="mute_icon_summary_status_bar" msgid="2076728506031865078">"Pokazuj, gdy urządzenie jest wyciszone"</string>
     <string name="vibrate_icon_title_status_bar" msgid="2705698561165945205">"Wibracje"</string>
-    <string name="vibrate_icon_summary_status_bar" msgid="4677246160848986381">"Pokazuj, gdy urządzenie jest ustawione na wibracje"</string>
+    <string name="vibrate_icon_summary_status_bar" msgid="4677246160848986381">"Pokazuj, gdy urządzenie ma włączone wibracje"</string>
     <string name="notification_summarization_title" msgid="1516039882005781529">"Podsumowania powiadomień"</string>
     <string name="notification_summarization_summary" msgid="1963425736716175590">"Uzyskaj szybko podsumowania dłuższych wiadomości"</string>
     <string name="notification_summarization_main_control_title" msgid="3341727937605794607">"Korzystaj z podsumowań powiadomień"</string>
@@ -4202,10 +4202,10 @@
     <string name="notification_app_level_summarize_title" msgid="488390574186154905">"Podsumowania powiadomień"</string>
     <string name="notification_app_level_summarize_subtext" msgid="2064371198044287108">"Uzyskuj szybko podsumowania dłuższych wiadomości"</string>
     <string name="notification_summarization_no_apps_desc" msgid="6058658379217986963">"Wszystkie obsługiwane aplikacje korzystają obecnie z podsumowań powiadomień"</string>
-    <string name="notification_intelligence_title" msgid="5107908098658839413">"Inteligentne powiadomienia"</string>
+    <string name="notification_intelligence_title" msgid="5107908098658839413">"Analiza powiadomień"</string>
     <string name="notification_intelligence_summary" msgid="2166340448797352206">"Podsumowania, porządkowanie i inne funkcje AI"</string>
     <string name="notification_intelligence_summary_long" msgid="5727610391094162043">"Podsumowania, porządkowanie i inne funkcje AI"</string>
-    <string name="notification_intelligence_switch" msgid="5706026906607197337">"Korzystaj z inteligentnych powiadomień"</string>
+    <string name="notification_intelligence_switch" msgid="5706026906607197337">"Korzystaj z analizy powiadomień"</string>
     <string name="notification_organizer_title" msgid="7890496007614798556">"Narzędzie do porządkowania powiadomień"</string>
     <string name="notification_organizer_summary" msgid="6174732145552193241">"Grupuj i wyróżniaj powiadomienia"</string>
     <string name="notification_organizer_summary_long" msgid="8745211402487325502">"Grupuj powiadomienia o niższym priorytecie i wyróżniaj pilne powiadomienia"</string>
@@ -4321,7 +4321,7 @@
     <string name="notifications_sent_weekly" msgid="7895656213187555346">"{count,plural, =1{Mniej więcej # powiadomienie tygodniowo}few{Mniej więcej # powiadomienia tygodniowo}many{Mniej więcej # powiadomień tygodniowo}other{Mniej więcej # powiadomienia tygodniowo}}"</string>
     <string name="notifications_sent_never" msgid="9081278709126812062">"Nigdy"</string>
     <string name="manage_notification_access_title" msgid="4154723216570646451">"Powiadomienia: czytanie, odpowiadanie i opcje"</string>
-    <string name="manage_notification_access_summary" msgid="2907135226478903997">"Zarządzaj uprawnieniami aplikacji do czytania powiadomień"</string>
+    <string name="manage_notification_access_summary" msgid="2907135226478903997">"Zarządzaj uprawnieniami aplikacji i urządzeń do czytania powiadomień"</string>
     <string name="work_profile_notification_access_blocked_summary" msgid="8643809206612366067">"Dostęp do powiadomień profilu służbowego jest zablokowany"</string>
     <string name="notification_assistant_title" msgid="5889201903272393099">"Ulepszone powiadomienia"</string>
     <string name="notification_assistant_summary" msgid="1957783114840908887">"Sugeruj działania, odpowiedzi itd."</string>
@@ -4357,7 +4357,7 @@
     <string name="notif_listener_more_settings_desc" msgid="7995492074281663658">"Więcej ustawień znajdziesz w tej aplikacji"</string>
     <string name="notification_polite_title" msgid="6121016426991791557">"Wyciszanie powiadomień"</string>
     <string name="notification_polite_main_control_title" msgid="5812529809151927149">"Używaj wyciszania powiadomień"</string>
-    <string name="notification_polite_description" msgid="6137533404978878957">"Gdy w krótkim czasie otrzymasz wiele powiadomień, urządzenie zmniejszy głośność i ograniczy liczbę alertów na maksymalnie 1 minutę. Nie wpłynie to na połączenia, alarmy ani rozmowy priorytetowe. \n\nPowiadomienia otrzymane podczas okresu wyciszenia można zobaczyć po przesunięciu palcem z góry ekranu w dół."</string>
+    <string name="notification_polite_description" msgid="6137533404978878957">"Gdy w krótkim czasie otrzymasz wiele powiadomień, urządzenie zmniejszy głośność i ograniczy liczbę alertów przez maksymalnie 1 minutę. Nie wpłynie to na połączenia, alarmy ani rozmowy priorytetowe. \n\nPowiadomienia otrzymane podczas okresu wyciszenia można zobaczyć po przesunięciu palcem z góry ekranu w dół."</string>
     <string name="notification_polite_work" msgid="8823596456640216391">"Zastosuj do profili służbowych"</string>
     <string name="notification_polite_work_summary" msgid="5014189280132951378">"Zastosuj w aplikacjach profilu służbowego"</string>
     <string name="notification_bundle_title" msgid="6679586974995981433">"Narzędzie do porządkowania powiadomień"</string>
@@ -4968,7 +4968,7 @@
     <string name="allow_media_routing_control" msgid="4907036637509360616">"Zezwalaj aplikacji na przełączanie wyjścia multimediów"</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"Zezwalaj tej aplikacji na wybór, które podłączone urządzenie ma odtwarzać ścieżkę audio lub wideo z innych aplikacji. W przypadku zezwolenia aplikacja ta może uzyskać dostęp do listy dostępnych urządzeń, takich jak słuchawki i głośniki, oraz wybrać urządzenie wyjściowe używane do strumieniowania lub przesyłania ścieżki audio bądź wideo."</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"Dostęp do wszystkich plików"</string>
-    <string name="manage_assistant_audio_title" msgid="7004031577684565235">"Zarządzaj dźwiękiem asystenta"</string>
+    <string name="manage_assistant_audio_title" msgid="7004031577684565235">"Zarządzanie dźwiękiem asystenta"</string>
     <string name="keywords_manage_assistant_audio" msgid="560527074921417030">"asystent, llm"</string>
     <string name="allow_manage_assistant_audio" msgid="3206584003951861888">"Zezwalaj na zarządzanie dźwiękiem asystenta"</string>
     <string name="allow_manage_assistant_audio_description" msgid="3090517177803003151">"Zezwól tej aplikacji na zarządzanie dźwiękiem asystenta na tym urządzeniu."</string>
@@ -6293,7 +6293,7 @@
     <string name="about_phone_device_name_warning" msgid="3243226572404472381">"Nazwa urządzenia jest widoczna dla zainstalowanych przez Ciebie aplikacji. Mogą ją też zobaczyć inne osoby, gdy łączysz się z urządzeniami przez Bluetooth, łączysz się z siecią Wi-Fi lub konfigurujesz hotspot Wi-Fi."</string>
     <string name="grammatical_gender_title" msgid="8584242850477270828">"Rodzaj gramatyczny"</string>
     <string name="grammatical_gender_dialog_title" msgid="8754048592099871587">"Wybierz rodzaj gramatyczny"</string>
-    <string name="content_protection_preference_title" msgid="5069260032659193074">"Skanuj w poszukiwaniu podejrzanych aplikacji"</string>
+    <string name="content_protection_preference_title" msgid="5069260032659193074">"Skanowanie w poszukiwaniu podejrzanych aplikacji"</string>
     <string name="content_protection_preference_summary" msgid="2252393849408445391">"Sprawdzaj aktywność w aplikacjach pod kątem phishingu"</string>
     <string name="content_protection_preference_user_consent_switch_title" msgid="1797782616799594426">"Skanuj pod kątem podejrzanych aplikacji"</string>
     <string name="content_protection_preference_user_consent_work_profile_switch_title" msgid="3004347470520916069">"Skanuj pod kątem podejrzanych aplikacji do pracy"</string>

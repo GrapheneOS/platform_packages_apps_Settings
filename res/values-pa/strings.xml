@@ -3306,32 +3306,32 @@
     <string name="network_security_alert_downgrade_detected" msgid="8391569750180578118">"ਨੈੱਟਵਰਕ ਡਾਊਨਗ੍ਰੇਡ ਦਾ ਪਤਾ ਲੱਗਿਆ"</string>
     <string name="network_security_alert_downgrade_not_detected" msgid="8366039905747834450">"ਨੈੱਟਵਰਕ ਡਾਊਨਗ੍ਰੇਡ ਦਾ ਹੁਣ ਪਤਾ ਨਹੀਂ ਲੱਗ ਰਿਹਾ ਹੈ"</string>
     <string name="network_security_alert_downgrade_detected_blocked" msgid="6276412347246231660">"ਨੈੱਟਵਰਕ ਡਾਊਨਗ੍ਰੇਡ ਦਾ ਪਤਾ ਲੱਗਿਆ ਅਤੇ ਬਲਾਕ ਕੀਤਾ ਗਿਆ"</string>
-    <string name="network_security_alert_downgrade_detected_avoided" msgid="4342763185369486810">"ਨੈੱਟਵਰਕ ਡਾਊਨਗ੍ਰੇਡ ਦਾ ਪਤਾ ਲਗਾਇਆ ਗਿਆ ਅਤੇ ਬਚਿਆ ਗਿਆ"</string>
+    <string name="network_security_alert_downgrade_detected_avoided" msgid="4342763185369486810">"ਨੈੱਟਵਰਕ ਡਾਊਨਗ੍ਰੇਡ ਦਾ ਪਤਾ ਲਗਾਇਆ ਗਿਆ ਅਤੇ ਉਸਨੂੰ ਅਣਡਿੱਠ ਕੀਤਾ ਗਿਆ"</string>
     <string name="network_security_alert_downgrade_detected_resolved" msgid="6318396621533858917">"ਨੈੱਟਵਰਕ ਡਾਊਨਗ੍ਰੇਡ ਦਾ ਪਤਾ ਲੱਗਿਆ ਅਤੇ ਹੱਲ ਕੀਤਾ ਗਿਆ"</string>
     <string name="network_security_alert_downgrade_2g_detected" msgid="5514214211820708182">"ਨੈੱਟਵਰਕ 2G ਡਾਊਨਗ੍ਰੇਡ ਦਾ ਪਤਾ ਲੱਗਿਆ"</string>
     <string name="network_security_alert_downgrade_2g_not_detected" msgid="5793825420660791799">"ਨੈੱਟਵਰਕ 2G ਡਾਊਨਗ੍ਰੇਡ ਦਾ ਹੁਣ ਪਤਾ ਨਹੀਂ ਲੱਗਿਆ"</string>
     <string name="network_security_alert_downgrade_2g_detected_blocked" msgid="531551724676253701">"ਨੈੱਟਵਰਕ 2G ਡਾਊਨਗ੍ਰੇਡ ਦਾ ਪਤਾ ਲਗਾਇਆ ਗਿਆ ਅਤੇ ਬਲਾਕ ਕੀਤਾ ਗਿਆ"</string>
-    <string name="network_security_alert_downgrade_2g_detected_avoided" msgid="6428985891762617288">"ਨੈੱਟਵਰਕ 2G ਡਾਊਨਗ੍ਰੇਡ ਦਾ ਪਤਾ ਲਗਾਇਆ ਗਿਆ ਅਤੇ ਬਚਿਆ ਗਿਆ"</string>
+    <string name="network_security_alert_downgrade_2g_detected_avoided" msgid="6428985891762617288">"ਨੈੱਟਵਰਕ 2G ਡਾਊਨਗ੍ਰੇਡ ਦਾ ਪਤਾ ਲਗਾਇਆ ਗਿਆ ਅਤੇ ਉਸਨੂੰ ਅਣਡਿੱਠ ਕੀਤਾ ਗਿਆ"</string>
     <string name="network_security_alert_downgrade_2g_detected_resolved" msgid="8076437175300728230">"ਨੈੱਟਵਰਕ 2G ਡਾਊਨਗ੍ਰੇਡ ਦਾ ਪਤਾ ਲੱਗਿਆ ਅਤੇ ਹੱਲ ਕੀਤਾ ਗਿਆ"</string>
     <string name="network_security_alert_downgrade_3g_detected" msgid="1715998382974561657">"ਨੈੱਟਵਰਕ 3G ਡਾਊਨਗ੍ਰੇਡ ਦਾ ਪਤਾ ਲੱਗਿਆ"</string>
     <string name="network_security_alert_downgrade_3g_not_detected" msgid="3199403240341141312">"ਨੈੱਟਵਰਕ 3G ਡਾਊਨਗ੍ਰੇਡ ਦਾ ਹੁਣ ਪਤਾ ਨਹੀਂ ਲੱਗਿਆ"</string>
     <string name="network_security_alert_downgrade_3g_detected_blocked" msgid="5313339109696800535">"ਨੈੱਟਵਰਕ 3G ਡਾਊਨਗ੍ਰੇਡ ਦਾ ਪਤਾ ਲਗਾਇਆ ਗਿਆ ਹੈ ਅਤੇ ਬਲਾਕ ਕਰ ਦਿੱਤਾ ਗਿਆ ਹੈ"</string>
-    <string name="network_security_alert_downgrade_3g_detected_avoided" msgid="8915097186247848017">"ਨੈੱਟਵਰਕ 3G ਡਾਊਨਗ੍ਰੇਡ ਦਾ ਪਤਾ ਲਗਾਇਆ ਗਿਆ ਅਤੇ ਬਚਿਆ ਗਿਆ"</string>
+    <string name="network_security_alert_downgrade_3g_detected_avoided" msgid="8915097186247848017">"ਨੈੱਟਵਰਕ 3G ਡਾਊਨਗ੍ਰੇਡ ਦਾ ਪਤਾ ਲਗਾਇਆ ਗਿਆ ਅਤੇ ਉਸਨੂੰ ਅਣਡਿੱਠ ਕੀਤਾ ਗਿਆ"</string>
     <string name="network_security_alert_downgrade_3g_detected_resolved" msgid="4026763269384258374">"ਨੈੱਟਵਰਕ 3G ਡਾਊਨਗ੍ਰੇਡ ਦਾ ਪਤਾ ਲੱਗਿਆ ਅਤੇ ਹੱਲ ਕੀਤਾ ਗਿਆ"</string>
     <string name="network_security_alert_downgrade_4g_detected" msgid="2865339622733866268">"ਨੈੱਟਵਰਕ 4G ਡਾਊਨਗ੍ਰੇਡ ਦਾ ਪਤਾ ਲੱਗਿਆ"</string>
     <string name="network_security_alert_downgrade_4g_not_detected" msgid="9171094283300199926">"ਨੈੱਟਵਰਕ 4G ਡਾਊਨਗ੍ਰੇਡ ਦਾ ਹੁਣ ਪਤਾ ਨਹੀਂ ਲੱਗਿਆ"</string>
     <string name="network_security_alert_downgrade_4g_detected_blocked" msgid="9196414835979387788">"ਨੈੱਟਵਰਕ 4G ਡਾਊਨਗ੍ਰੇਡ ਦਾ ਪਤਾ ਲਗਾਇਆ ਗਿਆ ਹੈ ਅਤੇ ਬਲਾਕ ਕਰ ਦਿੱਤਾ ਗਿਆ ਹੈ"</string>
-    <string name="network_security_alert_downgrade_4g_detected_avoided" msgid="7645481668772778351">"ਨੈੱਟਵਰਕ 4G ਡਾਊਨਗ੍ਰੇਡ ਦਾ ਪਤਾ ਲਗਾਇਆ ਗਿਆ ਅਤੇ ਬਚਿਆ ਗਿਆ"</string>
+    <string name="network_security_alert_downgrade_4g_detected_avoided" msgid="7645481668772778351">"ਨੈੱਟਵਰਕ 4G ਡਾਊਨਗ੍ਰੇਡ ਦਾ ਪਤਾ ਲਗਾਇਆ ਗਿਆ ਅਤੇ ਉਸਨੂੰ ਅਣਡਿੱਠ ਕੀਤਾ ਗਿਆ"</string>
     <string name="network_security_alert_downgrade_4g_detected_resolved" msgid="6542691966024904572">"ਨੈੱਟਵਰਕ 4G ਡਾਊਨਗ੍ਰੇਡ ਦਾ ਪਤਾ ਲੱਗਿਆ ਅਤੇ ਹੱਲ ਕੀਤਾ ਗਿਆ"</string>
     <string name="network_security_alert_imprisonment_detected" msgid="5993654922861303038">"ਸੈੱਲ ਟਾਵਰ ਲਾਕ ਦਾ ਪਤਾ ਲੱਗਿਆ"</string>
     <string name="network_security_alert_imprisonment_not_detected" msgid="2338847589667578747">"ਸੈੱਲ ਟਾਵਰ ਲਾਕ ਦਾ ਹੁਣ ਪਤਾ ਨਹੀਂ ਲੱਗਿਆ"</string>
     <string name="network_security_alert_imprisonment_detected_blocked" msgid="3993891491397836926">"ਸੈੱਲ ਟਾਵਰ ਲਾਕ ਦਾ ਪਤਾ ਲਗਾਇਆ ਗਿਆ ਅਤੇ ਬਲਾਕ ਕੀਤਾ ਗਿਆ"</string>
-    <string name="network_security_alert_imprisonment_detected_avoided" msgid="6243837857572898507">"ਸੈੱਲ ਟਾਵਰ ਲਾਕ ਦਾ ਪਤਾ ਲਗਾਇਆ ਗਿਆ ਅਤੇ ਬਚਿਆ ਗਿਆ"</string>
+    <string name="network_security_alert_imprisonment_detected_avoided" msgid="6243837857572898507">"ਸੈੱਲ ਟਾਵਰ ਲਾਕ ਦਾ ਪਤਾ ਲਗਾਇਆ ਗਿਆ ਅਤੇ ਉਸਨੂੰ ਅਣਡਿੱਠ ਕੀਤਾ ਗਿਆ"</string>
     <string name="network_security_alert_imprisonment_detected_resolved" msgid="7764335464602642602">"ਸੈੱਲ ਟਾਵਰ ਲਾਕ ਦਾ ਪਤਾ ਲੱਗਿਆ ਅਤੇ ਹੱਲ ਕੀਤਾ ਗਿਆ"</string>
     <string name="network_security_alert_dos_attack_detected" msgid="3502309784353671945">"ਸੈਲਿਊਲਰ ਸੇਵਾ ਬਲਾਕਿੰਗ ਦਾ ਪਤਾ ਲੱਗਿਆ"</string>
     <string name="network_security_alert_dos_attack_not_detected" msgid="9023738174931090284">"ਸੈਲਿਊਲਰ ਸੇਵਾ ਬਲਾਕਿੰਗ ਦਾ ਹੁਣ ਪਤਾ ਨਹੀਂ ਲੱਗਿਆ"</string>
     <string name="network_security_alert_dos_attack_detected_blocked" msgid="4618336825212546459">"ਸੈਲਿਊਲਰ ਸੇਵਾ ਬਲਾਕਿੰਗ ਦਾ ਪਤਾ ਲਗਾਇਆ ਗਿਆ ਅਤੇ ਬਲਾਕ ਕੀਤਾ ਗਿਆ"</string>
-    <string name="network_security_alert_dos_attack_detected_avoided" msgid="5687996475790245901">"ਸੈਲਿਊਲਰ ਸੇਵਾ ਬਲਾਕਿੰਗ ਦਾ ਪਤਾ ਲਗਾਇਆ ਗਿਆ ਅਤੇ ਬਚਿਆ ਗਿਆ"</string>
+    <string name="network_security_alert_dos_attack_detected_avoided" msgid="5687996475790245901">"ਸੈਲਿਊਲਰ ਸੇਵਾ ਬਲਾਕਿੰਗ ਦਾ ਪਤਾ ਲਗਾਇਆ ਗਿਆ ਅਤੇ ਉਸਨੂੰ ਅਣਡਿੱਠ ਕੀਤਾ ਗਿਆ"</string>
     <string name="network_security_alert_dos_attack_detected_resolved" msgid="91776527749377136">"ਸੈਲਿਊਲਰ ਸੇਵਾ ਬਲਾਕਿੰਗ ਦਾ ਪਤਾ ਲੱਗਿਆ ਅਤੇ ਹੱਲ ਕੀਤਾ ਗਿਆ"</string>
     <string name="network_security_alert_attractive_cell_detected" msgid="2331707895890290582">"ਸ਼ੱਕੀ ਸੈੱਲ ਟਾਵਰ ਸਰਗਰਮੀ ਦਾ ਪਤਾ ਲੱਗਿਆ"</string>
     <string name="network_security_alert_attractive_cell_not_detected" msgid="6520639980132847863">"ਸ਼ੱਕੀ ਸੈੱਲ ਟਾਵਰ ਸਰਗਰਮੀ ਦਾ ਹੁਣ ਪਤਾ ਨਹੀਂ ਲੱਗਿਆ"</string>
@@ -3341,22 +3341,22 @@
     <string name="network_security_alert_jamming_detected" msgid="8330070615231609048">"ਨੈੱਟਵਰਕ ਵਿਘਨ ਦਾ ਪਤਾ ਲੱਗਿਆ"</string>
     <string name="network_security_alert_jamming_not_detected" msgid="52246259832835462">"ਨੈੱਟਵਰਕ ਵਿਘਨ ਦਾ ਹੁਣ ਪਤਾ ਨਹੀਂ ਲੱਗ ਰਿਹਾ ਹੈ"</string>
     <string name="network_security_alert_jamming_detected_blocked" msgid="4316886064218886222">"ਨੈੱਟਵਰਕ ਵਿਘਨ ਦਾ ਪਤਾ ਲਗਾਇਆ ਗਿਆ ਅਤੇ ਬਲਾਕ ਕੀਤਾ ਗਿਆ"</string>
-    <string name="network_security_alert_jamming_detected_avoided" msgid="3118362087841906326">"ਨੈੱਟਵਰਕ ਵਿਘਨ ਦਾ ਪਤਾ ਲਗਾਇਆ ਗਿਆ ਅਤੇ ਬਚਿਆ ਗਿਆ"</string>
+    <string name="network_security_alert_jamming_detected_avoided" msgid="3118362087841906326">"ਨੈੱਟਵਰਕ ਵਿਘਨ ਦਾ ਪਤਾ ਲਗਾਇਆ ਗਿਆ ਅਤੇ ਉਸਨੂੰ ਅਣਡਿੱਠ ਕੀਤਾ ਗਿਆ"</string>
     <string name="network_security_alert_jamming_detected_resolved" msgid="9116703271378652603">"ਨੈੱਟਵਰਕ ਵਿਘਨ ਦਾ ਪਤਾ ਲੱਗਿਆ ਅਤੇ ਹੱਲ ਕੀਤਾ ਗਿਆ"</string>
     <string name="network_security_alert_location_tracking_detected" msgid="3881425551115468872">"ਟਿਕਾਣਾ ਟਰੈਕਿੰਗ ਦਾ ਪਤਾ ਲੱਗਿਆ"</string>
     <string name="network_security_alert_location_tracking_not_detected" msgid="5224990279257943047">"ਟਿਕਾਣਾ ਟਰੈਕਿੰਗ ਦਾ ਹੁਣ ਪਤਾ ਨਹੀਂ ਲੱਗ ਰਿਹਾ"</string>
     <string name="network_security_alert_location_tracking_detected_blocked" msgid="6312729957862145523">"ਟਿਕਾਣਾ ਟਰੈਕਿੰਗ ਦਾ ਪਤਾ ਲਗਾਇਆ ਗਿਆ ਅਤੇ ਬਲਾਕ ਕੀਤਾ ਗਿਆ"</string>
-    <string name="network_security_alert_location_tracking_detected_avoided" msgid="9057579043286813256">"ਟਿਕਾਣਾ ਟਰੈਕਿੰਗ ਦਾ ਪਤਾ ਲਗਾਇਆ ਗਿਆ ਅਤੇ ਬਚਿਆ ਗਿਆ"</string>
+    <string name="network_security_alert_location_tracking_detected_avoided" msgid="9057579043286813256">"ਟਿਕਾਣਾ ਟਰੈਕਿੰਗ ਦਾ ਪਤਾ ਲਗਾਇਆ ਗਿਆ ਅਤੇ ਉਸਨੂੰ ਅਣਡਿੱਠ ਕੀਤਾ ਗਿਆ"</string>
     <string name="network_security_alert_location_tracking_detected_resolved" msgid="3089599585420564737">"ਟਿਕਾਣਾ ਟਰੈਕਿੰਗ ਦਾ ਪਤਾ ਲੱਗਿਆ ਅਤੇ ਹੱਲ ਕੀਤਾ ਗਿਆ"</string>
     <string name="network_security_alert_unauthenticated_sms_detected" msgid="2636287189100308414">"ਗੈਰ-ਪੁਸ਼ਟੀਕਿਰਤ SMS ਦਾ ਪਤਾ ਲੱਗਿਆ"</string>
     <string name="network_security_alert_unauthenticated_sms_not_detected" msgid="6517295133490405828">"ਗੈਰ-ਪੁਸ਼ਟੀਕਿਰਤ SMS ਦਾ ਹੁਣ ਪਤਾ ਨਹੀਂ ਲੱਗਿਆ"</string>
     <string name="network_security_alert_unauthenticated_sms_detected_blocked" msgid="2463327893653010662">"ਗੈਰ-ਪੁਸ਼ਟੀਕਿਰਤ SMS ਦਾ ਪਤਾ ਲਗਾਇਆ ਗਿਆ ਅਤੇ ਬਲਾਕ ਕੀਤਾ ਗਿਆ"</string>
-    <string name="network_security_alert_unauthenticated_sms_detected_avoided" msgid="7253135169946143750">"ਗੈਰ-ਪੁਸ਼ਟੀਕਿਰਤ SMS ਦਾ ਪਤਾ ਲਗਾਇਆ ਗਿਆ ਅਤੇ ਬਚਿਆ ਗਿਆ"</string>
+    <string name="network_security_alert_unauthenticated_sms_detected_avoided" msgid="7253135169946143750">"ਗੈਰ-ਪੁਸ਼ਟੀਕਿਰਤ SMS ਦਾ ਪਤਾ ਲਗਾਇਆ ਗਿਆ ਅਤੇ ਉਸਨੂੰ ਅਣਡਿੱਠ ਕੀਤਾ ਗਿਆ"</string>
     <string name="network_security_alert_unauthenticated_sms_detected_resolved" msgid="2857693028243135632">"ਗੈਰ-ਪੁਸ਼ਟੀਕਿਰਤ SMS ਦਾ ਪਤਾ ਲੱਗਿਆ ਅਤੇ ਹੱਲ ਕੀਤਾ ਗਿਆ"</string>
     <string name="network_security_alert_unauthenticated_emergency_msg_detected" msgid="4751404957761373116">"ਗੈਰ-ਪ੍ਰਮਾਣਿਤ ਐਮਰਜੈਂਸੀ ਅਲਰਟ ਦਾ ਪਤਾ ਲੱਗਿਆ"</string>
     <string name="network_security_alert_unauthenticated_emergency_msg_not_detected" msgid="3134898261405384355">"ਗੈਰ-ਪ੍ਰਮਾਣਿਤ ਐਮਰਜੈਂਸੀ ਅਲਰਟ ਦਾ ਹੁਣ ਪਤਾ ਨਹੀਂ ਲੱਗਿਆ"</string>
     <string name="network_security_alert_unauthenticated_emergency_msg_detected_blocked" msgid="8245550436785178227">"ਗੈਰ-ਪ੍ਰਮਾਣਿਤ ਐਮਰਜੈਂਸੀ ਅਲਰਟ ਦਾ ਪਤਾ ਲਗਾਇਆ ਗਿਆ ਅਤੇ ਬਲਾਕ ਕੀਤਾ ਗਿਆ"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg_detected_avoided" msgid="964064023981268876">"ਗੈਰ-ਪ੍ਰਮਾਣਿਤ ਐਮਰਜੈਂਸੀ ਅਲਰਟ ਦਾ ਪਤਾ ਲਗਾਇਆ ਗਿਆ ਅਤੇ ਬਚਿਆ ਗਿਆ"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_avoided" msgid="964064023981268876">"ਗੈਰ-ਪ੍ਰਮਾਣਿਤ ਐਮਰਜੈਂਸੀ ਅਲਰਟ ਦਾ ਪਤਾ ਲਗਾਇਆ ਗਿਆ ਅਤੇ ਉਸਨੂੰ ਅਣਡਿੱਠ ਕੀਤਾ ਗਿਆ"</string>
     <string name="network_security_alert_unauthenticated_emergency_msg_detected_resolved" msgid="5031310432595401968">"ਗੈਰ-ਪ੍ਰਮਾਣਿਤ ਐਮਰਜੈਂਸੀ ਅਲਰਟ ਦਾ ਪਤਾ ਲੱਗਿਆ ਅਤੇ ਹੱਲ ਕੀਤਾ ਗਿਆ"</string>
     <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"ਕੋਈ ਹਾਲੀਆ ਸੁਰੱਖਿਆ ਇਵੈਂਟ ਨਹੀਂ"</string>
     <string name="today" msgid="4745902324209127449">"ਅੱਜ"</string>
@@ -5392,7 +5392,7 @@
     <string name="web_action_enable_title" msgid="6654581786741216382">"ਤਤਕਾਲ ਐਪਾਂ"</string>
     <string name="web_action_enable_summary" msgid="2658930257777545990">"ਐਪਾਂ ਸਥਾਪਤ ਨਾ ਹੋਈਆਂ ਹੋਣ \'ਤੇ ਵੀ ਉਨ੍ਹਾਂ ਵਿਚਲੇ ਲਿੰਕਾਂ ਨੂੰ ਖੋਲ੍ਹੋ"</string>
     <string name="web_action_section_title" msgid="994717569424234098">"ਤਤਕਾਲ ਐਪਾਂ"</string>
-    <string name="instant_apps_settings" msgid="4280942494969957858">"Instant Apps ਸੰਬੰਧੀ ਤਰਜੀਹਾਂ"</string>
+    <string name="instant_apps_settings" msgid="4280942494969957858">"ਤਤਕਾਲ ਐਪਾਂ ਸੰਬੰਧੀ ਤਰਜੀਹਾਂ"</string>
     <string name="domain_url_section_title" msgid="9028890472923474958">"ਸਥਾਪਤ ਕੀਤੀਆਂ ਐਪਾਂ"</string>
     <string name="automatic_storage_manager_activation_warning" msgid="170508173207142665">"ਤੁਹਾਡੀ ਸਟੋਰੇਜ ਦਾ ਪ੍ਰਬੰਧਨ ਹੁਣ ਸਟੋਰੇਜ ਪ੍ਰਬੰਧਕ ਵੱਲੋਂ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ"</string>
     <string name="account_for_section_header" msgid="7466759342105251096">"<xliff:g id="USER_NAME">%1$s</xliff:g> ਦੇ ਖਾਤੇ"</string>

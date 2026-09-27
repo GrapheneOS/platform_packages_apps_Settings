@@ -800,7 +800,7 @@
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"Choisissez un verrouillage d\'écran"</string>
     <string name="lock_settings_picker_update_lock_title" msgid="536853138943415927">"Choisissez un nouveau verrouillage d\'écran"</string>
     <string name="lock_settings_picker_new_profile_lock_title" msgid="2270462215256413800">"Choisir le verrouillage pour les applis professionnelles"</string>
-    <string name="lock_settings_picker_update_profile_lock_title" msgid="5929068163516308927">"Choisir nouveau verrouillage prof."</string>
+    <string name="lock_settings_picker_update_profile_lock_title" msgid="5929068163516308927">"Verrouillage professionnel"</string>
     <string name="lock_settings_picker_biometrics_added_security_message" msgid="1105247657304421299">"Pour une protection accrue, configurez une méthode secondaire pour verrouiller l\'écran"</string>
     <string name="lock_settings_picker_biometric_message" msgid="2609666443527262781">"Choisissez votre méthode secondaire de verrouillage d\'écran"</string>
     <string name="lock_settings_picker_admin_restricted_personal_message_action" msgid="5956615234246626264">"Définir un code de verrouillage distinct pour le profil professionnel"</string>
@@ -1619,8 +1619,8 @@
     <string name="enter_current_sim_pin_hint" msgid="4584217048377826423">"Entrez votre NIP"</string>
     <string name="sim_pin_attempts_left" msgid="5941834348285316689">"{count,plural, =1{Il vous reste # tentative}one{Il vous reste # tentative}other{Il vous reste # tentatives}}"</string>
     <string name="enter_sim_pin_to_continue_attempts_left" msgid="357697486792433603">"{count,plural, =1{Entrez le NIP de votre carte SIM pour continuer (il vous reste # tentative).}one{Entrez le NIP de votre carte SIM pour continuer (il vous reste # tentative).}other{Entrez le NIP de votre carte SIM pour continuer (il vous reste # tentatives).}}"</string>
-    <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"Entrez votre nouveau NIP de carte SIM"</string>
-    <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"Entrez à nouveau le nouveau NIP de votre carte SIM"</string>
+    <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"Entrez votre nouveau NIP"</string>
+    <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"Entrez à nouveau le NIP"</string>
     <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"Entrez le NIP actuel"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Première fente pour carte SIM"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Deuxième fente pour carte SIM"</string>
@@ -3277,7 +3277,7 @@
     <string name="network_security_item_timeline_summary" msgid="8963654287025742651">"Consultez les événements relatifs à la sécurité sur votre connexion réseau cellulaire"</string>
     <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"Plus d\'infos sur les événements de sécurité réseau"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
-    <string name="cellular_security_information_title" msgid="2597573792789527526">"Renseignements sur la sécurité : <xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>"</string>
+    <string name="cellular_security_information_title" msgid="2597573792789527526">"Infos sur la sécurité : <xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>"</string>
     <string name="cellular_security_information_summary" msgid="6431541288141393415">"Détails du chiffrement et de la vérification de l\'intégrité pour votre connexion SIM actuelle. Seules les connexions établies depuis votre dernier redémarrage sont affichées."</string>
     <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"Chiffrement 2G"</string>
     <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"Chiffrement 3G"</string>
@@ -3293,7 +3293,7 @@
     <string name="data_transfer_encryption_title" msgid="2336551072624947713">"Transfert de données (AS)"</string>
     <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"Chiffrement : <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nVérification : <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
     <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"s. o."</string>
-    <string name="cellular_security_timeline_title" msgid="2151423696647708074">"Chronologie de la sécurité réseau"</string>
+    <string name="cellular_security_timeline_title" msgid="2151423696647708074">"Chrono. de la sécurité réseau"</string>
     <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"Événements relatifs à la sécurité détectés sur vos connexions réseau cellulaires."</string>
     <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"Toutes les cartes SIM"</string>
     <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"Enregistrement IMSI suspect"</string>

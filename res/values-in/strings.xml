@@ -1620,7 +1620,7 @@
     <string name="sim_pin_attempts_left" msgid="5941834348285316689">"{count,plural, =1{# percobaan lagi}other{# percobaan lagi}}"</string>
     <string name="enter_sim_pin_to_continue_attempts_left" msgid="357697486792433603">"{count,plural, =1{Masukkan PIN SIM untuk melanjutkan (# percobaan lagi).}other{Masukkan PIN SIM untuk melanjutkan (# percobaan lagi).}}"</string>
     <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"Masukkan PIN SIM baru Anda"</string>
-    <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"Masukkan kembali PIN SIM baru Anda"</string>
+    <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"Masukkan lagi PIN SIM baru"</string>
     <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"Masukkan PIN SIM saat ini"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Slot kartu SIM pertama"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Slot kartu SIM kedua"</string>
@@ -3597,8 +3597,8 @@
     <string name="vpn_always_on_summary_not_supported" msgid="9084872130449368437">"Tidak didukung oleh aplikasi ini"</string>
     <string name="vpn_always_on_summary_active" msgid="175877594406330387">"Selalu aktif"</string>
     <string name="vpn_insecure_summary" msgid="4450920215186742859">"Tidak aman"</string>
-    <string name="vpn_require_connection" msgid="1027347404470060998">"Memblokir koneksi tanpa VPN"</string>
-    <string name="vpn_require_connection_title" msgid="4186758487822779039">"Perlu sambungan VPN?"</string>
+    <string name="vpn_require_connection" msgid="1027347404470060998">"Blokir koneksi tanpa VPN"</string>
+    <string name="vpn_require_connection_title" msgid="4186758487822779039">"Wajibkan koneksi VPN?"</string>
     <string name="vpn_insecure_dialog_subtitle" msgid="1857621742868835300">"Tidak aman. Update ke VPN IKEv2"</string>
     <string name="vpn_start_unsupported" msgid="7139925503292269904">"Gagal memulai VPN yang tidak didukung."</string>
     <string name="vpn_lockdown_summary" msgid="4700625960550559029">"Pilih profil VPN untuk tetap terhubung. Lalu lintas jaringan hanya akan diperbolehkan jika terhubung ke VPN ini."</string>
@@ -6761,7 +6761,7 @@
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Sinkronkan data konteks untuk layanan yang dipersonalisasi"</string>
     <string name="associated_device_manage_accesses_title" msgid="185138734709705127">"Perangkat Anda"</string>
     <string name="cross_device_screen_automation_title" msgid="2928187199743781359">"Otomatisasi layar lintas perangkat"</string>
-    <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"Izinkan akses jika ponsel tidak terkunci"</string>
+    <string name="device_access_since_last_unlock_title" msgid="7819107280644123039">"Izinkan akses jika kunci ponsel dibuka"</string>
     <string name="device_access_since_last_unlock_5_minutes" msgid="8344301224050807848">"5 menit lalu"</string>
     <string name="device_access_since_last_unlock_10_minutes" msgid="3906123457954094875">"10 menit lalu"</string>
     <string name="device_access_since_last_unlock_30_minutes" msgid="3126388375722066665">"30 menit lalu"</string>

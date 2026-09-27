@@ -1620,8 +1620,8 @@
     <string name="sim_pin_attempts_left" msgid="5941834348285316689">"{count,plural, =1{Preostao je # pokušaj}one{Preostao je # pokušaj}few{Preostala su # pokušaja}other{Preostalo je # pokušaja}}"</string>
     <string name="enter_sim_pin_to_continue_attempts_left" msgid="357697486792433603">"{count,plural, =1{Unesite PIN za SIM da biste nastavili (preostao je # pokušaj).}one{Unesite PIN za SIM da biste nastavili (preostao je # pokušaj).}few{Unesite PIN za SIM da biste nastavili (preostala su # pokušaja).}other{Unesite PIN za SIM da biste nastavili (preostalo je # pokušaja).}}"</string>
     <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"Unesite novi PIN za SIM"</string>
-    <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"Ponovo unesite novi PIN za SIM"</string>
-    <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"Unesite trenutačni PIN za SIM"</string>
+    <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"Opet unesite novi PIN za SIM"</string>
+    <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"Unesite svoj PIN za SIM"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Prvi utor za SIM karticu"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Drugi utor za SIM karticu"</string>
     <string name="sim_pin_reset_to_original_success" msgid="8846298655251634781">"PIN za SIM vraćen je na prethodni PIN"</string>
@@ -3094,7 +3094,7 @@
     <string name="battery_tip_unrestrict_app_dialog_ok" msgid="7940183167721998470">"Ukloni"</string>
     <string name="battery_tip_unrestrict_app_dialog_cancel" msgid="4968135709160207507">"Odustani"</string>
     <string name="battery_tip_charge_to_full_button" msgid="6599920924910821386">"Ipak puni"</string>
-    <string name="battery_tip_incompatible_charging_title" msgid="1567827436103364999">"Provjerite dodatak za punjenje"</string>
+    <string name="battery_tip_incompatible_charging_title" msgid="1567827436103364999">"Provjerite punjač"</string>
     <string name="battery_tip_incompatible_charging_content_description" msgid="355668467640367701">"Saznajte više o punjenju pomoću nekompatibilnog adaptera"</string>
     <string name="smart_battery_manager_title" msgid="3677620516657920364">"Battery Manager"</string>
     <string name="smart_battery_title" msgid="9095903608520254254">"Automatski upravljaj aplikacijama"</string>

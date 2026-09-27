@@ -3275,7 +3275,7 @@
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"Zaštita od 2G mreže"</string>
     <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"SIM %1$s"</string>
     <string name="network_security_item_timeline_summary" msgid="8963654287025742651">"Pogledajte sigurnosne događaje na mobilnoj mrežnoj vezi"</string>
-    <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"Saznajte više o mrežnim sigurnosnim događaj"</string>
+    <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"Saznajte više o mrežnim sigurnosnim događajima"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"Sigurnosne informacije pružaoca <xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>"</string>
     <string name="cellular_security_information_summary" msgid="6431541288141393415">"Detalji o šifriranju i potvrdi integriteta za trenutnu vezu SIM-a. Prikazuju se samo veze uspostavljene nakon posljednjeg ponovnog pokretanja."</string>
@@ -4968,7 +4968,7 @@
     <string name="allow_media_routing_control" msgid="4907036637509360616">"Dozvoli aplikaciji da mijenja medijski izlaz"</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"Dozvoljava ovoj aplikaciji da odabere koji povezani uređaj reproducira zvuk ili videozapis iz drugih aplikacija. Ako je dozvoljeno, ova aplikacija može pristupiti listi dostupnih uređaja kao što su slušalice i zvučnici te odabrati koji izlazni uređaj se koristi za prenos ili emitiranje zvuka ili videozapisa."</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"Pristup svim fajlovima"</string>
-    <string name="manage_assistant_audio_title" msgid="7004031577684565235">"Upravljaj zvukom asistenta"</string>
+    <string name="manage_assistant_audio_title" msgid="7004031577684565235">"Upravljanje zvukom asistenta"</string>
     <string name="keywords_manage_assistant_audio" msgid="560527074921417030">"asistent, llm"</string>
     <string name="allow_manage_assistant_audio" msgid="3206584003951861888">"Dozvoli upravljanje zvukom asistenta"</string>
     <string name="allow_manage_assistant_audio_description" msgid="3090517177803003151">"Dozvolite ovoj aplikaciji da upravlja zvukom Asistenta na uređaju."</string>
@@ -5324,7 +5324,7 @@
     <string name="shade_panels_combined_title" msgid="2812149031368941984">"Kombinirano (klasično)"</string>
     <string name="shade_panels_combined_summary" msgid="5884627562590432068">"Prevucite nadolje s vrha ekrana da pristupite klasičnoj ploči koja kombinira obavještenja i Brze postavke."</string>
     <string name="shade_panels_foldables_footer_message" msgid="3974376428811063936">"Kombinirani (klasični) prikaz je ograničen na vanjski ekran sklopivog uređaja"</string>
-    <string name="emergency_settings_preference_title" msgid="6183455153241187148">"Bezbjednost i hitni slučajevi"</string>
+    <string name="emergency_settings_preference_title" msgid="6183455153241187148">"Sigurnost i hitni slučajevi"</string>
     <string name="emergency_dashboard_summary" msgid="401033951074039302">"Hitni pozivi, zdravstveni podaci, obavještenja"</string>
     <string name="edge_to_edge_navigation_title" msgid="714427081306043819">"Navigacija pokretima"</string>
     <string name="edge_to_edge_navigation_summary" msgid="818109176611921504">"Da odete na početni ekran, prevucite prema gore s dna ekrana. Da se prebacite na drugu aplikaciju, prevucite s dna prema gore, zadržite, a zatim otpustite. Da se vratite, prevucite s lijevog odnosno desnog ruba."</string>

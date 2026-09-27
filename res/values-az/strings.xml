@@ -66,7 +66,7 @@
     <string name="bluetooth_rename_device" msgid="4219655243836021443">"Bu cihazın adını dəyişin"</string>
     <string name="bluetooth_rename_button" msgid="9162500408570289545">"Adı dəyişdir"</string>
     <string name="bluetooth_disconnect_title" msgid="4581951246357823044">"Cihaz ayrılsın?"</string>
-    <string name="bluetooth_pairing_pref_title" msgid="3497193027590444598">"Cihaz əlavə edin"</string>
+    <string name="bluetooth_pairing_pref_title" msgid="3497193027590444598">"Yeni cihazı birləşdirin"</string>
     <string name="bluetooth_pairing_no_device_button_message" msgid="6429917002249666051">"Cihazı tapa bilmədiniz?"</string>
     <string name="keywords_add_bt_device" msgid="4533191164203174011">"bluetooth"</string>
     <string name="bluetooth_screen_auto_on_title" msgid="2203993262483477532">"Sabah avtomatik aktiv edin"</string>
@@ -160,7 +160,7 @@
     <string name="bluetooth_off_footer" msgid="76578735660216295">"Digər cihazlara qoşulmaq üçün Bluetooth\'u aktiv edin."</string>
     <string name="bluetooth_previously_connected_devices_off" msgid="6157044452496723671">"Yadda saxlanmış bütün cihazlara baxmaq üçün Bluetooth-u aktiv edin"</string>
     <string name="bluetooth_paired_device_title" msgid="3240639218362342026">"Cihazlarınız"</string>
-    <string name="bluetooth_pairing_page_title" msgid="3403981358823707692">"Cihaz əlavə edin"</string>
+    <string name="bluetooth_pairing_page_title" msgid="3403981358823707692">"Yeni cihazı birləşdirin"</string>
     <string name="bluetooth_disable_a2dp_hw_offload" msgid="5942913792817797541">"Bluetooth A2DP profilinin aparat boşalması deaktiv edilsin"</string>
     <string name="bluetooth_disable_le_audio_hw_offload" msgid="4656853795514691257">"Bluetooth LE audio avadanlıq ləğvini deaktiv edin"</string>
     <string name="bluetooth_disable_hw_offload_dialog_title" msgid="6001142380445276918">"Cihaz yenidən başladılsın?"</string>
@@ -1639,7 +1639,7 @@
     <string name="system_update_settings_list_item_title" msgid="3398346836439366350">"Sistem güncəlləmələri"</string>
     <string name="system_update_settings_list_item_summary" msgid="6703752298349642101"></string>
     <string name="firmware_version" msgid="1606901586501447275">"Android versiyası"</string>
-    <string name="security_patch" msgid="4071756145347865382">"Android güvənlik güncəllənməsi"</string>
+    <string name="security_patch" msgid="4071756145347865382">"Android güvənlik güncəlləməsi"</string>
     <string name="model_info" msgid="8997566254717810904">"Model"</string>
     <string name="hardware_revision" msgid="3454709180861965025">"Avadanlıq versiyası"</string>
     <string name="manufactured_year" msgid="3401517138700926475">"İstehsal ili"</string>
@@ -2459,9 +2459,9 @@
     <string name="last_time_used_never" msgid="2936073559267990034">"heç vaxt"</string>
     <string name="usage_time_label" msgid="9105343335151559883">"İstifadə müddəti"</string>
     <string name="phone_information_v2_title" msgid="3373745314543222111">"Telefon məlumatlarının 2-ci versiyası"</string>
-    <string name="accessibility_settings" msgid="4713215774904704682">"Əlçatımlılıq"</string>
+    <string name="accessibility_settings" msgid="4713215774904704682">"Xüsusi imkanlar"</string>
     <string name="accessibility_settings_title" msgid="6739115703615065716">"Əlçatımlılıq parametrləri"</string>
-    <string name="accessibility_settings_summary" msgid="2366627644570558503">"Ekran, qarşılıqlı əlaqə, audio"</string>
+    <string name="accessibility_settings_summary" msgid="2366627644570558503">"Displey, interaksiya, audio"</string>
     <string name="vision_settings_title" msgid="8919983801864103069">"Görünüş ayarları"</string>
     <string name="vision_settings_suggestion_title" msgid="4689275412658803919">"Şriftin ölçüsünü dəyişin"</string>
     <string name="screen_reader_category_title" msgid="5825700839731107803">"Ekran oxuyucusu"</string>
@@ -2634,12 +2634,12 @@
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture_talkback" msgid="7422753388389160524">"3 barmaqla yuxarıya çəkin"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software" msgid="6505512764022389951">"Xüsusi imkanlar düyməsi"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_floating_button" msgid="1178960332248007363">"Üzən düyməni seçin"</string>
-    <string name="accessibility_shortcut_edit_dialog_title_software_by_gesture" msgid="4775049370625630546">"Əlçatımlılıq jesti"</string>
+    <string name="accessibility_shortcut_edit_dialog_title_software_by_gesture" msgid="4775049370625630546">"Xüsusi imkanlar jesti"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_software" msgid="8315934725362849788">"Ekranın aşağısında xüsusi imkanlar düyməsinə <xliff:g id="ACCESSIBILITY_ICON">%s</xliff:g> toxunun Funksiyalar arasında keçid üçün xüsusi imkanlar düyməsinə toxunub saxlayın."</string>
     <string name="accessibility_shortcut_edit_dialog_summary_gesture" msgid="2081123009255579884">"{count,plural, =1{Ekranın aşağısından yuxarı çəkin. Funksiyalar arasında keçid üçün yuxarı çəkib saxlayın.}other{Ekranın aşağısından # barmaqla yuxarı çəkin. Funksiyalar arasında keçid üçün # barmaqla yuxarı çəkib saxlayın.}}"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_software_floating" msgid="4459254227203203324"><annotation id="link">"Digər seçimlər"</annotation></string>
     <string name="footer_learn_more_content_description" msgid="8843798273152131341">"<xliff:g id="SERVICE">%1$s</xliff:g> haqqında ətraflı məlumat"</string>
-    <string name="accessibility_shortcut_edit_dialog_title_quick_settings" msgid="140959604014177304">"Sürətli ayarlar"</string>
+    <string name="accessibility_shortcut_edit_dialog_title_quick_settings" msgid="140959604014177304">"Cəld Ayarlar"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings" msgid="739883998754165940">"{count,plural, =1{Ekranın yuxarısından aşağı çəkin}other{Ekranın yuxarısından # barmaqla aşağı çəkin}}"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{Ekranın yuxarısından aşağı çəkin. Bu qısayol cihaz quraşdırmasından sonra əlçatan olacaq.}other{Ekranın yuxarısından # barmaqla aşağı çəkin. Bu qısayol cihaz quraşdırmasından sonra əlçatan olacaq.}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9022115060607425597">"Yuxarı sətir düyməsi"</string>
@@ -2711,7 +2711,7 @@
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"Genişləndirilmiş tünd tema ayarları"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"Genişləndirilmiş tünd tema ayarlarını açın"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_header_description" msgid="7803346084270796410">"Genişləndirilmiş tünd tema daha yaxşı oxunaqlılıq üçün daha çox tətbiqi avtomatik olaraq qaraldır.\n\nGenişləndirilmiş tünd temadan istifadə etmək üçün tətbiqin aktiv/deaktiv edin düyməsini işlək vəziyyətdə saxlayın. Tətbiq düzgün görünmürsə, tətbiqin öz temasından istifadə etmək üçün onun aktiv/deaktiv edin düyməsini deaktiv edin."</string>
-    <string name="accessibility_disable_animations" msgid="2993529829457179058">"Animasiyalar silinsin"</string>
+    <string name="accessibility_disable_animations" msgid="2993529829457179058">"Animasiyaları silin"</string>
     <string name="accessibility_disable_animations_summary" msgid="5828228669556554565">"Ekranda hərəkəti azaldın"</string>
     <string name="accessibility_text_cursor_blink_rate_title" msgid="2560387611012958520">"Mətn kursoru sayrışması"</string>
     <string name="accessibility_text_cursor_blink_rate_summary" msgid="6629885087638846245">"Mətn kursorunun sayrışma sürətini tənzimləyin və ya sayrışmanı söndürün. Bütün tətbiqlərdə və ya veb-saytlarda dəstəklənməyə bilər."</string>
@@ -2806,10 +2806,10 @@
     <string name="accessibility_one_handed_mode_qs_tooltip_content" msgid="2754332083184384603">"Həmçinin ekranınızın yuxarı hissəsindən Sürətli Ayarlara tək əl rejimi əlavə edə bilərsiniz"</string>
     <string name="accessibility_font_scaling_auto_added_qs_tooltip_content" msgid="7229921960884718332">"Şrift ölçüsü Sürətli Ayarlara əlavə edildi. Şrift ölçüsünü dəyişmək üçün aşağı sürüşdürün."</string>
     <string name="accessibility_quick_settings_tooltip_dismiss" msgid="3269120277643884190">"Qapadın"</string>
-    <string name="accessibility_daltonizer_primary_switch_title" msgid="32064721588910540">"Rəng korreksiyası işlədilsin"</string>
+    <string name="accessibility_daltonizer_primary_switch_title" msgid="32064721588910540">"Rəng korreksiyasından istifadə edin"</string>
     <string name="accessibility_daltonizer_shortcut_title" msgid="7480360363995502369">"Rəng korreksiyası qısayolu"</string>
     <string name="accessibility_daltonizer_about_title" msgid="6063650804116981287">"Rəng korreksiyası haqqında"</string>
-    <string name="accessibility_daltonizer_footer_learn_more_content_description" msgid="2091679253892040910">"Rəng korreksiyası haqqında ətraflı öyrənin"</string>
+    <string name="accessibility_daltonizer_footer_learn_more_content_description" msgid="2091679253892040910">"Rəng korreksiyası haqqında ətraflı məlumat"</string>
     <string name="accessibility_color_inversion_about_title" msgid="8275754480247040136">"Rəng inversiyası haqqında"</string>
     <string name="accessibility_color_inversion_footer_learn_more_content_description" msgid="5382579548498952445">"Rəng inversiyası haqqında ətraflı öyrənin"</string>
     <string name="accessibility_dark_theme_footer_learn_more_helper_link" msgid="6728089199404860746">"Tünd tema haqqında ətraflı məlumat"</string>
@@ -2885,7 +2885,7 @@
     <string name="accessibility_shortcuts_settings_subtext" msgid="3870836550836457943">"Xüsusi imkanlar düyməsi, səs düymələri qısayolu"</string>
     <string name="enable_quick_setting" msgid="6648073323202243604">"Sürətli Ayarlarda Göstər"</string>
     <string name="color_correction_main_switch_summary" msgid="1701659341179678156">"Rəng görmə qüsurlarına kömək etmək üçün rənglərin görünmə qaydasını tənzimləyir"</string>
-    <string name="color_correction_type_title" msgid="4441249620682402155">"Düzəliş növləri"</string>
+    <string name="color_correction_type_title" msgid="4441249620682402155">"Korreksiya növləri"</string>
     <string name="color_correction_footer_description" msgid="3958869461309708701">"Rəng korreksiyası müxtəlif çalarlar arasında fərq qoymaq üçün ekran rənglərini dəyişdirir. Bu funksiya rəng görmə qüsuru olan insanlar üçün nəzərdə tutulub və ümumi məqsədli displey təkmilləşdirməsi üçün istifadə edilmir."</string>
     <string name="color_correction_preview_photo_title" msgid="4173292346780437725">"Nümunə foto"</string>
     <string name="color_correction_preview_map_title" msgid="7116748930246716317">"Nümunə xəritə"</string>
@@ -2899,7 +2899,7 @@
     <string name="daltonizer_mode_tritanomaly_title" msgid="2278786218762602022">"Mavi-sarı"</string>
     <string name="color_correction_tritanomaly_title" msgid="6769512157930788078">"Mavi-sarı (Tritanomaliya)"</string>
     <string name="daltonizer_mode_grayscale_title" msgid="152005391387952588">"Ağ-qara"</string>
-    <string name="color_correction_grayscale_title" msgid="7288252755238497898">"Boz çalarlı"</string>
+    <string name="color_correction_grayscale_title" msgid="7288252755238497898">"Boz şkala"</string>
     <string name="daltonizer_saturation_title" msgid="2999486412114963068">"İntensivlik"</string>
     <string name="color_correction_saturation_title" msgid="9206186519469360203">"İntensivlik"</string>
     <string name="daltonizer_saturation_unavailable_summary" msgid="8319753055567798775">"Boz çalarlı rejim üçün və ya rəng korreksiyası deaktiv olduqda əlçatan deyil"</string>
@@ -3049,7 +3049,7 @@
     <string name="device_screen_usage" msgid="1011630249648289909">"Tam şarjdan sonra ekran istifadəsi"</string>
     <string name="advanced_battery_title" msgid="3005993394776555079">"Enerji istifadəsi"</string>
     <string name="history_details_title" msgid="8628584613889559355">"Tarixçə detalları"</string>
-    <string name="advanced_battery_preference_title" msgid="3790901207877260883">"Enerji istifadəsi"</string>
+    <string name="advanced_battery_preference_title" msgid="3790901207877260883">"Batareya istifadəsi"</string>
     <string name="advanced_battery_preference_summary_with_hours" msgid="954091349133320955">"Son 24 saat ərzində istifadəyə baxın"</string>
     <string name="advanced_battery_preference_summary" msgid="2372763700477268393">"Son tam şarjdan sonra istifadəyə baxın"</string>
     <string name="battery_advance_info" msgid="770292928851695973"></string>
@@ -3159,7 +3159,7 @@
     <string name="battery_saver_turn_on_automatically_title" msgid="7857393318205740864">"Avtomatik aktivləşdir"</string>
     <string name="battery_saver_turn_on_automatically_never" msgid="6194649389871448663">"Heç vaxt"</string>
     <string name="battery_saver_turn_on_automatically_pct" msgid="4294335680892392449">"<xliff:g id="PERCENT">%1$s</xliff:g> batareya"</string>
-    <string name="battery_percentage" msgid="1779934245963043490">"Enerji faizi"</string>
+    <string name="battery_percentage" msgid="1779934245963043490">"Batareya faizi"</string>
     <string name="battery_percentage_description" msgid="2321465139126125541">"Enerji faizi status panelində görünsün"</string>
     <string name="battery_usage_chart_graph_hint_last_full_charge" msgid="6570336408060566877">"Son tam şarjdan sonra batareya səviyyəsi"</string>
     <string name="battery_usage_chart_graph_hint" msgid="9182079098173323005">"Son 24 saata dair enerji səviyyəsi"</string>
@@ -3266,16 +3266,16 @@
     <string name="cellular_security_title" msgid="5562899485544677941">"Mobil şəbəkə güvənliyi"</string>
     <string name="cellular_security_summary" msgid="1893770670709928113">"Şəbəkə növü, şifrələmə, bildiriş nəzarətləri"</string>
     <string name="cellular_security_top_intro" msgid="4190908521080878539">"Bu ayarlar zəng, mesaj və datanızı sizi data oğurluğuna və ya nəzarətə məruz qoya biləcək köhnəlmiş və ya şifrələnməmiş şəbəkələrdən qorumağa kömək edir."</string>
-    <string name="cellular_security_settings_title" msgid="7779141923670352595">"Mobil şəbəkə güvənliyi"</string>
+    <string name="cellular_security_settings_title" msgid="7779141923670352595">"Mobil şəbəkə təhlükəsizliyi"</string>
     <string name="cellular_security_notifications" msgid="5788068169040491186">"Bildirişlər və təhlükəsizlik"</string>
     <string name="cellular_security_notifications_controller_title" msgid="4853056963523277847">"Şəbəkə bildirişləri"</string>
     <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"Cihaz şifrələnməmiş şəbəkəyə qoşulduqda, yaxud şəbəkə unikal cihaz və ya SIM ID-ni qeydə aldıqda bildiriş alın"</string>
     <string name="cellular_security_2G_network_generation_header" msgid="4567150840947599522">"Şəbəkə nəsilləri"</string>
-    <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"2G şəbəkə qoruması təhlükəsizliyi zəif olan 2G şəbəkələrini istisna edir. Bu, bəzi ərazilərdə bağlantını məhdudlaşdıra bilər. 2G-yə həmişə təcili zənglər üçün icazə verilir, lakin beynəlxalq rouminqdə olduğunuz halda, zənglər qoşulmaya bilər."</string>
+    <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"2G şəbəkə qoruması təhlükəsizliyi zəif olan 2G şəbəkələrindən istifadənin qarşısını alır. Bu, bəzi yerlərdə bağlantını məhdudlaşdıra bilər. Təcili zənglərdə 2G-yə həmişə icazə verilir, lakin beynəlxalq rouminqdən istifadə etdikdə zənglər qoşulmaya bilər."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"2G şəbəkə qoruması"</string>
     <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"SIM %1$s"</string>
-    <string name="network_security_item_timeline_summary" msgid="8963654287025742651">"Mobil şəbəkə bağlantınızda güvənlik tədbirlərinə baxın"</string>
-    <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"Şəbəkə güvənliyi tədbirləri haqqında məlumat"</string>
+    <string name="network_security_item_timeline_summary" msgid="8963654287025742651">"Mobil şəbəkə bağlantınızdakı təhlükəsizlik hadisələrinə baxın"</string>
+    <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"Şəbəkə təhlükəsizliyi hadisələri haqqında məlumat"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g> təhlükəsizlik məlumatı"</string>
     <string name="cellular_security_information_summary" msgid="6431541288141393415">"Cari SIM bağlantınız üçün şifrələmə və bütövlüyün doğrulanması təfərrüatları. Yalnız son yenidən başlatmadan sonra yaradılan bağlantılar göstərilir."</string>
@@ -3293,8 +3293,8 @@
     <string name="data_transfer_encryption_title" msgid="2336551072624947713">"Datanın köçürülməsi (AS)"</string>
     <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"Kod: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nDoğrulama: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
     <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"Bilinmir"</string>
-    <string name="cellular_security_timeline_title" msgid="2151423696647708074">"Şəbəkə güvənliyi taymlaynı"</string>
-    <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"Mobil şəbəkə bağlantılarınızda güvənlik tədbirləri aşkarlandı."</string>
+    <string name="cellular_security_timeline_title" msgid="2151423696647708074">"Şəbəkə təhlükəsizliyi taymlaynı"</string>
+    <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"Mobil şəbəkə bağlantılarınızda təhlükəsizlik hadisəsi aşkarlandı."</string>
     <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"Bütün SIM-lər"</string>
     <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"Şübhəli IMSI qeydəalması"</string>
     <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"Şübhəli IMEI qeydəalması"</string>
@@ -3302,10 +3302,10 @@
     <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"IMSI qeydə alındı"</string>
     <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"IMEI qeydə alındı"</string>
     <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"SUCI qeydə alındı"</string>
-    <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Şifrələnməmiş şəbəkəyə qoşulub"</string>
+    <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Şifrələnməmiş şəbəkəyə qoşuldu"</string>
     <string name="network_security_alert_downgrade_detected" msgid="8391569750180578118">"Şəbəkənin köhnə versiyaya qaytarılması aşkarlandı"</string>
     <string name="network_security_alert_downgrade_not_detected" msgid="8366039905747834450">"Şəbəkənin köhnə versiyaya qaytarılması artıq aşkarlanmır"</string>
-    <string name="network_security_alert_downgrade_detected_blocked" msgid="6276412347246231660">"Şəbəkənin köhnə versiyaya qaytarılması aşkarlanaraq bloklandı"</string>
+    <string name="network_security_alert_downgrade_detected_blocked" msgid="6276412347246231660">"Şəbəkənin köhnə versiyaya qaytarılması aşkarlandı və bloklandı"</string>
     <string name="network_security_alert_downgrade_detected_avoided" msgid="4342763185369486810">"Şəbəkənin köhnə versiyaya qaytarılması aşkarlandı və qarşısı alındı"</string>
     <string name="network_security_alert_downgrade_detected_resolved" msgid="6318396621533858917">"Şəbəkənin köhnə versiyaya qaytarılması aşkarlandı və həll edildi"</string>
     <string name="network_security_alert_downgrade_2g_detected" msgid="5514214211820708182">"Şəbəkənin 2G-yə qaytarılması aşkarlandı"</string>
@@ -3354,11 +3354,11 @@
     <string name="network_security_alert_unauthenticated_sms_detected_avoided" msgid="7253135169946143750">"Doğrulanmamış SMS aşkarlandı və qarşısı alındı"</string>
     <string name="network_security_alert_unauthenticated_sms_detected_resolved" msgid="2857693028243135632">"Doğrulanmamış SMS aşkarlandı və həll edildi"</string>
     <string name="network_security_alert_unauthenticated_emergency_msg_detected" msgid="4751404957761373116">"Doğrulanmamış fövqəladə hal siqnalı aşkarlandı"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg_not_detected" msgid="3134898261405384355">"Doğrulanmamış fövqəladə hal siqnalı artıq aşkarlanmır"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_not_detected" msgid="3134898261405384355">"Doğrulanmamış fövqəladə hal xəbərdarlığı artıq aşkarlanmır"</string>
     <string name="network_security_alert_unauthenticated_emergency_msg_detected_blocked" msgid="8245550436785178227">"Doğrulanmamış fövqəladə hal siqnalı aşkarlandı və bloklandı"</string>
     <string name="network_security_alert_unauthenticated_emergency_msg_detected_avoided" msgid="964064023981268876">"Doğrulanmamış fövqəladə hal siqnalı aşkarlandı və qarşısı alındı"</string>
     <string name="network_security_alert_unauthenticated_emergency_msg_detected_resolved" msgid="5031310432595401968">"Doğrulanmamış fövqəladə hal siqnalı aşkarlandı və həll edildi"</string>
-    <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"Son güvənlik tədbiri yoxdur"</string>
+    <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"Son təhlükəsizlik hadisəsi yoxdur"</string>
     <string name="today" msgid="4745902324209127449">"Bu gün"</string>
     <string name="yesterday" msgid="1333394122332676491">"Dünən"</string>
     <string name="cellular_security_settings_encryption_title" msgid="4013084091666375780">"Şifrələmə"</string>
@@ -4218,15 +4218,15 @@
     <string name="live_notifications" msgid="4650406646292963831">"Canlı bildirişlər"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"Canlı güncəlləmələr"</string>
     <string name="live_notifications_desc" msgid="6857161077319125625">"Status panelində və kilid ekranında davam edən, zamana həssas bildirişlərin göstərilməsi"</string>
-    <string name="notification_bubbles_title" msgid="5681506665322329301">"Köpüklər"</string>
-    <string name="bubbles_app_toggle_title" msgid="5319021259954576150">"Köpüklər"</string>
+    <string name="notification_bubbles_title" msgid="5681506665322329301">"Qabarcıqlar"</string>
+    <string name="bubbles_app_toggle_title" msgid="5319021259954576150">"Qabarcıqlar"</string>
     <string name="bubbles_conversation_toggle_title" msgid="5225039214083311316">"Söhbət üzə çıxsın"</string>
     <string name="bubbles_conversation_toggle_summary" msgid="720229032254323578">"Tətbiqlərdən öncə üzə çıxan ikon göstərilsin"</string>
     <string name="bubbles_feature_disabled_dialog_title" msgid="1794193899792284007">"Cihaz üçün yumrucuqlar aktiv edilsin?"</string>
     <string name="bubbles_feature_disabled_dialog_text" msgid="5275666953364031055">"Bu tətbiq üçün yumrucuqları aktiv etdikdə, cihaz üçün də yumrucuqlar aktiv ediləcək.\n\nBu, yumrucuq əlavə etməyə icazəsi olan digər tətbiqlərə və ya söhbətlərə də tətbiq edilir."</string>
     <string name="bubbles_feature_disabled_button_approve" msgid="2042628067101419871">"Aktiv edin"</string>
     <string name="bubbles_feature_disabled_button_cancel" msgid="8963409459448350600">"Ləğv edin"</string>
-    <string name="notifications_bubble_setting_on_summary" msgid="4641572377430901196">"Aktivdir / Söhbət üzən nişan şəklində görünə bilər"</string>
+    <string name="notifications_bubble_setting_on_summary" msgid="4641572377430901196">"Aktiv / Söhbət üzən ikon şəklində görünə bilər"</string>
     <string name="notifications_bubble_setting_title" msgid="8287649393774855268">"Tətbiqlərə üzə çıxan bildiriş göstərmək icazəsi verin"</string>
     <string name="notifications_bubble_setting_description" msgid="7336770088735025981">"Bəzi söhbətlər digər pəncərələrdən qabaqda, üzən ikonlar şəklində görünəcək"</string>
     <string name="bubble_app_setting_all" msgid="312524752846978277">"Bütün söhbətlər üzə çıxsın"</string>
@@ -4328,7 +4328,7 @@
     <string name="no_notification_assistant" msgid="2533323397091834096">"Heç biri"</string>
     <string name="no_notification_listeners" msgid="2839354157349636000">"Heç bir quraşdırılmış tətbiq bildiriş girişi almayıb."</string>
     <string name="notification_access_detail_switch" msgid="46386786409608330">"Bildiriş girişinə icazə verin"</string>
-    <string name="notification_assistant_security_warning_summary" msgid="4846559755787348129">"Android 12-də qabaqcıl bildirişlər var. Bu funksiya bütün bildirişləri qaydaya salır, cavab və əməliyyatlara dair tövsiyə verir.\n\nFunksiyanın kontaktlar, mesajlar və şəxsi məlumatlar daxil olmaqla bütün bildirişlərə girişi var. Zənglərə cavab verə, \"Narahat etməyin\" rejimini idarə edə, bildirişləri qapada və cavablaya bilər."</string>
+    <string name="notification_assistant_security_warning_summary" msgid="4846559755787348129">"Android 12-də təkmil bildirişlər Android Adaptiv Bildirişləri əvəz etdi. Bu funksiya təklif olunan əməliyyat və cavabları göstərir, həmçinin bildirişlərinizi düzənləyir. \n\nTəkmil bildirişlər kontakt adları və mesajlar kimi şəxsi məlumatlar daxil olmaqla, bildiriş kontentinə daxil ola bilər. Eyni zamanda, bu funksiya bildirişləri bağlaya və ya onlara cavab verə, məsələn, telefon zənglərini cavablandıra və \"Narahat etməyin\" rejiminə nəzarət edə bilər."</string>
     <string name="notification_listener_security_warning_title" msgid="5791700876622858363">"<xliff:g id="SERVICE">%1$s</xliff:g> üçün bildiriş girişinə icazə verilsin?"</string>
     <string name="nls_warning_prompt" msgid="1486887096703743841">"<xliff:g id="NOTIFICATION_LISTENER_NAME">%1$s</xliff:g> tətbiqi bunları edə biləcək:"</string>
     <string name="nls_feature_read_title" msgid="7629713268744220437">"Bildirişlərinizi oxumaq"</string>
@@ -4355,9 +4355,9 @@
     <string name="notif_listener_not_migrated" msgid="6265206376374278226">"Bu tətbiq geniş ayarları dəstəkləmir"</string>
     <string name="notif_listener_more_settings" msgid="1348409392307208921">"Digər ayarlar"</string>
     <string name="notif_listener_more_settings_desc" msgid="7995492074281663658">"Bu tətbiqdə başqa ayarlar da var"</string>
-    <string name="notification_polite_title" msgid="6121016426991791557">"Bildiriş səsinin azaldılması"</string>
+    <string name="notification_polite_title" msgid="6121016426991791557">"Bildiriş gözləmə müddəti"</string>
     <string name="notification_polite_main_control_title" msgid="5812529809151927149">"Bildiriş gözləmə müddətindən istifadə edin"</string>
-    <string name="notification_polite_description" msgid="6137533404978878957">"Qısa müddətdə çoxlu bildiriş alanda cihaz 1 dəqiqəyədək səsi azaldacaq və xəbərdarlıqları minimuma endirəcək. Zənglər, alarmlar və prioritet söhbətlər təsirə məruz qalmır. \n\nFasilə zamanı qəbul edilən bildirişləri ekranın yuxarısından aşağı çəkərək tapmaq olar."</string>
+    <string name="notification_polite_description" msgid="6137533404978878957">"Qısa müddətdə çoxlu bildiriş aldığınız zaman cihazınız 1 dəqiqəyə qədər səsi azaldacaq və xəbərdarlıqları minimuma endirəcək. Bu, zənglər, siqnallar və prioritet söhbətlərə təsir etmir. \n\nGözləmə müddəti zamanı qəbul edilən bildirişləri ekranın yuxarısından aşağı çəkərək tapmaq mümkündür."</string>
     <string name="notification_polite_work" msgid="8823596456640216391">"İş profillərinə tətbiq edin"</string>
     <string name="notification_polite_work_summary" msgid="5014189280132951378">"İş profili tətbiqlərinə tətbiq edin"</string>
     <string name="notification_bundle_title" msgid="6679586974995981433">"Bildiriş düzənləyicisi"</string>
@@ -4764,7 +4764,7 @@
     <string name="filter_enabled_apps" msgid="8868356616126759124">"Quraşdırılmış tətbiqlər"</string>
     <string name="filter_instant_apps" msgid="2292108467020380068">"Ani tətbiqlər"</string>
     <string name="filter_notif_blocked_apps" msgid="1065653868850012325">"Deaktivdir"</string>
-    <string name="advanced_apps" msgid="7643010673326578815">"Əlavə"</string>
+    <string name="advanced_apps" msgid="7643010673326578815">"Təkmil"</string>
     <string name="app_permissions" msgid="8666537659217653626">"İcazə meneceri"</string>
     <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"Məkan üzrə data paylaşma yenilikləri"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Məkan datasını paylaşma üsulunu dəyişən tətbiqləri nəzərdən keçirin"</string>
@@ -5311,7 +5311,7 @@
     <string name="system_navigation_title" msgid="4890381153527184636">"Naviqasiya rejimi"</string>
     <string name="update_device_category_title" msgid="6588608879793647296">"Cihazı güncəlləyin"</string>
     <string name="interaction_category_title" msgid="5712424978503035872">"İnteraksiya"</string>
-    <string name="automation_intelligence_category_title" msgid="1154006517484412196">"Avtomatlaşdırma və intellekt"</string>
+    <string name="automation_intelligence_category_title" msgid="1154006517484412196">"Avtomatlaşdırma və İntellekt"</string>
     <string name="system_management_category_title" msgid="5405726452116686478">"Sistem idarəetməsi"</string>
     <string name="manage_data_category_title" msgid="1663320047422544008">"Datanı idarə edin"</string>
     <string name="swipe_up_to_switch_apps_title" msgid="6677266952021118342">"2 düyməli naviqasiya"</string>
@@ -5324,8 +5324,8 @@
     <string name="shade_panels_combined_title" msgid="2812149031368941984">"Birləşdirilmiş (klassik)"</string>
     <string name="shade_panels_combined_summary" msgid="5884627562590432068">"Bildirişləri və Sürətli Ayarları birləşdirən klassik panelə daxil olmaq üçün ekranın yuxarısından aşağı sürüşdürün."</string>
     <string name="shade_panels_foldables_footer_message" msgid="3974376428811063936">"Birləşdirilmiş (klassik) görünüş qatlana bilən cihazın xarici ekranı ilə məhdudlaşır"</string>
-    <string name="emergency_settings_preference_title" msgid="6183455153241187148">"Təhlükəsizlik və fövqəladə hal"</string>
-    <string name="emergency_dashboard_summary" msgid="401033951074039302">"Təcili vəziyyət SOS\'u, tibbi məlumatlar, xəbərdarlıqlar"</string>
+    <string name="emergency_settings_preference_title" msgid="6183455153241187148">"Təhlükəsizlik və təcili vəziyyət"</string>
+    <string name="emergency_dashboard_summary" msgid="401033951074039302">"Təcili vəziyyət SOS-u, tibbi məlumatlar, xəbərdarlıqlar"</string>
     <string name="edge_to_edge_navigation_title" msgid="714427081306043819">"Jest naviqasiyası"</string>
     <string name="edge_to_edge_navigation_summary" msgid="818109176611921504">"Ekranın aşağısından yuxarı sürüşdürərək əsas səhifəyə keçin. Tətbiqləri dəyişmək üçün aşağıdan yuxarı sürüşdürüb saxlayın və buraxın. Sol və ya sağ kənardan sürüşdürməklə geri qayıdın."</string>
     <string name="legacy_navigation_title" msgid="7877402855994423727">"3 düyməli naviqasiya"</string>
@@ -5390,7 +5390,7 @@
     <string name="oem_lock_info_message" msgid="8843145669619429197">"Cihazın qoruma funksiyasını aktiv etmək üçün yeniən başladın."</string>
     <string name="automatic_storage_manager_freed_bytes" msgid="706230592123831676">"Ümumi olaraq <xliff:g id="SIZE">%1$s</xliff:g> əlçatandır\n\nSonuncu dəfə <xliff:g id="DATE">%2$s</xliff:g> tarixində çalışdı"</string>
     <string name="web_action_enable_title" msgid="6654581786741216382">"Ani tətbiqlər"</string>
-    <string name="web_action_enable_summary" msgid="2658930257777545990">"Hətta tətbiqlər quraşdırılmış olmasa da, onlardakı linklər açılsın"</string>
+    <string name="web_action_enable_summary" msgid="2658930257777545990">"Hətta tətbiqlər quraşdırılmış olmasa da, onlardakı keçidləri açın"</string>
     <string name="web_action_section_title" msgid="994717569424234098">"Ani tətbiqlər"</string>
     <string name="instant_apps_settings" msgid="4280942494969957858">"Ani Tətbiq seçimləri"</string>
     <string name="domain_url_section_title" msgid="9028890472923474958">"Quraşdırılmış tətbiqlər"</string>
@@ -6219,7 +6219,7 @@
     <string name="background_install_uninstall_button_description" msgid="1189649052911501249">"Tətbiqi sistemdən silin"</string>
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Son # ay ərzində quraşdırılmış tətbiqlər}other{Son # ay ərzində quraşdırılmış tətbiqlər}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Minimum # ay əvvəl quraşdırılmış tətbiqlər}other{Minimum # ay əvvəl quraşdırılmış tətbiqlər}}"</string>
-    <string name="ai_assist_category" msgid="3045843855759015186">"Proaktiv yardım"</string>
+    <string name="ai_assist_category" msgid="3045843855759015186">"Proaktiv Yardım"</string>
     <string name="personal_context_title" msgid="3572588451312430079">"Təkliflər üçün tətbiq kontentindən istifadə edin"</string>
     <string name="personal_context_switch_summary" msgid="1767089121898477343">"Təkliflər üçün bu tətbiqə Proaktiv yardım ilə ekran kontenti və bildirişləri paylaşmaq icazəsi verin"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Tərəflər nisbəti"</string>
@@ -6428,7 +6428,7 @@
     <string name="audio_streams_main_page_name_dialog_format_alert" msgid="6797839340871206774">"Audio yayım adı 4-32 simvoldan ibarət olmalıdır və yalnız hərf, rəqəm və simvoldan istifadə etməlidir"</string>
     <string name="audio_streams_qr_code_scanner_label" msgid="8799703301071378034">"QR kod skaneri"</string>
     <string name="audio_streams_qr_code_help_with_link" msgid="5542328067190486479"><annotation id="link">"Kömək lazımdır?"</annotation></string>
-    <string name="homepage_search" msgid="6759334912284663559">"Axtarış Ayarları"</string>
+    <string name="homepage_search" msgid="6759334912284663559">"Ayarları axtarın"</string>
     <string name="keywords_contacts_storage" msgid="9061213057165337893">"kontaktlar, yaddaş, hesab"</string>
     <string name="contacts_storage_settings_title" msgid="1574030546525203810">"Kontakt yaddaşı"</string>
     <string name="contacts_storage_device_only_preference_label" msgid="970250816918108264">"Yalnız cihaz"</string>
@@ -6795,7 +6795,7 @@
     <string name="personal_context_intro_notifications" msgid="927803858600066410">"Bildirişlər"</string>
     <string name="personal_context_intro_location" msgid="3129592373001452293">"Məkan"</string>
     <string name="personal_context_settings_learn_more" msgid="2220394985177163989">"Proaktiv Yardımdan istifadə edən funksiyalar haqqında ətraflı məlumat"</string>
-    <string name="personal_context_main_switch_title" msgid="8180045818716974016">"Proaktiv yardımdan istifadə edin"</string>
+    <string name="personal_context_main_switch_title" msgid="8180045818716974016">"Proaktiv Yardımdan istifadə edin"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"Cihaz Proaktiv yardımı dəstəkləməlidir"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"Proaktiv yardım bu cihazda əlçatan deyil"</string>
     <string name="personal_context_app_inclusion_title" msgid="3322663249668785785">"Təkliflər üçün tətbiq kontentindən istifadə edin"</string>

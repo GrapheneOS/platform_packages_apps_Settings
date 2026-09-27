@@ -393,7 +393,7 @@
     <string name="lock_after_timeout" msgid="8682769000437403444">"Bloķēšana pēc ekrāna noildzes"</string>
     <string name="lock_after_timeout_summary" msgid="4869265514658147304">"<xliff:g id="TIMEOUT_STRING">%1$s</xliff:g> pēc noildzes"</string>
     <string name="lock_immediately_summary_with_exception" msgid="40819611828339044">"Uzreiz pēc noildzes, ja vien bloķēšanu neliedz <xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g>"</string>
-    <string name="lock_after_timeout_summary_with_exception" msgid="3441806647509073124">"<xliff:g id="TIMEOUT_STRING">%1$s</xliff:g> pēc noildzes, ja vien bloķēšanu neliedz <xliff:g id="TRUST_AGENT_NAME">%2$s</xliff:g>"</string>
+    <string name="lock_after_timeout_summary_with_exception" msgid="3441806647509073124">"<xliff:g id="TIMEOUT_STRING">%1$s</xliff:g> pēc noildzes, ja vien bloķēšanu neliedz funkcija <xliff:g id="TRUST_AGENT_NAME">%2$s</xliff:g>"</string>
     <string name="owner_info_settings_title" msgid="3555626140700093017">"Teksts bloķēšanas ekrānā"</string>
     <string name="owner_info_settings_summary" msgid="347238313388083297">"Nav"</string>
     <string name="owner_info_settings_edit_text_hint" msgid="841926875876050274">"Piem., Jāņa Android ierīce"</string>
@@ -745,7 +745,7 @@
     <string name="private_space_set_lock_label" msgid="1790408277477408475">"Izvēlēties jaunu bloķēšanas metodi"</string>
     <string name="private_space_wait_screen_title" msgid="1535431437075585381">"Uzgaidiet…"</string>
     <string name="private_space_success_title" msgid="4351904015352046118">"Gatavs!"</string>
-    <string name="private_space_access_text" msgid="4433988836344567888">"Lai atrastu privāto telpu, dodieties uz lietotņu sarakstu un ritiniet lejup."</string>
+    <string name="private_space_access_text" msgid="4433988836344567888">"Lai atrastu savu privāto telpu, dodieties uz lietotņu sarakstu un ritiniet lejup."</string>
     <string name="private_space_done_label" msgid="1020482651595246071">"Gatavs"</string>
     <string name="private_space_scrolldown_to_access" msgid="4820954877349434545">"Ritiniet lejup, lai atrastu privāto telpu"</string>
     <string name="private_space_retry_signin_title" msgid="8090276618867918844">"Pierakstīties"</string>
@@ -844,9 +844,9 @@
     <string name="unlock_set_unlock_mode_pin" msgid="9028659554829888373">"PIN"</string>
     <string name="unlock_set_unlock_mode_password" msgid="8810609692771987513">"Parole"</string>
     <string name="unlock_disable_frp_warning_title" msgid="3046246176796242924">"Vai noņemt ekrāna bloķēšanu?"</string>
-    <string name="unlock_disable_warning_content_screen_lock" msgid="8534589430106176774">"Ja noņemsiet ekrāna bloķēšanu, jūsu dati var būt vieglāk pieejami citām personām.\n\nFunkcijas un lietotnes, kur tiek izmantota autentifikācija, var nedarboties pareizi. Tas var ietvert aizsardzību pret zādzību, maku vai bezkontakta maksājumus."</string>
+    <string name="unlock_disable_warning_content_screen_lock" msgid="8534589430106176774">"Ja noņemsiet ekrāna bloķēšanu, jūsu dati var būt vieglāk pieejami citām personām.\n\nFunkcijas un lietotnes, kurām nepieciešama autentifikācija, var nedarboties pareizi. Tas var ietvert aizsardzību pret zādzību, maku vai bezkontakta maksājumus."</string>
     <string name="unlock_disable_warning_content_face" msgid="9029239202673647070">"Ja noņemsiet ekrāna bloķēšanu, tiks izslēgta autorizācija pēc sejas. Jūsu dati var būt vieglāk pieejami citām personām.\n\nFunkcijas un lietotnes, kur tiek izmantota autentifikācija, piemēram, aizsardzība pret zādzību, maks vai bezkontakta maksājumi, var nedarboties pareizi."</string>
-    <string name="unlock_disable_warning_content_fingerprint" msgid="8342084937771346033">"Ja noņemsiet ekrāna bloķēšanu, tiks izslēgta autorizācija ar pirksta nospiedumu. Jūsu dati var būt vieglāk pieejami citām personām.\n\nFunkcijas un lietotnes, kur tiek izmantota autentifikācija, piemēram, aizsardzība pret zādzību, maks vai bezkontakta maksājumi, var nedarboties pareizi."</string>
+    <string name="unlock_disable_warning_content_fingerprint" msgid="8342084937771346033">"Ja noņemsiet ekrāna bloķēšanu, tiks izslēgta autorizācija ar pirksta nospiedumu. Jūsu dati var būt vieglāk pieejami citām personām.\n\nFunkcijas un lietotnes, kurām nepieciešama autentifikācija, piemēram, aizsardzība pret zādzību, maks vai bezkontakta maksājumi, var nedarboties pareizi."</string>
     <string name="unlock_disable_warning_content_face_fingerprint" msgid="8654116998283779520">"Ja noņemsiet ekrāna bloķēšanu, tiks izslēgta autorizācija pēc sejas un autorizācija ar pirksta nospiedumu. Jūsu dati var būt vieglāk pieejami citām personām.\n\nFunkcijas un lietotnes, kur tiek izmantota autentifikācija, piemēram, aizsardzība pret zādzību, maks vai bezkontakta maksājumi, var nedarboties pareizi."</string>
     <string name="unlock_disable_frp_warning_title_profile" msgid="1005284289723910461">"Vai noņemt profila aizsardzību?"</string>
     <string name="unlock_disable_frp_warning_content_unknown" msgid="8903568674104115231">"Ja tiks atspējota ekrāna bloķēšana, ierīces aizsardzības funkcijas nedarbosies."</string>
@@ -879,7 +879,7 @@
     <string name="lock_last_pattern_attempt_before_wipe_profile" msgid="2479195488386373253">"Ja nākamajā mēģinājumā ievadīsiet nepareizu kombināciju, jūsu darba profils un ar to saistītie dati tiks dzēsti."</string>
     <string name="lock_last_pin_attempt_before_wipe_profile" msgid="7086428013814722436">"Ja nākamajā mēģinājumā ievadīsiet nepareizu PIN, jūsu darba profils un ar to saistītie dati tiks dzēsti."</string>
     <string name="lock_last_password_attempt_before_wipe_profile" msgid="253673907244112643">"Ja nākamajā mēģinājumā ievadīsiet nepareizu paroli, jūsu darba profils un ar to saistītie dati tiks dzēsti."</string>
-    <string name="lockpassword_password_too_short" msgid="1938086368137797700">"{count,plural, =1{Ir jābūt vismaz # rakstzīmei.}zero{Ir jābūt vismaz # rakstzīmēm.}one{Ir jābūt vismaz # rakstzīmei.}other{Ir jābūt vismaz # rakstzīmēm.}}"</string>
+    <string name="lockpassword_password_too_short" msgid="1938086368137797700">"{count,plural, =1{Jābūt vismaz # rakstzīmei.}zero{Jābūt vismaz # rakstzīmēm.}one{Jābūt vismaz # rakstzīmei.}other{Jābūt vismaz # rakstzīmēm.}}"</string>
     <string name="lockpassword_password_too_short_all_numeric" msgid="4301294924022401502">"{count,plural, =1{Ja izmantojat tikai ciparus, parolē ir jābūt vismaz 1 ciparam.}zero{Ja izmantojat tikai ciparus, parolē ir jābūt vismaz # cipariem.}one{Ja izmantojat tikai ciparus, parolē ir jābūt vismaz # ciparam.}other{Ja izmantojat tikai ciparus, parolē ir jābūt vismaz # cipariem.}}"</string>
     <string name="lockpassword_pin_too_short" msgid="8910105226463085689">"{count,plural, =1{PIN kodā ir jābūt vismaz # ciparam.}zero{PIN kodā ir jābūt vismaz # cipariem.}one{PIN kodā ir jābūt vismaz # ciparam.}other{PIN kodā ir jābūt vismaz # cipariem.}}"</string>
     <string name="lockpassword_pin_too_short_autoConfirm_extra_message" msgid="3271351502900762571">"{count,plural, =1{PIN kodā ir jābūt vismaz # ciparam, taču papildu drošībai ieteicams izmantot vismaz {minAutoConfirmLen} ciparu PIN kodu.}zero{PIN kodā ir jābūt vismaz # cipariem, taču papildu drošībai ieteicams izmantot vismaz {minAutoConfirmLen} ciparu PIN kodu.}one{PIN kodā ir jābūt vismaz # ciparam, taču papildu drošībai ieteicams izmantot vismaz {minAutoConfirmLen} ciparu PIN kodu.}other{PIN kodā ir jābūt vismaz # cipariem, taču papildu drošībai ieteicams izmantot vismaz {minAutoConfirmLen} ciparu PIN kodu.}}"</string>
@@ -905,7 +905,7 @@
     <string name="manage_device_admin" msgid="7272894919651600481">"Ierīces administrators"</string>
     <string name="number_of_device_admins_none" msgid="152926922020437312">"Nav aktīvu lietotņu"</string>
     <string name="number_of_device_admins" msgid="3402909995362162876">"{count,plural, =1{# aktīva lietotne}zero{# aktīvu lietotņu}one{# aktīva lietotne}other{# aktīvas lietotnes}}"</string>
-    <string name="manage_trust_agents" msgid="6410149930029992356">"Uzticamie aģenti"</string>
+    <string name="manage_trust_agents" msgid="6410149930029992356">"Uzticamības pārbaudes programmas"</string>
     <string name="disabled_because_no_backup_security" msgid="4998095356607488854">"Lai to izmantotu, vispirms ir jāiestata ekrāna bloķēšana"</string>
     <string name="manage_trust_agents_summary" msgid="6423843123607674286">"Nav"</string>
     <string name="manage_trust_agents_summary_on" msgid="3302574418419446146">"{count,plural, =1{Viena aktīva uzticamības pārbaudes programma}zero{# aktīvu uzticamības pārbaudes programmu}one{# aktīva uzticamības pārbaudes programma}other{# aktīvas uzticamības pārbaudes programmas}}"</string>
@@ -1557,7 +1557,7 @@
     <string name="sim_protection_title" msgid="5847083181754796539">"SIM kartes aizsardzība"</string>
     <string name="sim_protection_page_header" msgid="8131451583870627303">"Varat aizsargāt SIM karti, pieprasot PIN kodu tās atbloķēšanai, kad tā ir izņemta no šīs ierīces."</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"eSIM karti nevar izņemt no šīs ierīces"</string>
-    <string name="sim_protection_page_footer" msgid="5525323469714592526">"Ja aizsargāsiet SIM karti ar PIN kodu, tā tiks bloķēta, kad restartēsiet ierīci, atiestatīsiet rūpnīcas datus vai izņemsiet SIM karti. Pēc noklusējuma, kad atbloķēsiet ierīci, tiks automātiski atbloķēta arī SIM karte.\n\nVarat arī izvēlēties manuāli atbloķēt SIM karti, ievadot PIN kodu. eSIM arī ir pieejama manuāla aizsardzība.\n\nĀrkārtas izsaukumi ir pieejami, pat ja SIM karte ir bloķēta."</string>
+    <string name="sim_protection_page_footer" msgid="5525323469714592526">"Ja aizsargāsiet SIM karti ar PIN kodu, tā tiks bloķēta, kad restartēsiet ierīci, atiestatīsiet rūpnīcas datus vai izņemsiet SIM karti. Pēc noklusējuma, kad atbloķēsiet ierīci, tiks automātiski atbloķēta arī SIM karte.\n\nVarat arī izvēlēties manuāli atbloķēt SIM karti, ievadot PIN kodu. eSIM kartēm ir pieejama arī manuāla aizsardzība.\n\nĀrkārtas izsaukumi ir pieejami, pat ja SIM karte ir bloķēta."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"SIM kartes bloķēšana"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"Mainīt SIM kartes PIN kodu"</string>
     <string name="sim_pin_change_summary" msgid="4624598440261610277">"Iestatiet jaunu SIM kartes PIN"</string>
@@ -1612,12 +1612,12 @@
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"Kad atbloķējat ierīci, ierīcē tiek iestatīts SIM kartes PIN un SIM karte tiek atbloķēta"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Iestatiet jaunu SIM kartes PIN"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM kartes PIN kodam ir jābūt 4–8 ciparus garam"</string>
-    <string name="invalid_sim_pin_length_hint" msgid="340809039527099635">"SIM kartes PIN kodam ir jābūt 4–8 ciparus garam"</string>
+    <string name="invalid_sim_pin_length_hint" msgid="340809039527099635">"SIM kartes PIN kodā jābūt 4–8 cipariem"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Atkārtoti ievadiet SIM kartes PIN"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"PIN kodi ir atšķirīgi."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Nepareizs PIN. Atlicis # mēģinājums.}zero{Nepareizs PIN. Atlikuši # mēģinājumi.}one{Nepareizs PIN. Atlicis # mēģinājums.}other{Nepareizs PIN. Atlikuši # mēģinājumi.}}"</string>
     <string name="enter_current_sim_pin_hint" msgid="4584217048377826423">"Ievadiet SIM kartes PIN kodu"</string>
-    <string name="sim_pin_attempts_left" msgid="5941834348285316689">"{count,plural, =1{Atlicis # mēģinājums.}zero{Atlikuši # mēģinājumi.}one{Atlicis # mēģinājums.}other{Atlikuši # mēģinājumi.}}"</string>
+    <string name="sim_pin_attempts_left" msgid="5941834348285316689">"{count,plural, =1{Atlicis # mēģinājums}zero{Atlikuši # mēģinājumi}one{Atlicis # mēģinājums}other{Atlikuši # mēģinājumi}}"</string>
     <string name="enter_sim_pin_to_continue_attempts_left" msgid="357697486792433603">"{count,plural, =1{Lai turpinātu, ievadiet SIM kartes PIN (atlicis # mēģinājums).}zero{Lai turpinātu, ievadiet SIM kartes PIN (atlikuši # mēģinājumi).}one{Lai turpinātu, ievadiet SIM kartes PIN (atlicis # mēģinājums).}other{Lai turpinātu, ievadiet SIM kartes PIN (atlikuši # mēģinājumi).}}"</string>
     <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"Ievadiet jauno SIM PIN"</string>
     <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"Vēlreiz ievadiet jauno SIM PIN"</string>
@@ -1953,7 +1953,7 @@
     <string name="lockpassword_choose_your_profile_pin_header" msgid="4581749963670819048">"Darba PIN iestatīšana"</string>
     <string name="lockpassword_choose_your_pattern_header" msgid="5674909390779586252">"Iestatiet kombināciju"</string>
     <string name="lockpassword_choose_your_pattern_description" msgid="6808109256008481046">"Papildu drošībai iestatiet kombināciju šīs ierīces atbloķēšanai"</string>
-    <string name="lockpassword_choose_your_profile_pattern_header" msgid="3101811498330756641">"Darba kombinācijas iestatīšana"</string>
+    <string name="lockpassword_choose_your_profile_pattern_header" msgid="3101811498330756641">"Iestatiet darba kombināciju"</string>
     <string name="lockpassword_choose_your_password_header_for_fingerprint" msgid="3167261267229254090">"Parole pirksta nosp. lietošanai"</string>
     <string name="lockpassword_choose_your_pattern_header_for_fingerprint" msgid="4707788269512303400">"Kombinācijas iestatīšana"</string>
     <string name="lockpassword_choose_your_pin_message" msgid="7230665212172041837">"Drošības nolūkos iestatiet PIN kodu."</string>
@@ -2038,7 +2038,7 @@
     <string name="lockpattern_settings_enable_visible_pattern_title_profile" msgid="5138189101808127489">"Padarīt profila kombināciju redzamu"</string>
     <string name="lockpattern_settings_enable_tactile_feedback_title" msgid="2273374883831956787">"Vibrēt pieskaroties"</string>
     <string name="lockpattern_settings_enable_power_button_instantly_locks" msgid="1638619728773344099">"Barošanas poga bloķē uzreiz"</string>
-    <string name="lockpattern_settings_power_button_instantly_locks_summary" msgid="2202430156268094229">"Ja vien bloķēšanu neliedz <xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g>"</string>
+    <string name="lockpattern_settings_power_button_instantly_locks_summary" msgid="2202430156268094229">"Ja vien bloķēšanu neliedz funkcija <xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g>"</string>
     <string name="lockpattern_settings_choose_lock_pattern" msgid="2193588309557281466">"Iestatīt atbloķēšanas kombināciju"</string>
     <string name="lockpattern_settings_change_lock_pattern" msgid="7614155083815661347">"Atbloķēšanas kombinācijas maiņa"</string>
     <string name="lockpattern_settings_help_how_to_record" msgid="2093801939046625774">"Kā zīmēt atbloķēšanas kombināciju"</string>
@@ -2640,7 +2640,7 @@
     <string name="accessibility_shortcut_edit_dialog_summary_software_floating" msgid="4459254227203203324"><annotation id="link">"Citas opcijas"</annotation></string>
     <string name="footer_learn_more_content_description" msgid="8843798273152131341">"Plašāka informācija par: <xliff:g id="SERVICE">%1$s</xliff:g>"</string>
     <string name="accessibility_shortcut_edit_dialog_title_quick_settings" msgid="140959604014177304">"Ātrie iestatījumi"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_quick_settings" msgid="739883998754165940">"{count,plural, =1{Velciet lejup no ekrāna augšdaļas.}zero{Velciet lejup ar # pirkstiem no ekrāna augšdaļas.}one{Velciet lejup ar # pirkstu no ekrāna augšdaļas.}other{Velciet lejup ar # pirkstiem no ekrāna augšdaļas.}}"</string>
+    <string name="accessibility_shortcut_edit_dialog_summary_quick_settings" msgid="739883998754165940">"{count,plural, =1{Velciet lejup no ekrāna augšdaļas}zero{Velciet lejup ar # pirkstiem no ekrāna augšdaļas}one{Velciet lejup ar # pirkstu no ekrāna augšdaļas}other{Velciet lejup ar # pirkstiem no ekrāna augšdaļas}}"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{Velciet lejup no ekrāna augšdaļas. Šī saīsne būs pieejama pēc ierīces iestatīšanas.}zero{Velciet lejup ar # pirkstiem no ekrāna augšdaļas. Šī saīsne būs pieejama pēc ierīces iestatīšanas.}one{Velciet lejup ar # pirkstu no ekrāna augšdaļas. Šī saīsne būs pieejama pēc ierīces iestatīšanas.}other{Velciet lejup ar # pirkstiem no ekrāna augšdaļas. Šī saīsne būs pieejama pēc ierīces iestatīšanas.}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9022115060607425597">"Augšējās rindas taustiņš"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8774906725220342116">"Nospiediet pieejamības taustiņu tastatūras augšējā rindā"</string>
@@ -2899,7 +2899,7 @@
     <string name="daltonizer_mode_tritanomaly_title" msgid="2278786218762602022">"Zila/dzeltena krāsa"</string>
     <string name="color_correction_tritanomaly_title" msgid="6769512157930788078">"Zila un dzeltena krāsa (tritanomālija)"</string>
     <string name="daltonizer_mode_grayscale_title" msgid="152005391387952588">"Pelēktoņu iestatījums"</string>
-    <string name="color_correction_grayscale_title" msgid="7288252755238497898">"Pelēktoņu iestatījums"</string>
+    <string name="color_correction_grayscale_title" msgid="7288252755238497898">"Pelēktoņi"</string>
     <string name="daltonizer_saturation_title" msgid="2999486412114963068">"Intensitāte"</string>
     <string name="color_correction_saturation_title" msgid="9206186519469360203">"Intensitāte"</string>
     <string name="daltonizer_saturation_unavailable_summary" msgid="8319753055567798775">"Nav pieejams pelēktoņu režīmā vai tad, ja ir atspējota krāsu korekcija."</string>
@@ -3274,8 +3274,8 @@
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"Izmantojot aizsardzību 2G tīklā, ierīces izvairās no savienojuma izveides ar 2G tīkliem, kas ir mazāk droši. Tādējādi dažās vietās var tikt ierobežota savienojamība. Ārkārtas izsaukumiem 2G lietošana vienmēr ir atļauta, taču zvani var netikt savienoti, ja izmantojat starptautisko viesabonēšanu."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"Aizsardzība 2G tīklā"</string>
     <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"SIM %1$s"</string>
-    <string name="network_security_item_timeline_summary" msgid="8963654287025742651">"Skatīt drošības notikumus mobilā tīkla savienojumā"</string>
-    <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"Uzziniet par tīkla drošības notikumiem"</string>
+    <string name="network_security_item_timeline_summary" msgid="8963654287025742651">"Skatiet drošības notikumus mobilā tīkla savienojumā"</string>
+    <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"Informācija par tīkla drošības notikumiem"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>: informācija par drošību"</string>
     <string name="cellular_security_information_summary" msgid="6431541288141393415">"Informācija par šifrēšanu un integritātes pārbaudi jūsu pašreizējam SIM savienojumam. Tiek rādīti tikai tie savienojumi, kas izveidoti kopš pēdējās restartēšanas reizes."</string>
@@ -3307,7 +3307,7 @@
     <string name="network_security_alert_downgrade_not_detected" msgid="8366039905747834450">"Vairs netiek konstatēta tīkla savienojuma pasliktināšana"</string>
     <string name="network_security_alert_downgrade_detected_blocked" msgid="6276412347246231660">"Konstatēta un bloķēta tīkla savienojuma pasliktināšana"</string>
     <string name="network_security_alert_downgrade_detected_avoided" msgid="4342763185369486810">"Konstatēta un novērsta tīkla savienojuma pasliktināšana"</string>
-    <string name="network_security_alert_downgrade_detected_resolved" msgid="6318396621533858917">"Konstatēta un novērsta tīkla savienojuma pasliktināšanās"</string>
+    <string name="network_security_alert_downgrade_detected_resolved" msgid="6318396621533858917">"Konstatēta un novērsta tīkla savienojuma pasliktināšana"</string>
     <string name="network_security_alert_downgrade_2g_detected" msgid="5514214211820708182">"Konstatēta tīkla savienojuma pasliktināšana uz 2G"</string>
     <string name="network_security_alert_downgrade_2g_not_detected" msgid="5793825420660791799">"Vairs netiek konstatēta tīkla savienojuma pasliktināšana uz 2G"</string>
     <string name="network_security_alert_downgrade_2g_detected_blocked" msgid="531551724676253701">"Konstatēta un bloķēta tīkla savienojuma pasliktināšana uz 2G"</string>
@@ -3342,7 +3342,7 @@
     <string name="network_security_alert_jamming_not_detected" msgid="52246259832835462">"Tīkla traucējumi vairs netiek konstatēti"</string>
     <string name="network_security_alert_jamming_detected_blocked" msgid="4316886064218886222">"Tika konstatēti un bloķēti tīkla traucējumi"</string>
     <string name="network_security_alert_jamming_detected_avoided" msgid="3118362087841906326">"Tika konstatēti un novērsti tīkla traucējumi"</string>
-    <string name="network_security_alert_jamming_detected_resolved" msgid="9116703271378652603">"Tika konstatēti un novērsti tīkla traucējumi"</string>
+    <string name="network_security_alert_jamming_detected_resolved" msgid="9116703271378652603">"Konstatēti un novērsti tīkla traucējumi"</string>
     <string name="network_security_alert_location_tracking_detected" msgid="3881425551115468872">"Konstatēta atrašanās vietas izsekošana"</string>
     <string name="network_security_alert_location_tracking_not_detected" msgid="5224990279257943047">"Atrašanās vietas izsekošana vairs netiek konstatēta"</string>
     <string name="network_security_alert_location_tracking_detected_blocked" msgid="6312729957862145523">"Konstatēta un bloķēta atrašanās vietas izsekošana"</string>
@@ -5185,7 +5185,7 @@
     <string name="suggestion_additional_fingerprints" msgid="4726777300101156208">"Pievienot pirksta nospiedumu"</string>
     <string name="suggestion_additional_fingerprints_summary" msgid="2825364645039666674">"Atbloķēt ar citu pirkstu"</string>
     <string name="battery_saver_on_summary" msgid="4605146593966255848">"Ieslēgts"</string>
-    <string name="battery_saver_off_scheduled_summary" msgid="2193875981740829819">"Tiks ieslēgts, kad sasniegs <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g>"</string>
+    <string name="battery_saver_off_scheduled_summary" msgid="2193875981740829819">"Tiks ieslēgts, kad uzlādes līmenis būs <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g>"</string>
     <string name="battery_saver_off_summary" msgid="4411561435493109261">"Izslēgts"</string>
     <string name="app_battery_usage_title" msgid="346558380609793334">"Akumulatora lietojums lietotnēm"</string>
     <string name="app_battery_usage_summary" msgid="6349965904306339539">"Iestatiet akumulatora lietojumu lietotnēm."</string>
@@ -5622,7 +5622,7 @@
     <string name="pref_title_network_details" msgid="7329759534269363308">"Dati par tīklu"</string>
     <string name="devices_title" msgid="649715719278562515">"Ierīces"</string>
     <string name="choose_network_title" msgid="5355609223363859430">"Izvēlēties tīklu"</string>
-    <string name="network_disconnected" msgid="8281188173486212661">"Nav savienojuma"</string>
+    <string name="network_disconnected" msgid="8281188173486212661">"Savienojums pārtraukts"</string>
     <string name="network_connected" msgid="7637745547242487795">"Izveidots savienojums"</string>
     <string name="network_connecting" msgid="6856124847029124041">"Notiek savienojuma izveide…"</string>
     <string name="network_could_not_connect" msgid="676574629319069922">"Nevarēja izveidot savienojumu"</string>
@@ -6292,8 +6292,8 @@
     <string name="about_phone_device_name_warning" msgid="3243226572404472381">"Jūsu ierīces nosaukums ir redzams jūsu instalētajām lietotnēm. Tas var būt redzams arī citām personām, ja izveidosiet savienojumu ar Bluetooth ierīcēm, Wi-Fi tīklu vai iestatīsiet Wi-Fi tīklāju."</string>
     <string name="grammatical_gender_title" msgid="8584242850477270828">"Gramatiskā dzimte"</string>
     <string name="grammatical_gender_dialog_title" msgid="8754048592099871587">"Atlasiet gramatisko dzimti"</string>
-    <string name="content_protection_preference_title" msgid="5069260032659193074">"Meklēt maldinošas lietotnes"</string>
-    <string name="content_protection_preference_summary" msgid="2252393849408445391">"Pārbaudīt, vai lietotnē tiek veikta pikšķerēšana"</string>
+    <string name="content_protection_preference_title" msgid="5069260032659193074">"Maldinošu lietotņu meklēšana"</string>
+    <string name="content_protection_preference_summary" msgid="2252393849408445391">"Pārbaude, vai lietotnē tiek veikta pikšķerēšana"</string>
     <string name="content_protection_preference_user_consent_switch_title" msgid="1797782616799594426">"Izmantot maldinošu lietotņu meklēšanu"</string>
     <string name="content_protection_preference_user_consent_work_profile_switch_title" msgid="3004347470520916069">"Izmantot maldinošu darba lietotņu meklēšanu"</string>
     <string name="content_protection_preference_subpage_summary" msgid="3595621220981703364"></string>
@@ -6420,7 +6420,7 @@
     <string name="audio_streams_main_page_device_title" msgid="2635744035523908253">"Jūsu audio ierīce"</string>
     <string name="audio_streams_main_page_no_device_summary" msgid="2936000845397406389">"Izveidojiet savienojumu ar saderīgām austiņām"</string>
     <string name="audio_streams_main_page_scan_section_title" msgid="2778235929304061163">"Audio straumes tuvumā"</string>
-    <string name="audio_streams_main_page_scan_qr_code_title" msgid="8337270277392468895">"Kvadrātkoda skenēšana"</string>
+    <string name="audio_streams_main_page_scan_qr_code_title" msgid="8337270277392468895">"Skenējiet kvadrātkodu"</string>
     <string name="audio_streams_main_page_scan_qr_code_summary" msgid="1991792283368249499">"Lai sāktu klausīšanos, skenējiet straumes kvadrātkodu"</string>
     <string name="audio_streams_main_page_password_dialog_join_button" msgid="2967747276379153408">"Klausīties straumi"</string>
     <string name="audio_streams_main_page_qr_code_scanner_summary" msgid="5312980105735143360">"Skenējiet audio straumes kvadrātkodu, lai to klausītos ierīcē <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
@@ -6495,7 +6495,7 @@
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"Visas lietotnes"</string>
     <string name="supervision_manage_all_apps_no_blocked_apps" msgid="7518655314729087804">"Nav bloķētu lietotņu"</string>
     <string name="supervision_manage_all_apps_no_apps_with_limits" msgid="6456364109166723069">"Nav lietotņu ar laika ierobežojumiem"</string>
-    <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{# minūte}zero{# minūšu}one{# minūte}other{# minūtes}}"</string>
+    <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{# min}zero{# min}one{# min}other{# min}}"</string>
     <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{# stunda}zero{# stundu}one{# stunda}other{# stundas}}"</string>
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>⁠"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Atļaut lietotni"</string>

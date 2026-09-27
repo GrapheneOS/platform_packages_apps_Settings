@@ -1599,7 +1599,7 @@
     <string name="sim_protection_mode_protected_by_platform" msgid="4479807827497267922">"Lås opp enheten for å låse opp SIM-kortet"</string>
     <string name="sim_protection_mode_manually_managed" msgid="6774782359656371322">"Skriv inn PIN-koden for å låse opp SIM-kortet"</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"Skriv inn PIN-koden for å slå på SIM-beskyttelse"</string>
-    <string name="where_to_find_sim_pin" msgid="935824044156940500"><a href="https://support.google.com/android?p=protect_sim">"Hvor finner jeg PIN-koden til SIM-kortet?"</a></string>
+    <string name="where_to_find_sim_pin" msgid="935824044156940500"><a href="https://support.google.com/android?p=protect_sim">"Hvor finner jeg PIN-koden for SIM-kortet?"</a></string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"Skriv inn PIN-koden for SIM-kortet for å fortsette"</string>
     <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"Angi PIN for å slå av SIM-beskyttelse"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Bruk operatørstandarden"</string>
@@ -3278,16 +3278,16 @@
     <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"Mer om hendelser knyttet til nettverkssikkerhet"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>-sikkerhetsinformasjon"</string>
-    <string name="cellular_security_information_summary" msgid="6431541288141393415">"Detaljer om kryptering og integritetsbekreftelse for den aktive SIM-tilkoblingen. Bare tilkoblinger som er opprettet siden forrige omstart, vises."</string>
+    <string name="cellular_security_information_summary" msgid="6431541288141393415">"Detaljer om kryptering og integritetsbekreftelse for den aktive SIM-tilkoblingen. Her vises bare tilkoblinger som er opprettet siden forrige omstart."</string>
     <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"2G-kryptering"</string>
     <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"3G-kryptering"</string>
     <string name="cellular_4g_encryption_title" msgid="8013893044420881557">"4G-kryptering"</string>
     <string name="cellular_5g_encryption_title" msgid="8594212560093019339">"5G-kryptering"</string>
     <string name="call_sms_encryption_title" msgid="7256542653650698571">"Anrop og SMS (CS)"</string>
     <string name="data_encryption_title" msgid="4266397614929675619">"Data (PS)"</string>
-    <string name="call_initiation_encryption_title" msgid="7526724816571961508">"Anropsinitiering (SIP)"</string>
+    <string name="call_initiation_encryption_title" msgid="7526724816571961508">"Start av anrop (SIP)"</string>
     <string name="call_data_encryption_title" msgid="3706805816419381138">"Anropsdata (RTP)"</string>
-    <string name="emergency_call_initiation_encryption_title" msgid="1780569654336811782">"Innledning av nødanrop (SIP)"</string>
+    <string name="emergency_call_initiation_encryption_title" msgid="1780569654336811782">"Start av nødanrop (SIP)"</string>
     <string name="emergency_call_data_encryption_title" msgid="2035288226756445953">"Data om nødanrop (RTP)"</string>
     <string name="data_authentication_encryption_title" msgid="207829004187122085">"Dataautentisering (NAS)"</string>
     <string name="data_transfer_encryption_title" msgid="2336551072624947713">"Dataoverføring (AS)"</string>
@@ -3333,11 +3333,11 @@
     <string name="network_security_alert_dos_attack_detected_blocked" msgid="4618336825212546459">"Blokkering av mobiltjeneste er oppdaget og blokkert"</string>
     <string name="network_security_alert_dos_attack_detected_avoided" msgid="5687996475790245901">"Blokkering av mobiltjeneste er oppdaget og unngått"</string>
     <string name="network_security_alert_dos_attack_detected_resolved" msgid="91776527749377136">"Blokkering av mobiltjeneste er oppdaget og løst"</string>
-    <string name="network_security_alert_attractive_cell_detected" msgid="2331707895890290582">"Mistenkelig aktivitet med mobilmast er oppdaget"</string>
-    <string name="network_security_alert_attractive_cell_not_detected" msgid="6520639980132847863">"Mistenkelig aktivitet med mobilmast registreres ikke lenger"</string>
-    <string name="network_security_alert_attractive_cell_detected_blocked" msgid="6286248909711957398">"Mistenkelig aktivitet med mobilmast er oppdaget og blokkert"</string>
-    <string name="network_security_alert_attractive_cell_detected_avoided" msgid="5556157867436811931">"Mistenkelig aktivitet med mobilmast er oppdaget og unngått"</string>
-    <string name="network_security_alert_attractive_cell_detected_resolved" msgid="3623666832997011539">"Mistenkelig aktivitet med mobilmast er oppdaget og løst"</string>
+    <string name="network_security_alert_attractive_cell_detected" msgid="2331707895890290582">"Mistenkelig aktivitet på mobilmast er oppdaget"</string>
+    <string name="network_security_alert_attractive_cell_not_detected" msgid="6520639980132847863">"Mistenkelig aktivitet på mobilmast registreres ikke lenger"</string>
+    <string name="network_security_alert_attractive_cell_detected_blocked" msgid="6286248909711957398">"Mistenkelig aktivitet på mobilmast er oppdaget og blokkert"</string>
+    <string name="network_security_alert_attractive_cell_detected_avoided" msgid="5556157867436811931">"Mistenkelig aktivitet på mobilmast er oppdaget og unngått"</string>
+    <string name="network_security_alert_attractive_cell_detected_resolved" msgid="3623666832997011539">"Mistenkelig aktivitet på mobilmast er oppdaget og løst"</string>
     <string name="network_security_alert_jamming_detected" msgid="8330070615231609048">"Nettverksforstyrrelse er oppdaget"</string>
     <string name="network_security_alert_jamming_not_detected" msgid="52246259832835462">"Nettverksforstyrrelse registreres ikke lenger"</string>
     <string name="network_security_alert_jamming_detected_blocked" msgid="4316886064218886222">"Nettverksforstyrrelse er oppdaget og blokkert"</string>
@@ -3353,11 +3353,11 @@
     <string name="network_security_alert_unauthenticated_sms_detected_blocked" msgid="2463327893653010662">"Ubekreftet SMS er oppdaget og blokkert"</string>
     <string name="network_security_alert_unauthenticated_sms_detected_avoided" msgid="7253135169946143750">"Ubekreftet SMS er oppdaget og unngått"</string>
     <string name="network_security_alert_unauthenticated_sms_detected_resolved" msgid="2857693028243135632">"Ubekreftet SMS er oppdaget og løst"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg_detected" msgid="4751404957761373116">"Uverifisert nødvarsel er oppdaget"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg_not_detected" msgid="3134898261405384355">"Uverifisert nødvarsel registreres ikke lenger"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg_detected_blocked" msgid="8245550436785178227">"Uverifisert nødvarsel er oppdaget og blokkert"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg_detected_avoided" msgid="964064023981268876">"Uverifisert nødvarsel er oppdaget og unngått"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg_detected_resolved" msgid="5031310432595401968">"Uverifisert nødvarsel er oppdaget og løst"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected" msgid="4751404957761373116">"Ubekreftet nødvarsel er oppdaget"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_not_detected" msgid="3134898261405384355">"Ubekreftet nødvarsel registreres ikke lenger"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_blocked" msgid="8245550436785178227">"Ubekreftet nødvarsel er oppdaget og blokkert"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_avoided" msgid="964064023981268876">"Ubekreftet nødvarsel er oppdaget og unngått"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_resolved" msgid="5031310432595401968">"Ubekreftet nødvarsel er oppdaget og løst"</string>
     <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"Ingen nylige sikkerhetshendelser"</string>
     <string name="today" msgid="4745902324209127449">"I dag"</string>
     <string name="yesterday" msgid="1333394122332676491">"I går"</string>
@@ -4183,7 +4183,7 @@
     <string name="status_bar_notification_icons_show_all_summary" msgid="7657814667987597765">"Vis alle varselikonene"</string>
     <string name="status_bar_notification_icons_hide_silent_summary" msgid="8458442813922883870">"Vis bare prioriterte varsler"</string>
     <string name="status_bar_notification_icons_show_none_summary" msgid="7361303283275468051">"Ikke vis noen varselikoner"</string>
-    <string name="notification_icons_category" msgid="8289751970713488602">"Varslingsikoner"</string>
+    <string name="notification_icons_category" msgid="8289751970713488602">"Varselikoner"</string>
     <string name="system_icons_category" msgid="6383912646003882949">"Systemikoner"</string>
     <string name="battery_percentage_summary_status_bar" msgid="3626401752228924701">"Vis batterinivå"</string>
     <string name="mute_icon_title_status_bar" msgid="3473214880947118067">"Kutt lyden"</string>
@@ -4226,7 +4226,7 @@
     <string name="bubbles_feature_disabled_dialog_text" msgid="5275666953364031055">"Hvis du slår på bobler for denne appen, slår du også på bobler for enheten.\n\nDette påvirker andre apper og samtaler som har tillatelse til å vise bobler."</string>
     <string name="bubbles_feature_disabled_button_approve" msgid="2042628067101419871">"Slå på"</string>
     <string name="bubbles_feature_disabled_button_cancel" msgid="8963409459448350600">"Avbryt"</string>
-    <string name="notifications_bubble_setting_on_summary" msgid="4641572377430901196">"På / samtaler kan vises som flytende ikoner"</string>
+    <string name="notifications_bubble_setting_on_summary" msgid="4641572377430901196">"På / Samtaler kan vises som flytende ikoner"</string>
     <string name="notifications_bubble_setting_title" msgid="8287649393774855268">"Tillat at apper viser bobler"</string>
     <string name="notifications_bubble_setting_description" msgid="7336770088735025981">"Noen samtaler vises som flytende ikoner over andre apper"</string>
     <string name="bubble_app_setting_all" msgid="312524752846978277">"Alle samtaler kan vises i bobler"</string>
@@ -4316,7 +4316,7 @@
     <string name="notification_conversation_summary_low" msgid="6352818857388412326">"Ingen lyd eller vibrering, og vises lavere i samtaledelen"</string>
     <string name="notification_channel_summary_default" msgid="1168420867670390611">"Kan ringe eller vibrere basert på enhetsinnstillingene"</string>
     <string name="notification_switch_label" msgid="8029371325967501557">"«<xliff:g id="APP_NAME">%1$s</xliff:g>»: alle varsler"</string>
-    <string name="notification_app_switch_label" msgid="4422902423925084193">"<xliff:g id="APP_NAME">%1$s</xliff:g>: alle varsler"</string>
+    <string name="notification_app_switch_label" msgid="4422902423925084193">"Alle <xliff:g id="APP_NAME">%1$s</xliff:g>-varsler"</string>
     <string name="notifications_sent_daily" msgid="10274479224185437">"{count,plural, =1{Omtrent # varsel per dag}other{Omtrent # varsler per dag}}"</string>
     <string name="notifications_sent_weekly" msgid="7895656213187555346">"{count,plural, =1{Omtrent # varsel per uke}other{Omtrent # varsler per uke}}"</string>
     <string name="notifications_sent_never" msgid="9081278709126812062">"Aldri"</string>
@@ -4357,7 +4357,7 @@
     <string name="notif_listener_more_settings_desc" msgid="7995492074281663658">"Flere innstillinger er tilgjengelige i denne appen"</string>
     <string name="notification_polite_title" msgid="6121016426991791557">"Varseldemping"</string>
     <string name="notification_polite_main_control_title" msgid="5812529809151927149">"Bruk varseldemping"</string>
-    <string name="notification_polite_description" msgid="6137533404978878957">"Når du får mange varsler på kort tid, reduserer enheten volumet og minimerer varsler i opptil ett minutt. Dette har ingen innvirkning på anrop, alarmer og prioriterte samtaler. \n\nDu kan se varsler du får mens dempingen er aktiv, ved å dra ned fra toppen av skjermen."</string>
+    <string name="notification_polite_description" msgid="6137533404978878957">"Når du får mange varsler på kort tid, reduserer enheten volumet og minimerer varsler i opptil ett minutt. Dette har ingen innvirkning på anrop, alarmer eller prioriterte samtaler. \n\nDu kan se varsler du får mens dempingen er aktiv, ved å dra ned fra toppen av skjermen."</string>
     <string name="notification_polite_work" msgid="8823596456640216391">"Bruk for jobbprofiler"</string>
     <string name="notification_polite_work_summary" msgid="5014189280132951378">"Bruk på apper i jobbprofilen"</string>
     <string name="notification_bundle_title" msgid="6679586974995981433">"Varselorganisering"</string>
@@ -4598,7 +4598,7 @@
     <string name="zen_mode_blurb_immersive" msgid="5884004861848687869">"Blokker distraksjoner og forstyrrelser fra enheten for å fokusere"</string>
     <string name="zen_mode_blurb_theater" msgid="2999237960059524225">"Fjern alle distraksjoner for å få et stille miljø"</string>
     <string name="zen_mode_blurb_managed" msgid="5473921634985032149">"Gi enhetsopplevelser og innstillinger personlig preg for forskjellige brukere"</string>
-    <string name="zen_mode_blurb_transit" msgid="2386017200578600792">"Nyt turen med kollektivtransport ved hjelp av automatiske funksjoner som volumjustering, Bluetooth med mer"</string>
+    <string name="zen_mode_blurb_transit" msgid="2386017200578600792">"Gjør kollektivreisen bedre ved hjelp av automatiske funksjoner som volumjustering, Bluetooth med mer"</string>
     <string name="zen_mode_blurb_generic" msgid="3041601339807075625">"Minimer distraksjoner ved å bare la viktige personer og apper nå deg"</string>
     <string name="zen_mode_inspiration_schedule_time" msgid="5596540503159096153">"Angi en modus som følger en regelmessig tidsplan"</string>
     <string name="zen_mode_inspiration_schedule_calendar" msgid="3678727180860212700">"Hold enheten synkronisert med dagens aktiviteter"</string>
@@ -5019,7 +5019,7 @@
     <string name="full_screen_intent_title" msgid="5888548315628268674">"Fullskjermvarsler"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"Tillat fullskjermvarsler fra denne appen"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"La denne appen vise varsler som fyller hele skjermen, når enheten er låst. Apper kan bruke disse til å fremheve alarmer, innkommende anrop eller andre viktige varsler."</string>
-    <string name="write_system_preferences_page_title" msgid="4775435310385611055">"Skriving av systeminnstillinger"</string>
+    <string name="write_system_preferences_page_title" msgid="4775435310385611055">"Innstillinger for skriving til system"</string>
     <string name="write_system_preferences_switch_title" msgid="213522354119233085">"Tillat at denne appen endrer systeminnstillinger på dine vegne"</string>
     <string name="write_system_preferences_footer_description" msgid="8645052087619752514">"Med denne tillatelsen kan apper endre viktige systeminnstillinger."</string>
     <string name="media_management_apps_title" msgid="8222942355578724582">"Apper for medieadministrering"</string>
@@ -6244,8 +6244,8 @@
     <string name="accessibility_fingerprint_label" msgid="5017431423168191733">"Fingeravtrykkssensor"</string>
     <string name="flash_notifications_title" msgid="4490438861180492311">"Blitsvarsler"</string>
     <string name="flash_notifications_about_title" msgid="9004351252928121214">"Om blitsvarsler"</string>
-    <string name="flash_notifications_summary_off" msgid="5425509923465184385">"Av / Få varsler med kamera- eller skjermblink for varsler og alarmer"</string>
-    <string name="flash_notifications_summary_on" msgid="7750683903778104666">"På / Få varsler med kamera- eller skjermblink for varsler og alarmer"</string>
+    <string name="flash_notifications_summary_off" msgid="5425509923465184385">"Av / Bli varslet med kamera- eller skjermblink om varsler og alarmer"</string>
+    <string name="flash_notifications_summary_on" msgid="7750683903778104666">"På / Bli varslet med kamera- eller skjermblink om varsler og alarmer"</string>
     <string name="flash_notifications_intro_without_camera_flash" msgid="6297337174487793891">"Få skjermen til å blinke når du mottar varsler, eller når alarmer utløses"</string>
     <string name="flash_notifications_note" msgid="2426125248448055075">"Hvis du er lysfølsom, bør du være forsiktig med å bruke blitsvarsler"</string>
     <string name="flash_notifications_keywords" msgid="2458759275318514836">"blits, lys, hørshelshemmet, hørselstap"</string>

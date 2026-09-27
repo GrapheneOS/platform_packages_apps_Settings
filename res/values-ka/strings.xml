@@ -3275,7 +3275,7 @@
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"2G ქსელის დაცვა"</string>
     <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"SIM %1$s"</string>
     <string name="network_security_item_timeline_summary" msgid="8963654287025742651">"იხილეთ უსაფრთხოებასთან დაკავშირებული მოვლენები თქვენს მობილურ ქსელურ კავშირებში."</string>
-    <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"შეიტყვეთ ქსელის უსაფრთხოების ღონისძიებების შესახებ"</string>
+    <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"შეიტყვეთ ქსელის უსაფრთხოებასთან დაკავშირებული მოვლენების შესახებ"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>-ის უსაფრთხოების ინფორმაცია"</string>
     <string name="cellular_security_information_summary" msgid="6431541288141393415">"დაშიფვრისა და მთლიანობის დადასტურების დეტალები თქვენი მიმდინარე SIM კავშირისთვის. ნაჩვენებია მხოლოდ ბოლო გადატვირთვის შემდეგ დამყარებული კავშირები."</string>
@@ -3312,12 +3312,12 @@
     <string name="network_security_alert_downgrade_2g_not_detected" msgid="5793825420660791799">"ქსელის 2G-ზე დაქვეითება აღარ არის ამოცნობილი"</string>
     <string name="network_security_alert_downgrade_2g_detected_blocked" msgid="531551724676253701">"ქსელის 2G-ზე დაქვეითება ამოცნობილი და დაბლოკილია"</string>
     <string name="network_security_alert_downgrade_2g_detected_avoided" msgid="6428985891762617288">"ქსელის 2G-ზე დაქვეითება ამოცნობილი და თავიდან აცილებულია"</string>
-    <string name="network_security_alert_downgrade_2g_detected_resolved" msgid="8076437175300728230">"ქსელის 2G-ზე დაქვეითება ამოცნობილი და აღმოფხვრილია"</string>
+    <string name="network_security_alert_downgrade_2g_detected_resolved" msgid="8076437175300728230">"ქსელის 2G-ზე დაქვეითება ამოცნობილი და გადაჭრილია"</string>
     <string name="network_security_alert_downgrade_3g_detected" msgid="1715998382974561657">"ქსელის 3G-ზე დაქვეითება ამოცნობილია"</string>
     <string name="network_security_alert_downgrade_3g_not_detected" msgid="3199403240341141312">"ქსელის 3G-ზე დაქვეითება აღარ არის ამოცნობილი"</string>
     <string name="network_security_alert_downgrade_3g_detected_blocked" msgid="5313339109696800535">"ქსელის 3G-ზე დაქვეითება ამოცნობილი და დაბლოკილია"</string>
     <string name="network_security_alert_downgrade_3g_detected_avoided" msgid="8915097186247848017">"ქსელის 3G-ზე დაქვეითება ამოცნობილი და თავიდან აცილებულია"</string>
-    <string name="network_security_alert_downgrade_3g_detected_resolved" msgid="4026763269384258374">"ქსელის 3G-ზე დაქვეითება ამოცნობილი და აღმოფხვრილია"</string>
+    <string name="network_security_alert_downgrade_3g_detected_resolved" msgid="4026763269384258374">"ქსელის 3G-ზე დაქვეითება ამოცნობილი და გადაჭრილია"</string>
     <string name="network_security_alert_downgrade_4g_detected" msgid="2865339622733866268">"ქსელის 4G-ზე დაქვეითება ამოცნობილია"</string>
     <string name="network_security_alert_downgrade_4g_not_detected" msgid="9171094283300199926">"ქსელის 4G-ზე დაქვეითება აღარ არის ამოცნობილი"</string>
     <string name="network_security_alert_downgrade_4g_detected_blocked" msgid="9196414835979387788">"ქსელის 4G-ზე დაქვეითება ამოცნობილი და დაბლოკილია"</string>
@@ -3341,23 +3341,23 @@
     <string name="network_security_alert_jamming_detected" msgid="8330070615231609048">"დაფიქსირდა ქსელის დაბრკოლება"</string>
     <string name="network_security_alert_jamming_not_detected" msgid="52246259832835462">"ქსელის დაბრკოლება აღარ ფიქსირდება"</string>
     <string name="network_security_alert_jamming_detected_blocked" msgid="4316886064218886222">"ქსელის დაბრკოლება დაფიქსირებული და დაბლოკილია"</string>
-    <string name="network_security_alert_jamming_detected_avoided" msgid="3118362087841906326">"დაფიქსირებული და თავიდან არიდებულია ქსელის დაბრკოლება"</string>
+    <string name="network_security_alert_jamming_detected_avoided" msgid="3118362087841906326">"ქსელის დაბრკოლება აღმოჩენილი და თავიდან აცილებულია"</string>
     <string name="network_security_alert_jamming_detected_resolved" msgid="9116703271378652603">"ქსელის დაბრკოლება დაფიქსირებული და აღმოფხვრილია"</string>
-    <string name="network_security_alert_location_tracking_detected" msgid="3881425551115468872">"მდებარეობის თვალყურის დევნა ამოცნობილია"</string>
+    <string name="network_security_alert_location_tracking_detected" msgid="3881425551115468872">"მდებარეობის თვალყურის დევნება ამოცნობილია"</string>
     <string name="network_security_alert_location_tracking_not_detected" msgid="5224990279257943047">"მდებარეობის თვალყურის დევნა აღარ არის ამოცნობილი"</string>
-    <string name="network_security_alert_location_tracking_detected_blocked" msgid="6312729957862145523">"მდებარეობის თვალყურის დევნა ამოცნობილი და დაბლოკილია"</string>
-    <string name="network_security_alert_location_tracking_detected_avoided" msgid="9057579043286813256">"მდებარეობის თვალყურის დევნა ამოცნობილი და თავიდან აცილებულია"</string>
-    <string name="network_security_alert_location_tracking_detected_resolved" msgid="3089599585420564737">"მდებარეობის თვალყურის დევნა ამოცნობილი და გადაჭრილია"</string>
+    <string name="network_security_alert_location_tracking_detected_blocked" msgid="6312729957862145523">"მდებარეობის თვალყურის დევნება ამოცნობილი და დაბლოკილია"</string>
+    <string name="network_security_alert_location_tracking_detected_avoided" msgid="9057579043286813256">"მდებარეობის თვალყურის დევნება ამოცნობილი და თავიდან აცილებულია"</string>
+    <string name="network_security_alert_location_tracking_detected_resolved" msgid="3089599585420564737">"მდებარეობის თვალყურის დევნება ამოცნობილი და გადაჭრილია"</string>
     <string name="network_security_alert_unauthenticated_sms_detected" msgid="2636287189100308414">"დაუდასტურებელი SMS ამოცნობილია"</string>
     <string name="network_security_alert_unauthenticated_sms_not_detected" msgid="6517295133490405828">"დაუდასტურებელი SMS აღარ არის ამოცნობილი"</string>
     <string name="network_security_alert_unauthenticated_sms_detected_blocked" msgid="2463327893653010662">"დაუდასტურებელი SMS ამოცნობილი და დაბლოკილია"</string>
     <string name="network_security_alert_unauthenticated_sms_detected_avoided" msgid="7253135169946143750">"დაუდასტურებელი SMS ამოცნობილი და თავიდან აცილებულია"</string>
     <string name="network_security_alert_unauthenticated_sms_detected_resolved" msgid="2857693028243135632">"დაუდასტურებელი SMS ამოცნობილი და გადაჭრილია"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg_detected" msgid="4751404957761373116">"დაუდასტურებელი საგანგებო ვითარების გაფრთხილება ამოცნობილია"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg_not_detected" msgid="3134898261405384355">"დაუდასტურებელი საგანგებო ვითარების გაფრთხილება აღარ არის ამოცნობილი"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg_detected_blocked" msgid="8245550436785178227">"დაუდასტურებელი საგანგებო ვითარების გაფრთხილება ამოცნობილი და დაბლოკილია"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg_detected_avoided" msgid="964064023981268876">"დაუდასტურებელი საგანგებო ვითარების გაფრთხილება ამოცნობილი და თავიდან აცილებულია"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg_detected_resolved" msgid="5031310432595401968">"დაუდასტურებელი საგანგებო ვითარების გაფრთხილება ამოცნობილი და გადაჭრილია"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected" msgid="4751404957761373116">"დაუდასტურებელი საგანგებო გაფრთხილება ამოცნობილია"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_not_detected" msgid="3134898261405384355">"დაუდასტურებელი საგანგებო გაფრთხილება აღარ არის ამოცნობილი"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_blocked" msgid="8245550436785178227">"დაუდასტურებელი საგანგებო გაფრთხილება ამოცნობილი და დაბლოკილია"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_avoided" msgid="964064023981268876">"დაუდასტურებელი საგანგებო გაფრთხილება ამოცნობილი და თავიდან აცილებულია"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_resolved" msgid="5031310432595401968">"დაუდასტურებელი საგანგებო გაფრთხილება ამოცნობილი და გადაჭრილია"</string>
     <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"უსაფრთხოებასთან დაკავშირებული ბოლოდროინდელი მოვლენები არ არის"</string>
     <string name="today" msgid="4745902324209127449">"დღეს"</string>
     <string name="yesterday" msgid="1333394122332676491">"გუშინ"</string>

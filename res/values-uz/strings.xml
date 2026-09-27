@@ -2785,7 +2785,7 @@
     <string name="accessibility_notification_alarm_vibration_category_title" msgid="2683635252414849417">"Bildirishnoma va signallar"</string>
     <string name="accessibility_interactive_haptics_category_title" msgid="3162855291184592021">"Interaktiv teginish effekti"</string>
     <string name="accessibility_vibration_primary_switch_title" msgid="6162579254864450592">"Tebranish va teginish effekti"</string>
-    <string name="accessibility_alarm_vibration_title" msgid="4661294337828522745">"Bildirishnomalar kelganda tebranish"</string>
+    <string name="accessibility_alarm_vibration_title" msgid="4661294337828522745">"Signalda tebranish"</string>
     <string name="accessibility_media_vibration_title" msgid="1372073715403945428">"Media tebranish"</string>
     <string name="accessibility_keyboard_vibration_title" msgid="7559967730626765441">"Klaviatura tebranishi"</string>
     <string name="accessibility_ring_vibration_title" msgid="4689811297654320885">"Jiringlaganda tebranish"</string>
@@ -2907,7 +2907,7 @@
     <string name="daltonizer_mode_deuteranomaly_summary" msgid="391621040826073327">"Deyteranomaliya"</string>
     <string name="color_correction_deuteranomaly_summary" msgid="7326255995969581916">"Ustma-ust yashil, qizil va jigarrang tuslarni ajratish"</string>
     <string name="daltonizer_mode_protanomaly_summary" msgid="877971556622350648">"Protanomaliya"</string>
-    <string name="color_correction_protanomaly_summary" msgid="4148826634585649924">"Xira qizillarni yoriting va ularni yashillardan ajrating"</string>
+    <string name="color_correction_protanomaly_summary" msgid="4148826634585649924">"Xira qizillarni yoritish va ularni yashillardan ajratish"</string>
     <string name="daltonizer_mode_tritanomaly_summary" msgid="2428218320118180070">"Tritanomaliya"</string>
     <string name="color_correction_tritanomaly_summary" msgid="2791971725081589145">"Ustma-ust koʻk, yashil va sariq tuslarni ajratish"</string>
     <string name="color_correction_grayscale_summary" msgid="5896613192123512654">"Barcha ranglarni olib tashlash"</string>
@@ -4361,11 +4361,11 @@
     <string name="notification_polite_work" msgid="8823596456640216391">"Ish profillariga tatbiq qilish"</string>
     <string name="notification_polite_work_summary" msgid="5014189280132951378">"Ish profilidagi ilovalar uchun qoʻllash"</string>
     <string name="notification_bundle_title" msgid="6679586974995981433">"Bildirishnomalar menejeri"</string>
-    <string name="notification_bundle_summary" msgid="8924550009829960969">"Past ustuvorlik bildirishnomalarini guruhlash va sukut qilish"</string>
+    <string name="notification_bundle_summary" msgid="8924550009829960969">"Past ustuvorlikdagi bildirishnomalarni guruhlash va sukut qilish"</string>
     <string name="notification_bundle_main_control_title" msgid="6413211155343788835">"Bildirishnoma organayzeridan foydalanish"</string>
     <string name="notification_bundle_description" msgid="4202633316211056848">"Sukut qilinadigan bildirishnoma turlarini tanlang va uzilishlarni kamaytirish uchun ularni birlashtiring.\n\nOrganayzer qurilmadagi AI imkoniyatidan foydalanadi va ayrim holatlarda xatolar yuz berishi mumkin. Bildirishnomalar hech qachon Googlega yuborilmaydi."</string>
     <string name="notification_app_level_bundle_title" msgid="2154075763770894707">"Bildirishnomalar menejeri"</string>
-    <string name="notification_app_level_bundle_subtext" msgid="8652218688050450291">"Past ustuvorlik bildirishnomalarini guruhlash va sukut qilish"</string>
+    <string name="notification_app_level_bundle_subtext" msgid="8652218688050450291">"Past ustuvorlikdagi bildirishnomalarni guruhlash va sukut qilish"</string>
     <string name="notification_bundle_manage_excluded_apps_title" msgid="6825808714530730009">"Bildirishnomalar menejeri uchun ilovalarni boshqarish"</string>
     <string name="notification_bundle_expansion_category_title" msgid="3539828718885113409">"Jamlab yoyish"</string>
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"Avtomatik"</string>
@@ -5359,7 +5359,7 @@
     <string name="keywords_button_navigation_settings" msgid="7888812253110553920">"navigatsiya, asosiy tugma"</string>
     <string name="one_handed_title" msgid="2584414010282746195">"Ixcham rejim"</string>
     <string name="one_handed_mode_enabled" msgid="3396864848786359651">"Ixcham rejimni yoqish"</string>
-    <string name="one_handed_mode_shortcut_title" msgid="1847871530184067369">"Ixcham rejimni tezkor ishga tushirish"</string>
+    <string name="one_handed_mode_shortcut_title" msgid="1847871530184067369">"Ixcham rejimni ishga tushirish"</string>
     <string name="keywords_one_handed" msgid="969440592493034101">"ixchamlik"</string>
     <string name="one_handed_mode_swipe_down_category" msgid="110178629274462484">"Pastga surish"</string>
     <string name="one_handed_mode_use_shortcut_category" msgid="1414714099339147711">"Yorliqdan foydalanish"</string>

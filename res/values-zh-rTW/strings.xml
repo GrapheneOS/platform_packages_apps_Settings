@@ -350,7 +350,7 @@
     <string name="roaming_warning" msgid="7703647889040229013">"可能要支付漫遊費用。"</string>
     <string name="date_time_auto" msgid="1759599045100040686">"自動判斷日期和時間"</string>
     <string name="date_time_auto_summary" msgid="8294938565417729698">"使用網路和無線訊號自動設定"</string>
-    <string name="zone_auto_title" msgid="3520584257065861479">"自動偵測時區"</string>
+    <string name="zone_auto_title" msgid="3520584257065861479">"自動設定時區"</string>
     <string name="zone_auto_title_summary" msgid="6540356783943375071">"根據附近的行動網路自動設定"</string>
     <string name="auto_zone_requires_location_summary" msgid="2366567167956530124">"使用裝置位置資訊自動設定 (如有)"</string>
     <string name="date_time_24hour_auto" msgid="6583078135067804252">"使用地區設定預設值"</string>
@@ -368,7 +368,7 @@
     <string name="date_time_set_timezone_title" msgid="790404320569600222">"時區"</string>
     <string name="home_time_zone_title" msgid="3824736095532816255">"居住地時區"</string>
     <string name="home_time_zone_select_title" msgid="9158012099148340770">"選取時區"</string>
-    <string name="home_time_zone_summary" msgid="1494773352044636274">"設定外出時的住家時區"</string>
+    <string name="home_time_zone_summary" msgid="1494773352044636274">"設定外出時的居住地時區"</string>
     <string name="use_home_time_zone_title" msgid="8026361707497256390">"使用居住地時區"</string>
     <string name="suggestions_category_title" msgid="669819615912272575">"建議"</string>
     <string name="date_time_set_timezone" msgid="2915125337941495746">"選取時區"</string>
@@ -388,7 +388,7 @@
     <string name="zone_menu_by_offset" msgid="543648951618438204">"依 GMT 時差選取"</string>
     <string name="time_feedback_category_title" msgid="5942621686512255208">"意見回饋"</string>
     <string name="keywords_time_feedback_category" msgid="4553921538559830393">"意見回饋, 錯誤, 時間, 時區"</string>
-    <string name="time_feedback_title" msgid="7720948068042783614">"針對時間提供意見"</string>
+    <string name="time_feedback_title" msgid="7720948068042783614">"提供與時間相關的意見"</string>
     <string name="keywords_time_feedback" msgid="929965356597294030">"意見回饋, 錯誤, 時間, 時區"</string>
     <string name="lock_after_timeout" msgid="8682769000437403444">"螢幕自動關閉後鎖定"</string>
     <string name="lock_after_timeout_summary" msgid="4869265514658147304">"螢幕自動關閉 <xliff:g id="TIMEOUT_STRING">%1$s</xliff:g>後"</string>
@@ -494,7 +494,7 @@
     <string name="security_settings_fingerprint_v2_enroll_introduction_message_setup" msgid="6255210343107484206">"看到這個圖示時，請使用你的指紋驗證身分，以便執行特定操作，例如登入應用程式或核准購買交易"</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_title_1" msgid="4360262371633254407">"注意事項"</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_title_2" msgid="2580899232734177771">"運作方式"</string>
-    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_2" msgid="5909924864816776516">"指紋解鎖功能會建立你的專屬指紋模型，用以驗證身分。設定過程中，系統會擷取指紋不同區塊的圖像，進而建立指紋模型。"</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_2" msgid="5909924864816776516">"指紋解鎖功能會建立你的專屬指紋模型，用以驗證身分。設定過程中，系統會擷取指紋不同區塊的圖像來建立模型。"</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_2" msgid="3493356605815124807">"指紋解鎖功能會建立孩子的專屬指紋模型，用來驗證他們的身分。在設定期間，孩子必須拍攝指紋的各個部位，才能建立這個指紋模型。"</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_6" msgid="5314031490467481499">"為獲得最佳效果，請使用 Made For Google 認證的螢幕保護貼。如果使用其他螢幕保護貼，系統可能無法辨識你的指紋。"</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_6" msgid="3563942520716110478">"為獲得最佳效果，請使用 Made For Google 認證的螢幕保護貼。如果使用其他螢幕保護貼，系統可能無法辨識孩子的指紋。"</string>
@@ -728,8 +728,8 @@
     <string name="private_space_protected_lock_text" msgid="9123250938334372735"><b>"設定鎖定功能"</b>\n"鎖定私人空間，禁止其他使用者開啟"</string>
     <string name="private_space_install_apps_text" msgid="8072027796190028830"><b>"安裝應用程式"</b>\n"在空間中安裝想保密的應用程式"</string>
     <string name="private_space_keep_in_mind_text" msgid="7721081172657563800">"注意事項"</string>
-    <string name="private_space_apps_stopped_text" msgid="4034574118911250169"><b>"應用程式會在空間鎖定後停止運作"</b>\n"空間鎖定之後，當中的應用程式將停止運作，你不會收到這些應用程式的通知"</string>
-    <string name="private_space_apps_permission_text" msgid="4416201648436201393">"需要在背景執行或傳送重要通知的應用程式 (如醫療應用程式) 不適合置入私人空間，因為空間鎖定時，通知和背景活動也會隨之停止。\n\n私人空間一旦鎖定，當中的應用程式就不會顯示在權限管理工具、隱私資訊主頁和其他設定中。\n\n私人空間無法移到新裝置。如要在其他裝置上使用私人空間，請重新設定。\n\n如果有人將裝置接上電腦，或在裝置上安裝有害的應用程式，或許能夠存取你的私人空間。"</string>
+    <string name="private_space_apps_stopped_text" msgid="4034574118911250169"><b>"應用程式會在空間鎖定後停止運作"</b>\n"鎖定空間之後，當中的應用程式將停止運作，你也不會收到這些應用程式的通知"</string>
+    <string name="private_space_apps_permission_text" msgid="4416201648436201393">"需要在背景執行或傳送重要通知的應用程式 (如醫療應用程式) 不適合放入私人空間，因為空間鎖定時，通知和背景活動也會停止。\n\n一旦鎖定私人空間，當中的應用程式就不會顯示在權限管理工具、隱私資訊主頁和其他設定。\n\n私人空間無法移到新裝置，如要在其他裝置使用，請重新設定。\n\n如果有人將裝置接上電腦，或在裝置安裝有害的應用程式，或許能夠存取你的私人空間。"</string>
     <string name="private_space_settings_footer_text" msgid="3742468470394835356">"需要在背景執行或傳送重要通知的應用程式 (如醫療應用程式) 不適合置入私人空間，因為空間鎖定時，通知和背景活動也會隨之停止。\n\n私人空間一旦鎖定，當中的應用程式就不會顯示在權限管理工具、隱私資訊主頁和其他設定中。\n\n私人空間無法移到新裝置。如要在其他裝置上使用私人空間，請重新設定。\n\n如果有人將裝置接上電腦，或在裝置上安裝有害的應用程式，或許能夠存取你的私人空間。"</string>
     <string name="private_space_learn_more_text" msgid="5314198983263277586">"進一步瞭解私人空間"</string>
     <string name="private_space_few_moments_text" msgid="7166883272914424011">"請稍待片刻"</string>
@@ -2221,13 +2221,13 @@
     <string name="ime_switcher_button_in_navbar_title" msgid="7621223403921969001">"顯示鍵盤切換工具按鈕"</string>
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"選取輸入欄位時，允許導覽列顯示「鍵盤切換工具」按鈕"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"鍵盤應用程式"</string>
-    <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"<xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>的語言和應用程式設定"</string>
+    <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"「<xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>」的語言和應用程式設定"</string>
     <string name="keywords_keyboard_apps" msgid="6327299584806558596">"輸入法、鍵盤應用程式、鍵盤語言、鍵盤配置"</string>
     <string name="available_keyboard_apps_category" msgid="7665966484500890112">"可用的鍵盤應用程式"</string>
     <string name="keyboard_options_category" msgid="8040137073401152608">"選項"</string>
     <string name="keyboard_a11y_category" msgid="8230758278046841469">"無障礙"</string>
     <string name="physical_keyboard_title" msgid="6597340453841961909">"實體鍵盤"</string>
-    <string name="physical_keyboard_summary" msgid="2751015358747795398">"<xliff:g id="PHYSICAL_KEYBOARDS_LIST">%1$s</xliff:g>的硬體設定"</string>
+    <string name="physical_keyboard_summary" msgid="2751015358747795398">"「<xliff:g id="PHYSICAL_KEYBOARDS_LIST">%1$s</xliff:g>」的硬體設定"</string>
     <string name="physical_keyboard_layout_picker_title" msgid="6538070154297781081">"鍵盤配置挑選器"</string>
     <string name="bounce_keys" msgid="7419450970351743904">"彈回鍵"</string>
     <string name="bounce_keys_summary" msgid="8890925059943636911">"忽略快速重複按下同一按鍵的動作"</string>
@@ -2261,7 +2261,7 @@
     <string name="mouse_keys_primary_keys_image_list_title" msgid="7470827693078490251">"如何使用主鍵"</string>
     <string name="mouse_keys_numpad_keys_image_list_title" msgid="6682341389811538017">"如何使用數字鍵盤"</string>
     <string name="mouse_keys_numpad_keys_image_list_summary" msgid="2186017679302722178">"數字鍵鎖定 (Num Lock) 開啟時，一律使用數字鍵盤"</string>
-    <string name="mouse_reverse_vertical_scrolling_summary" msgid="4403637093982742165">"當你向下捲動時，內容會向上移動"</string>
+    <string name="mouse_reverse_vertical_scrolling_summary" msgid="4403637093982742165">"向下捲動時，內容會向上移動"</string>
     <string name="mouse_scrolling_category_title" msgid="2992126595687187296">"捲動"</string>
     <string name="mouse_scrolling_acceleration" msgid="7119758828203396430">"捲動控制"</string>
     <string name="mouse_scrolling_speed" msgid="3999483025392860903">"捲動速度"</string>
@@ -2423,7 +2423,7 @@
     <string name="keyboard_layout_picker_category_title" msgid="2312103369489003202">"鍵盤配置"</string>
     <string name="user_dict_settings_title" msgid="680410651924276991">"個人字典"</string>
     <string name="user_dict_settings_for_work_title" msgid="1245315720684961770">"工作用的個人字典"</string>
-    <string name="user_dict_settings_summary" msgid="4939694372338975081">"新增要在拼字檢查工具等應用程式中使用的字詞"</string>
+    <string name="user_dict_settings_summary" msgid="4939694372338975081">"新增字詞，在拼字檢查工具等應用程式使用"</string>
     <string name="user_dict_settings_add_menu_title" msgid="8046882347281382968">"新增"</string>
     <string name="user_dict_settings_add_dialog_title" msgid="3485845465134083084">"新增至字典"</string>
     <string name="user_dict_settings_add_screen_title" msgid="1866408024073475379">"詞組"</string>
@@ -2552,7 +2552,7 @@
     <string name="accessibility_screen_magnification_nav_ime_summary" msgid="2102651227079047801">"使用全螢幕放大功能時，放大鍵盤即可查看表情符號和字母"</string>
     <string name="accessibility_screen_magnification_nav_ime_unavailable_summary" msgid="2248787024685382054">"只放大部分畫面時無法使用"</string>
     <string name="accessibility_screen_magnification_always_on_title" msgid="3814297443759580936">"切換應用程式時保持開啟"</string>
-    <string name="accessibility_screen_magnification_always_on_summary" msgid="642275893256862796">"切換應用程式時，放大鏡功能會保持開啟狀態但不放大畫面內容"</string>
+    <string name="accessibility_screen_magnification_always_on_summary" msgid="642275893256862796">"切換應用程式時，放大鏡功能會保持開啟，但不放大畫面內容"</string>
     <string name="accessibility_screen_magnification_always_on_unavailable_summary" msgid="3844732482037416038">"無法用於只放大部分畫面"</string>
     <string name="accessibility_screen_magnification_joystick_title" msgid="1803769708582404964">"搖桿"</string>
     <string name="accessibility_screen_magnification_joystick_summary" msgid="4640300148573982720">"使用螢幕上的搖桿啟用及移動放大鏡。只要按住並在搖桿上拖曳，即可控制放大鏡；輕觸並拖曳則可移動搖桿。"</string>
@@ -2601,7 +2601,7 @@
     <string name="accessibility_screen_magnification_short_summary" msgid="2207048420669939150">"輕觸三下即可縮放畫面"</string>
     <string name="accessibility_screen_magnification_navbar_short_summary" msgid="4885018322430052037">"輕觸按鈕即可縮放"</string>
     <string name="accessibility_screen_magnification_intro_text" msgid="3856180549393526339">"快速放大畫面上的內容"</string>
-    <string name="accessibility_screen_magnification_summary" msgid="8267672508057326959">"&lt;b&gt;放大螢幕畫面的方法如下：&lt;/b&gt;&lt;br/&gt; {0,number,integer}. 使用捷徑啟動放大功能&lt;br/&gt; {1,number,integer}. 輕觸螢幕&lt;br/&gt; {2,number,integer}. 拖曳 2 指可在畫面上移動&lt;br/&gt; {3,number,integer}. 用 2 指撥動可調整縮放等級&lt;br/&gt; {4,number,integer}. 使用捷徑關閉放大功能&lt;br/&gt;&lt;br/&gt; &lt;b&gt;暫時放大螢幕畫面的方法如下：&lt;/b&gt;&lt;br/&gt; {0,number,integer}. 確認放大類型已設為全螢幕&lt;br/&gt; {1,number,integer}. 使用捷徑啟動放大功能&lt;br/&gt; {2,number,integer}. 按住螢幕上的任一處&lt;br/&gt; {3,number,integer}. 拖曳手指可在畫面上移動&lt;br/&gt; {4,number,integer}. 移開手指後，放大功能就會關閉"</string>
+    <string name="accessibility_screen_magnification_summary" msgid="8267672508057326959">"&lt;b&gt;放大螢幕畫面的方法如下：&lt;/b&gt;&lt;br/&gt; {0,number,integer}. 使用捷徑啟動放大功能&lt;br/&gt; {1,number,integer}. 輕觸螢幕&lt;br/&gt; {2,number,integer}. 拖曳 2 指可在畫面上移動&lt;br/&gt; {3,number,integer}. 用 2 指撥動可調整縮放等級&lt;br/&gt; {4,number,integer}. 使用捷徑關閉放大功能&lt;br/&gt;&lt;br/&gt; &lt;b&gt;暫時放大螢幕畫面的方法如下：&lt;/b&gt;&lt;br/&gt; {0,number,integer}. 確認放大類型已設為全螢幕&lt;br/&gt; {1,number,integer}. 使用捷徑啟動放大功能&lt;br/&gt; {2,number,integer}. 按住螢幕上的任一處&lt;br/&gt; {3,number,integer}. 拖曳手指可在畫面上移動&lt;br/&gt; {4,number,integer}. 移開手指即可關閉放大功能"</string>
     <string name="accessibility_screen_magnification_keyboard_summary" msgid="5376202602229533488">"&lt;b&gt;放大畫面：&lt;/b&gt;&lt;br/&gt;{0,number,integer}. 使用快速鍵或按下 &lt;xliff:g id=meta&gt;%1$s&lt;/xliff:g&gt; + &lt;xliff:g id=alt&gt;%2$s&lt;/xliff:g&gt; + M 鍵啟動放大功能&lt;br/&gt; {1,number,integer}. 按下 &lt;xliff:g id=meta&gt;%1$s&lt;/xliff:g&gt; + &lt;xliff:g id=alt&gt;%2$s&lt;/xliff:g&gt; + 方向鍵，即可在畫面上移動&lt;br/&gt; {2,number,integer}. 按下 &lt;xliff:g id=meta&gt;%1$s&lt;/xliff:g&gt; + &lt;xliff:g id=alt&gt;%2$s&lt;/xliff:g&gt; 鍵，然後按下「+」或「-」調整縮放比例&lt;br/&gt; {3,number,integer}. 使用快速鍵或按下 &lt;xliff:g id=meta&gt;%1$s&lt;/xliff:g&gt; + &lt;xliff:g id=alt&gt;%2$s&lt;/xliff:g&gt; + M 鍵停止放大功能"</string>
     <string name="accessibility_screen_magnification_keyboard_touch_summary" msgid="7623681880843239997">"&lt;b&gt;鍵盤&lt;/b&gt;&lt;br/&gt; {0,number,integer}. 使用快速鍵或按下 &lt;xliff:g id=meta&gt;%1$s&lt;/xliff:g&gt; + &lt;xliff:g id=alt&gt;%2$s&lt;/xliff:g&gt; + M 鍵啟動放大功能&lt;br/&gt; {1,number,integer}. 按下 &lt;xliff:g id=meta&gt;%1$s&lt;/xliff:g&gt; + &lt;xliff:g id=alt&gt;%2$s&lt;/xliff:g&gt; + 方向鍵，即可在畫面上移動&lt;br/&gt; {2,number,integer}. 按下 &lt;xliff:g id=meta&gt;%1$s&lt;/xliff:g&gt; + &lt;xliff:g id=alt&gt;%2$s&lt;/xliff:g&gt; 鍵，然後按下「+」或「-」調整縮放比例&lt;br/&gt; {3,number,integer}. 使用快速鍵或按 &lt;xliff:g id=meta&gt;%1$s&lt;/xliff:g&gt; + &lt;xliff:g id=alt&gt;%2$s&lt;/xliff:g&gt; + M 鍵停止放大功能&lt;br/&gt;&lt;br/&gt; &lt;b&gt;觸控螢幕&lt;/b&gt;&lt;br/&gt; 放大畫面：&lt;br/&gt; {0,number,integer}. 使用快速鍵啟動放大功能&lt;br/&gt;{1,number,integer}. 輕觸螢幕&lt;br/&gt;{2,number,integer}. 拖曳 2 指即可在畫面上移動&lt;br/&gt; {3,number,integer}. 用 2 指撥動調整縮放等級&lt;br/&gt;{4,number,integer}. 使用快速鍵停止放大功能&lt;br/&gt;&lt;br/&gt;暫時放大螢幕畫面：&lt;br/&gt;{0,number,integer}. 確認放大類型已設為全螢幕&lt;br/&gt; {1,number,integer}. 使用快速鍵啟動放大功能&lt;br/&gt; {2,number,integer}. 按住螢幕上的任一處&lt;br/&gt; {3,number,integer}. 拖曳手指即可在畫面上四處移動&lt;br/&gt; {4,number,integer}. 移開手指即可停止放大功能"</string>
     <string name="accessibility_screen_magnification_summary_one_finger_panning_off" msgid="1779959623535122324">"&lt;b&gt;放大畫面的方法如下：&lt;/b&gt;&lt;br/&gt;{0,number,integer}. 使用捷徑啟動放大功能&lt;br/&gt;{1,number,integer}. 輕觸螢幕&lt;br/&gt;{2,number,integer}. 用 2 指在畫面上拖曳放大區域&lt;br/&gt;{3,number,integer}. 用 2 指撥動調整縮放等級&lt;br/&gt;{4,number,integer}. 使用捷徑關閉放大功能&lt;br/&gt;&lt;br/&gt;你也可以暫時放大畫面及執行其他操作。"</string>
@@ -2699,7 +2699,7 @@
     <string name="dark_theme_timing_category" msgid="8115211396437085819">"時間"</string>
     <string name="accessibility_standard_dark_theme_title" msgid="7755139172613415921">"標準"</string>
     <string name="accessibility_standard_dark_theme_title_in_search" msgid="3200639364802344024">"標準深色主題"</string>
-    <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"在裝置和支援的應用程式中啟用深色主題"</string>
+    <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"在裝置和支援的應用程式啟用深色主題"</string>
     <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"擴展"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"擴展深色主題"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_title_in_search" msgid="8550943565595277196">"個別應用程式"</string>
@@ -3271,7 +3271,7 @@
     <string name="cellular_security_notifications_controller_title" msgid="4853056963523277847">"網路通知"</string>
     <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"發生下列情況時接收通知：裝置連上未加密網路，或是網路記錄你的裝置專屬 ID/SIM 卡 ID"</string>
     <string name="cellular_security_2G_network_generation_header" msgid="4567150840947599522">"各代網路"</string>
-    <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"避免使用 2G 網路 (安全性較低)，可能會導致在某些地點無法連線。你隨時都能透過 2G 撥打緊急電話，但在國外漫遊時可能無法接通。"</string>
+    <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"2G 網路安全防護功能會自動避開安全性較低的 2G 網路，這可能會導致在某些地點無法連線。你隨時都能透過 2G 撥打緊急電話，但在國外漫遊時可能無法接通。"</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"2G 網路安全防護"</string>
     <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"SIM 卡 %1$s"</string>
     <string name="network_security_item_timeline_summary" msgid="8963654287025742651">"查看行動網路連線的安全性事件"</string>
@@ -3302,7 +3302,7 @@
     <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"已記錄 IMSI"</string>
     <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"已記錄 IMEI"</string>
     <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"已記錄 SUCI"</string>
-    <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"連接上未加密網路"</string>
+    <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"已連上未加密網路"</string>
     <string name="network_security_alert_downgrade_detected" msgid="8391569750180578118">"偵測到網路降級"</string>
     <string name="network_security_alert_downgrade_not_detected" msgid="8366039905747834450">"未再偵測到網路降級"</string>
     <string name="network_security_alert_downgrade_detected_blocked" msgid="6276412347246231660">"偵測到網路降級，已封鎖"</string>
@@ -3317,7 +3317,7 @@
     <string name="network_security_alert_downgrade_3g_not_detected" msgid="3199403240341141312">"未再偵測到網路降級至 3G"</string>
     <string name="network_security_alert_downgrade_3g_detected_blocked" msgid="5313339109696800535">"偵測到網路降級至 3G，已封鎖"</string>
     <string name="network_security_alert_downgrade_3g_detected_avoided" msgid="8915097186247848017">"偵測到網路降級至 3G，已避開"</string>
-    <string name="network_security_alert_downgrade_3g_detected_resolved" msgid="4026763269384258374">"偵測網路降級至 3G，已解決"</string>
+    <string name="network_security_alert_downgrade_3g_detected_resolved" msgid="4026763269384258374">"偵測到網路降級至 3G，已解決"</string>
     <string name="network_security_alert_downgrade_4g_detected" msgid="2865339622733866268">"偵測到網路降級至 4G"</string>
     <string name="network_security_alert_downgrade_4g_not_detected" msgid="9171094283300199926">"未再偵測到網路降級至 4G"</string>
     <string name="network_security_alert_downgrade_4g_detected_blocked" msgid="9196414835979387788">"偵測到網路降級至 4G，已封鎖"</string>
@@ -3326,7 +3326,7 @@
     <string name="network_security_alert_imprisonment_detected" msgid="5993654922861303038">"偵測到行動通信基地台鎖定"</string>
     <string name="network_security_alert_imprisonment_not_detected" msgid="2338847589667578747">"未再偵測到行動通信基地台鎖定"</string>
     <string name="network_security_alert_imprisonment_detected_blocked" msgid="3993891491397836926">"偵測到行動通信基地台鎖定，已封鎖"</string>
-    <string name="network_security_alert_imprisonment_detected_avoided" msgid="6243837857572898507">"偵測到行動通信基地台鎖定，已封鎖"</string>
+    <string name="network_security_alert_imprisonment_detected_avoided" msgid="6243837857572898507">"偵測到行動通信基地台鎖定，已避開"</string>
     <string name="network_security_alert_imprisonment_detected_resolved" msgid="7764335464602642602">"偵測到行動通信基地台鎖定，已解決"</string>
     <string name="network_security_alert_dos_attack_detected" msgid="3502309784353671945">"偵測到行動網路服務封鎖"</string>
     <string name="network_security_alert_dos_attack_not_detected" msgid="9023738174931090284">"未再偵測到行動網路服務封鎖"</string>
@@ -3631,7 +3631,7 @@
     <string name="user_credential_title" msgid="4686178602575567298">"憑證詳細資料"</string>
     <string name="user_credential_removed" msgid="4087675887725394743">"已移除下列憑證：<xliff:g id="CREDENTIAL_NAME">%s</xliff:g>"</string>
     <string name="user_credential_none_installed" msgid="918620912366836994">"尚未安裝任何使用者憑證"</string>
-    <string name="spellcheckers_settings_title" msgid="2799021700580591443">"拼字檢查"</string>
+    <string name="spellcheckers_settings_title" msgid="2799021700580591443">"拼字檢查工具"</string>
     <string name="spellcheckers_settings_for_work_title" msgid="6471603934176062893">"工作用的拼字檢查工具"</string>
     <string name="current_backup_pw_prompt" msgid="4962276598546381140">"在這裡輸入你目前的完整備份密碼"</string>
     <string name="new_backup_pw_prompt" msgid="4884439230209419503">"在這裡輸入完整備份的新密碼"</string>
@@ -3690,7 +3690,7 @@
     <string name="remove_guest_on_exit_dialog_message" msgid="8112409834021851883">"系統將立即刪除這個訪客工作階段中的應用程式和資料，日後只要你離開訪客模式，系統都會將該次訪客活動全部刪除"</string>
     <string name="remove_guest_on_exit_keywords" msgid="4961310523576166193">"刪除, 訪客, 活動, 移除, 資料, 清除"</string>
     <string name="enable_guest_calling" msgid="4620657197834392094">"允許訪客使用通話功能"</string>
-    <string name="enable_guest_calling_summary" msgid="4748224917641204782">"將與訪客使用者共用通話記錄"</string>
+    <string name="enable_guest_calling_summary" msgid="4748224917641204782">"通話記錄將與訪客使用者共用"</string>
     <string name="user_enable_calling_sms" msgid="8546430559552381324">"開啟通話和簡訊功能"</string>
     <string name="user_grant_admin" msgid="5942118263054572074">"將這位使用者設為管理員"</string>
     <string name="user_remove_user" msgid="8468203789739693845">"刪除使用者"</string>
@@ -4166,10 +4166,10 @@
     <string name="snooze_options_title" msgid="2109795569568344617">"顯示延後通知"</string>
     <string name="notification_badging_title" msgid="5469616894819568917">"顯示應用程式圖示的通知圓點"</string>
     <string name="notification_bundles" msgid="496852738958148317">"通知整理工具"</string>
-    <string name="notification_bundle_promotions_summary" msgid="3196830882575438887">"特價優惠、新功能等等"</string>
-    <string name="notification_bundle_news_summary" msgid="2524877244105778120">"焦點新聞、社論等等"</string>
-    <string name="notification_bundle_social_summary" msgid="1880042768055317701">"按讚的項目、貼文等等"</string>
-    <string name="notification_bundle_recs_summary" msgid="9200357300848343691">"電子報、推薦媒體等等"</string>
+    <string name="notification_bundle_promotions_summary" msgid="3196830882575438887">"特價優惠、新功能等"</string>
+    <string name="notification_bundle_news_summary" msgid="2524877244105778120">"焦點新聞、社論等"</string>
+    <string name="notification_bundle_social_summary" msgid="1880042768055317701">"按讚的項目、貼文等"</string>
+    <string name="notification_bundle_recs_summary" msgid="9200357300848343691">"電子報、推薦媒體等"</string>
     <string name="notification_bundle_no_apps_desc" msgid="6357770877341582580">"所有應用程式目前都使用通知整理工具"</string>
     <string name="notification_ai_features_title" msgid="2241618579100257538">"使用 AI 管理"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"狀態列"</string>
@@ -4361,9 +4361,9 @@
     <string name="notification_polite_work" msgid="8823596456640216391">"套用至工作資料夾"</string>
     <string name="notification_polite_work_summary" msgid="5014189280132951378">"套用到工作資料夾應用程式"</string>
     <string name="notification_bundle_title" msgid="6679586974995981433">"通知整理工具"</string>
-    <string name="notification_bundle_summary" msgid="8924550009829960969">"集中優先順序較低的通知並設為靜音"</string>
+    <string name="notification_bundle_summary" msgid="8924550009829960969">"彙整並靜音低順位通知"</string>
     <string name="notification_bundle_main_control_title" msgid="6413211155343788835">"使用通知整理工具"</string>
-    <string name="notification_bundle_description" msgid="4202633316211056848">"選擇要靜音處理的通知類型，系統會加以分類，盡量減少干擾。\n\n通知整理工具採用裝置上的 AI 技術，有時可能會出錯。通知內容絕不會傳送給 Google。"</string>
+    <string name="notification_bundle_description" msgid="4202633316211056848">"選擇要靜音的通知類型，系統會分類並盡量減少干擾。\n\n通知整理工具採用裝置上的 AI 技術，有時可能會出錯。通知內容絕不會傳送給 Google。"</string>
     <string name="notification_app_level_bundle_title" msgid="2154075763770894707">"通知整理工具"</string>
     <string name="notification_app_level_bundle_subtext" msgid="8652218688050450291">"將優先順序較低的通知分類並設為靜音"</string>
     <string name="notification_bundle_manage_excluded_apps_title" msgid="6825808714530730009">"管理適用通知整理工具的應用程式"</string>
@@ -4975,7 +4975,7 @@
     <string name="manage_contacts_title" msgid="3597149426290234565">"管理聯絡人"</string>
     <string name="keywords_manage_contacts" msgid="646928967965510697">"聯絡人,使用者,通訊錄"</string>
     <string name="allow_manage_contacts" msgid="3015575000169009697">"允許存取及管理所有聯絡人"</string>
-    <string name="allow_manage_contacts_description" msgid="9072918712533691064">"允許這個應用程式讀取、修改及刪除這部裝置上的所有聯絡人資料，包括已連結的儲存空間磁碟區。這個應用程式也可能存取其他應用程式提供的聯絡人資訊。如果授予權限，這個應用程式隨時可以存取聯絡人。"</string>
+    <string name="allow_manage_contacts_description" msgid="9072918712533691064">"允許此應用程式讀取、修改及刪除這部裝置上的所有聯絡人資料，包括已連結的儲存空間磁碟區，也可能存取其他應用程式提供的聯絡人資訊。如果授予權限，則隨時可以存取聯絡人。"</string>
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"授予管理所有檔案的權限"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"授權給這個應用程式，允許讀取、修改及刪除這部裝置或任何已連結儲存空間的所有檔案。應用程式獲得授權後，可能會在你不知情的情況下存取檔案。"</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"可以存取所有檔案"</string>
@@ -5082,7 +5082,7 @@
     <string name="admin_profile_owner_user_message" msgid="4929926887231544950">"你的管理員可以監控及管理與這位使用者相關聯的應用程式和資料，包括設定、權限、公司系統權限、網路活動，以及裝置的位置資訊。"</string>
     <string name="admin_device_owner_message" msgid="5503131744126520590">"你的管理員可以監控及管理與這個裝置相關聯的應用程式和資料，包括設定、權限、公司系統權限、網路活動，以及裝置的位置資訊。"</string>
     <string name="admin_financed_message" msgid="1156197630834947884">"你的裝置管理員或許可以存取這部裝置的相關資料、管理應用程式及變更裝置設定。"</string>
-    <string name="disabled_by_advanced_protection_title" msgid="9051476417559262469">"受進階保護功能限制"</string>
+    <string name="disabled_by_advanced_protection_title" msgid="9051476417559262469">"已遭進階保護功能禁止"</string>
     <string name="disabled_by_advanced_protection_setting_is_on_message" msgid="4242986779932956593">"為了安全起見，進階保護功能要求這項設定保持開啟"</string>
     <string name="disabled_by_advanced_protection_setting_is_off_message" msgid="7777487013672230696">"為了安全起見，進階保護功能要求這項設定保持關閉"</string>
     <string name="disabled_by_advanced_protection_action_message" msgid="7164789633582857150">"為了安全起見，進階保護功能禁止這項操作"</string>
@@ -6307,7 +6307,7 @@
     <string name="sim_category_converted_sim" msgid="8575548015816988908">"實體 SIM 卡已轉換為 eSIM，請取出並丟棄。"</string>
     <string name="sync_across_devices_title" msgid="3447757705383089345">"在所有裝置上保持同步"</string>
     <string name="device_diagnostics_title" msgid="2914523189695727897">"裝置診斷"</string>
-    <string name="audio_sharing_title" msgid="4144157137502923821">"音訊分享功能"</string>
+    <string name="audio_sharing_title" msgid="4144157137502923821">"音訊分享"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"分享音訊"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"通話與鬧鐘"</string>
     <string name="audio_sharing_description" msgid="1660255584523640628">"讓他人一起聆聽你的媒體內容。每個人需使用各自的 LE Audio 耳機。"</string>
@@ -6790,7 +6790,7 @@
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"音訊串流已結束"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"主動協助"</string>
     <string name="personal_context_dashboard_summary" msgid="8688449343344761879">"適時收到個人化建議"</string>
-    <string name="personal_context_settings_summary" msgid="9191666604626251274">"你可以透過「主動協助」功能適時收到個人化建議。「主動協助」可以存取如下資訊："</string>
+    <string name="personal_context_settings_summary" msgid="9191666604626251274">"你可以透過「主動協助」適時收到個人化建議。此功能可以存取以下資訊："</string>
     <string name="personal_context_intro_screen_content" msgid="7598453372161761748">"畫面內容"</string>
     <string name="personal_context_intro_notifications" msgid="927803858600066410">"通知"</string>
     <string name="personal_context_intro_location" msgid="3129592373001452293">"位置"</string>
@@ -6799,7 +6799,7 @@
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"裝置必須支援主動協助功能"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"這部裝置不支援主動協助功能"</string>
     <string name="personal_context_app_inclusion_title" msgid="3322663249668785785">"根據應用程式內容提供建議"</string>
-    <string name="personal_context_app_inclusion_summary" msgid="2751333015847548864">"請選擇哪些應用程式可與「主動協助」分享畫面內容和通知，以便系統提供建議"</string>
+    <string name="personal_context_app_inclusion_summary" msgid="2751333015847548864">"請選擇哪些應用程式可與「主動協助」分享畫面內容和通知，讓系統能提供建議"</string>
     <string name="personal_context_assistant_apps_category_title" msgid="4094106549653602173">"小幫手應用程式"</string>
     <string name="personal_context_default_assistant_title" msgid="910114882543691078">"預設數位助理"</string>
     <string name="personal_context_default_assistant_summary" msgid="5601414948287255906">"變更預設數位助理"</string>

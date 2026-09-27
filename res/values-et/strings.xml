@@ -1555,11 +1555,11 @@
     <string name="sim_protection_settings_title" msgid="4179808915618064531">"SIM-i kaitse"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"SIM-lukk"</string>
     <string name="sim_protection_title" msgid="5847083181754796539">"SIM-i kaitse"</string>
-    <string name="sim_protection_page_header" msgid="8131451583870627303">"Saate oma SIM-i kaitsta, nõudes selle avamiseks PIN-koodi, kui see sellest seadmest eemaldatakse"</string>
+    <string name="sim_protection_page_header" msgid="8131451583870627303">"Saate oma SIM-i kaitsta, nõudes selle avamiseks PIN-koodi, kui see sellest seadmest eemaldatakse."</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"eSIM-i ei saa sellest seadmest eemaldada"</string>
     <string name="sim_protection_page_footer" msgid="5525323469714592526">"Kui kaitsete oma SIM-kaarti PIN-koodiga, lukustub see, kui taaskäivitate, lähtestate tehaseseadetele või eemaldate SIM-i. Vaikimisi avab teie seade teie SIM-i automaatselt, kui avate oma seadme.\n\nÜhtlasi saate valida SIM-kaardi käsitsi avamise, sisestades PIN-koodi. eSIM-ide jaoks on saadaval ka käsitsi määratav kaitse.\n\nHädaabikõned on saadaval isegi siis, kui teie SIM on lukus."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"SIMi lukustamine"</string>
-    <string name="sim_pin_change" msgid="5978881209990507379">"SIMi PIN-koodi muutmine"</string>
+    <string name="sim_pin_change" msgid="5978881209990507379">"SIM-i PIN-koodi muutmine"</string>
     <string name="sim_pin_change_summary" msgid="4624598440261610277">"Määrake oma SIM-kaardile uus PIN-kood"</string>
     <string name="sim_enter_pin" msgid="8235202785516053253">"SIM-i PIN-kood"</string>
     <string name="sim_enable_sim_lock" msgid="6486354334679225748">"Lukustage SIM"</string>
@@ -2409,7 +2409,7 @@
     <string name="user_selected_keyboard_layout_label" msgid="154742505924555156">"Kasutaja valitud: <xliff:g id="LAYOUT_LABEL">%s</xliff:g>"</string>
     <string name="speech_category_title" msgid="5995161659186229742">"Kõne"</string>
     <string name="speech_preference_title" msgid="5080497338234779098">"Kõne"</string>
-    <string name="speech_preference_summary" msgid="5190362663352347487">"Kõnetuvastuse ja -väljundi haldamine"</string>
+    <string name="speech_preference_summary" msgid="5190362663352347487">"Hallake kõnetuvastust ja -väljundit"</string>
     <string name="camera_category_title" msgid="2627078443681884210">"Nägemisabi"</string>
     <string name="pointer_speed" msgid="5284291781349402396">"Kursori kiirus"</string>
     <string name="pointer_scale" msgid="3170694549809691557">"Kursori suurus"</string>
@@ -2633,7 +2633,7 @@
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture" msgid="8078659880723370597">"Pühkige kahe sõrmega üles"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture_talkback" msgid="7422753388389160524">"Pühkige kolme sõrmega üles"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software" msgid="6505512764022389951">"Juurdepääsetavuse nupp"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_floating_button" msgid="1178960332248007363">"Valige hõljuv nupp"</string>
+    <string name="accessibility_shortcut_edit_dialog_summary_floating_button" msgid="1178960332248007363">"Valige hõljuv nupp."</string>
     <string name="accessibility_shortcut_edit_dialog_title_software_by_gesture" msgid="4775049370625630546">"Juurdepääsetavuse liigutus"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_software" msgid="8315934725362849788">"Puudutage ekraani allservas juurdepääsetavuse nuppu <xliff:g id="ACCESSIBILITY_ICON">%s</xliff:g>. Funktsioonide vahetamiseks puudutage ja hoidke juurdepääsetavuse nuppu."</string>
     <string name="accessibility_shortcut_edit_dialog_summary_gesture" msgid="2081123009255579884">"{count,plural, =1{Tõmmake sõrmega ekraani allservast üles. Funktsioonide vahetamiseks tõmmake sõrmega üles ja hoidke sõrme ekraanil.}other{Tõmmake # sõrmega ekraani allservast üles. Funktsioonide vahetamiseks tõmmake # sõrmega üles ja hoidke sõrmi ekraanil.}}"</string>
@@ -2648,7 +2648,7 @@
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"Kiirseaded"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"Helitugevuse klahvid"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"helitugevuse klahvid"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_hardware" msgid="1341248971498381886">"Vajutage pikalt mõlemat helitugevuse klahvi"</string>
+    <string name="accessibility_shortcut_edit_dialog_summary_hardware" msgid="1341248971498381886">"Vajutage pikalt mõlemat helitugevuse klahvi."</string>
     <string name="accessibility_shortcut_edit_screen_title_triple_tap" msgid="3314488747597058942">"Kolmikpuudutus"</string>
     <string name="accessibility_shortcut_edit_screen_summary_triple_tap" msgid="387169602299548488">"Puudutage ekraani kiiresti kolm korda. See võib teie seadme tööd aeglustada."</string>
     <string name="accessibility_shortcut_triple_tap_keyword" msgid="5359347130888464334">"kolmikpuudutus"</string>
@@ -3269,7 +3269,7 @@
     <string name="cellular_security_settings_title" msgid="7779141923670352595">"Mobiilsidevõrgu turve"</string>
     <string name="cellular_security_notifications" msgid="5788068169040491186">"Märguanded ja turvalisus"</string>
     <string name="cellular_security_notifications_controller_title" msgid="4853056963523277847">"Võrgu märguanded"</string>
-    <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"Saate märguande, kui seade loob ühenduse krüpteerimata võrguga või kui võrk salvestab teie kordumatu seadme või SIM-i ID."</string>
+    <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"Saate märguande, kui seade loob ühenduse krüpteerimata võrguga või kui võrk salvestab teie seadme või SIM-i kordumatu ID"</string>
     <string name="cellular_security_2G_network_generation_header" msgid="4567150840947599522">"Võrgugeneratsioonid"</string>
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"2G-võrgu kaitse väldib 2G-võrke, mis on ebaturvalisemad. See võib mõnes kohas ühenduvusvõimalusi piirata. 2G on hädaabikõnede puhul alati lubatud, kuid helistamisel ei pruugita ühendust luua, kui kasutate rahvusvahelist rändlust."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"2G-võrgu kaitse"</string>
@@ -3293,16 +3293,16 @@
     <string name="data_transfer_encryption_title" msgid="2336551072624947713">"Andmeedastus (AS)"</string>
     <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"Šiffer: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nKinnitamine: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
     <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"-"</string>
-    <string name="cellular_security_timeline_title" msgid="2151423696647708074">"Võrguturbe ajaskaala"</string>
-    <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"Teie mobiilsidevõrgu ühendustes tuvastati turvalisusega seotud sündmusi."</string>
+    <string name="cellular_security_timeline_title" msgid="2151423696647708074">"Võrguturbe ajajoon"</string>
+    <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"Teie mobiilsidevõrgu ühendustes tuvastatud turvalisusega seotud sündmused."</string>
     <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"Kõik SIM-id"</string>
     <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"Kahtlane IMSI salvestis"</string>
     <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"Kahtlane IMEI salvestis"</string>
     <string name="cellular_identifier_suspicious_suci_recording" msgid="8736477222532114351">"Kahtlane SUCI salvestis"</string>
-    <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"IMSI on salvestatud"</string>
-    <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"IMEI on salvestatud"</string>
+    <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"IMSI salvestati"</string>
+    <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"IMEI salvestati"</string>
     <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"SUCI salvestatud"</string>
-    <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Ühendatud krüpteerimata võrguga"</string>
+    <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Seade ühendati krüpteerimata võrguga"</string>
     <string name="network_security_alert_downgrade_detected" msgid="8391569750180578118">"Tuvastati võrgu alandamine"</string>
     <string name="network_security_alert_downgrade_not_detected" msgid="8366039905747834450">"Võrgu alandamist ei tuvastata enam"</string>
     <string name="network_security_alert_downgrade_detected_blocked" msgid="6276412347246231660">"Tuvastati ja blokeeriti võrgu alandamine"</string>
@@ -3327,7 +3327,7 @@
     <string name="network_security_alert_imprisonment_not_detected" msgid="2338847589667578747">"Mobiilimasti lukku ei tuvastata enam"</string>
     <string name="network_security_alert_imprisonment_detected_blocked" msgid="3993891491397836926">"Tuvastati ja blokeeriti mobiilimasti lukk"</string>
     <string name="network_security_alert_imprisonment_detected_avoided" msgid="6243837857572898507">"Tuvastati mobiilimasti lukk ja seda välditi"</string>
-    <string name="network_security_alert_imprisonment_detected_resolved" msgid="7764335464602642602">"Tuvastati mobiilimasti lukk ja see lahendati."</string>
+    <string name="network_security_alert_imprisonment_detected_resolved" msgid="7764335464602642602">"Tuvastati mobiilimasti lukk ja see lahendati"</string>
     <string name="network_security_alert_dos_attack_detected" msgid="3502309784353671945">"Tuvastati mobiilsideteenuse blokeerimine"</string>
     <string name="network_security_alert_dos_attack_not_detected" msgid="9023738174931090284">"Mobiilsideteenuse blokeerimist ei tuvastata enam"</string>
     <string name="network_security_alert_dos_attack_detected_blocked" msgid="4618336825212546459">"Tuvastati ja blokeeriti mobiilsideteenuse blokeerimine"</string>
@@ -4140,7 +4140,7 @@
     <string name="conversation_notifs_category" msgid="2549844862379963273">"Vestlus"</string>
     <string name="general_notification_header" msgid="3669031068980713359">"Haldamine"</string>
     <string name="app_notification_field" msgid="3208079070539894909">"Rakenduste märguanded"</string>
-    <string name="app_notification_field_summary" msgid="5981393613897713471">"Individuaalsete rakenduste märguannete haldamine"</string>
+    <string name="app_notification_field_summary" msgid="5981393613897713471">"Hallake individuaalsete rakenduste märguandeid"</string>
     <string name="advanced_section_header" msgid="6478709678084326738">"Üldine"</string>
     <string name="profile_section_header" msgid="4970209372372610799">"Töö märguanded"</string>
     <string name="profile_section_header_for_advanced_privacy" msgid="8385775428904838579">"Tööprofiil"</string>
@@ -4203,8 +4203,8 @@
     <string name="notification_app_level_summarize_subtext" msgid="2064371198044287108">"Pikematest sõnumitest kiirete kokkuvõtete saamine"</string>
     <string name="notification_summarization_no_apps_desc" msgid="6058658379217986963">"Kõik kohaldatavad rakendused kasutavad praegu märguannete kokkuvõtteid."</string>
     <string name="notification_intelligence_title" msgid="5107908098658839413">"Märguannete nutikas haldamine"</string>
-    <string name="notification_intelligence_summary" msgid="2166340448797352206">"Kokkuvõtted, korraldaja ja muud AI-funktsioonid"</string>
-    <string name="notification_intelligence_summary_long" msgid="5727610391094162043">"Kokkuvõtted, korraldaja ja muud AI-funktsioonid"</string>
+    <string name="notification_intelligence_summary" msgid="2166340448797352206">"Kokkuvõtted, korrastaja ja muud AI-funktsioonid"</string>
+    <string name="notification_intelligence_summary_long" msgid="5727610391094162043">"Kokkuvõtted, korrastaja ja muud AI-funktsioonid"</string>
     <string name="notification_intelligence_switch" msgid="5706026906607197337">"Märguannete nutika haldamise kasutamine"</string>
     <string name="notification_organizer_title" msgid="7890496007614798556">"Märguannete korrastaja"</string>
     <string name="notification_organizer_summary" msgid="6174732145552193241">"Märguannete koondamine ja esiletõstmine"</string>
@@ -6244,7 +6244,7 @@
     <string name="accessibility_fingerprint_label" msgid="5017431423168191733">"Sõrmejäljeandur"</string>
     <string name="flash_notifications_title" msgid="4490438861180492311">"Vilkuvad märguanded"</string>
     <string name="flash_notifications_about_title" msgid="9004351252928121214">"Teave vilkuvate märguannete kohta"</string>
-    <string name="flash_notifications_summary_off" msgid="5425509923465184385">"Väljas / Saate kaamera või ekraani vilkumisega teavitusi märguannete ja hoiatuste kohta"</string>
+    <string name="flash_notifications_summary_off" msgid="5425509923465184385">"Väljas / saate kaamera või ekraani vilkumisega teavitusi märguannete ja hoiatuste kohta"</string>
     <string name="flash_notifications_summary_on" msgid="7750683903778104666">"Sees / Saate kaamera või ekraani vilkumisega teavitusi märguannete ja hoiatuste kohta"</string>
     <string name="flash_notifications_intro_without_camera_flash" msgid="6297337174487793891">"Kui saate märguande või kui esitatakse äratuse heli, vilgub seadme ekraan."</string>
     <string name="flash_notifications_note" msgid="2426125248448055075">"Kui olete valgustundlik, olge vilkuvate märguannete kasutamisel ettevaatlik."</string>

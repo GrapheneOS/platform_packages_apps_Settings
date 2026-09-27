@@ -2552,7 +2552,7 @@
     <string name="accessibility_screen_magnification_nav_ime_summary" msgid="2102651227079047801">"全画面拡大の使用時にキーボードを拡大して絵文字や文字を表示します"</string>
     <string name="accessibility_screen_magnification_nav_ime_unavailable_summary" msgid="2248787024685382054">"画面の一部のみを拡大している間は利用できません"</string>
     <string name="accessibility_screen_magnification_always_on_title" msgid="3814297443759580936">"アプリを切り替えても ON の状態を維持"</string>
-    <string name="accessibility_screen_magnification_always_on_summary" msgid="642275893256862796">"拡大鏡は OFF にならず、アプリを切り替えるとズームアウトします"</string>
+    <string name="accessibility_screen_magnification_always_on_summary" msgid="642275893256862796">"アプリの切り替え時に拡大鏡が ON の状態でズームアウトします"</string>
     <string name="accessibility_screen_magnification_always_on_unavailable_summary" msgid="3844732482037416038">"画面の一部のみを拡大している間は利用できません"</string>
     <string name="accessibility_screen_magnification_joystick_title" msgid="1803769708582404964">"ジョイスティック"</string>
     <string name="accessibility_screen_magnification_joystick_summary" msgid="4640300148573982720">"拡大鏡を有効にして、画面上のジョイスティックで動かします。拡大鏡を操作するには、ジョイスティックを長押ししてからドラッグします。ジョイスティックをタップしてドラッグすると、ジョイスティック自体を動かせます。"</string>
@@ -2910,7 +2910,7 @@
     <string name="color_correction_protanomaly_summary" msgid="4148826634585649924">"暗い赤を明るくし、緑色と分離します"</string>
     <string name="daltonizer_mode_tritanomaly_summary" msgid="2428218320118180070">"第三色弱"</string>
     <string name="color_correction_tritanomaly_summary" msgid="2791971725081589145">"重なり合う青、緑、黄色を分離します"</string>
-    <string name="color_correction_grayscale_summary" msgid="5896613192123512654">"すべての色を削除"</string>
+    <string name="color_correction_grayscale_summary" msgid="5896613192123512654">"すべての色を削除します"</string>
     <string name="reduce_bright_colors_preference_title" msgid="2249314004651574997">"さらに輝度を下げる"</string>
     <string name="reduce_bright_colors_switch_title" msgid="1751678397884065312">"画面の輝度をさらに下げる"</string>
     <string name="reduce_bright_colors_shortcut_title" msgid="495648157059202745">"さらに輝度を下げる機能のショートカット"</string>
@@ -3160,7 +3160,9 @@
     <string name="battery_saver_turn_on_automatically_never" msgid="6194649389871448663">"使用しない"</string>
     <string name="battery_saver_turn_on_automatically_pct" msgid="4294335680892392449">"バッテリー残量が <xliff:g id="PERCENT">%1$s</xliff:g> になったとき"</string>
     <string name="battery_percentage" msgid="1779934245963043490">"バッテリー残量"</string>
-    <string name="battery_percentage_description" msgid="2321465139126125541">"ステータスバーにバッテリー残量を％で表示"</string>
+    <!-- String.format failed for translation -->
+    <!-- no translation found for battery_percentage_description (2321465139126125541) -->
+    <skip />
     <string name="battery_usage_chart_graph_hint_last_full_charge" msgid="6570336408060566877">"前回のフル充電以降のバッテリー残量"</string>
     <string name="battery_usage_chart_graph_hint" msgid="9182079098173323005">"過去 24 時間のバッテリー使用量"</string>
     <string name="battery_app_usage" msgid="8976453608783133770">"前回のフル充電以降のアプリの使用状況"</string>
@@ -3598,7 +3600,7 @@
     <string name="vpn_always_on_summary_active" msgid="175877594406330387">"常に ON"</string>
     <string name="vpn_insecure_summary" msgid="4450920215186742859">"安全ではない"</string>
     <string name="vpn_require_connection" msgid="1027347404470060998">"VPN 以外の接続のブロック"</string>
-    <string name="vpn_require_connection_title" msgid="4186758487822779039">"VPN 接続を要求しますか？"</string>
+    <string name="vpn_require_connection_title" msgid="4186758487822779039">"VPN 接続を必須にしますか？"</string>
     <string name="vpn_insecure_dialog_subtitle" msgid="1857621742868835300">"安全ではありません。IKEv2 VPN に更新してください"</string>
     <string name="vpn_start_unsupported" msgid="7139925503292269904">"サポート対象外の VPN を開始できませんでした。"</string>
     <string name="vpn_lockdown_summary" msgid="4700625960550559029">"常時接続するVPNプロファイルを選択します。このVPNに接続しているときのみネットワークにアクセスできます。"</string>
@@ -4598,7 +4600,7 @@
     <string name="zen_mode_blurb_immersive" msgid="5884004861848687869">"集中の妨げになるものをデバイスからブロックします"</string>
     <string name="zen_mode_blurb_theater" msgid="2999237960059524225">"気を散らすものを排除して、静かな環境を作ります"</string>
     <string name="zen_mode_blurb_managed" msgid="5473921634985032149">"デバイスの環境や設定をユーザーごとにカスタマイズします"</string>
-    <string name="zen_mode_blurb_transit" msgid="2386017200578600792">"音量調整や Bluetooth などの自動機能により、交通機関での移動中も安心してご利用いただけます。"</string>
+    <string name="zen_mode_blurb_transit" msgid="2386017200578600792">"音量調整や Bluetooth などの自動機能により、交通機関での移動中も快適にご利用いただけます。"</string>
     <string name="zen_mode_blurb_generic" msgid="3041601339807075625">"大切な人やアプリからの通知に絞り込み、割り込みを最小限に抑えます"</string>
     <string name="zen_mode_inspiration_schedule_time" msgid="5596540503159096153">"定期的なスケジュールに沿うモードを設定"</string>
     <string name="zen_mode_inspiration_schedule_calendar" msgid="3678727180860212700">"一日の予定をデバイスで常に把握"</string>
@@ -4968,7 +4970,7 @@
     <string name="allow_media_routing_control" msgid="4907036637509360616">"アプリにメディア出力の切り替えを許可"</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"このアプリに、他のアプリの音声や動画を再生する接続済みデバイスの選択を許可します。許可された場合、このアプリは、使用可能なデバイス（ヘッドフォン、スピーカーなど）のリストにアクセスして、音声や動画のストリーミングやキャストに使用する出力デバイスを選択できるようになります。"</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"すべてのファイルへのアクセス"</string>
-    <string name="manage_assistant_audio_title" msgid="7004031577684565235">"アシスタントの音声を管理"</string>
+    <string name="manage_assistant_audio_title" msgid="7004031577684565235">"アシスタントの音声の管理"</string>
     <string name="keywords_manage_assistant_audio" msgid="560527074921417030">"アシスタント, LLM"</string>
     <string name="allow_manage_assistant_audio" msgid="3206584003951861888">"アシスタントの音声の管理を許可する"</string>
     <string name="allow_manage_assistant_audio_description" msgid="3090517177803003151">"このデバイスのアシスタントの音声を管理することをこのアプリに許可します。"</string>
@@ -6401,7 +6403,7 @@
     <string name="audio_streams_listening_now" msgid="4205614429222949176">"現在再生しています"</string>
     <string name="audio_streams_present_now" msgid="7519818719382756366">"ストリームを一時停止中"</string>
     <string name="audio_streams_media_service_notification_leave_broadcast_text" msgid="4938656134300913647">"受信を停止"</string>
-    <string name="audio_streams_dialog_no_le_device_title" msgid="3931163990976742282">"対応するヘッドフォンを接続"</string>
+    <string name="audio_streams_dialog_no_le_device_title" msgid="3931163990976742282">"対応するヘッドフォンを接続します"</string>
     <string name="audio_streams_dialog_turn_off_talkback_title" msgid="6824585115302786690">"TalkBack を一時的に OFF にする"</string>
     <string name="audio_streams_dialog_turn_off_talkback_subtitle" msgid="2394295776096273919">"音声ストリームの再生中は TalkBack を使用できません。聞き取りを開始するには、TalkBack を OFF にしてください。"</string>
     <string name="audio_streams_dialog_turn_off_talkback_button" msgid="8049097689955037626">"OFF にする"</string>
@@ -6803,7 +6805,7 @@
     <string name="personal_context_app_inclusion_summary" msgid="2751333015847548864">"提案を表示するために、画面のコンテンツや通知を先回りアシストと共有できるアプリを選択します"</string>
     <string name="personal_context_assistant_apps_category_title" msgid="4094106549653602173">"アシスタント アプリ"</string>
     <string name="personal_context_default_assistant_title" msgid="910114882543691078">"デフォルトのデジタル アシスタント"</string>
-    <string name="personal_context_default_assistant_summary" msgid="5601414948287255906">"デフォルトのデジタル アシスタントを変更する"</string>
+    <string name="personal_context_default_assistant_summary" msgid="5601414948287255906">"デフォルトのデジタル アシスタントを変更します"</string>
     <string name="personal_context_apps_category_title" msgid="1636842622935365016">"提案に使用される情報"</string>
     <string name="personal_context_settings_footer_off" msgid="1308505122026732586">"先回りアシストが OFF の場合、提案の表示にユーザーのデータを使用できません"</string>
     <string name="ras_store_details_title" msgid="6596931503438352871">"ストアの詳細"</string>

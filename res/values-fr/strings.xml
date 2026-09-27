@@ -2633,7 +2633,7 @@
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture" msgid="8078659880723370597">"Balayer l\'écran vers le haut avec deux doigts"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture_talkback" msgid="7422753388389160524">"Balayer l\'écran vers le haut avec trois doigts"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software" msgid="6505512764022389951">"Bouton Accessibilité"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_floating_button" msgid="1178960332248007363">"Sélectionner le bouton flottant"</string>
+    <string name="accessibility_shortcut_edit_dialog_summary_floating_button" msgid="1178960332248007363">"Sélectionnez le bouton flottant."</string>
     <string name="accessibility_shortcut_edit_dialog_title_software_by_gesture" msgid="4775049370625630546">"Geste d\'accessibilité"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_software" msgid="8315934725362849788">"Appuyez sur le bouton Accessibilité (<xliff:g id="ACCESSIBILITY_ICON">%s</xliff:g>) en bas de votre écran. Pour changer de fonctionnalité, appuyez de manière prolongée sur le bouton Accessibilité."</string>
     <string name="accessibility_shortcut_edit_dialog_summary_gesture" msgid="2081123009255579884">"{count,plural, =1{Balayez votre écran depuis le bord inférieur vers le haut. Pour changer de fonctionnalité, balayez l\'écran vers le haut et maintenez l\'appui.}one{Balayez votre écran depuis le bord inférieur vers le haut avec # doigt. Pour changer de fonctionnalité, balayez l\'écran vers le haut avec # doigt et maintenez l\'appui.}other{Balayez votre écran depuis le bord inférieur vers le haut avec # doigts. Pour changer de fonctionnalité, balayez l\'écran vers le haut avec # doigts et maintenez l\'appui.}}"</string>
@@ -2648,7 +2648,7 @@
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"Réglages rapides"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"Boutons de volume"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"boutons de volume"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_hardware" msgid="1341248971498381886">"Appuyer de manière prolongée sur les deux boutons de volume"</string>
+    <string name="accessibility_shortcut_edit_dialog_summary_hardware" msgid="1341248971498381886">"Appuyez de manière prolongée sur les deux boutons de volume."</string>
     <string name="accessibility_shortcut_edit_screen_title_triple_tap" msgid="3314488747597058942">"Appuyer trois fois"</string>
     <string name="accessibility_shortcut_edit_screen_summary_triple_tap" msgid="387169602299548488">"Appuyer rapidement trois fois sur l\'écran. Cela peut ralentir votre appareil."</string>
     <string name="accessibility_shortcut_triple_tap_keyword" msgid="5359347130888464334">"appuyer trois fois"</string>
@@ -2807,7 +2807,7 @@
     <string name="accessibility_font_scaling_auto_added_qs_tooltip_content" msgid="7229921960884718332">"\"Taille de la police\" ajouté aux Réglages rapides. Balayez vers le bas pour modifier la taille de la police à tout moment."</string>
     <string name="accessibility_quick_settings_tooltip_dismiss" msgid="3269120277643884190">"Fermer"</string>
     <string name="accessibility_daltonizer_primary_switch_title" msgid="32064721588910540">"Utiliser la correction des couleurs"</string>
-    <string name="accessibility_daltonizer_shortcut_title" msgid="7480360363995502369">"Raccourci vers Correction des couleurs"</string>
+    <string name="accessibility_daltonizer_shortcut_title" msgid="7480360363995502369">"Raccourci vers la correction des couleurs"</string>
     <string name="accessibility_daltonizer_about_title" msgid="6063650804116981287">"À propos de correction des couleurs"</string>
     <string name="accessibility_daltonizer_footer_learn_more_content_description" msgid="2091679253892040910">"En savoir plus sur la correction des couleurs"</string>
     <string name="accessibility_color_inversion_about_title" msgid="8275754480247040136">"À propos de l\'inversion des couleurs"</string>
@@ -3269,12 +3269,12 @@
     <string name="cellular_security_settings_title" msgid="7779141923670352595">"Sécurité du réseau mobile"</string>
     <string name="cellular_security_notifications" msgid="5788068169040491186">"Notifications et sécurité"</string>
     <string name="cellular_security_notifications_controller_title" msgid="4853056963523277847">"Notifications relatives aux réseaux"</string>
-    <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"Recevoir une notification quand votre appareil se connecte à un réseau non chiffré ou lorsqu\'un réseau enregistre l\'identifiant unique de votre appareil ou de votre carte SIM"</string>
+    <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"Recevez une notification quand votre appareil se connecte à un réseau non chiffré ou quand un réseau enregistre l\'identifiant unique de votre appareil ou de votre carte SIM"</string>
     <string name="cellular_security_2G_network_generation_header" msgid="4567150840947599522">"Générations de réseaux"</string>
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"La protection réseaux 2G évite les réseaux 2G, qui sont moins sécurisés. Cela peut limiter la connectivité dans certains endroits. La 2G est toujours autorisée pour les appels d\'urgence, mais les appels risquent de ne pas aboutir si vous êtes en itinérance à l\'étranger."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"Protection réseaux 2G"</string>
     <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"SIM %1$s"</string>
-    <string name="network_security_item_timeline_summary" msgid="8963654287025742651">"Consulter les événements liés à la sécurité sur votre connexion au réseau mobile"</string>
+    <string name="network_security_item_timeline_summary" msgid="8963654287025742651">"Consultez les événements liés à la sécurité sur votre connexion au réseau mobile"</string>
     <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"Plus d\'infos sur les événements de sécurité réseau"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"Informations sur la sécurité de <xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>"</string>
@@ -4140,7 +4140,7 @@
     <string name="conversation_notifs_category" msgid="2549844862379963273">"Conversation"</string>
     <string name="general_notification_header" msgid="3669031068980713359">"Gérer"</string>
     <string name="app_notification_field" msgid="3208079070539894909">"Notifications des applis"</string>
-    <string name="app_notification_field_summary" msgid="5981393613897713471">"Contrôler les notifications de chaque application"</string>
+    <string name="app_notification_field_summary" msgid="5981393613897713471">"Contrôler les notifications de chaque appli"</string>
     <string name="advanced_section_header" msgid="6478709678084326738">"Général"</string>
     <string name="profile_section_header" msgid="4970209372372610799">"Notifications pro"</string>
     <string name="profile_section_header_for_advanced_privacy" msgid="8385775428904838579">"Profil professionnel"</string>
@@ -4164,7 +4164,7 @@
     <string name="notification_history_view_settings" msgid="5269317798670449002">"Afficher les paramètres de notification"</string>
     <string name="notification_history_open_notification" msgid="2655071846911258371">"Ouvrir la notification"</string>
     <string name="snooze_options_title" msgid="2109795569568344617">"Autoriser la mise en attente des notifications"</string>
-    <string name="notification_badging_title" msgid="5469616894819568917">"Pastille de notification sur l\'icône de l\'application"</string>
+    <string name="notification_badging_title" msgid="5469616894819568917">"Pastille de notification sur l\'icône de l\'appli"</string>
     <string name="notification_bundles" msgid="496852738958148317">"Organisateur de notifications"</string>
     <string name="notification_bundle_promotions_summary" msgid="3196830882575438887">"Ventes, nouvelles fonctionnalités, etc."</string>
     <string name="notification_bundle_news_summary" msgid="2524877244105778120">"Actualités, éditoriaux, etc."</string>
@@ -4226,7 +4226,7 @@
     <string name="bubbles_feature_disabled_dialog_text" msgid="5275666953364031055">"L\'activation des bulles pour cette application activera aussi les bulles pour votre appareil.\n\nCela a un impact sur les autres applications ou conversations autorisées à utiliser des bulles."</string>
     <string name="bubbles_feature_disabled_button_approve" msgid="2042628067101419871">"Activer"</string>
     <string name="bubbles_feature_disabled_button_cancel" msgid="8963409459448350600">"Annuler"</string>
-    <string name="notifications_bubble_setting_on_summary" msgid="4641572377430901196">"Activé/Les conversations peuvent s\'afficher sous forme d\'icônes flottantes"</string>
+    <string name="notifications_bubble_setting_on_summary" msgid="4641572377430901196">"Activé / Les conversations peuvent s\'afficher sous forme d\'icônes flottantes"</string>
     <string name="notifications_bubble_setting_title" msgid="8287649393774855268">"Autoriser les applications à afficher des bulles"</string>
     <string name="notifications_bubble_setting_description" msgid="7336770088735025981">"Certaines conversations s\'afficheront sous forme d\'icônes flottantes par-dessus les autres applis"</string>
     <string name="bubble_app_setting_all" msgid="312524752846978277">"Toutes les conversations peuvent s\'afficher dans des bulles"</string>
@@ -4692,19 +4692,19 @@
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"Ce dont vous avez besoin"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"Un autre appareil doté d\'un navigateur"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"Utilisez un ordinateur, une tablette ou un téléphone de confiance."</string>
-    <string name="abt_verify_how_it_works_step_1" msgid="619582762402998519">"Sur votre autre appareil, accédez à l\'URL affichée sur l\'écran suivant."</string>
-    <string name="abt_verify_how_it_works_step_2" msgid="4793392724346629168">"Avec cet appareil-ci, scannez le QR code qui s\'affiche sur votre autre appareil."</string>
+    <string name="abt_verify_how_it_works_step_1" msgid="619582762402998519">"Sur l\'autre appareil, accédez à l\'URL indiquée sur l\'écran suivant."</string>
+    <string name="abt_verify_how_it_works_step_2" msgid="4793392724346629168">"Avec cet appareil-ci, scannez le QR code qui s\'affiche sur l\'autre appareil."</string>
     <string name="abt_verify_how_it_works_step_3" msgid="5038801709136714964">"Vérifiez que les informations affichées sur les deux écrans sont identiques."</string>
     <string name="abt_verify_im_ready_button" msgid="1454778680779453535">"Commencer"</string>
     <string name="abt_verify_step2_title" msgid="4720092395808221954">"Accédez à cette adresse Web avec votre autre appareil"</string>
     <string name="abt_verify_step2_subtitle" msgid="4412685660925386347">"Sur votre autre appareil, scannez ce QR code ou saisissez l\'adresse Web ci-dessous. Suivez les instructions, puis revenez à cet appareil pour continuer."</string>
     <string name="abt_verify_step2_warning" msgid="5163842912854893503">"Vérifiez que vous êtes sur la bonne adresse Web"</string>
-    <string name="abt_verify_step3_title" msgid="8416263387112336330">"Scannez le QR code sur votre autre appareil"</string>
+    <string name="abt_verify_step3_title" msgid="8416263387112336330">"Scannez le QR code sur l\'autre appareil"</string>
     <string name="abt_verify_step3_subtitle" msgid="5741400315417369405">"Les informations uniques de votre appareil, appelées identifiants, sont envoyées à l\'autre appareil pour qu\'il les valide."</string>
     <string name="abt_verify_step4_subtitle" msgid="7996558028539263528">"Envoi des informations de votre appareil…"</string>
     <string name="abt_verify_step4_desc" msgid="7217059002475749516">"Cela peut prendre quelques instants"</string>
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"Validation terminée"</string>
-    <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Comparez les informations sur l\'appareil ci-dessous avec celles affichées sur votre autre appareil pour vous assurer qu\'elles correspondent."</string>
+    <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Comparez les informations sur l\'appareil ci-dessous avec celles affichées sur l\'autre appareil pour vous assurer qu\'elles correspondent."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Si les informations affichées sur les deux appareils ne correspondent pas, cet appareil utilise peut-être une version d\'Android non sécurisée qui présente des risques pour la sécurité."</string>
     <string name="abt_verify_scanned_fragment_title" msgid="2648227965267875918">"Envoyer des informations concernant l\'appareil ?"</string>
     <string name="abt_verify_scanned_fragment_primary_button_text" msgid="7492958886548811612">"Envoyer"</string>
@@ -4761,7 +4761,7 @@
     <string name="continue_across_devices_switch" msgid="3276869201367526007">"Tâches de l\'appli"</string>
     <string name="continue_across_devices_switch_summary" msgid="1967904656230859035">"Reprendre facilement là où vous en étiez sur d\'autres appareils"</string>
     <string name="filter_all_apps" msgid="6645539744080251371">"Toutes les applis"</string>
-    <string name="filter_enabled_apps" msgid="8868356616126759124">"Applications installées"</string>
+    <string name="filter_enabled_apps" msgid="8868356616126759124">"Applis installées"</string>
     <string name="filter_instant_apps" msgid="2292108467020380068">"Applis instantanées"</string>
     <string name="filter_notif_blocked_apps" msgid="1065653868850012325">"Désactivées"</string>
     <string name="advanced_apps" msgid="7643010673326578815">"Paramètres avancés"</string>
@@ -4836,7 +4836,7 @@
     <string name="domain_urls_summary_none" msgid="1132578967643384733">"Ne pas ouvrir les liens compatibles"</string>
     <string name="domain_urls_summary_one" msgid="3312008753802762892">"Ouvrir <xliff:g id="DOMAIN">%s</xliff:g>"</string>
     <string name="domain_urls_summary_some" msgid="1197692164421314523">"Ouvrir <xliff:g id="DOMAIN">%s</xliff:g> et d\'autres URL"</string>
-    <string name="app_link_open_always" msgid="9167065494930657503">"Autoriser l\'application à ouvrir les liens compatibles"</string>
+    <string name="app_link_open_always" msgid="9167065494930657503">"Autoriser l\'appli à ouvrir les liens compatibles"</string>
     <string name="app_link_open_ask" msgid="2422450109908936371">"Toujours demander"</string>
     <string name="app_link_open_never" msgid="5299808605386052350">"Ne pas autoriser l\'application à ouvrir les liens"</string>
     <string name="app_link_open_always_summary" msgid="4524005594295855117">"{count,plural, =1{L\'application revendique # lien}one{L\'application revendique # lien}other{L\'application revendique # liens}}"</string>

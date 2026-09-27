@@ -192,7 +192,7 @@
     <string name="stylus_connected_devices_title" msgid="2823967577941359812">"Bút cảm ứng"</string>
     <string name="date_and_time" msgid="1788358029823431692">"Ngày và giờ"</string>
     <string name="proxy_settings_title" msgid="4201866858226087066">"Proxy"</string>
-    <string name="proxy_clear_text" msgid="6529658759984031149">"Xóa"</string>
+    <string name="proxy_clear_text" msgid="6529658759984031149">"Xoá"</string>
     <string name="proxy_port_label" msgid="6698001018215165848">"Cổng proxy (không bắt buộc)"</string>
     <string name="proxy_exclusionlist_label" msgid="2598613986784917542">"Bỏ qua proxy cho"</string>
     <string name="proxy_defaultView_text" msgid="6795150505379688451">"Khôi phục mặc định"</string>
@@ -409,7 +409,7 @@
     <string name="location_settings_tooltip_text_for_chrome" msgid="5781821709250544575">"Để thay đổi, hãy chuyển đến phần Cài đặt ChromeOS &gt; Quyền riêng tư và bảo mật &gt; Chế độ kiểm soát quyền riêng tư &gt; Quyền truy cập thông tin vị trí"</string>
     <string name="account_settings_title" msgid="9138880127246241885">"Tài khoản"</string>
     <string name="security_settings_title" msgid="6710768415432791970">"Bảo mật"</string>
-    <string name="encryption_and_credential_settings_title" msgid="5856216318961482983">"Mã hóa và thông tin xác thực"</string>
+    <string name="encryption_and_credential_settings_title" msgid="5856216318961482983">"Mã hoá và thông tin xác thực"</string>
     <string name="lockscreen_settings_title" msgid="4086121748092341549">"Màn hình khóa"</string>
     <string name="lockscreen_settings_what_to_show_category" msgid="9205490627927741254">"Nội dung hiển thị"</string>
     <string name="disabled_by_administrator_summary" msgid="5424846182313851124">"Không có sẵn"</string>
@@ -570,7 +570,7 @@
     <string name="skip_anyway_button_label" msgid="3442274117023270068">"Vẫn bỏ qua"</string>
     <string name="go_back_button_label" msgid="6139455414099035594">"Quay lại"</string>
     <string name="skip_lock_screen_dialog_button_label" msgid="641984698150020591">"Bỏ qua"</string>
-    <string name="cancel_lock_screen_dialog_button_label" msgid="1801132985957491690">"Hủy"</string>
+    <string name="cancel_lock_screen_dialog_button_label" msgid="1801132985957491690">"Huỷ"</string>
     <string name="security_settings_fingerprint_enroll_find_sensor_title" msgid="886085239313346000">"Chạm vào cảm biến"</string>
     <string name="security_settings_sfps_enroll_find_sensor_title" msgid="8327884364635804363">"Chạm vào nút nguồn nhưng không nhấn"</string>
     <string name="security_settings_udfps_enroll_find_sensor_title" msgid="8077484429913330179">"Cách thiết lập vân tay"</string>
@@ -745,7 +745,7 @@
     <string name="private_space_set_lock_label" msgid="1790408277477408475">"Chọn phương thức khoá mới"</string>
     <string name="private_space_wait_screen_title" msgid="1535431437075585381">"Vui lòng chờ trong giây lát…"</string>
     <string name="private_space_success_title" msgid="4351904015352046118">"Đã hoàn tất!"</string>
-    <string name="private_space_access_text" msgid="4433988836344567888">"Để tìm không gian riêng tư của bạn, hãy mở danh sách ứng dụng rồi cuộn xuống"</string>
+    <string name="private_space_access_text" msgid="4433988836344567888">"Để tìm không gian riêng tư của bạn, hãy mở danh sách ứng dụng rồi di chuyển xuống"</string>
     <string name="private_space_done_label" msgid="1020482651595246071">"Xong"</string>
     <string name="private_space_scrolldown_to_access" msgid="4820954877349434545">"Di chuyển xuống để tìm không gian riêng tư"</string>
     <string name="private_space_retry_signin_title" msgid="8090276618867918844">"Đăng nhập"</string>
@@ -798,13 +798,13 @@
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"Thêm vân tay để mở khóa"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"Chọn phương thức khóa màn hình"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"Chọn phương thức khóa màn hình"</string>
-    <string name="lock_settings_picker_update_lock_title" msgid="536853138943415927">"Chọn phương thức khóa màn hình mới"</string>
+    <string name="lock_settings_picker_update_lock_title" msgid="536853138943415927">"Chọn phương thức khoá màn hình mới"</string>
     <string name="lock_settings_picker_new_profile_lock_title" msgid="2270462215256413800">"Chọn một kiểu khóa cho ứng dụng công việc"</string>
-    <string name="lock_settings_picker_update_profile_lock_title" msgid="5929068163516308927">"Chọn khóa mới cho ứng dụng công việc"</string>
-    <string name="lock_settings_picker_biometrics_added_security_message" msgid="1105247657304421299">"Để tăng cường bảo mật, hãy đặt phương thức khóa màn hình dự phòng"</string>
+    <string name="lock_settings_picker_update_profile_lock_title" msgid="5929068163516308927">"Chọn khoá mới cho ứng dụng công việc"</string>
+    <string name="lock_settings_picker_biometrics_added_security_message" msgid="1105247657304421299">"Để tăng cường bảo mật, hãy đặt phương thức khoá màn hình dự phòng"</string>
     <string name="lock_settings_picker_biometric_message" msgid="2609666443527262781">"Chọn phương thức khóa màn hình dự phòng"</string>
     <string name="lock_settings_picker_admin_restricted_personal_message_action" msgid="5956615234246626264">"Đặt khóa riêng cho công việc"</string>
-    <string name="lock_settings_picker_profile_message" msgid="9142379549980873478">"Nếu bạn quên kiểu khóa này, hãy yêu cầu quản trị viên CNTT đặt lại"</string>
+    <string name="lock_settings_picker_profile_message" msgid="9142379549980873478">"Nếu bạn quên kiểu khoá này, hãy yêu cầu quản trị viên CNTT đặt lại"</string>
     <string name="lock_settings_screen_lock_settings_title" msgid="738577630596146754">"Cài đặt phương thức khoá màn hình"</string>
     <string name="setup_lock_settings_options_button_label" msgid="6098297461618298505">"Các phương thức khoá màn hình"</string>
     <string name="setup_lock_settings_options_dialog_title" msgid="7985107300517468569">"Các phương thức khoá màn hình"</string>
@@ -821,11 +821,11 @@
     <string name="unlock_set_unlock_launch_picker_title_profile" msgid="7631371082326055429">"Kiểu khóa hồ sơ công việc"</string>
     <string name="unlock_set_unlock_off_title" msgid="2831957685685921667">"Không dùng"</string>
     <string name="unlock_set_unlock_none_title" msgid="2844029875174409728">"Vuốt"</string>
-    <string name="unlock_set_unlock_pattern_title" msgid="8224895208452995332">"Hình mở khóa"</string>
+    <string name="unlock_set_unlock_pattern_title" msgid="8224895208452995332">"Hình mở khoá"</string>
     <string name="unlock_set_unlock_pin_title" msgid="5283636759362880407">"Mã PIN"</string>
     <string name="unlock_set_unlock_password_title" msgid="2559842616268607041">"Mật khẩu"</string>
     <string name="unlock_set_do_later_title" msgid="6565575303676064364">"Để sau"</string>
-    <string name="current_screen_lock" msgid="1367883977261098017">"Phương thức khóa màn hình hiện tại"</string>
+    <string name="current_screen_lock" msgid="1367883977261098017">"Phương thức khoá màn hình hiện tại"</string>
     <string name="unlock_accessibility_pin_area" msgid="437104569661316525">"Khu vực mã PIN"</string>
     <string name="unlock_accessibility_password" msgid="5404713613573232309">"Mật khẩu thiết bị"</string>
     <string name="fingerprint_unlock_set_unlock_pattern" msgid="2229689425933043901">"Hình mở khoá • Vân tay"</string>
@@ -840,7 +840,7 @@
     <string name="unlock_set_unlock_mode_off_new" msgid="865396805830816266">"Thêm mã PIN, hình mở khoá, mật khẩu hoặc vuốt"</string>
     <string name="unlock_set_unlock_mode_off_new_without_pattern" msgid="1848366515765800557">"Thêm mã PIN, mật khẩu hoặc hình mở khoá"</string>
     <string name="unlock_set_unlock_mode_none" msgid="5596049938457028214">"Vuốt"</string>
-    <string name="unlock_set_unlock_mode_pattern" msgid="1926480143883094896">"Hình mở khóa"</string>
+    <string name="unlock_set_unlock_mode_pattern" msgid="1926480143883094896">"Hình mở khoá"</string>
     <string name="unlock_set_unlock_mode_pin" msgid="9028659554829888373">"Mã PIN"</string>
     <string name="unlock_set_unlock_mode_password" msgid="8810609692771987513">"Mật khẩu"</string>
     <string name="unlock_disable_frp_warning_title" msgid="3046246176796242924">"Xoá phương thức khoá màn hình?"</string>
@@ -898,9 +898,9 @@
     <string name="lockpassword_pin_no_sequential_digits" msgid="5843639256988031272">"Các chữ số không được có thứ tự tăng dần, giảm dần hoặc lặp lại"</string>
     <string name="lockpassword_password_no_sequential_characters" msgid="2191567105898075606">"Các chữ số không được có thứ tự tăng dần, giảm dần hoặc lặp lại"</string>
     <string name="lockpassword_confirm_label" msgid="560897521093566777">"Xác nhận"</string>
-    <string name="lockpassword_clear_label" msgid="311359833434539894">"Xóa"</string>
+    <string name="lockpassword_clear_label" msgid="311359833434539894">"Xoá"</string>
     <string name="lockpassword_credential_changed" msgid="5934778179732392028">"Phương thức khóa màn hình đã thay đổi. Hãy thử lại bằng phương thức khóa màn hình mới."</string>
-    <string name="lockpattern_tutorial_cancel_label" msgid="775215267818384016">"Hủy"</string>
+    <string name="lockpattern_tutorial_cancel_label" msgid="775215267818384016">"Huỷ"</string>
     <string name="lockpattern_tutorial_continue_label" msgid="1329049481210689408">"Tiếp theo"</string>
     <string name="manage_device_admin" msgid="7272894919651600481">"Quản trị viên thiết bị"</string>
     <string name="number_of_device_admins_none" msgid="152926922020437312">"Không có ứng dụng nào đang hoạt động"</string>
@@ -1576,7 +1576,7 @@
     <string name="sim_enter_ok" msgid="3401715290135787531">"OK"</string>
     <string name="sim_enter_continue" msgid="3152994480567589915">"Tiếp tục"</string>
     <string name="sim_enter_confirm" msgid="6088854153396631919">"Xác nhận"</string>
-    <string name="sim_enter_cancel" msgid="2001859323724961490">"Hủy"</string>
+    <string name="sim_enter_cancel" msgid="2001859323724961490">"Huỷ"</string>
     <string name="sim_save_platform_managed_pin" msgid="8905283809747840214">"Lưu mã PIN vào trình quản lý mật khẩu"</string>
     <string name="sim_pin_saved_successfully" msgid="6218386358071984009">"Đã lưu mã PIN của SIM"</string>
     <string name="sim_pin_saving_no_password_manager" msgid="1887637947952715458">"Cần có trình quản lý mật khẩu"</string>
@@ -1951,9 +1951,9 @@
     <string name="lockpassword_choose_your_profile_password_header" msgid="7038997227611893312">"Đặt mật khẩu cho hồ sơ công việc"</string>
     <string name="lockpassword_choose_your_pin_header" msgid="7754265746504679473">"Đặt mã PIN"</string>
     <string name="lockpassword_choose_your_profile_pin_header" msgid="4581749963670819048">"Đặt mã PIN cho hồ sơ công việc"</string>
-    <string name="lockpassword_choose_your_pattern_header" msgid="5674909390779586252">"Đặt hình mở khóa"</string>
+    <string name="lockpassword_choose_your_pattern_header" msgid="5674909390779586252">"Đặt hình mở khoá"</string>
     <string name="lockpassword_choose_your_pattern_description" msgid="6808109256008481046">"Để tăng cường bảo mật, hãy đặt hình mở khóa để mở khóa thiết bị"</string>
-    <string name="lockpassword_choose_your_profile_pattern_header" msgid="3101811498330756641">"Đặt hình mở khóa cho hồ sơ công việc"</string>
+    <string name="lockpassword_choose_your_profile_pattern_header" msgid="3101811498330756641">"Đặt hình mở khoá cho hồ sơ công việc"</string>
     <string name="lockpassword_choose_your_password_header_for_fingerprint" msgid="3167261267229254090">"Đặt mật khẩu để dùng vân tay"</string>
     <string name="lockpassword_choose_your_pattern_header_for_fingerprint" msgid="4707788269512303400">"Đặt hình mở khóa để dùng vân tay"</string>
     <string name="lockpassword_choose_your_pin_message" msgid="7230665212172041837">"Để bảo mật, hãy đặt mã PIN"</string>
@@ -1963,7 +1963,7 @@
     <string name="lockpassword_reenter_your_profile_password_header" msgid="3812040127714827685">"Nhập lại mật khẩu cho hồ sơ công việc"</string>
     <string name="lockpassword_confirm_your_work_password_header" msgid="4647071231702288305">"Nhập mật khẩu công việc của bạn"</string>
     <string name="lockpassword_confirm_your_pattern_header" msgid="2473024535487015289">"Nhập hình mở khoá thiết bị"</string>
-    <string name="lockpassword_confirm_your_work_pattern_header" msgid="2668883108969165844">"Nhập hình mở khóa công việc của bạn"</string>
+    <string name="lockpassword_confirm_your_work_pattern_header" msgid="2668883108969165844">"Nhập hình mở khoá công việc"</string>
     <string name="lockpassword_confirm_your_pin_header" msgid="541025103892074808">"Nhập mã PIN của thiết bị"</string>
     <string name="lockpassword_reenter_your_pin_header" msgid="373337443492549650">"Nhập lại mã PIN"</string>
     <string name="lockpassword_reenter_your_profile_pin_header" msgid="2890233614560435538">"Nhập lại mã PIN cho hồ sơ công việc"</string>
@@ -2023,21 +2023,21 @@
     <string name="lockpattern_recording_inprogress" msgid="7268008332694009191">"Thả ngón tay khi xong"</string>
     <string name="lockpattern_recording_inprogress_click" msgid="8502597789237564270">"Hãy nối ít nhất <xliff:g id="NUMBER">%d</xliff:g> dấu chấm"</string>
     <string name="lockpattern_recording_incorrect_too_short" msgid="3351522018450593723">"Kết nối ít nhất <xliff:g id="NUMBER">%d</xliff:g> điểm. Hãy thử lại."</string>
-    <string name="lockpattern_pattern_entered_header" msgid="7709618312713127249">"Đã ghi lại hình mở khóa"</string>
+    <string name="lockpattern_pattern_entered_header" msgid="7709618312713127249">"Đã ghi lại hình mở khoá"</string>
     <string name="lockpattern_need_to_confirm" msgid="6489499109451714360">"Vẽ lại hình mở khoá để xác nhận"</string>
     <string name="lockpattern_pattern_confirmed_header" msgid="2969990617475456153">"Hình mở khóa mới"</string>
     <string name="lockpattern_confirm_button_text" msgid="6122815520373044089">"Xác nhận"</string>
     <string name="lockpattern_restart_button_text" msgid="255339375151895998">"Vẽ lại"</string>
-    <string name="lockpattern_retry_button_text" msgid="4229668933251849760">"Xóa"</string>
+    <string name="lockpattern_retry_button_text" msgid="4229668933251849760">"Xoá"</string>
     <string name="lockpattern_continue_button_text" msgid="5253269556259503537">"Tiếp tục"</string>
     <string name="lockpattern_settings_title" msgid="9223165804553269083">"Hình mở khóa"</string>
     <string name="lockpattern_settings_enable_title" msgid="7401197111303283723">"Yêu cầu hình"</string>
-    <string name="lockpattern_settings_enable_visible_pattern_title" msgid="3340969054395584754">"Hiển thị hình mở khóa"</string>
+    <string name="lockpattern_settings_enable_visible_pattern_title" msgid="3340969054395584754">"Hiển thị hình mở khoá"</string>
     <string name="lockpattern_settings_enhanced_pin_privacy_title" msgid="7172693275721931683">"Tăng cường bảo vệ quyền riêng tư bằng mã PIN"</string>
     <string name="lockpattern_settings_enhanced_pin_privacy_summary" msgid="8639588868341114740">"Tắt hiệu ứng động khi nhập mã PIN"</string>
     <string name="lockpattern_settings_enable_visible_pattern_title_profile" msgid="5138189101808127489">"Hiển thị hình mở khóa hồ sơ"</string>
     <string name="lockpattern_settings_enable_tactile_feedback_title" msgid="2273374883831956787">"Rung khi nhấn"</string>
-    <string name="lockpattern_settings_enable_power_button_instantly_locks" msgid="1638619728773344099">"Khóa tức thì bằng nút nguồn"</string>
+    <string name="lockpattern_settings_enable_power_button_instantly_locks" msgid="1638619728773344099">"Khoá tức thì bằng nút nguồn"</string>
     <string name="lockpattern_settings_power_button_instantly_locks_summary" msgid="2202430156268094229">"Trừ phi vẫn được mở khoá bằng tính năng <xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g>"</string>
     <string name="lockpattern_settings_choose_lock_pattern" msgid="2193588309557281466">"Đặt hình mở khóa"</string>
     <string name="lockpattern_settings_change_lock_pattern" msgid="7614155083815661347">"Thay đổi hình mở khóa"</string>
@@ -2128,7 +2128,7 @@
     <string name="clear_data_dlg_title" msgid="180446967743732410">"Xóa dữ liệu ứng dụng?"</string>
     <string name="clear_data_dlg_text" msgid="3440011276559762619">"Dữ liệu của ứng dụng này, bao gồm cả các tệp và chế độ cài đặt, sẽ bị xoá vĩnh viễn khỏi thiết bị này"</string>
     <string name="dlg_ok" msgid="1421350367857960997">"OK"</string>
-    <string name="dlg_cancel" msgid="5164705061530774899">"Hủy"</string>
+    <string name="dlg_cancel" msgid="5164705061530774899">"Huỷ"</string>
     <string name="dlg_delete" msgid="1790919205039397659">"Xoá"</string>
     <string name="app_not_found_dlg_text" msgid="8634675268730513704">"Không tìm thấy ứng dụng trong danh sách các ứng dụng đã cài đặt."</string>
     <string name="clear_failed_dlg_text" msgid="6866741916836125732">"Không thể xóa bộ nhớ của ứng dụng."</string>
@@ -3580,7 +3580,7 @@
     <string name="vpn_forget_long" msgid="729132269203870205">"Xóa VPN"</string>
     <string name="vpn_replace_vpn_title" msgid="3994226561866340280">"Thay thế VPN hiện có?"</string>
     <string name="vpn_set_vpn_title" msgid="1667539483005810682">"Đặt VPN luôn bật?"</string>
-    <string name="vpn_first_always_on_vpn_message" msgid="2769478310633047870">"Khi bật cài đặt này, bạn sẽ không thể kết nối Internet cho đến khi VPN kết nối thành công"</string>
+    <string name="vpn_first_always_on_vpn_message" msgid="2769478310633047870">"Khi chế độ cài đặt này ở trạng thái bật, bạn sẽ không thể kết nối Internet cho đến khi VPN kết nối thành công"</string>
     <string name="vpn_replace_always_on_vpn_enable_message" msgid="9154843462740876652">"VPN hiện có sẽ được thay thế và bạn sẽ không thể kết nối Internet cho đến khi VPN kết nối thành công"</string>
     <string name="vpn_replace_always_on_vpn_disable_message" msgid="4299175336198481106">"Bạn đã kết nối với một VPN luôn bật. Nếu bạn kết nối với một VPN khác, VPN hiện có của bạn sẽ bị thay thế và chế độ luôn bật sẽ tắt."</string>
     <string name="vpn_replace_vpn_message" msgid="1094297700371463386">"Bạn đã kết nối với một VPN. Nếu bạn kết nối với một VPN khác, VPN hiện có của bạn sẽ bị thay thế."</string>
@@ -4250,7 +4250,7 @@
     <string name="unseen_notifs_lock_screen_summary" msgid="5996722793868021391">"Tự động xoá thông báo đã xem trước đó khỏi màn hình khoá"</string>
     <string name="lock_screen_notifs_show_full_list" msgid="6767009263807771108">"Danh sách đầy đủ"</string>
     <string name="lock_screen_notifs_show_compact" msgid="1133598661314460528">"Thu gọn"</string>
-    <string name="lock_screen_notifs_title" msgid="3412042692317304449">"Thông báo trên màn hình khóa"</string>
+    <string name="lock_screen_notifs_title" msgid="3412042692317304449">"Thông báo trên màn hình khoá"</string>
     <string name="lock_screen_notifs_show_all_summary" msgid="4226586018375762117">"Hiện thông báo cuộc trò chuyện, mặc định và im lặng"</string>
     <string name="lock_screen_notifs_show_all" msgid="1300418674456749664">"Hiện các cuộc trò chuyện ở chế độ mặc định và im lặng"</string>
     <string name="lock_screen_notifs_show_alerting" msgid="6584682657382684566">"Ẩn các thông báo và cuộc trò chuyện ở chế độ im lặng"</string>
@@ -4298,7 +4298,7 @@
     <string name="conversation_settings_clear_recents" msgid="8940398397663307054">"Xóa cuộc trò chuyện gần đây"</string>
     <string name="recent_convos_removed" msgid="2122932798895714203">"Đã xóa các cuộc trò chuyện gần đây"</string>
     <string name="recent_convo_removed" msgid="8686414146325958281">"Đã xóa cuộc trò chuyện"</string>
-    <string name="clear" msgid="5092178335409471100">"Xóa"</string>
+    <string name="clear" msgid="5092178335409471100">"Xoá"</string>
     <string name="clear_conversation" msgid="5564321180363279096">"Xoá <xliff:g id="CONVERSATION_NAME">%1$s</xliff:g>"</string>
     <string name="conversation_onboarding_title" msgid="5194559958353468484">"Các cuộc trò chuyện ưu tiên và đã sửa đổi sẽ xuất hiện ở đây"</string>
     <string name="conversation_onboarding_summary" msgid="2484845363368486941">"Sau khi bạn đánh dấu một cuộc trò chuyện là ưu tiên hoặc thực hiện bất kỳ sự thay đổi nào khác đối với các cuộc trò chuyện, thì những cuộc trò chuyện đó sẽ xuất hiện ở đây. \n\nĐể thay đổi chế độ cài đặt cuộc trò chuyện: \nVuốt từ đầu màn hình xuống để mở ngăn kéo xuống rồi chạm và giữ cuộc trò chuyện."</string>
@@ -5794,7 +5794,7 @@
     <string name="sim_action_yes" msgid="8076556020131395515">"Có"</string>
     <string name="sim_action_reboot" msgid="3508948833333441538">"Khởi động lại"</string>
     <string name="sim_action_no_thanks" msgid="435717748384544195">"Không, cảm ơn"</string>
-    <string name="sim_action_cancel" msgid="2668099867029610910">"Hủy"</string>
+    <string name="sim_action_cancel" msgid="2668099867029610910">"Huỷ"</string>
     <string name="sim_switch_button" msgid="1405772571706095387">"Chuyển"</string>
     <string name="sim_action_turn_off" msgid="3506698692916473000">"Tắt"</string>
     <string name="dsds_activation_failure_title" msgid="4467364110584914794">"Không thể kích hoạt SIM"</string>
@@ -6731,8 +6731,8 @@
     <string name="auracast_mic_title" msgid="2015331236629572453">"Truyền phát giọng nói"</string>
     <string name="auracast_mic_subheader" msgid="4086409139832855583">"Phát giọng nói của bạn cho người dùng ở gần bằng micrô trên thiết bị"</string>
     <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Kênh riêng tư"</string>
-    <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"Nếu bật chế độ này, người dùng sẽ phải nhập mật khẩu"</string>
-    <string name="auracast_mic_broadcast_name_label" msgid="7327793106518185312">"Tên nội dung truyền giọng nói"</string>
+    <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"Nếu bạn bật chế độ này, người dùng sẽ phải nhập mật khẩu"</string>
+    <string name="auracast_mic_broadcast_name_label" msgid="7327793106518185312">"Tên của phiên truyền phát"</string>
     <string name="auracast_mic_clear_broadcast_name" msgid="3309416734191897953">"Xoá tên nội dung truyền giọng nói"</string>
     <string name="auracast_mic_password_label" msgid="5372931580588406218">"Mật khẩu"</string>
     <string name="auracast_mic_clear_password" msgid="1355933941309578461">"Xoá mật khẩu"</string>

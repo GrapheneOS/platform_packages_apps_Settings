@@ -2777,7 +2777,7 @@
     <string name="accessibility_autoclick_navigation_message" msgid="4985375526457764240">"Wenn du bei der Verwendung der Bedienungshilfe „Automatischer Klick“ einfach zurückgehen, den Startbildschirm aufrufen oder die App wechseln möchtest, verwende die Bedienung über 3 Buttons anstelle der Bedienung über Gesten"</string>
     <string name="accessibility_autoclick_keep_gesture_navigation" msgid="5403212927837555942">"Bedienung über Gesten beibehalten"</string>
     <string name="accessibility_autoclick_navigation_settings" msgid="26376319288642658">"Navigationseinstellungen"</string>
-    <string name="accessibility_vibration_settings_title" msgid="936301142478631993">"Vibration und haptisches Feedback"</string>
+    <string name="accessibility_vibration_settings_title" msgid="936301142478631993">"Vibration &amp; haptisches Feedback"</string>
     <string name="accessibility_vibration_settings_summary" msgid="3690308537483465527">"Vibrationsstärke für verschiedene Anwendungsfälle anpassen"</string>
     <string name="accessibility_vibration_settings_state_on" msgid="3316037269092584284">"An – Vibrationsstärke für Anrufe, Benachrichtigungen und Wecker einstellen"</string>
     <string name="accessibility_vibration_settings_state_off" msgid="113565506991847845">"Aus – Vibrationsstärke für Anrufe, Benachrichtigungen und Wecker einstellen"</string>
@@ -3271,14 +3271,14 @@
     <string name="cellular_security_notifications_controller_title" msgid="4853056963523277847">"Netzwerkbenachrichtigungen"</string>
     <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"Du kannst dich benachrichtigen lassen, wenn dein Gerät mit einem unverschlüsselten Netzwerk verbunden wird oder wenn ein Netzwerk deine eindeutige Geräte- oder SIM-ID aufzeichnet"</string>
     <string name="cellular_security_2G_network_generation_header" msgid="4567150840947599522">"Mobilfunkstandards"</string>
-    <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"Der Schutz vor 2G-Netzen verhindert, dass 2G-Netze verwendet werden, da sie weniger sicher sind. Dadurch kann es an einigen Orten zu Verbindungsproblemen kommen. 2G ist für Notrufe immer zugelassen, aber Anrufe werden möglicherweise beim internationalen Roaming nicht verbunden."</string>
+    <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"Der Schutz vor 2G-Netzen verhindert deren Verwendung, da sie weniger sicher sind. Dadurch kann es an einigen Orten zu Verbindungsproblemen kommen. 2G ist für Notrufe immer zugelassen, aber Anrufe werden möglicherweise beim internationalen Roaming nicht verbunden."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"Schutz vor 2G-Netzen"</string>
     <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"SIM %1$s"</string>
-    <string name="network_security_item_timeline_summary" msgid="8963654287025742651">"Sicherheitsereignisse in deiner Mobilfunknetzverbindung ansehen"</string>
+    <string name="network_security_item_timeline_summary" msgid="8963654287025742651">"Hier werden Sicherheitsereignisse in deiner Mobilfunknetzverbindung aufgeführt"</string>
     <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"Mehr zu Netzwerksicherheitsereignissen"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>-Sicherheitsinformationen"</string>
-    <string name="cellular_security_information_summary" msgid="6431541288141393415">"Details zur Verschlüsselung und Integritätsprüfung für deine aktuelle SIM-Verbindung. Es werden nur Verbindungen angezeigt, die seit dem letzten Neustart hergestellt wurden."</string>
+    <string name="cellular_security_information_summary" msgid="6431541288141393415">"Hier findest du Details zur Verschlüsselung und Integritätsprüfung für deine aktuelle SIM-Verbindung. Es werden nur Verbindungen angezeigt, die seit dem letzten Neustart hergestellt wurden."</string>
     <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"2G-Verschlüsselung"</string>
     <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"3G-Verschlüsselung"</string>
     <string name="cellular_4g_encryption_title" msgid="8013893044420881557">"4G-Verschlüsselung"</string>
@@ -3307,22 +3307,22 @@
     <string name="network_security_alert_downgrade_not_detected" msgid="8366039905747834450">"Netzwerk-Downgrade nicht mehr erkannt"</string>
     <string name="network_security_alert_downgrade_detected_blocked" msgid="6276412347246231660">"Netzwerk-Downgrade erkannt und blockiert"</string>
     <string name="network_security_alert_downgrade_detected_avoided" msgid="4342763185369486810">"Netzwerk-Downgrade erkannt und vermieden"</string>
-    <string name="network_security_alert_downgrade_detected_resolved" msgid="6318396621533858917">"Netzwerk-Downgrade erkannt und behoben"</string>
+    <string name="network_security_alert_downgrade_detected_resolved" msgid="6318396621533858917">"Netzwerk-Downgrade erkannt und Problem behoben"</string>
     <string name="network_security_alert_downgrade_2g_detected" msgid="5514214211820708182">"Netzwerk-Downgrade auf 2G erkannt"</string>
     <string name="network_security_alert_downgrade_2g_not_detected" msgid="5793825420660791799">"Netzwerk-Downgrade auf 2G nicht mehr erkannt"</string>
     <string name="network_security_alert_downgrade_2g_detected_blocked" msgid="531551724676253701">"Netzwerk-Downgrade auf 2G erkannt und blockiert"</string>
     <string name="network_security_alert_downgrade_2g_detected_avoided" msgid="6428985891762617288">"Netzwerk-Downgrade auf 2G erkannt und vermieden"</string>
-    <string name="network_security_alert_downgrade_2g_detected_resolved" msgid="8076437175300728230">"Netzwerk-Downgrade auf 2G erkannt und behoben"</string>
+    <string name="network_security_alert_downgrade_2g_detected_resolved" msgid="8076437175300728230">"Netzwerk-Downgrade auf 2G erkannt und Problem behoben"</string>
     <string name="network_security_alert_downgrade_3g_detected" msgid="1715998382974561657">"Netzwerk-Downgrade auf 3G erkannt"</string>
     <string name="network_security_alert_downgrade_3g_not_detected" msgid="3199403240341141312">"Netzwerk-Downgrade auf 3G nicht mehr erkannt"</string>
     <string name="network_security_alert_downgrade_3g_detected_blocked" msgid="5313339109696800535">"Netzwerk-Downgrade auf 3G erkannt und blockiert"</string>
     <string name="network_security_alert_downgrade_3g_detected_avoided" msgid="8915097186247848017">"Netzwerk-Downgrade auf 3G erkannt und vermieden"</string>
-    <string name="network_security_alert_downgrade_3g_detected_resolved" msgid="4026763269384258374">"Netzwerk-Downgrade auf 3G erkannt und behoben"</string>
+    <string name="network_security_alert_downgrade_3g_detected_resolved" msgid="4026763269384258374">"Netzwerk-Downgrade auf 3G erkannt und Problem behoben"</string>
     <string name="network_security_alert_downgrade_4g_detected" msgid="2865339622733866268">"Netzwerk-Downgrade auf 4G erkannt"</string>
     <string name="network_security_alert_downgrade_4g_not_detected" msgid="9171094283300199926">"Netzwerk-Downgrade auf 4G nicht mehr erkannt"</string>
     <string name="network_security_alert_downgrade_4g_detected_blocked" msgid="9196414835979387788">"Netzwerk-Downgrade auf 4G erkannt und blockiert"</string>
     <string name="network_security_alert_downgrade_4g_detected_avoided" msgid="7645481668772778351">"Netzwerk-Downgrade auf 4G erkannt und vermieden"</string>
-    <string name="network_security_alert_downgrade_4g_detected_resolved" msgid="6542691966024904572">"Netzwerk-Downgrade auf 4G erkannt und behoben"</string>
+    <string name="network_security_alert_downgrade_4g_detected_resolved" msgid="6542691966024904572">"Netzwerk-Downgrade auf 4G erkannt und Problem behoben"</string>
     <string name="network_security_alert_imprisonment_detected" msgid="5993654922861303038">"Mobilfunkmastsperre erkannt"</string>
     <string name="network_security_alert_imprisonment_not_detected" msgid="2338847589667578747">"Mobilfunkmastsperre nicht mehr erkannt"</string>
     <string name="network_security_alert_imprisonment_detected_blocked" msgid="3993891491397836926">"Mobilfunkmastsperre erkannt und blockiert"</string>
@@ -3332,12 +3332,12 @@
     <string name="network_security_alert_dos_attack_not_detected" msgid="9023738174931090284">"Blockierung des Mobilfunkdienstes nicht mehr erkannt"</string>
     <string name="network_security_alert_dos_attack_detected_blocked" msgid="4618336825212546459">"Blockierung des Mobilfunkdienstes erkannt und blockiert"</string>
     <string name="network_security_alert_dos_attack_detected_avoided" msgid="5687996475790245901">"Blockierung des Mobilfunkdienstes erkannt und vermieden"</string>
-    <string name="network_security_alert_dos_attack_detected_resolved" msgid="91776527749377136">"Blockierung des Mobilfunkdienstes erkannt und behoben"</string>
+    <string name="network_security_alert_dos_attack_detected_resolved" msgid="91776527749377136">"Blockierung des Mobilfunkdienstes erkannt und aufgehoben"</string>
     <string name="network_security_alert_attractive_cell_detected" msgid="2331707895890290582">"Verdächtige Mobilfunkmastaktivität erkannt"</string>
     <string name="network_security_alert_attractive_cell_not_detected" msgid="6520639980132847863">"Keine verdächtige Mobilfunkmastaktivität mehr erkannt"</string>
     <string name="network_security_alert_attractive_cell_detected_blocked" msgid="6286248909711957398">"Verdächtige Mobilfunkmastaktivität erkannt und blockiert"</string>
     <string name="network_security_alert_attractive_cell_detected_avoided" msgid="5556157867436811931">"Verdächtige Mobilfunkmastaktivität erkannt und vermieden"</string>
-    <string name="network_security_alert_attractive_cell_detected_resolved" msgid="3623666832997011539">"Verdächtige Mobilfunkmastaktivität erkannt und behoben"</string>
+    <string name="network_security_alert_attractive_cell_detected_resolved" msgid="3623666832997011539">"Verdächtige Mobilfunkmastaktivität erkannt und Problem behoben"</string>
     <string name="network_security_alert_jamming_detected" msgid="8330070615231609048">"Netzwerkstörung erkannt"</string>
     <string name="network_security_alert_jamming_not_detected" msgid="52246259832835462">"Keine Netzwerkstörung mehr erkannt"</string>
     <string name="network_security_alert_jamming_detected_blocked" msgid="4316886064218886222">"Netzwerkstörung erkannt und blockiert"</string>
@@ -3347,7 +3347,7 @@
     <string name="network_security_alert_location_tracking_not_detected" msgid="5224990279257943047">"Standortermittlung nicht mehr erkannt"</string>
     <string name="network_security_alert_location_tracking_detected_blocked" msgid="6312729957862145523">"Standort-Tracking erkannt und blockiert"</string>
     <string name="network_security_alert_location_tracking_detected_avoided" msgid="9057579043286813256">"Standortermittlung erkannt und vermieden"</string>
-    <string name="network_security_alert_location_tracking_detected_resolved" msgid="3089599585420564737">"Standort-Tracking erkannt und behoben"</string>
+    <string name="network_security_alert_location_tracking_detected_resolved" msgid="3089599585420564737">"Standort-Tracking erkannt und Problem behoben"</string>
     <string name="network_security_alert_unauthenticated_sms_detected" msgid="2636287189100308414">"Nicht verifizierte SMS erkannt"</string>
     <string name="network_security_alert_unauthenticated_sms_not_detected" msgid="6517295133490405828">"Nicht verifizierte SMS nicht mehr erkannt"</string>
     <string name="network_security_alert_unauthenticated_sms_detected_blocked" msgid="2463327893653010662">"Nicht verifizierte SMS erkannt und blockiert"</string>
@@ -3357,7 +3357,7 @@
     <string name="network_security_alert_unauthenticated_emergency_msg_not_detected" msgid="3134898261405384355">"Nicht bestätigte Warnmeldung nicht mehr erkannt"</string>
     <string name="network_security_alert_unauthenticated_emergency_msg_detected_blocked" msgid="8245550436785178227">"Nicht bestätigte Warnmeldung erkannt und blockiert"</string>
     <string name="network_security_alert_unauthenticated_emergency_msg_detected_avoided" msgid="964064023981268876">"Nicht bestätigte Warnmeldung erkannt und vermieden"</string>
-    <string name="network_security_alert_unauthenticated_emergency_msg_detected_resolved" msgid="5031310432595401968">"Nicht bestätigte Warnmeldung erkannt und behoben"</string>
+    <string name="network_security_alert_unauthenticated_emergency_msg_detected_resolved" msgid="5031310432595401968">"Nicht bestätigte Warnmeldung erkannt und Problem behoben"</string>
     <string name="cellular_security_no_events_detected" msgid="7791137401423758762">"Keine aktuellen Sicherheitsereignisse"</string>
     <string name="today" msgid="4745902324209127449">"Heute"</string>
     <string name="yesterday" msgid="1333394122332676491">"Gestern"</string>

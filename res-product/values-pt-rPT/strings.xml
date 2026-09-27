@@ -799,8 +799,8 @@
     <string name="battery_saver_sticky_description_new" product="desktop" msgid="1277312690589020281">"A Poupança de bateria desliga-se quando a bateria carrega acima de <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g>"</string>
     <string name="biometric_settings_category_ways_to_unlock" product="default" msgid="4528555354529849205">"Formas de desbloquear"</string>
     <string name="biometric_settings_category_ways_to_unlock" product="desktop" msgid="4528555354529849205">"Formas de desbloquear"</string>
-    <string name="cellular_security_encrypted_network" product="default" msgid="165063733811731483">"Ligação estabelecida à rede encriptada"</string>
-    <string name="cellular_security_encrypted_network" product="desktop" msgid="165063733811731483">"Ligação estabelecida à rede encriptada"</string>
+    <string name="cellular_security_encrypted_network" product="default" msgid="165063733811731483">"Ligação estabelecida a uma rede encriptada"</string>
+    <string name="cellular_security_encrypted_network" product="desktop" msgid="165063733811731483">"Ligação estabelecida a uma rede encriptada"</string>
     <string name="flash_notifications_intro" product="default" msgid="513485861672612311">"O flash da câmara ou do ecrã é ativado quando recebe notificações ou quando os alarmes forem ativados"</string>
     <string name="flash_notifications_intro" product="desktop" msgid="513485861672612311">"O flash da câmara ou do ecrã é ativado quando recebe notificações ou quando os alarmes forem ativados"</string>
     <string name="keywords_screen_resolution" product="default" msgid="6686332859953408308">"FHD, QHD, resolução, 1080p, 1440p"</string>

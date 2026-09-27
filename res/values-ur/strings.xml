@@ -3269,7 +3269,7 @@
     <string name="cellular_security_settings_title" msgid="7779141923670352595">"موبائل نیٹ ورک سیکیورٹی"</string>
     <string name="cellular_security_notifications" msgid="5788068169040491186">"اطلاعات اور سیکیورٹی"</string>
     <string name="cellular_security_notifications_controller_title" msgid="4853056963523277847">"نیٹ ورک کی اطلاعات"</string>
-    <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"‏جب آپ کا آلہ کسی غیر خفیہ کردہ نیٹ ورک سے منسلک ہوتا ہے، یا جب کوئی نیٹ ورک آپ کے منفرد آلہ یا SIM ID کو ریکارڈ کرتا ہے تو اطلاع حاصل کریں"</string>
+    <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"‏جب آپ کا آلہ کسی غیر مرموز کردہ نیٹ ورک سے منسلک ہوتا ہے، یا جب کوئی نیٹ ورک آپ کے منفرد آلہ یا SIM ID کو ریکارڈ کرتا ہے تو اطلاع حاصل کریں"</string>
     <string name="cellular_security_2G_network_generation_header" msgid="4567150840947599522">"نیٹ ورک جنریشنز"</string>
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"‏‫2G نیٹ ورک کی کمزوریوں سے تحفظ 2G نیٹ ورکس سے گریز کرتا ہے جو کم محفوظ ہوتے ہیں۔ اس کی وجہ سے کچھ مقامات پر کنیکٹوٹی محدود ہو سکتی ہے۔ ایمرجنسی کالز کے لیے 2G کی ہمیشہ اجازت ہوتی ہے، لیکن اگر آپ بین الاقوامی سطح پر رومنگ کر رہے ہیں تو کالز منسلک نہیں ہو سکتی ہیں۔"</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"‏‫2G نیٹ ورک کی کمزوریوں سے تحفظ"</string>
@@ -3285,7 +3285,7 @@
     <string name="cellular_5g_encryption_title" msgid="8594212560093019339">"‏‫5G مرموز کاری"</string>
     <string name="call_sms_encryption_title" msgid="7256542653650698571">"‏کال اور SMS (CS)"</string>
     <string name="data_encryption_title" msgid="4266397614929675619">"‏ڈیٹا (PS)"</string>
-    <string name="call_initiation_encryption_title" msgid="7526724816571961508">"‏کال شروع کرنا (SIP)"</string>
+    <string name="call_initiation_encryption_title" msgid="7526724816571961508">"‏کال کی شروعات (SIP)"</string>
     <string name="call_data_encryption_title" msgid="3706805816419381138">"‏کال ڈیٹا (RTP)"</string>
     <string name="emergency_call_initiation_encryption_title" msgid="1780569654336811782">"‏ایمرجنسی کال کی شروعات (SIP)"</string>
     <string name="emergency_call_data_encryption_title" msgid="2035288226756445953">"‏ایمرجنسی کال ڈیٹا (RTP)"</string>
@@ -6350,7 +6350,7 @@
     <string name="audio_sharing_settings_button_label" msgid="8574808650318270491">"ترتیبات"</string>
     <string name="audio_sharing_disconnect_dialog_title" msgid="2192751727237748602">"غیر منسلک کرنے کے لئے آلہ منتخب کریں"</string>
     <string name="audio_sharing_dialog_disconnect_content" msgid="3840488888970653308">"ایک وقت میں صرف 2 آلات آڈیو کا اشتراک کر سکتے ہیں"</string>
-    <string name="audio_sharing_disconnect_device_button_label" msgid="4272897217708930576">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> غیر منسلک کریں"</string>
+    <string name="audio_sharing_disconnect_device_button_label" msgid="4272897217708930576">"‫<xliff:g id="DEVICE_NAME">%1$s</xliff:g> غیر منسلک کریں"</string>
     <string name="audio_sharing_stop_dialog_title" msgid="4872853738164232075">"‫<xliff:g id="DEVICE_NAME">%1$s</xliff:g> منسلک کریں؟"</string>
     <string name="audio_sharing_stop_dialog_content" msgid="6371546856710692910">"آپ <xliff:g id="DEVICE_NAME">%1$s</xliff:g> کے ساتھ آڈیو کا اشتراک کرنا بند کر دیں گے"</string>
     <string name="audio_sharing_stop_dialog_with_two_content" msgid="2119020725467967219">"آپ <xliff:g id="DEVICE_NAME1">%1$s</xliff:g> اور <xliff:g id="DEVICE_NAME2">%2$s</xliff:g> کے ساتھ آڈیو کا اشتراک کرنا بند کر دیں گے"</string>

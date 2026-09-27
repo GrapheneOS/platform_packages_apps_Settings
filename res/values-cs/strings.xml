@@ -1621,7 +1621,7 @@
     <string name="enter_sim_pin_to_continue_attempts_left" msgid="357697486792433603">"{count,plural, =1{Pokud chcete pokračovat, zadejte PIN SIM karty (zbývá # pokus).}few{Pokud chcete pokračovat, zadejte PIN SIM karty (zbývají # pokusy).}many{Pokud chcete pokračovat, zadejte PIN SIM karty (zbývá # pokusu).}other{Pokud chcete pokračovat, zadejte PIN SIM karty (zbývá # pokusů).}}"</string>
     <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"Zadejte nový PIN SIM karty"</string>
     <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"Znovu zadejte nový PIN"</string>
-    <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"Zadejte aktuální PIN SIM karty"</string>
+    <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"Zadejte aktuální PIN"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Slot pro první SIM kartu"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Slot pro druhou SIM kartu"</string>
     <string name="sim_pin_reset_to_original_success" msgid="8846298655251634781">"PIN SIM karty byl resetován na předchozí PIN"</string>
@@ -2886,7 +2886,7 @@
     <string name="enable_quick_setting" msgid="6648073323202243604">"Zobrazit v rychlém nastavení"</string>
     <string name="color_correction_main_switch_summary" msgid="1701659341179678156">"Upravuje zobrazování barev, aby pomáhalo při poruchách barevného vidění"</string>
     <string name="color_correction_type_title" msgid="4441249620682402155">"Typy korekcí"</string>
-    <string name="color_correction_footer_description" msgid="3958869461309708701">"Korekce barev upravuje barvy obrazovky, aby bylo snazší rozlišovat mezi různými odstíny. Tato funkce je určena pro lidi s poruchami barevného vidění a není určena pro vylepšení zobrazení pro běžné použití."</string>
+    <string name="color_correction_footer_description" msgid="3958869461309708701">"Korekce barev upravuje barvy obrazovky, aby bylo snazší rozlišovat mezi různými odstíny. Tato funkce je určena pro lidi s poruchami barevného vidění, ne k vylepšení zobrazení pro běžné použití."</string>
     <string name="color_correction_preview_photo_title" msgid="4173292346780437725">"Ukázková fotka"</string>
     <string name="color_correction_preview_map_title" msgid="7116748930246716317">"Ukázková mapa"</string>
     <string name="color_correction_preview_email_title" msgid="6625837873194392807">"Ukázkový e-mail"</string>
@@ -2905,12 +2905,12 @@
     <string name="daltonizer_saturation_unavailable_summary" msgid="8319753055567798775">"V režimu zešednutí obrazovky a při vypnuté korekci barev tato funkce není k dispozici"</string>
     <string name="color_correction_saturation_summary" msgid="2752944999786557187">"Upravujte, dokud nebudou vzorové obrázky vypadat jasně"</string>
     <string name="daltonizer_mode_deuteranomaly_summary" msgid="391621040826073327">"Deuteranomálie"</string>
-    <string name="color_correction_deuteranomaly_summary" msgid="7326255995969581916">"Oddělte překrývající se zelené, červené a hnědé odstíny"</string>
+    <string name="color_correction_deuteranomaly_summary" msgid="7326255995969581916">"Oddělí překrývající se zelené, červené a hnědé odstíny"</string>
     <string name="daltonizer_mode_protanomaly_summary" msgid="877971556622350648">"Protanomálie"</string>
     <string name="color_correction_protanomaly_summary" msgid="4148826634585649924">"Projasní tlumené červené odstíny a oddělí je od zelených"</string>
     <string name="daltonizer_mode_tritanomaly_summary" msgid="2428218320118180070">"Tritanomálie"</string>
-    <string name="color_correction_tritanomaly_summary" msgid="2791971725081589145">"Oddělit překrývající se modré, zelené a žluté odstíny"</string>
-    <string name="color_correction_grayscale_summary" msgid="5896613192123512654">"Odstranit všechny barvy"</string>
+    <string name="color_correction_tritanomaly_summary" msgid="2791971725081589145">"Oddělí překrývající se modré, zelené a žluté odstíny"</string>
+    <string name="color_correction_grayscale_summary" msgid="5896613192123512654">"Odstraní všechny barvy"</string>
     <string name="reduce_bright_colors_preference_title" msgid="2249314004651574997">"Velmi tmavé zobrazení"</string>
     <string name="reduce_bright_colors_switch_title" msgid="1751678397884065312">"Nastavit velmi tmavou obrazovku"</string>
     <string name="reduce_bright_colors_shortcut_title" msgid="495648157059202745">"Zkratka pro velmi tmavé zobrazení"</string>
