@@ -696,7 +696,7 @@
     <string name="security_settings_face_settings_use_face_category" product="desktop" msgid="8697471702832224831">"Atbloķēšana ar seju:"</string>
     <string name="security_settings_face_settings_preferences_category" product="default" msgid="1702437691901552436">"Iestatījumi autorizācijai pēc sejas"</string>
     <string name="security_settings_face_settings_preferences_category" product="desktop" msgid="8363429360453118065">"Iestatījumi atbloķēšanai ar seju"</string>
-    <string name="security_settings_face_settings_require_confirmation_details" product="default" msgid="8094562591947583249">"Autorizācijai pēc sejas lietotnēs vienmēr pieprasīt apstiprinājumu"</string>
+    <string name="security_settings_face_settings_require_confirmation_details" product="default" msgid="8094562591947583249">"Autorizācijai pēc sejas lietotnēs vienmēr pieprasīt apstiprinājumu."</string>
     <string name="security_settings_face_settings_require_confirmation_details" product="desktop" msgid="3454469557534188210">"Atbloķēšanai ar seju lietotnēs vienmēr pieprasīt apstiprinājumu"</string>
     <string name="security_settings_face_settings_enroll" product="default" msgid="478045480258037112">"Iestatīt autorizāciju pēc sejas"</string>
     <string name="security_settings_face_settings_enroll" product="desktop" msgid="1975696698406819144">"Iestatīt atbloķēšanu ar seju"</string>
@@ -839,8 +839,8 @@
     <string name="unlock_disable_frp_warning_content_unknown_fingerprint" product="desktop" msgid="4843534484848526817">"Ja tiks atspējota ekrāna bloķēšana, ierīces aizsardzības funkcijas nedarbosies.<xliff:g id="EMPTY_LINE">
 
 </xliff:g>Veicot šo darbību, tiks izdzēsts arī ierīcē saglabātais pirksta nospieduma modelis. Lietotnēs nevarēsiet izmantot pirksta nospiedumu autentifikācijai."</string>
-    <string name="vision_settings_description" product="default" msgid="6128374776761021496">"Varat pielāgot šo ierīci savām vajadzībām. Šīs pieejamības funkcijas var mainīt vēlāk sadaļā Iestatījumi."</string>
-    <string name="vision_settings_description" product="desktop" msgid="6128374776761021496">"Varat pielāgot šo ierīci savām vajadzībām. Šīs pieejamības funkcijas var mainīt vēlāk sadaļā Iestatījumi."</string>
+    <string name="vision_settings_description" product="default" msgid="6128374776761021496">"Varat pielāgot šo ierīci savām vajadzībām. Šīs pieejamības funkcijas vēlāk var mainīt sadaļā Iestatījumi."</string>
+    <string name="vision_settings_description" product="desktop" msgid="6128374776761021496">"Varat pielāgot šo ierīci savām vajadzībām. Šīs pieejamības funkcijas vēlāk var mainīt sadaļā Iestatījumi."</string>
     <string name="voice_input_output_settings" product="default" msgid="6296096380756236834">"Balss ievade un izvade"</string>
     <string name="voice_input_output_settings" product="desktop" msgid="6296096380756236834">"Balss ievade un izvade"</string>
     <string name="voice_input_output_settings_title" product="default" msgid="5631229960370781588">"Balss ievades un izvades iestatījumi"</string>

@@ -694,7 +694,7 @@
     <string name="security_settings_face_enroll_improve_face_alert_title" product="desktop" msgid="194826533308033819">"चेहरे से अनलॉक करने की सुविधा सेट अप करें"</string>
     <string name="security_settings_face_settings_use_face_category" product="default" msgid="6762864609006881666">"इसके लिए फ़ेस अनलॉक की सुविधा इस्तेमाल करें:"</string>
     <string name="security_settings_face_settings_use_face_category" product="desktop" msgid="8697471702832224831">"इसके लिए चेहरे से अनलॉक करने की सुविधा इस्तेमाल करें:"</string>
-    <string name="security_settings_face_settings_preferences_category" product="default" msgid="1702437691901552436">"फ़ेस अनलॉक की सुविधा का इस्तेमाल करते समय"</string>
+    <string name="security_settings_face_settings_preferences_category" product="default" msgid="1702437691901552436">"फ़ेस अनलॉक इस्तेमाल करते समय"</string>
     <string name="security_settings_face_settings_preferences_category" product="desktop" msgid="8363429360453118065">"चेहरे से अनलॉक करने की सुविधा का इस्तेमाल करते समय"</string>
     <string name="security_settings_face_settings_require_confirmation_details" product="default" msgid="8094562591947583249">"ऐप में फ़ेस अनलॉक का इस्तेमाल करते समय, हमेशा पुष्टि करना ज़रूरी है"</string>
     <string name="security_settings_face_settings_require_confirmation_details" product="desktop" msgid="3454469557534188210">"ऐप में चेहरे से अनलॉक करने की सुविधा इस्तेमाल करते समय, हमेशा पुष्टि करना ज़रूरी है"</string>
@@ -716,7 +716,7 @@
     <string name="private_space_biometric_title" product="desktop" msgid="7653829341622235589">"फ़िंगरप्रिंट अनलॉक और चेहरे से अनलॉक करने की सुविधा"</string>
     <string name="private_space_biometric_unlock_title" product="default" msgid="4621918727209012807">"प्राइवेट स्पेस के लिए, फ़ेस और फ़िंगरप्रिंट अनलॉक की सुविधा"</string>
     <string name="private_space_biometric_unlock_title" product="desktop" msgid="8876292883349974060">"प्राइवेट स्पेस के लिए, चेहरे से अनलॉक करने और फ़िंगरप्रिंट अनलॉक की सुविधा"</string>
-    <string name="private_space_face_title" product="default" msgid="6298308773515063762">"फ़ेस अनलॉक की सुविधा"</string>
+    <string name="private_space_face_title" product="default" msgid="6298308773515063762">"फ़ेस अनलॉक"</string>
     <string name="private_space_face_title" product="desktop" msgid="5330390437157810466">"चेहरे से अनलॉक करने की सुविधा"</string>
     <string name="private_space_face_unlock_title" product="default" msgid="6728077494636366004">"प्राइवेट स्पेस के लिए, फ़ेस अनलॉक की सुविधा"</string>
     <string name="private_space_face_unlock_title" product="desktop" msgid="5927793887938524983">"प्राइवेट स्पेस के लिए, चेहरे से अनलॉक करने की सुविधा"</string>

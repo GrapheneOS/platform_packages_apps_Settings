@@ -799,8 +799,8 @@
     <string name="battery_saver_sticky_description_new" product="desktop" msgid="1277312690589020281">"Режим энергосбережения отключается, когда батарея заряжается больше чем на <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g>"</string>
     <string name="biometric_settings_category_ways_to_unlock" product="default" msgid="4528555354529849205">"Способы разблокировки"</string>
     <string name="biometric_settings_category_ways_to_unlock" product="desktop" msgid="4528555354529849205">"Способы разблокировки"</string>
-    <string name="cellular_security_encrypted_network" product="default" msgid="165063733811731483">"Подключено к зашифрованной сети"</string>
-    <string name="cellular_security_encrypted_network" product="desktop" msgid="165063733811731483">"Подключено к зашифрованной сети"</string>
+    <string name="cellular_security_encrypted_network" product="default" msgid="165063733811731483">"Подключение к зашифрованной сети"</string>
+    <string name="cellular_security_encrypted_network" product="desktop" msgid="165063733811731483">"Подключение к зашифрованной сети"</string>
     <string name="flash_notifications_intro" product="default" msgid="513485861672612311">"Когда придет уведомление или зазвучит будильник, вспышка камеры или экран замигают."</string>
     <string name="flash_notifications_intro" product="desktop" msgid="513485861672612311">"Когда придет уведомление или зазвучит будильник, вспышка камеры или экран замигают."</string>
     <string name="keywords_screen_resolution" product="default" msgid="6686332859953408308">"FHD, QHD, разрешение, 1080p, 1440p"</string>

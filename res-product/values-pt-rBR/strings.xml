@@ -809,8 +809,8 @@
     <string name="lock_settings_picker_admin_restricted_personal_message" product="desktop" msgid="6554432917090691315">"Se o bloqueio de tela for esquecido, não poderá ser redefinido pelo administrador de TI."</string>
     <string name="lockpattern_settings_enable_summary" product="default" msgid="7682618552542717700">"É necessário desenhar o padrão para desbloquear a tela"</string>
     <string name="lockpattern_settings_enable_summary" product="desktop" msgid="7682618552542717700">"É necessário desenhar o padrão para desbloquear a tela"</string>
-    <string name="notification_channel_summary_high" product="default" msgid="2977916474761603673">"Quando o dispositivo estiver desbloqueado, as notificações aparecerão em um banner no topo da tela"</string>
-    <string name="notification_channel_summary_high" product="desktop" msgid="2977916474761603673">"Quando o dispositivo estiver desbloqueado, as notificações aparecerão em um banner no topo da tela"</string>
+    <string name="notification_channel_summary_high" product="default" msgid="2977916474761603673">"Quando o dispositivo estiver desbloqueado, as notificações aparecerão em um banner na parte superior da tela"</string>
+    <string name="notification_channel_summary_high" product="desktop" msgid="2977916474761603673">"Quando o dispositivo estiver desbloqueado, as notificações aparecerão em um banner na parte superior da tela"</string>
     <string name="one_handed_mode_intro_text" product="default" msgid="4488524712604873639">"Puxe para baixo a metade de cima da tela para facilitar o uso com uma mão"</string>
     <string name="one_handed_mode_intro_text" product="desktop" msgid="4488524712604873639">"Puxe para baixo a metade de cima da tela para facilitar o uso com uma mão"</string>
     <string name="power_menu_power_volume_up_hint" product="default" msgid="2422187190279579298">"Menu liga/desliga:\nAperte os botões liga/desliga e de aumentar volume ao mesmo tempo"</string>

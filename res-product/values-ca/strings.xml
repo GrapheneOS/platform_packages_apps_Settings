@@ -799,8 +799,8 @@
     <string name="battery_saver_sticky_description_new" product="desktop" msgid="1277312690589020281">"Estalvi de bateria es desactiva quan el nivell supera el <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g>"</string>
     <string name="biometric_settings_category_ways_to_unlock" product="default" msgid="4528555354529849205">"Formes de desbloqueig"</string>
     <string name="biometric_settings_category_ways_to_unlock" product="desktop" msgid="4528555354529849205">"Formes de desbloqueig"</string>
-    <string name="cellular_security_encrypted_network" product="default" msgid="165063733811731483">"Connectat a una xarxa encriptada"</string>
-    <string name="cellular_security_encrypted_network" product="desktop" msgid="165063733811731483">"Connectat a una xarxa encriptada"</string>
+    <string name="cellular_security_encrypted_network" product="default" msgid="165063733811731483">"T\'has connectat a una xarxa encriptada"</string>
+    <string name="cellular_security_encrypted_network" product="desktop" msgid="165063733811731483">"T\'has connectat a una xarxa encriptada"</string>
     <string name="flash_notifications_intro" product="default" msgid="513485861672612311">"Encén el llum de la càmera o il·lumina la pantalla quan rebis notificacions o quan sonin alarmes"</string>
     <string name="flash_notifications_intro" product="desktop" msgid="513485861672612311">"Encén el llum de la càmera o il·lumina la pantalla quan rebis notificacions o quan sonin alarmes"</string>
     <string name="keywords_screen_resolution" product="default" msgid="6686332859953408308">"FHD, QHD, resolució, 1080p, 1440p"</string>

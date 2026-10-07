@@ -696,7 +696,7 @@
     <string name="security_settings_face_settings_use_face_category" product="desktop" msgid="8697471702832224831">"Ontgrnd. met gezicht"</string>
     <string name="security_settings_face_settings_preferences_category" product="default" msgid="1702437691901552436">"Als je ontgrendelt via gezichtsherkenning"</string>
     <string name="security_settings_face_settings_preferences_category" product="desktop" msgid="8363429360453118065">"Als je ontgrendelt met je gezicht"</string>
-    <string name="security_settings_face_settings_require_confirmation_details" product="default" msgid="8094562591947583249">"Vereis altijd bevestiging bij Ontgrendelen via gezicht in apps"</string>
+    <string name="security_settings_face_settings_require_confirmation_details" product="default" msgid="8094562591947583249">"Vereis altijd bevestiging bij Ontgrendelen via gezicht in apps."</string>
     <string name="security_settings_face_settings_require_confirmation_details" product="desktop" msgid="3454469557534188210">"Altijd een bevestiging vereisen bij ontgrendelen met gezicht in apps"</string>
     <string name="security_settings_face_settings_enroll" product="default" msgid="478045480258037112">"Ontgrendelen via gezicht instellen"</string>
     <string name="security_settings_face_settings_enroll" product="desktop" msgid="1975696698406819144">"Ontgrendelen met gezicht instellen"</string>
@@ -809,8 +809,8 @@
     <string name="lock_settings_picker_admin_restricted_personal_message" product="desktop" msgid="6554432917090691315">"Als je je schermvergrendeling vergeet, kan je IT-beheerder deze niet resetten."</string>
     <string name="lockpattern_settings_enable_summary" product="default" msgid="7682618552542717700">"Je moet een patroon tekenen om het scherm te ontgrendelen"</string>
     <string name="lockpattern_settings_enable_summary" product="desktop" msgid="7682618552542717700">"Je moet een patroon tekenen om het scherm te ontgrendelen"</string>
-    <string name="notification_channel_summary_high" product="default" msgid="2977916474761603673">"Wanneer het apparaat is ontgrendeld, worden meldingen als banner bovenaan het scherm weergegeven"</string>
-    <string name="notification_channel_summary_high" product="desktop" msgid="2977916474761603673">"Wanneer het apparaat is ontgrendeld, worden meldingen als banner bovenaan het scherm weergegeven"</string>
+    <string name="notification_channel_summary_high" product="default" msgid="2977916474761603673">"Toon meldingen als banner bovenaan het scherm wanneer het apparaat is ontgrendeld"</string>
+    <string name="notification_channel_summary_high" product="desktop" msgid="2977916474761603673">"Toon meldingen als banner bovenaan het scherm wanneer het apparaat is ontgrendeld"</string>
     <string name="one_handed_mode_intro_text" product="default" msgid="4488524712604873639">"Swipe de bovenste helft van je scherm omlaag om het makkelijker te kunnen aanraken met 1 hand"</string>
     <string name="one_handed_mode_intro_text" product="desktop" msgid="4488524712604873639">"Swipe de bovenste helft van je scherm omlaag om het makkelijker te kunnen aanraken met 1 hand"</string>
     <string name="power_menu_power_volume_up_hint" product="default" msgid="2422187190279579298">"Aan/uit-menu:\nDruk tegelijkertijd op de aan/uit-knop en de knop Volume omhoog"</string>

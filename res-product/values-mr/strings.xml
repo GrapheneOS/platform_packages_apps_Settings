@@ -839,8 +839,8 @@
     <string name="unlock_disable_frp_warning_content_unknown_fingerprint" product="desktop" msgid="4843534484848526817">"तुमच्या स्क्रीन लॉकशिवाय डिव्हाइस संरक्षण वैशिष्ट्ये काम करणार नाहीत.<xliff:g id="EMPTY_LINE">
 
 </xliff:g>यामुळे तुमच्या डिव्हाइसवर स्टोअर केलेले फिंगरप्रिंट मॉडेलदेखील हटवले जाते. तुम्ही ॲप्समधील ऑथेंटिकेशनसाठी तुमची फिंगरप्रिंट वापरू शकणार नाही."</string>
-    <string name="vision_settings_description" product="default" msgid="6128374776761021496">"तुम्ही तुमच्या गरजेनुसार हे डिव्हाइस कस्टमाइझ करू शकता. ही अ‍ॅक्सेसिबिलिटी वैशिष्ट्ये नंतर सेटिंग्जमध्ये बदलता येतात."</string>
-    <string name="vision_settings_description" product="desktop" msgid="6128374776761021496">"तुम्ही तुमच्या गरजेनुसार हे डिव्हाइस कस्टमाइझ करू शकता. ही अ‍ॅक्सेसिबिलिटी वैशिष्ट्ये नंतर सेटिंग्जमध्ये बदलता येतात."</string>
+    <string name="vision_settings_description" product="default" msgid="6128374776761021496">"तुम्ही तुमच्या गरजेनुसार हे डिव्हाइस कस्टमाइझ करू शकता. ही अ‍ॅक्सेसिबिलिटी वैशिष्ट्ये नंतर सेटिंग्ज मध्ये बदलता येतात."</string>
+    <string name="vision_settings_description" product="desktop" msgid="6128374776761021496">"तुम्ही तुमच्या गरजेनुसार हे डिव्हाइस कस्टमाइझ करू शकता. ही अ‍ॅक्सेसिबिलिटी वैशिष्ट्ये नंतर सेटिंग्ज मध्ये बदलता येतात."</string>
     <string name="voice_input_output_settings" product="default" msgid="6296096380756236834">"व्हॉइस इनपुट आणि आउटपुट"</string>
     <string name="voice_input_output_settings" product="desktop" msgid="6296096380756236834">"व्हॉइस इनपुट आणि आउटपुट"</string>
     <string name="voice_input_output_settings_title" product="default" msgid="5631229960370781588">"व्हॉइस इनपुट आणि आउटपुट सेटिंग्ज"</string>
