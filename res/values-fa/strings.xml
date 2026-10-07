@@ -725,11 +725,11 @@
     <string name="private_space_hide_apps_summary" msgid="4418722947376042418">"‏برنامه‌های خصوصی را در فضای جداگانه‌ای پنهان یا قفل کنید. برای امنیت بیشتر، از یک «حساب Google» اختصاصی استفاده کنید."</string>
     <string name="private_space_setup_sub_header" msgid="550476876393954356">"روش کار"</string>
     <string name="private_space_separate_account_text" msgid="790319706810190320">"‏"<b>"ایجاد «حساب Google» برای فضا"</b>\n"اگر از حساب اختصاصی استفاده کنید، این کار کمک می‌کند فایل‌ها، عکس‌ها، و ایمیل‌های همگام‌سازی‌شده در خارج از فضای شما نشان داده نشود"</string>
-    <string name="private_space_protected_lock_text" msgid="9123250938334372735"><b>"تنظیم قفل"</b>\n"می‌توانید فضا را قفل کنید تا دیگران نتوانند آن را باز نکنند"</string>
+    <string name="private_space_protected_lock_text" msgid="9123250938334372735"><b>"تنظیم قفل"</b>\n"می‌توانید فضا را قفل کنید تا دیگران نتوانند آن را باز کنند"</string>
     <string name="private_space_install_apps_text" msgid="8072027796190028830"><b>"نصب برنامه"</b>\n"برنامه‌هایی را که می‌خواهید در فضا به‌صورت خصوصی نگه دارید نصب کنید"</string>
     <string name="private_space_keep_in_mind_text" msgid="7721081172657563800">"به‌خاطر داشته باشید"</string>
-    <string name="private_space_apps_stopped_text" msgid="4034574118911250169"><b>"برنامه‌ها هنگام قفل کردن فضا متوقف می‌شوند"</b>\n"وقتی فضای خود را قفل می‌کنید، برنامه‌های موجود در فضا متوقف می‌شوند و اعلانی از آن‌ها دریافت نخواهید کرد"</string>
-    <string name="private_space_apps_permission_text" msgid="4416201648436201393">"فضاهای خصوصی برای برنامه‌هایی که لازم است در پس‌زمینه اجرا شوند یا اعلان‌های مهم ارسال کنند (مانند برنامه‌های پزشکی) مناسب نیستند. زیرا وقتی فضای شما قفل باشد، اعلان‌ها و فعالیت پس‌زمینه متوقف می‌شود.\n\nوقتی فضای خصوصی شما قفل است، برنامه‌های موجود در فضای خصوصی شما در مدیر اجازه‌ها، داشبورد حریم خصوصی، و تنظیمات دیگر نشان داده نمی‌شود.\n\nفضای خصوصی را نمی‌توان به دستگاه جدید منتقل کرد. اگر می‌خواهید از آن در دستگاه دیگری استفاده کنید، باید فضای خصوصی دیگری راه‌اندازی کنید.\n\nهر کسی که دستگاه شما را به رایانه متصل کند یا برنامه‌های مخرب در دستگاهتان نصب کند ممکن است بتواند به فضای خصوصی شما دسترسی داشته باشد."</string>
+    <string name="private_space_apps_stopped_text" msgid="4034574118911250169"><b>"برنامه‌ها هنگام قفل کردن فضا متوقف می‌شوند"</b>\n"وقتی که فضای خود را قفل می‌کنید، برنامه‌های موجود در فضا متوقف می‌شوند و اعلانی از آن‌ها دریافت نخواهید کرد"</string>
+    <string name="private_space_apps_permission_text" msgid="4416201648436201393">"فضاهای خصوصی برای برنامه‌هایی که لازم است در پس‌زمینه اجرا شوند یا اعلان‌های مهم ارسال کنند (مانند برنامه‌های پزشکی) مناسب نیستند. زیرا وقتی که فضای شما قفل باشد، اعلان‌ها و فعالیت پس‌زمینه متوقف می‌شود.\n\nوقتی فضای خصوصی شما قفل است، برنامه‌های موجود در فضای خصوصی شما در مدیر اجازه‌ها، داشبورد حریم خصوصی، و تنظیمات دیگر نشان داده نمی‌شود.\n\nفضای خصوصی را نمی‌توان به دستگاه جدید منتقل کرد. اگر می‌خواهید از آن در دستگاه دیگری استفاده کنید، باید فضای خصوصی دیگری راه‌اندازی کنید.\n\nهر کسی که دستگاه شما را به رایانه متصل کند یا برنامه‌های مخرب در دستگاهتان نصب کند ممکن است بتواند به فضای خصوصی شما دسترسی داشته باشد."</string>
     <string name="private_space_settings_footer_text" msgid="3742468470394835356">"فضاهای خصوصی برای برنامه‌هایی که لازم است در پس‌زمینه اجرا شوند یا اعلان‌های مهم ارسال کنند (مانند برنامه‌های پزشکی) مناسب نیستند. زیرا وقتی فضای شما قفل باشد، اعلان‌ها و فعالیت پس‌زمینه متوقف می‌شود.\n\nوقتی فضای خصوصی قفل است، برنامه‌های موجود در فضای خصوصی در مدیر اجازه‌ها، داشبورد حریم خصوصی، و تنظیمات دیگر نشان داده نمی‌شود.\n\nفضای خصوصی را نمی‌توان در دستگاه جدید بازیابی کرد. اگر می‌خواهید از فضای خصوصی در دستگاه دیگری استفاده کنید، باید فضای دیگری راه‌اندازی کنید.\n\nهر شخصی که دستگاه شما را به رایانه متصل کند یا برنامه‌های مخرب روی دستگاهتان نصب کند، ممکن است بتواند به فضای خصوصی شما دسترسی داشته باشد."</string>
     <string name="private_space_learn_more_text" msgid="5314198983263277586">"درباره فضای خصوصی بیشتر بدانید"</string>
     <string name="private_space_few_moments_text" msgid="7166883272914424011">"این کار چند لحظه طول می‌کشد"</string>
@@ -997,7 +997,7 @@
     <string name="external_display_resolution_title" msgid="124681567143280861">"وضوح"</string>
     <string name="external_display_connection_preference" msgid="3337612335495542718">"رفتار پیش‌فرض اتصال"</string>
     <string name="external_display_connection_preference_desktop" msgid="1132935527002697518">"استفاده به‌عنوان نمایشگر مستقل"</string>
-    <string name="external_display_connection_preference_mirroring" msgid="7389135903725596964">"آینه‌سازی نمایشگر داخلی"</string>
+    <string name="external_display_connection_preference_mirroring" msgid="7389135903725596964">"قرینه‌سازی نمایشگر داخلی"</string>
     <string name="external_display_connection_preference_show_dialog" msgid="6797743658612540027">"نشان دادن کادر گفتگوی اتصال"</string>
     <string name="hdr_preference_title" msgid="1297374795868644828">"‏استفاده از HDR"</string>
     <string name="hdr_preference_summary" msgid="2557507660147446325">"امکان طیف وسیع‌تری از رنگ‌ها و نقاط روشن‌تر را فراهم می‌کند"</string>
@@ -1024,7 +1024,7 @@
     <string name="external_display_topology_hint" msgid="885396727047321347">"برای برای بازآرایی  نمایشگرها، نگه دارید و بکشید"</string>
     <string name="external_display_tap_to_show_arrows" msgid="1480025395601660444">"برای نشان دادن پیکان‌های پیمایش، انتخاب کنید"</string>
     <string name="external_display_tap_arrows_to_rearrange" msgid="3517265712470380313">"برای برای بازآرایی  نمایشگرها، پیکان‌ها را انتخاب کنید"</string>
-    <string name="external_display_mirroring_title" msgid="2688288527687724603">"آینه‌سازی نمایشگر داخلی"</string>
+    <string name="external_display_mirroring_title" msgid="2688288527687724603">"قرینه‌سازی نمایشگر داخلی"</string>
     <string name="external_display_resolution_change_dialog_title" msgid="8834095214420638411">"از تنظیمات جدید استفاده شود؟"</string>
     <string name="external_display_resolution_change_dialog_description" msgid="813174417182932956">"اگر نمایشگر طبق انتظار کار نمی‌کند، می‌توانید به تنظیمات قبلی برگردید"</string>
     <string name="external_display_resolution_change_dialog_confirm" msgid="8451683005995976984">"استفاده از تنظیمات"</string>
@@ -2552,7 +2552,7 @@
     <string name="accessibility_screen_magnification_nav_ime_summary" msgid="2102651227079047801">"برای دیدن اموجی‌ها و حروف هنگام استفاده از درشت‌نمایی تمام‌صفحه، صفحه‌کلید زوم‌پیش می‌شود"</string>
     <string name="accessibility_screen_magnification_nav_ime_unavailable_summary" msgid="2248787024685382054">"وقتی فقط بخشی از صفحه درشت‌نمایی می‌شود دردسترس نیست"</string>
     <string name="accessibility_screen_magnification_always_on_title" msgid="3814297443759580936">"حین تعویض برنامه، روشن بماند"</string>
-    <string name="accessibility_screen_magnification_always_on_summary" msgid="642275893256862796">"وقتی بین برنامه‌ها جابه‌جا می‌شوید، ذره‌بین روشن می‌ماند و زوم‌پس می‌شود"</string>
+    <string name="accessibility_screen_magnification_always_on_summary" msgid="642275893256862796">"وقتی که بین برنامه‌ها جابه‌جا می‌شوید، ذره‌بین روشن می‌ماند و زوم‌پس می‌شود"</string>
     <string name="accessibility_screen_magnification_always_on_unavailable_summary" msgid="3844732482037416038">"وقتی فقط بخشی از صفحه درشت‌نمایی می‌شود دردسترس نیست"</string>
     <string name="accessibility_screen_magnification_joystick_title" msgid="1803769708582404964">"دسته کنترل"</string>
     <string name="accessibility_screen_magnification_joystick_summary" msgid="4640300148573982720">"ذره‌بین را فعال کنید و آن را با دسته کنترل روی صفحه جابه‌جا کنید. تک‌ضرب بزنید و نگه دارید، سپس دسته کنترل را برای کنترل کردن ذره‌بین بکشید. برای جابه‌جا کردن خود دسته کنترل، تک‌ضرب بزنید و بکشید."</string>
@@ -2633,7 +2633,7 @@
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture" msgid="8078659880723370597">"با ۲ انگشت تند به‌طرف بالا بکشید"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture_talkback" msgid="7422753388389160524">"با ۳ انگشت تند به‌طرف بالا بکشید"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software" msgid="6505512764022389951">"دکمه دسترس‌پذیری"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_floating_button" msgid="1178960332248007363">"انتخاب دکمه شناور"</string>
+    <string name="accessibility_shortcut_edit_dialog_summary_floating_button" msgid="1178960332248007363">"دکمه شناور را انتخاب کنید"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software_by_gesture" msgid="4775049370625630546">"اشاره دسترس‌پذیری"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_software" msgid="8315934725362849788">"روی دکمه دسترس‌پذیری <xliff:g id="ACCESSIBILITY_ICON">%s</xliff:g> در پایین صفحه‌نمایش تک‌ضرب بزنید. برای جابه‌جایی بین ویژگی‌ها، دکمه دسترس‌پذیری را لمس کنید و نگه دارید."</string>
     <string name="accessibility_shortcut_edit_dialog_summary_gesture" msgid="2081123009255579884">"{count,plural, =1{از پایین صفحه‌نمایش تند به‌بالا بکشید. برای جابه‌جایی بین ویژگی‌ها، تند به‌بالا بکشید و نگه دارید.}one{از پایین صفحه‌نمایش با # انگشت تند به‌بالا بکشید. برای جابه‌جایی بین ویژگی‌ها، با # انگشت تند به‌بالا بکشید و نگه دارید.}other{از پایین صفحه‌نمایش با # انگشت تند به‌بالا بکشید. برای جابه‌جایی بین ویژگی‌ها، با # انگشت تند به‌بالا بکشید و نگه دارید.}}"</string>
@@ -2648,7 +2648,7 @@
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"تنظیمات فوری"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"کلیدهای میزان صدا"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"کلیدهای میزان صدا"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_hardware" msgid="1341248971498381886">"طولانی فشار دادن هر دو کلید میزان صدا"</string>
+    <string name="accessibility_shortcut_edit_dialog_summary_hardware" msgid="1341248971498381886">"هر دو کلید میزان صدا را طولانی فشار دهید"</string>
     <string name="accessibility_shortcut_edit_screen_title_triple_tap" msgid="3314488747597058942">"سه تک‌ضرب"</string>
     <string name="accessibility_shortcut_edit_screen_summary_triple_tap" msgid="387169602299548488">"سریع ۳ بار روی صفحه‌نمایش تک‌ضرب بزنید. این کار ممکن است سرعت دستگاه را کاهش دهد."</string>
     <string name="accessibility_shortcut_triple_tap_keyword" msgid="5359347130888464334">"سه تک‌ضرب"</string>
@@ -4166,10 +4166,10 @@
     <string name="snooze_options_title" msgid="2109795569568344617">"اجازه دادن تعویق اعلان"</string>
     <string name="notification_badging_title" msgid="5469616894819568917">"نقطه اعلان روی نماد برنامه‌ها"</string>
     <string name="notification_bundles" msgid="496852738958148317">"سازمان‌دهنده اعلان‌ها"</string>
-    <string name="notification_bundle_promotions_summary" msgid="3196830882575438887">"حراج‌ها، ویژگی‌های جدید، و…"</string>
+    <string name="notification_bundle_promotions_summary" msgid="3196830882575438887">"حراج‌ها، ویژگی‌های جدید، و غیره"</string>
     <string name="notification_bundle_news_summary" msgid="2524877244105778120">"داستان‌های برتر، سرمقاله‌ها، و غیره"</string>
-    <string name="notification_bundle_social_summary" msgid="1880042768055317701">"پسندیدن‌ها، پست‌ها، و…"</string>
-    <string name="notification_bundle_recs_summary" msgid="9200357300848343691">"خبرنامه‌ها، رسانه‌های توصیه‌شده، و…"</string>
+    <string name="notification_bundle_social_summary" msgid="1880042768055317701">"پسندیدن‌ها، پست‌ها، و غیره"</string>
+    <string name="notification_bundle_recs_summary" msgid="9200357300848343691">"خبرنامه‌ها، رسانه‌های توصیه‌شده، و غیره"</string>
     <string name="notification_bundle_no_apps_desc" msgid="6357770877341582580">"همه برنامه‌ها درحال‌حاضر از «سازمان‌دهنده اعلان‌ها» استفاده می‌کنند"</string>
     <string name="notification_ai_features_title" msgid="2241618579100257538">"مدیریت با هوش مصنوعی"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"نوار وضعیت"</string>
@@ -4356,14 +4356,14 @@
     <string name="notif_listener_more_settings" msgid="1348409392307208921">"تنظیمات بیشتر"</string>
     <string name="notif_listener_more_settings_desc" msgid="7995492074281663658">"تنظیمات بیشتر داخل این برنامه دردسترس است"</string>
     <string name="notification_polite_title" msgid="6121016426991791557">"آرام‌سازی اعلان‌ها"</string>
-    <string name="notification_polite_main_control_title" msgid="5812529809151927149">"استفاده از آرام‌سازی اعلان‌ها"</string>
+    <string name="notification_polite_main_control_title" msgid="5812529809151927149">"استفاده کردن از استراحت اعلان‌ها"</string>
     <string name="notification_polite_description" msgid="6137533404978878957">"وقتی در مدت کوتاهی اعلان‌های زیادی دریافت کنید، دستگاهتان تا ۱ دقیقه میزان صدایش را کاهش می‌دهد و هشدارها را به‌حداقل می‌رساند. تماس‌ها، زنگ‌های ساعت، و مکالمه‌های اولویت‌دار تحت‌تأثیر قرار نمی‌گیرند. \n\nاعلان‌های دریافت‌شده در زمان استراحت را می‌توان با پایین کشیدن انگشت از بالای صفحه‌نمایش پیدا کرد."</string>
     <string name="notification_polite_work" msgid="8823596456640216391">"اعمال کردن بر نمایه‌های کاری"</string>
     <string name="notification_polite_work_summary" msgid="5014189280132951378">"برای برنامه‌های نمایه کاری اعمال می‌شود"</string>
     <string name="notification_bundle_title" msgid="6679586974995981433">"سازمان‌دهنده اعلان‌ها"</string>
     <string name="notification_bundle_summary" msgid="8924550009829960969">"دسته‌ای و بی‌صدا کردن اعلان‌های با اولویت پایین"</string>
     <string name="notification_bundle_main_control_title" msgid="6413211155343788835">"استفاده از «سازمان‌دهنده اعلان‌ها»"</string>
-    <string name="notification_bundle_description" msgid="4202633316211056848">"‏برای به‌حداقل رساندن عوامل حواس‌پرتی، نوع اعلان‌هایی را که می‌خواهید بی‌صدا شوند و با هم در یک دسته قرار گیرند انتخاب کنید.\n\nسازمان‌دهنده از هوش مصنوعی در دستگاهتان استفاده می‌کند که ممکن است گاهی اشتباه کند. اعلان‌هایتان هرگز به Google ارسال نمی‌شود."</string>
+    <string name="notification_bundle_description" msgid="4202633316211056848">"‏برای به‌حداقل رساندن عوامل حواس‌پرتی، نوع اعلان‌هایی را که می‌خواهید بی‌صدا شوند و با هم در یک دسته قرار گیرند انتخاب کنید.\n\nسازمان‌دهنده از هوشواره در دستگاهتان استفاده می‌کند که ممکن است گاهی اشتباه کند. اعلان‌هایتان هرگز به Google ارسال نمی‌شود."</string>
     <string name="notification_app_level_bundle_title" msgid="2154075763770894707">"سازمان‌دهنده اعلان‌ها"</string>
     <string name="notification_app_level_bundle_subtext" msgid="8652218688050450291">"دسته‌ای و بی‌صدا کردن اعلان‌های با اولویت پایین"</string>
     <string name="notification_bundle_manage_excluded_apps_title" msgid="6825808714530730009">"مدیریت برنامه‌ها برای «سازمان‌دهنده اعلان‌ها»"</string>
@@ -4410,7 +4410,7 @@
     <string name="manage_zen_modes_access_title" msgid="2520680004915648824">"دسترسی به «حالت‌ها»"</string>
     <string name="zen_modes_access_detail_switch" msgid="4060429747631111299">"مجاز کردن دسترسی به «حالت‌ها»"</string>
     <string name="zen_modes_access_empty_text" msgid="8750927923904377110">"هیچ برنامه نصب‌شده‌ای دسترسی به «حالت‌ها» را درخواست نکرده است"</string>
-    <string name="app_notifications_off_desc" msgid="2484843759466874201">"اعلان‌های این برنامه را مجاز نکرده‌اید"</string>
+    <string name="app_notifications_off_desc" msgid="2484843759466874201">"به اعلان‌های این برنامه اجازه نداده‌اید"</string>
     <string name="channel_notifications_off_desc" msgid="6202042207121633488">"‏طبق درخواست شما، Android این دسته از اعلان‌ها را مسدود می‌کند تا در این دستگاه نشان داده نشوند"</string>
     <string name="channel_group_notifications_off_desc" msgid="9096417708500595424">"‏طبق درخواست شما، Android این گروه از اعلان‌ها را مسدود می‌کند تا در این دستگاه نشان داده نشوند"</string>
     <string name="app_notifications_not_send_desc" msgid="5683060986735070528">"این برنامه اعلان ارسال نمی‌کند"</string>
@@ -6310,7 +6310,7 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"اشتراک صدا"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"هم‌رسانی صدا"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"تماس‌ها و زنگ‌های هشدار"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"به دیگران اجازه دهید همراه شما به رسانه‌تان گوش دهند. شنوندگان باید هدفون مجهز به «صدای کم‌مصرف» خودشان را داشته باشند."</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"‏به دیگران اجازه دهید همراه با شما به محتوای صوتی‌تان گوش دهند. شنوندگان برای این کار به هدفون LE Audio اختصاصی خود نیاز دارند."</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"دستگاه‌های رسانه‌ای فعال"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"صدای تماس"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"پخش فقط در <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>

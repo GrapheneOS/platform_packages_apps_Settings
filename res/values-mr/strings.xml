@@ -1465,7 +1465,7 @@
     <string name="night_display_not_currently_on" msgid="6600205753103093827">"रात्रीचा प्रकाश सध्या बंद आहे"</string>
     <string name="twilight_mode_location_off_dialog_message" msgid="4559150893687124801">"तुमच्या सूर्यास्त आणि सूर्योदयाच्या वेळा निर्धारित करण्यासाठी डिव्हाइसचे स्थान आवश्यक आहे."</string>
     <string name="twilight_mode_launch_location" msgid="7799112373591153956">"स्थान सेटिंग्ज"</string>
-    <string name="twilight_mode_pending_location" msgid="6829434234071614405">"स्थान सेवा अ‍ॅक्टिव्ह आहेत. स्थान निर्धारित झाल्यानंतर शेड्युल अ‍ॅक्टिव्हेट होईल."</string>
+    <string name="twilight_mode_pending_location" msgid="6829434234071614405">"स्थान सेवा अ‍ॅक्टिव्ह आहेत. स्थान निर्धारित झाल्यानंतर शेड्यूल अ‍ॅक्टिव्हेट होईल."</string>
     <string name="dark_ui_activation_on_manual" msgid="1541006734577325234">"आता सुरू करा"</string>
     <string name="dark_ui_activation_off_manual" msgid="2395333709291250065">"आता बंद करा"</string>
     <string name="dark_ui_activation_on_auto" msgid="4824339634784765049">"सूर्योदयापर्यंत सुरू करा"</string>
@@ -4425,7 +4425,7 @@
     <string name="deleted_channels" msgid="8489800381509312964">"{count,plural, =1{# वर्गवारी हटवली}other{# वर्गवाऱ्या हटवल्या}}"</string>
     <string name="app_notification_block_title" msgid="3880322745749900296">"सर्व ब्लॉक करा"</string>
     <string name="app_notification_block_summary" msgid="1804611676339341551">"या सूचना कधीही दर्शवू नका"</string>
-    <string name="notification_content_block_title" msgid="6689085826061361351">"नोटिफिकेशन दर्शवा"</string>
+    <string name="notification_content_block_title" msgid="6689085826061361351">"नोटिफिकेशन दाखवा"</string>
     <string name="notification_content_block_summary" msgid="329171999992248925">"सूचना कधीही रंगछटांंमध्ये किंवा डिव्हाइसच्या किनारीवर दर्शवू नका"</string>
     <string name="app_notification_fsi_permission_title" msgid="2260977598430154428">"फुल-स्क्रीन नोटिफिकेशनना अनुमती द्या"</string>
     <string name="app_notification_fsi_permission_summary" msgid="7673487977631068039">"डिव्हाइस लॉक केलेले असताना नोटिफिकेशना फुल स्क्रीन वापरण्याची अनुमती द्या"</string>
@@ -6310,7 +6310,7 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"ऑडिओ शेअरिंग"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"ऑडिओ शेअर करा"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"कॉल आणि अलार्म"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"लोकांना तुमचा मीडिया तुमच्यासोबत ऐकू द्या. ऐकणाऱ्यांकडे त्यांचे स्वत:चे LE ऑडिओ हेडफोन असणे आवश्यक आहे."</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"लोकांना तुमचा ऑडिओ तुमच्यासोबत ऐकू द्या. ऐकणाऱ्यांकडे त्यांचे स्वत:चे LE ऑडिओ हेडफोन असणे आवश्यक आहे."</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"ॲक्टिव्ह मीडिया डिव्हाइस"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"कॉल ऑडिओ"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"फक्त <xliff:g id="DEVICE_NAME">%1$s</xliff:g> वर प्ले करा"</string>

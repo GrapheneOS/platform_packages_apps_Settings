@@ -1022,8 +1022,8 @@
     <string name="external_display_navbar_mode_auto_summary" msgid="7528125189821901167">"Mostrar botões com base nas configurações de navegação do trackpad e da tela integrada"</string>
     <string name="external_display_pause_topology_hint" msgid="1128908588539457600">"Pausar a animação de texto de dica"</string>
     <string name="external_display_topology_hint" msgid="885396727047321347">"Pressione e arraste para reorganizar as telas"</string>
-    <string name="external_display_tap_to_show_arrows" msgid="1480025395601660444">"Selecione para mostrar as setas de navegação"</string>
-    <string name="external_display_tap_arrows_to_rearrange" msgid="3517265712470380313">"Selecione as setas para reorganizar as telas"</string>
+    <string name="external_display_tap_to_show_arrows" msgid="1480025395601660444">"Toque para mostrar as setas de navegação"</string>
+    <string name="external_display_tap_arrows_to_rearrange" msgid="3517265712470380313">"Toque nas setas para reorganizar as telas"</string>
     <string name="external_display_mirroring_title" msgid="2688288527687724603">"Espelhar tela integrada"</string>
     <string name="external_display_resolution_change_dialog_title" msgid="8834095214420638411">"Usar novas configurações?"</string>
     <string name="external_display_resolution_change_dialog_description" msgid="813174417182932956">"Se a tela não estiver funcionando como você quer, é possível reverter para as configurações anteriores"</string>
@@ -1465,7 +1465,7 @@
     <string name="night_display_not_currently_on" msgid="6600205753103093827">"O modo noturno está desativado"</string>
     <string name="twilight_mode_location_off_dialog_message" msgid="4559150893687124801">"A localização do dispositivo é necessária para determinar os horários do nascer e do pôr do sol."</string>
     <string name="twilight_mode_launch_location" msgid="7799112373591153956">"Configurações de localização"</string>
-    <string name="twilight_mode_pending_location" msgid="6829434234071614405">"Os Serviços de Localização estão ativos. A programação será ativada assim que o local for determinado."</string>
+    <string name="twilight_mode_pending_location" msgid="6829434234071614405">"Os serviços de localização estão ativos. A programação será ativada assim que o local for determinado."</string>
     <string name="dark_ui_activation_on_manual" msgid="1541006734577325234">"Ativar agora"</string>
     <string name="dark_ui_activation_off_manual" msgid="2395333709291250065">"Desativar agora"</string>
     <string name="dark_ui_activation_on_auto" msgid="4824339634784765049">"Ativar até o amanhecer"</string>
@@ -2645,7 +2645,7 @@
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9022115060607425597">"Tecla da linha de cima"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8774906725220342116">"Pressionar a tecla de acessibilidade na linha de cima do teclado"</string>
     <string name="accessibility_shortcut_top_row_key_keyword" msgid="2548173541461069973">"chave da linha de cima"</string>
-    <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"Configurações Rápidas"</string>
+    <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"Configurações rápidas"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"Teclas de volume"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"teclas de volume"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_hardware" msgid="1341248971498381886">"Toque e pressione as duas teclas de volume"</string>
@@ -2730,7 +2730,7 @@
     <string name="accessibility_timeout_2mins" msgid="7901692984522708679">"2 minutos"</string>
     <string name="accessibility_setting_item_control_timeout_title" msgid="440329006568158530">"Limite de tempo para tomar uma ação"</string>
     <string name="accessibility_control_timeout_about_title" msgid="4623566336931917463">"Sobre o limite de tempo para tomar uma ação"</string>
-    <string name="accessibility_control_timeout_footer_learn_more_content_description" msgid="7670936958864741134">"Saiba mais sobre o limite de tempo para tomar uma ação"</string>
+    <string name="accessibility_control_timeout_footer_learn_more_content_description" msgid="7670936958864741134">"Saiba mais sobre o tempo para tomar uma ação"</string>
     <string name="accessibility_control_timeout_preference_summary" msgid="4037051091059316310">"Nem todos os apps oferecem suporte a esta preferência"</string>
     <string name="accessibility_control_timeout_preference_intro_text" msgid="1398116710556762245">"Escolha por quanto tempo mostrar mensagens temporárias que solicitam uma ação"</string>
     <string name="accessibility_long_press_timeout_preference_title" msgid="5237764682976688855">"Atraso ao tocar e pressionar"</string>
@@ -4166,10 +4166,10 @@
     <string name="snooze_options_title" msgid="2109795569568344617">"Permitir adiar notificações"</string>
     <string name="notification_badging_title" msgid="5469616894819568917">"Ponto de notificação no ícone do app"</string>
     <string name="notification_bundles" msgid="496852738958148317">"Organizador de notificações"</string>
-    <string name="notification_bundle_promotions_summary" msgid="3196830882575438887">"Promoções, novos recursos e muito mais"</string>
-    <string name="notification_bundle_news_summary" msgid="2524877244105778120">"Principais notícias, editoriais e muito mais"</string>
-    <string name="notification_bundle_social_summary" msgid="1880042768055317701">"Marcações \"gostei\", posts e muito mais"</string>
-    <string name="notification_bundle_recs_summary" msgid="9200357300848343691">"Newsletters, mídia recomendada e muito mais"</string>
+    <string name="notification_bundle_promotions_summary" msgid="3196830882575438887">"Promoções, novos recursos e mais"</string>
+    <string name="notification_bundle_news_summary" msgid="2524877244105778120">"Principais notícias, editoriais e mais"</string>
+    <string name="notification_bundle_social_summary" msgid="1880042768055317701">"Marcações \"gostei\", posts e mais"</string>
+    <string name="notification_bundle_recs_summary" msgid="9200357300848343691">"Newsletters, mídia recomendada e mais"</string>
     <string name="notification_bundle_no_apps_desc" msgid="6357770877341582580">"Todos os apps estão usando o organizador de notificações"</string>
     <string name="notification_ai_features_title" msgid="2241618579100257538">"Gerenciar com IA"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"Barra de status"</string>
@@ -4217,7 +4217,7 @@
     <string name="notification_system_highlight_no_apps_desc" msgid="7359346763448741067">"Nenhum app está isento dessa regra"</string>
     <string name="live_notifications" msgid="4650406646292963831">"Notificações ao vivo"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"Atualizações ao vivo"</string>
-    <string name="live_notifications_desc" msgid="6857161077319125625">"Mostrar notificações em andamento e com detecção de hora na barra de status e na tela de bloqueio"</string>
+    <string name="live_notifications_desc" msgid="6857161077319125625">"Mostrar notificações em andamento e com limite de tempo na barra de status e na tela de bloqueio"</string>
     <string name="notification_bubbles_title" msgid="5681506665322329301">"Balões"</string>
     <string name="bubbles_app_toggle_title" msgid="5319021259954576150">"Balões"</string>
     <string name="bubbles_conversation_toggle_title" msgid="5225039214083311316">"Mostrar conversa em um balão"</string>
@@ -4316,7 +4316,7 @@
     <string name="notification_conversation_summary_low" msgid="6352818857388412326">"O som e a vibração estão desativados, e o balão aparece na parte inferior da seção de conversa"</string>
     <string name="notification_channel_summary_default" msgid="1168420867670390611">"Pode vibrar ou tocar com base nas configurações do dispositivo"</string>
     <string name="notification_switch_label" msgid="8029371325967501557">"Todas as notificações de <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
-    <string name="notification_app_switch_label" msgid="4422902423925084193">"Todas as notificações do app <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
+    <string name="notification_app_switch_label" msgid="4422902423925084193">"Todas as notificações do <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
     <string name="notifications_sent_daily" msgid="10274479224185437">"{count,plural, =1{Cerca de # notificação por dia}one{Cerca de # notificação por dia}other{Cerca de # notificações por dia}}"</string>
     <string name="notifications_sent_weekly" msgid="7895656213187555346">"{count,plural, =1{Cerca de # notificação por semana}one{Cerca de # notificação por semana}other{Cerca de # notificações por semana}}"</string>
     <string name="notifications_sent_never" msgid="9081278709126812062">"Nunca"</string>
@@ -4581,7 +4581,7 @@
     <string name="zen_mode_trigger_title_schedule_calendar" msgid="9206609438617550331">"Eventos da agenda"</string>
     <string name="zen_mode_trigger_title_bedtime" msgid="3287241454965736913">"Opções para a hora de dormir"</string>
     <string name="zen_mode_trigger_title_driving" msgid="7890990983453164403">"Ao dirigir"</string>
-    <string name="zen_mode_trigger_title_transit" msgid="8057977953808989285">"Durante o trajeto no trânsito"</string>
+    <string name="zen_mode_trigger_title_transit" msgid="8057977953808989285">"Durante o trajeto"</string>
     <string name="zen_mode_trigger_title_generic" msgid="1347753445938095789">"Configurações do app"</string>
     <string name="zen_mode_trigger_summary_settings_in_app" msgid="4860667191183702601">"Informações e configurações em <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
     <string name="zen_mode_trigger_summary_managed_by_app" msgid="8631011868193102098">"Gerenciado por <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
@@ -5815,7 +5815,7 @@
     <string name="primary_sim_calls_title" msgid="4961189133582615685">"Ligações"</string>
     <string name="primary_sim_texts_title" msgid="1287584042733097749">"Mensagens de texto"</string>
     <string name="primary_sim_automatic_data_title" msgid="1265528923229642480">"Troca de dados automática"</string>
-    <string name="primary_sim_automatic_data_msg" msgid="1612203837010785203">"Use dados de qualquer chip dependendo da cobertura e disponibilidade"</string>
+    <string name="primary_sim_automatic_data_msg" msgid="1612203837010785203">"Use dados dependendo da cobertura e disponibilidade dos chips"</string>
     <string name="sim_action_restart_dialog_title" msgid="3507413479633430120">"Reinicie para usar dois chips"</string>
     <string name="sim_action_restart_dialog_msg" msgid="4737611046767629774">"Para usar dois chips ao mesmo tempo, reinicie o dispositivo e ative-os"</string>
     <string name="sim_action_restart_dialog_cancel" msgid="665560106686565624">"Usar apenas a operadora <xliff:g id="CARRIER_NAME">%1$s</xliff:g>"</string>
@@ -6310,7 +6310,7 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"Compartilhamento de áudio"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"Compartilhar áudio"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"Ligações e alarmes"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"Permita que as pessoas ouçam suas mídias junto com você. Elas precisarão de fones de ouvido próprios com LE Audio."</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"Permita que as pessoas ouçam seus áudios junto com você. Elas precisarão de fones de ouvido próprios com LE Audio."</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"Dispositivos portáteis de mídia ativos"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"Áudio de chamadas"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"Reproduzir apenas no <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
@@ -6788,7 +6788,7 @@
     <string name="auracast_toast_stream_added" msgid="125443245267176297">"Stream de áudio adicionado"</string>
     <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"Stream de áudio interrompido"</string>
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"Stream de áudio encerrado"</string>
-    <string name="personal_context_dashboard_title" msgid="4525710288122371983">"Assistência Proativa"</string>
+    <string name="personal_context_dashboard_title" msgid="4525710288122371983">"Assistência proativa"</string>
     <string name="personal_context_dashboard_summary" msgid="8688449343344761879">"Sugestões personalizadas no momento certo"</string>
     <string name="personal_context_settings_summary" msgid="9191666604626251274">"Você pode usar a Assistência Proativa para receber sugestões personalizadas no momento certo. A Assistência Proativa pode acessar informações como:"</string>
     <string name="personal_context_intro_screen_content" msgid="7598453372161761748">"O que aparece na tela"</string>

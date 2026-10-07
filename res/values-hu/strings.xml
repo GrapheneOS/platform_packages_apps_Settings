@@ -1465,7 +1465,7 @@
     <string name="night_display_not_currently_on" msgid="6600205753103093827">"Éjszakai fény kikapcsolva"</string>
     <string name="twilight_mode_location_off_dialog_message" msgid="4559150893687124801">"A napnyugta és a napkelte időpontjának meghatározásához az eszköz helyadataira van szükség."</string>
     <string name="twilight_mode_launch_location" msgid="7799112373591153956">"Helybeállítások"</string>
-    <string name="twilight_mode_pending_location" msgid="6829434234071614405">"A helyszolgáltatások aktívak. A ütemezés a helymeghatározás után aktiválódik."</string>
+    <string name="twilight_mode_pending_location" msgid="6829434234071614405">"A helyszolgáltatások aktívak. Az ütemezés a helymeghatározás után aktiválódik."</string>
     <string name="dark_ui_activation_on_manual" msgid="1541006734577325234">"Bekapcsolás most"</string>
     <string name="dark_ui_activation_off_manual" msgid="2395333709291250065">"Kikapcsolás most"</string>
     <string name="dark_ui_activation_on_auto" msgid="4824339634784765049">"Bekapcsolás napkeltéig"</string>
@@ -4038,7 +4038,7 @@
     <string name="zen_mode_settings_schedules_summary" msgid="2047688589286811617">"{count,plural, =0{Nincs}=1{1 ütemezés beállítva}other{# ütemezés beállítva}}"</string>
     <string name="zen_mode_settings_title" msgid="682676757791334259">"Ne zavarjanak"</string>
     <string name="zen_modes_list_title" msgid="4796033710444068729">"Módok"</string>
-    <string name="zen_modes_list_intro" msgid="1879511587535247228">"Minimalizálja a zavaró tényezőket, és összpontosítsa figyelmét a különböző módokkal, legyen szó alvásról, munkáról, vezetésről vagy bármiről ezek mellett."</string>
+    <string name="zen_modes_list_intro" msgid="1879511587535247228">"Minimalizálja a zavaró tényezőket, és összpontosítsa figyelmét a különböző módokkal, legyen szó többek között alvásról, munkáról vagy vezetésről."</string>
     <string name="zen_modes_add_mode" msgid="5926457160307593664">"Saját mód létrehozása"</string>
     <string name="zen_mode_settings_summary" msgid="6040862775514495191">"Értesítés fogadása csak fontos személyektől és alkalmazásoktól"</string>
     <string name="zen_mode_select_schedule" msgid="663163931596092952">"Állítson be ütemezést"</string>
@@ -4055,7 +4055,7 @@
     <string name="zen_mode_new_option_custom" msgid="1060993879440003341">"Egyéni"</string>
     <string name="zen_mode_action_activate" msgid="4832626715234966484">"Bekapcsolás most"</string>
     <string name="zen_mode_action_deactivate" msgid="5922468877447186921">"Kikapcsolás"</string>
-    <string name="zen_mode_enable_switch" msgid="5294656516190730364">"A(z) <xliff:g id="MODE">%1$s</xliff:g> engedélyezése"</string>
+    <string name="zen_mode_enable_switch" msgid="5294656516190730364">"A(z) <xliff:g id="MODE">%1$s</xliff:g> mód engedélyezése"</string>
     <string name="zen_mode_not_found_text" msgid="692090778655810329">"Mód nem található"</string>
     <string name="zen_mode_slice_subtitle" msgid="6849372107272604160">"A megszakítások korlátozása"</string>
     <string name="zen_mode_setup_page_summary" msgid="7568908001205193154">"Megszakító vagy zavaró tényezők kizárása"</string>
@@ -6310,7 +6310,7 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"Hang megosztása"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"Hang megosztása"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"Hívások és riasztások"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"Lehetővé teheti, hogy mások Önnel együtt hallgassák az Ön médiatartalmát. A hallgatóknak saját, alacsony energiaszintű hangátvitelre képes fejhallgatóra van szükségük."</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"Lehetővé teheti, hogy mások Önnel együtt hallgassák az Ön hanganyagát. A hallgatóknak saját, alacsony energiaszintű hangátvitelre képes fejhallgatóra van szükségük."</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"Aktív médiaeszközök"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"Hívás hangja"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"Lejátszás csak ezen: <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>

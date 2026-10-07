@@ -2731,7 +2731,7 @@
     <string name="accessibility_setting_item_control_timeout_title" msgid="440329006568158530">"Time to take action"</string>
     <string name="accessibility_control_timeout_about_title" msgid="4623566336931917463">"About time to take action"</string>
     <string name="accessibility_control_timeout_footer_learn_more_content_description" msgid="7670936958864741134">"Learn more about time to take action"</string>
-    <string name="accessibility_control_timeout_preference_summary" msgid="4037051091059316310">"This timing preference isn’t supported by all apps"</string>
+    <string name="accessibility_control_timeout_preference_summary" msgid="4037051091059316310">"This timing preference isn\'t supported by all apps"</string>
     <string name="accessibility_control_timeout_preference_intro_text" msgid="1398116710556762245">"Choose how long to show temporary messages that ask you to take action"</string>
     <string name="accessibility_long_press_timeout_preference_title" msgid="5237764682976688855">"Touch and hold delay"</string>
     <string name="accessibility_long_press_timeout_option_short" msgid="8850261347613740070">"Short"</string>
@@ -6310,7 +6310,7 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"Audio sharing"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"Share audio"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"Calls and alarms"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"Let people listen to your media along with you. Listeners need their own LE Audio headphones."</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"Let people listen to your audio along with you. Listeners need their own LE Audio headphones."</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"Active media devices"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"Call audio"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"Play only on <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>

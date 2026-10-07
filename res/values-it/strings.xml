@@ -724,7 +724,7 @@
     <string name="private_space_setup_title" msgid="2272968244329821450">"Spazio privato"</string>
     <string name="private_space_hide_apps_summary" msgid="4418722947376042418">"Nascondi o blocca le app private in uno spazio separato. Usa un Account Google dedicato per una maggiore sicurezza."</string>
     <string name="private_space_setup_sub_header" msgid="550476876393954356">"Come funziona"</string>
-    <string name="private_space_separate_account_text" msgid="790319706810190320"><b>"Crea un Account Google per il tuo spazio"</b>\n"L\'utilizzo di un account dedicato consente di interrompere la sincronizzazione di file, foto e email al di fuori del tuo spazio"</string>
+    <string name="private_space_separate_account_text" msgid="790319706810190320"><b>"Crea un Account Google per il tuo spazio"</b>\n"L\'utilizzo di un account dedicato consente di interrompere la sincronizzazione di file, foto ed email al di fuori del tuo spazio"</string>
     <string name="private_space_protected_lock_text" msgid="9123250938334372735"><b>"Imposta un blocco"</b>\n"Blocca il tuo spazio per impedire ad altre persone di aprirlo"</string>
     <string name="private_space_install_apps_text" msgid="8072027796190028830"><b>"Installa le app"</b>\n"Installa le app che vuoi mantenere private nel tuo spazio"</string>
     <string name="private_space_keep_in_mind_text" msgid="7721081172657563800">"Aspetti da considerare"</string>
@@ -2365,9 +2365,9 @@
     <string name="gesture_button_next" msgid="695288092704187356">"Avanti"</string>
     <string name="gesture_button_restart" msgid="1895850891992530133">"Ricomincia"</string>
     <string name="gesture_button_done" msgid="6387900351203032188">"Fine"</string>
-    <string name="action_corner_title" msgid="7411160165577367757">"Personalizza le scorciatoie degli angoli"</string>
+    <string name="action_corner_title" msgid="7411160165577367757">"Personalizza le scorciatoie negli angoli"</string>
     <string name="action_corner_summary" msgid="695618538930535335">"Usa i cursori per spostarti nel sistema"</string>
-    <string name="action_corner_intro" msgid="2170609118659718140">"Scegli le seguenti aree per personalizzare le scorciatoie degli angoli"</string>
+    <string name="action_corner_intro" msgid="2170609118659718140">"Scegli le seguenti aree per personalizzare le scorciatoie negli angoli"</string>
     <string name="action_corner_bottom_left_title" msgid="2857258272736432174">"Angolo inferiore sinistro"</string>
     <string name="action_corner_bottom_right_title" msgid="7222233500548465684">"Angolo inferiore destro"</string>
     <string name="action_corner_top_left_title" msgid="4633975226092344210">"Angolo superiore sinistro"</string>
@@ -2492,7 +2492,7 @@
     <string name="color_contrast_about_title" msgid="5939566801408667867">"Info sul contrasto di colore"</string>
     <string name="accessibility_turn_screen_darker_title" msgid="5986223133285858349">"Scurisci lo schermo"</string>
     <string name="interaction_control_category_title" msgid="2696474616743882372">"Controlli di interazione"</string>
-    <string name="accessibility_tap_assistance_title" msgid="1058913033421048284">"Controlli basati sul tempo"</string>
+    <string name="accessibility_tap_assistance_title" msgid="1058913033421048284">"Controlli dei tempi"</string>
     <string name="accessibility_tap_assistance_subtext" msgid="1805279944665087799">"Ritardo tocco e pressione, tempo per agire"</string>
     <string name="accessibility_system_controls_title" msgid="6403287349518987624">"Controlli di sistema"</string>
     <string name="accessibility_system_controls_subtext" msgid="2722046038429586174">"Modalità di navigazione, modalità a una mano, rotazione dello schermo"</string>
@@ -3159,7 +3159,7 @@
     <string name="battery_saver_turn_on_automatically_title" msgid="7857393318205740864">"Attiva automaticamente"</string>
     <string name="battery_saver_turn_on_automatically_never" msgid="6194649389871448663">"Mai"</string>
     <string name="battery_saver_turn_on_automatically_pct" msgid="4294335680892392449">"al seguente livello di carica: <xliff:g id="PERCENT">%1$s</xliff:g>"</string>
-    <string name="battery_percentage" msgid="1779934245963043490">"Percentuale batteria"</string>
+    <string name="battery_percentage" msgid="1779934245963043490">"Percentuale della batteria"</string>
     <string name="battery_percentage_description" msgid="2321465139126125541">"Mostra la percentuale di carica della batteria nella barra di stato"</string>
     <string name="battery_usage_chart_graph_hint_last_full_charge" msgid="6570336408060566877">"Livello della batteria dall\'ultima ricarica completa"</string>
     <string name="battery_usage_chart_graph_hint" msgid="9182079098173323005">"Livello della batteria nelle ultime 24 ore"</string>
@@ -5082,7 +5082,7 @@
     <string name="admin_profile_owner_user_message" msgid="4929926887231544950">"L\'amministratore può monitorare e gestire le app e i dati associati all\'utente, inclusi accesso aziendale, impostazioni, autorizzazioni, attività di rete e informazioni sulla posizione del dispositivo."</string>
     <string name="admin_device_owner_message" msgid="5503131744126520590">"L\'amministratore può monitorare e gestire le app e i dati associati al dispositivo, inclusi accesso aziendale, impostazioni, autorizzazioni, attività di rete e informazioni sulla posizione del dispositivo."</string>
     <string name="admin_financed_message" msgid="1156197630834947884">"L\'amministratore del tuo dispositivo è in grado di accedere ai dati associati a questo dispositivo, di gestire le app e di modificare le impostazioni del dispositivo."</string>
-    <string name="disabled_by_advanced_protection_title" msgid="9051476417559262469">"Limitato dalla protezione avanzata"</string>
+    <string name="disabled_by_advanced_protection_title" msgid="9051476417559262469">"Azione limitata dalla protezione avanzata"</string>
     <string name="disabled_by_advanced_protection_setting_is_on_message" msgid="4242986779932956593">"Per motivi di sicurezza, la protezione avanzata richiede che questa impostazione rimanga attivata"</string>
     <string name="disabled_by_advanced_protection_setting_is_off_message" msgid="7777487013672230696">"Per motivi di sicurezza, la protezione avanzata richiede che questa impostazione rimanga disattivata"</string>
     <string name="disabled_by_advanced_protection_action_message" msgid="7164789633582857150">"Per motivi di sicurezza, la protezione avanzata impedisce di eseguire questa azione"</string>
@@ -5933,7 +5933,7 @@
     <string name="sim_combination_warning_notification_title" msgid="1365401631492986487">"Problema con la combinazione di SIM"</string>
     <string name="dual_cdma_sim_warning_notification_summary" msgid="2826474790710586487">"L\'uso di <xliff:g id="OPERATOR_NAMES">%1$s</xliff:g> potrebbe limitare la funzionalità. Tocca per avere ulteriori informazioni."</string>
     <string name="dual_cdma_sim_warning_notification_channel_title" msgid="1049161096896074364">"Combinazione di SIM"</string>
-    <string name="work_policy_privacy_settings" msgid="2702644843505242596">"Informazioni sulle norme di lavoro"</string>
+    <string name="work_policy_privacy_settings" msgid="2702644843505242596">"Informazioni sulla policy di lavoro"</string>
     <string name="work_policy_privacy_settings_summary" msgid="690118670737638405">"Impostazioni gestite dall\'amministratore IT"</string>
     <string name="track_frame_time_keywords" msgid="7885340257945922239">"GPU"</string>
     <string name="enable_16k_pages" msgid="1758111531461408337">"Avvia con dimensione pagina 16 kB"</string>
@@ -6310,7 +6310,7 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"Condivisione audio"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"Condividi audio"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"Chiamate e sveglie"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"Consenti alle persone di ascoltare con te i tuoi contenuti multimediali. Chi ascolta i contenuti con te deve avere le sue cuffie LE audio."</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"Consenti alle persone di ascoltare con te i tuoi contenuti audio. Chi ascolta i contenuti con te deve avere le sue cuffie LE audio."</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"Dispositivi multimediali attivi"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"Audio della chiamata"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"Riproduci solo su <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
@@ -6441,7 +6441,7 @@
     <string name="contacts_storage_first_time_add_account_message" msgid="5161093169928132323">"Aggiungi un account per iniziare"</string>
     <string name="contacts_storage_account_category_title" msgid="6427149157377815586">"Dove salvare i contatti"</string>
     <string name="search_gesture_feature_title" msgid="7037117019612710960">"Cerchia e Cerca"</string>
-    <string name="search_gesture_feature_summary" msgid="1793056495030564014">"Tocca e tieni premuto il pulsante Home o la barra di navigazione per eseguire una ricerca usando i contenuti sullo schermo"</string>
+    <string name="search_gesture_feature_summary" msgid="1793056495030564014">"Tocca e tieni premuto il pulsante Home o la linea di navigazione per fare una ricerca usando i contenuti sullo schermo"</string>
     <string name="search_gesture_feature_summary_desktop" msgid="6425486443697126983">"Tieni premuto il pulsante Azione sulla barra delle app o premi il tasto Azione + A per eseguire una ricerca usando i contenuti sullo schermo"</string>
     <string name="device_detail_icon_content_description" msgid="6699151424374841937">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>. Configura i dettagli del dispositivo."</string>
     <string name="supervision_settings_title" msgid="8507163323870367711">"Controllo genitori"</string>
@@ -6799,7 +6799,7 @@
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"Il dispositivo deve supportare Assistenza Proattiva"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"Assistenza Proattiva non è disponibile su questo dispositivo"</string>
     <string name="personal_context_app_inclusion_title" msgid="3322663249668785785">"Usa i contenuti delle app per i suggerimenti"</string>
-    <string name="personal_context_app_inclusion_summary" msgid="2751333015847548864">"Scegli le app che possono condividere contenuti sullo schermo e notifiche con Assistenza Proattiva per i suggerimenti"</string>
+    <string name="personal_context_app_inclusion_summary" msgid="2751333015847548864">"Scegli le app che possono condividere le notifiche e i contenuti sullo schermo con Assistenza Proattiva per i suggerimenti"</string>
     <string name="personal_context_assistant_apps_category_title" msgid="4094106549653602173">"App di assistenza"</string>
     <string name="personal_context_default_assistant_title" msgid="910114882543691078">"Assistente digitale predefinito"</string>
     <string name="personal_context_default_assistant_summary" msgid="5601414948287255906">"Cambia l\'assistente digitale predefinito"</string>

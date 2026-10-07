@@ -368,7 +368,7 @@
     <string name="date_time_set_timezone_title" msgid="790404320569600222">"Ajavöönd"</string>
     <string name="home_time_zone_title" msgid="3824736095532816255">"Kodune ajavöönd"</string>
     <string name="home_time_zone_select_title" msgid="9158012099148340770">"Valige ajavöönd"</string>
-    <string name="home_time_zone_summary" msgid="1494773352044636274">"Määrake kodune ajavöönd, kui viibite eemal."</string>
+    <string name="home_time_zone_summary" msgid="1494773352044636274">"Määrake kodune ajavöönd, kui viibite eemal"</string>
     <string name="use_home_time_zone_title" msgid="8026361707497256390">"Kasuta kodust ajavööndit"</string>
     <string name="suggestions_category_title" msgid="669819615912272575">"Soovitused"</string>
     <string name="date_time_set_timezone" msgid="2915125337941495746">"Ajavööndi valimine"</string>
@@ -393,7 +393,7 @@
     <string name="lock_after_timeout" msgid="8682769000437403444">"Lukusta pärast ekraani ajalõppu"</string>
     <string name="lock_after_timeout_summary" msgid="4869265514658147304">"<xliff:g id="TIMEOUT_STRING">%1$s</xliff:g> pärast ajalõppu"</string>
     <string name="lock_immediately_summary_with_exception" msgid="40819611828339044">"Kohe pärast ajalõppu, v.a siis, kui <xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g> hoiab seadme avatuna."</string>
-    <string name="lock_after_timeout_summary_with_exception" msgid="3441806647509073124">"<xliff:g id="TIMEOUT_STRING">%1$s</xliff:g> pärast ajalõppu, v.a siis, kui <xliff:g id="TRUST_AGENT_NAME">%2$s</xliff:g> hoiab seadme avatuna."</string>
+    <string name="lock_after_timeout_summary_with_exception" msgid="3441806647509073124">"<xliff:g id="TIMEOUT_STRING">%1$s</xliff:g> pärast ajalõppu, v.a siis, kui <xliff:g id="TRUST_AGENT_NAME">%2$s</xliff:g> hoiab seadme avatuna"</string>
     <string name="owner_info_settings_title" msgid="3555626140700093017">"Teksti lisamine lukustuskuvale"</string>
     <string name="owner_info_settings_summary" msgid="347238313388083297">"Puudub"</string>
     <string name="owner_info_settings_edit_text_hint" msgid="841926875876050274">"Nt Martini Android."</string>
@@ -417,7 +417,7 @@
     <string name="security_dashboard_summary" msgid="7571035662779425918">"Ekraanilukk, Leia mu seade, rakenduse turvalisus"</string>
     <string name="safety_center_title" msgid="7732397372178774777">"Turvalisus ja privaatsus"</string>
     <string name="safety_center_summary" msgid="3554867379951053869">"Rakenduste turvalisus, seadme lukustus, load"</string>
-    <string name="security_settings_face_preference_summary" msgid="6675126437396914838">"Nägu on lisatud"</string>
+    <string name="security_settings_face_preference_summary" msgid="6675126437396914838">"Nägu on lisatud."</string>
     <string name="security_settings_face_preference_summary_none" msgid="523320857738436024">"Seadistamine on vajalik"</string>
     <string name="security_settings_face_preference_summary_none_new" msgid="1963253146734002815">"Lisage nägu"</string>
     <string name="security_settings_face_preference_title_new" msgid="7680231874730796331">"Nägu"</string>
@@ -494,7 +494,7 @@
     <string name="security_settings_fingerprint_v2_enroll_introduction_message_setup" msgid="6255210343107484206">"Kui näete seda ikooni, kasutage autentimiseks (nt rakendustesse sisselogimisel või ostude kinnitamisel) oma sõrmejälge"</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_title_1" msgid="4360262371633254407">"Pidage meeles"</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_title_2" msgid="2580899232734177771">"Kuidas see toimib?"</string>
-    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_2" msgid="5909924864816776516">"Sõrmejäljega avamise funktsioon loob teie sõrmejäljest kordumatu mudeli, mille abil teie isik kinnitada. Sõrmejäljemudeli loomiseks jäädvustate seadistamise ajal kujutised oma sõrmejäljest eri asendites."</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_2" msgid="5909924864816776516">"Sõrmejäljega avamise funktsioon loob teie sõrmejäljest kordumatu mudeli, mille abil teie isik kinnitada. Sõrmejäljemudeli loomiseks jäädvustate seadistamise ajal pildid oma sõrmejäljest eri asendites."</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_2" msgid="3493356605815124807">"Sõrmejäljega avamise funktsioon loob teie lapse sõrmejäljest kordumatu mudeli, mille abil tema isik kinnitada. Sõrmejäljemudeli loomiseks jäädvustatakse seadistamise ajal kujutised tema sõrmejäljest eri asendites."</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_6" msgid="5314031490467481499">"Parimate tulemuste jaoks kasutage ekraanikaitset, millel on sertifikaat Made for Google. Teiste ekraanikaitsmetega ei pruugi teie sõrmejälg toimida."</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_6" msgid="3563942520716110478">"Parimate tulemuste jaoks kasutage ekraanikaitset, millel on sertifikaat Made for Google. Teiste ekraanikaitsetega ei pruugi teie lapse sõrmejälg toimida."</string>
@@ -722,10 +722,10 @@
     <string name="private_space_cancel_label" msgid="379259667396956886">"Tühista"</string>
     <string name="private_space_setup_button_label" msgid="2094882154623560585">"Seadistamine"</string>
     <string name="private_space_setup_title" msgid="2272968244329821450">"Privaatne ruum"</string>
-    <string name="private_space_hide_apps_summary" msgid="4418722947376042418">"Peitke või lukustage privaatsed rakendused eraldi ruumis. Lisaturvalisuse jaoks kasutage spetsiaalselt Google\'i kontot."</string>
+    <string name="private_space_hide_apps_summary" msgid="4418722947376042418">"Peitke või lukustage privaatsed rakendused eraldi ruumi. Lisaturvalisuse jaoks kasutage spetsiaalset Google\'i kontot."</string>
     <string name="private_space_setup_sub_header" msgid="550476876393954356">"Kuidas see toimib?"</string>
     <string name="private_space_separate_account_text" msgid="790319706810190320"><b>"Looge oma ruumi jaoks Google\'i konto"</b>\n"Eraldi Google\'i konto kasutamine aitab vältida sünkroonitud failide, fotode ja meilide kuvamist väljaspool teie ruumi."</string>
-    <string name="private_space_protected_lock_text" msgid="9123250938334372735"><b>"Luku seadistamine"</b>\n"Lukustage oma ruum, et teised ei saaks seda avada."</string>
+    <string name="private_space_protected_lock_text" msgid="9123250938334372735"><b>"Seadistage lukk"</b>\n"Lukustage oma ruum, et teised ei saaks seda avada."</string>
     <string name="private_space_install_apps_text" msgid="8072027796190028830"><b>"Installige rakendused"</b>\n"Installige rakendused, mille soovite oma ruumis privaatsena hoida."</string>
     <string name="private_space_keep_in_mind_text" msgid="7721081172657563800">"Pidage meeles"</string>
     <string name="private_space_apps_stopped_text" msgid="4034574118911250169"><b>"Ruumi lukustamisel peatatakse rakendused"</b>\n"Kui lukustate oma ruumi, peatatakse teie ruumis olevad rakendused ja te ei saa neilt märguandeid."</string>
@@ -1920,7 +1920,7 @@
     <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"Kui teie seadme asukoht on saadaval, võidakse seda kasutada teie ajavööndi seadistamiseks"</string>
     <string name="time_notifications_title" msgid="8654754577463543558">"Märguanded"</string>
     <string name="time_zone_notifications_category_title" msgid="673306221965428960">"Üldine"</string>
-    <string name="time_notifications_summary" msgid="5669901692108499323">"Saate märguande, kui teie kellaaeg automaatselt muutub."</string>
+    <string name="time_notifications_summary" msgid="5669901692108499323">"Saate märguande, kui teie kellaaeg automaatselt muutub"</string>
     <string name="time_zone_change_notifications_toggle_title" msgid="1043535997768918630">"Ajavööndi muutus"</string>
     <string name="time_zone_change_notifications_toggle_summary" msgid="3262043415408639456">"Saate ajavööndi automaatse värskendamise korral märguande"</string>
     <string name="keywords_time_notification_category" msgid="2835103450233237372">"märguanne, aeg, vöönd, ajavöönd"</string>
@@ -2038,7 +2038,7 @@
     <string name="lockpattern_settings_enable_visible_pattern_title_profile" msgid="5138189101808127489">"Muuda profiilimuster nähtavaks"</string>
     <string name="lockpattern_settings_enable_tactile_feedback_title" msgid="2273374883831956787">"Vibreeri puudutamisel"</string>
     <string name="lockpattern_settings_enable_power_button_instantly_locks" msgid="1638619728773344099">"Lukusta toitenupu vajutamisel"</string>
-    <string name="lockpattern_settings_power_button_instantly_locks_summary" msgid="2202430156268094229">"Välja arvatud siis, kui <xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g> hoiab seadet avatuna."</string>
+    <string name="lockpattern_settings_power_button_instantly_locks_summary" msgid="2202430156268094229">"Välja arvatud siis, kui <xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g> hoiab seadet avatuna"</string>
     <string name="lockpattern_settings_choose_lock_pattern" msgid="2193588309557281466">"Määra avamismuster"</string>
     <string name="lockpattern_settings_change_lock_pattern" msgid="7614155083815661347">"Muuda avamismustrit"</string>
     <string name="lockpattern_settings_help_how_to_record" msgid="2093801939046625774">"Kuidas joonistada avamismustrit"</string>
@@ -2528,7 +2528,7 @@
     <string name="bt_force_service_discovery_title" msgid="4035113413487236062">"Teenuste avastamise sundimine"</string>
     <string name="bt_force_service_discovery_summary" msgid="6978752955602579845">"GATT-andmebaasi jäädvustamine juhtmevaba side logides"</string>
     <string name="talkback_title" msgid="8756080454514251327">"TalkBack"</string>
-    <string name="talkback_summary" msgid="5820927220378864281">"Peamiselt pimedatele ja halva nägemisega inimestele mõeldud ekraanilugeja"</string>
+    <string name="talkback_summary" msgid="5820927220378864281">"Peamiselt pimedatele ja vaegnägijatele mõeldud ekraanilugeja"</string>
     <string name="select_to_speak_summary" msgid="1995285446766920925">"Ekraanil olevate üksuste ettelugemise kuulmiseks puudutage neid."</string>
     <string name="accessibility_captioning_title" msgid="4561871958958925225">"Subtiitrite eelistused"</string>
     <string name="accessibility_captioning_about_title" msgid="3542171637334191563">"Subtiitrite eelistuste teave"</string>
@@ -2545,14 +2545,14 @@
     <string name="accessibility_magnification_cursor_following_center_full_screen" msgid="3538627346302616503">"Täisekraani suurendusel hiirekursorit liigutades püsib kursor ekraanikuva keskel."</string>
     <string name="accessibility_magnification_cursor_following_edge_full_screen" msgid="1917891800108847319">"Täisekraani suurendusel hiirekursorit liigutades liigub ekraanikuva siis, kui kursor puudutab ekraanikuva serva."</string>
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"Järgnemine teksti sisestamisele"</string>
-    <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"Luup liigub teksti sisestamisel tekstiga kaasa."</string>
+    <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"Luup liigub teksti sisestamisel tekstiga kaasa"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"Klaviatuuri fookuse jälgimine"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_summary" msgid="2379353603675828805">"Luup jälgib klaviatuuril navigeerimisel fokuseeritud üksust"</string>
     <string name="accessibility_screen_magnification_nav_ime_title" msgid="8804501318161774285">"Klaviatuuri suurendamine"</string>
-    <string name="accessibility_screen_magnification_nav_ime_summary" msgid="2102651227079047801">"Täisekraani suurenduse kasutamisel suumige klaviatuurile sisse, et emotikone ja tähti näha."</string>
+    <string name="accessibility_screen_magnification_nav_ime_summary" msgid="2102651227079047801">"Täisekraani suurenduse kasutamisel suumige klaviatuurile sisse, et emotikone ja tähti näha"</string>
     <string name="accessibility_screen_magnification_nav_ime_unavailable_summary" msgid="2248787024685382054">"Ekraani osalise suurendamise korral pole saadaval"</string>
     <string name="accessibility_screen_magnification_always_on_title" msgid="3814297443759580936">"Jäta rakenduste vahetamise ajal sisselülitatuks"</string>
-    <string name="accessibility_screen_magnification_always_on_summary" msgid="642275893256862796">"Luup jääb sisselülitatuks ja suumib välja, kui rakendusi vahetate."</string>
+    <string name="accessibility_screen_magnification_always_on_summary" msgid="642275893256862796">"Luup jääb sisselülitatuks ja suumib välja, kui rakendusi vahetate"</string>
     <string name="accessibility_screen_magnification_always_on_unavailable_summary" msgid="3844732482037416038">"Pole saadaval, kui suurendatakse ainult osa ekraanist"</string>
     <string name="accessibility_screen_magnification_joystick_title" msgid="1803769708582404964">"Juhtkang"</string>
     <string name="accessibility_screen_magnification_joystick_summary" msgid="4640300148573982720">"Aktiveerige ja liigutage luupi ekraanikuval oleva juhtkangiga. Puudutage pikalt, seejärel lohistage juhtkangi, et luupi juhtida. Puudutage ja lohistage, et juhtkangi ennast liigutada."</string>
@@ -2627,7 +2627,7 @@
     <string name="accessibility_tutorial_dialog_button" msgid="2031773187678948436">"Selge"</string>
     <string name="accessibility_tutorial_dialog_link_button" msgid="13364319079385020">"Nupu kohandamine"</string>
     <string name="accessibility_tutorial_dialog_configure_software_shortcut_type" msgid="8041105223988170653">"Rohkem valikuid"</string>
-    <string name="accessibility_shortcut_title" msgid="8125867833704517463">"Funktsiooni <xliff:g id="SERVICE">%1$s</xliff:g> otsetee"</string>
+    <string name="accessibility_shortcut_title" msgid="8125867833704517463">"<xliff:g id="SERVICE">%1$s</xliff:g> – otsetee"</string>
     <string name="accessibility_shortcut_edit_summary_software" msgid="48978719406821294">"juurdepääsetavuse nupp"</string>
     <string name="accessibility_shortcut_edit_summary_software_gesture" msgid="7346399253904683940">"juurdepääsetavuse liigutus"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture" msgid="8078659880723370597">"Pühkige kahe sõrmega üles"</string>
@@ -2712,7 +2712,7 @@
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"Ava laiendatud tumeda teema seaded"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_header_description" msgid="7803346084270796410">"Laiendatud tume teema tumendab automaatselt rohkem rakendusi, et loetavust parandada.\n\nLaiendatud tumeda teema kasutamiseks hoidke rakenduse lüliti sees. Kui rakendust ei kuvata õigesti, lülitage selle lüliti välja, et kasutada rakenduse enda teemat."</string>
     <string name="accessibility_disable_animations" msgid="2993529829457179058">"Eemalda animatsioonid"</string>
-    <string name="accessibility_disable_animations_summary" msgid="5828228669556554565">"Ekraanikuval liikumise vähendamine"</string>
+    <string name="accessibility_disable_animations_summary" msgid="5828228669556554565">"Vähenda ekraanikuval liikumist"</string>
     <string name="accessibility_text_cursor_blink_rate_title" msgid="2560387611012958520">"Tekstikursori vilkumine"</string>
     <string name="accessibility_text_cursor_blink_rate_summary" msgid="6629885087638846245">"Reguleerige kursori vilkumiskiirust või lülitage vilkumine välja. Ei ole kõigis rakendustes või veebisaitidel alati toetatud."</string>
     <string name="accessibility_text_cursor_blink_rate_slower_desc" msgid="5255697869959801747">"Vähenda vilkumiskiirust"</string>
@@ -2733,7 +2733,7 @@
     <string name="accessibility_control_timeout_footer_learn_more_content_description" msgid="7670936958864741134">"Lisateave toimingu tegemiseks antud aja kohta"</string>
     <string name="accessibility_control_timeout_preference_summary" msgid="4037051091059316310">"Seda ajastamiseelistust kõikides rakendustes ei toetata."</string>
     <string name="accessibility_control_timeout_preference_intro_text" msgid="1398116710556762245">"Valige, kui kaua kuvatakse ajutisi sõnumeid, milles teil palutakse midagi teha."</string>
-    <string name="accessibility_long_press_timeout_preference_title" msgid="5237764682976688855">"Puute ja hoidmise viide"</string>
+    <string name="accessibility_long_press_timeout_preference_title" msgid="5237764682976688855">"Puudutamise ja hoidmise viide"</string>
     <string name="accessibility_long_press_timeout_option_short" msgid="8850261347613740070">"Lühike"</string>
     <string name="accessibility_long_press_timeout_option_medium" msgid="8887553723343603449">"Keskmine"</string>
     <string name="accessibility_long_press_timeout_option_long" msgid="5174318185201698155">"Pikk"</string>
@@ -2884,7 +2884,7 @@
     <string name="accessibility_shortcuts_settings_title" msgid="974740249671825145">"Juurdepääsetavuse otseteed"</string>
     <string name="accessibility_shortcuts_settings_subtext" msgid="3870836550836457943">"Juurdepääsetavusnupp, helitugevusklahvide otsetee"</string>
     <string name="enable_quick_setting" msgid="6648073323202243604">"Kuva kiirseadetes"</string>
-    <string name="color_correction_main_switch_summary" msgid="1701659341179678156">"Kohandab värvide kuvamist, et aidata värvipimeduse korral."</string>
+    <string name="color_correction_main_switch_summary" msgid="1701659341179678156">"Kohandab värvide kuvamist, et aidata värvipimeduse korral"</string>
     <string name="color_correction_type_title" msgid="4441249620682402155">"Korrigeerimise tüübid"</string>
     <string name="color_correction_footer_description" msgid="3958869461309708701">"Värvide korrigeerimine muudab ekraani värve, et aidata eristada erinevaid toone. Funktsioon on mõeldud värvipimedatele ja mitte üldiseks ekraani täiustamiseks."</string>
     <string name="color_correction_preview_photo_title" msgid="4173292346780437725">"Näidisfoto"</string>
@@ -2905,11 +2905,11 @@
     <string name="daltonizer_saturation_unavailable_summary" msgid="8319753055567798775">"Pole saadaval halltoonide režiimis ega siis, kui värvide korrigeerimine on keelatud."</string>
     <string name="color_correction_saturation_summary" msgid="2752944999786557187">"Korrigeerige, kuni näidispildid tunduvad teile selged."</string>
     <string name="daltonizer_mode_deuteranomaly_summary" msgid="391621040826073327">"Deuteranomaalia"</string>
-    <string name="color_correction_deuteranomaly_summary" msgid="7326255995969581916">"Eraldage kattuvad rohelised, punased ja pruunid toonid."</string>
+    <string name="color_correction_deuteranomaly_summary" msgid="7326255995969581916">"Eraldage kattuvad rohelised, punased ja pruunid toonid"</string>
     <string name="daltonizer_mode_protanomaly_summary" msgid="877971556622350648">"Protanomaalia"</string>
-    <string name="color_correction_protanomaly_summary" msgid="4148826634585649924">"Muutke tuhmid punased eredamaks ja eraldage need rohelistest toonidest."</string>
+    <string name="color_correction_protanomaly_summary" msgid="4148826634585649924">"Muutke tuhmid punased eredamaks ja eraldage need rohelistest toonidest"</string>
     <string name="daltonizer_mode_tritanomaly_summary" msgid="2428218320118180070">"Tritanomaalia"</string>
-    <string name="color_correction_tritanomaly_summary" msgid="2791971725081589145">"Eraldage kattuvad sinised, rohelised ja kollased toonid."</string>
+    <string name="color_correction_tritanomaly_summary" msgid="2791971725081589145">"Eraldage kattuvad sinised, rohelised ja kollased toonid"</string>
     <string name="color_correction_grayscale_summary" msgid="5896613192123512654">"Eemalda kõik värvid"</string>
     <string name="reduce_bright_colors_preference_title" msgid="2249314004651574997">"Eriti tume"</string>
     <string name="reduce_bright_colors_switch_title" msgid="1751678397884065312">"Muuda ekraanikuva eriti tumedaks"</string>
@@ -4170,7 +4170,7 @@
     <string name="notification_bundle_news_summary" msgid="2524877244105778120">"Populaarseimad lood, juhtkirjad ja muu"</string>
     <string name="notification_bundle_social_summary" msgid="1880042768055317701">"Meeldivaks märkimised, postitused ja muu"</string>
     <string name="notification_bundle_recs_summary" msgid="9200357300848343691">"Uudiskirjad, soovitatud meedia ja muu"</string>
-    <string name="notification_bundle_no_apps_desc" msgid="6357770877341582580">"Kõik rakendused kasutavad praegu märguannete korrastajat."</string>
+    <string name="notification_bundle_no_apps_desc" msgid="6357770877341582580">"Kõik rakendused kasutavad praegu märguannete korrastajat"</string>
     <string name="notification_ai_features_title" msgid="2241618579100257538">"AI-ga haldamine"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"Olekuriba"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"Süsteemi- ja märguandeikoonide juhtimine olekuribal"</string>
@@ -4259,7 +4259,7 @@
     <string name="lock_screen_notifs_redact_summary" msgid="1395483766035470612">"Kuva lukustatuna tundlik sisu"</string>
     <string name="lock_screen_notifs_redact_work" msgid="3833920196569208430">"Tööprofiili tundlikud märguanded"</string>
     <string name="lock_screen_notifs_redact_work_summary" msgid="3238238380405430156">"Kuva lukustatuna tööprofiili tundlik sisu"</string>
-    <string name="lock_screen_notifications_summary_show" msgid="6540443483088311328">"Kuva kogu märguande sisu"</string>
+    <string name="lock_screen_notifications_summary_show" msgid="6540443483088311328">"Kuvatakse kogu märguande sisu."</string>
     <string name="lock_screen_notifications_summary_hide" msgid="7837303171531166789">"Kuva tundlik sisu ainult avatud ekraaniluku korral"</string>
     <string name="lock_screen_notifications_summary_disable" msgid="3388290397947365744">"Ära kuva märguandeid üldse"</string>
     <string name="lock_screen_notifications_interstitial_message" msgid="6326229471276829730">"Mida soovite oma lukustuskuval näha?"</string>
@@ -4309,7 +4309,7 @@
     <string name="allow_interruption" msgid="5237201780159482716">"Luba katkestused"</string>
     <string name="allow_interruption_summary" msgid="9044131663518112543">"Rakendusel lubatakse heli esitada, vibreerida ja/või ekraanil hüpikmärguandeid kuvada"</string>
     <string name="notification_priority_title" msgid="5554834239080425229">"Prioriteetne"</string>
-    <string name="notification_channel_summary_priority" msgid="7225362351439076913">"Kuvatakse vestluste jaotise ülaosas hõljuva mullina ja lukustuskuval kuvatakse profiilipilt"</string>
+    <string name="notification_channel_summary_priority" msgid="7225362351439076913">"Kuvatakse vestluste jaotise ülaosas hõljuva mullina ja lukustuskuval kuvatakse profiilipilt."</string>
     <string name="convo_not_supported_summary" msgid="4285471045268268048">"<xliff:g id="APP_NAME">%1$s</xliff:g> ei toeta enamikku vestlusfunktsioone. Te ei saa vestluse prioriteeti määrata ja vestluseid ei kuvata hõljuvate mullidena."</string>
     <string name="notification_channel_summary_min" msgid="8823399508450176842">"Allatõmmatavas loendis ahendatakse märguanded ühele reale"</string>
     <string name="notification_channel_summary_low" msgid="5549662596677692000">"Ilma heli ja vibreerimiseta"</string>
@@ -4759,7 +4759,7 @@
     <string name="unused_apps_switch_summary_v2" msgid="3182898279622036805">"Eemalda load, kustuta ajutised failid, peata märguanded ja arhiivi rakendus"</string>
     <string name="task_continuity_category" msgid="3736049711007817178">"Toimingute järjepidevus"</string>
     <string name="continue_across_devices_switch" msgid="3276869201367526007">"Rakenduse toimingud"</string>
-    <string name="continue_across_devices_switch_summary" msgid="1967904656230859035">"Jätkake sujuvalt teistes seadmetes sealt, kus pooleli jäite."</string>
+    <string name="continue_across_devices_switch_summary" msgid="1967904656230859035">"Jätkake sujuvalt teistes seadmetes sealt, kus pooleli jäite"</string>
     <string name="filter_all_apps" msgid="6645539744080251371">"Kõik rakendused"</string>
     <string name="filter_enabled_apps" msgid="8868356616126759124">"Installitud rakendused"</string>
     <string name="filter_instant_apps" msgid="2292108467020380068">"Installimata avat. rakendused"</string>
@@ -5041,7 +5041,7 @@
     <string name="permit_write_settings" msgid="3113056800709924871">"Luba süsteemiseadete muutmine"</string>
     <string name="write_settings_description" msgid="1474881759793261146">"Luba võimaldab rakendusel muuta süsteemiseadeid."</string>
     <string name="external_source_switch_title" msgid="101571983954849473">"Luba sellest allikast"</string>
-    <string name="install_other_apps_summary" msgid="6008229173681761523">"Lubab sellel rakendusel installida teisi rakendusi."</string>
+    <string name="install_other_apps_summary" msgid="6008229173681761523">"Saate lubada sellel rakendusel installida teisi rakendusi."</string>
     <string name="external_source_always_allow" msgid="8295755876016144844">"Luba alati"</string>
     <string name="external_source_ask_every_time" msgid="3903100749829747758">"Küsi iga kord"</string>
     <string name="in_call_restricted_summary" msgid="714598201326562213">"Neid seadeid ei saa aktiivse kõne ajal muuta."</string>
@@ -5310,7 +5310,7 @@
     <string name="double_twist_for_camera_mode_summary" msgid="592503740044744951"></string>
     <string name="system_navigation_title" msgid="4890381153527184636">"Navigeerimisrežiim"</string>
     <string name="update_device_category_title" msgid="6588608879793647296">"Seadme värskendamine"</string>
-    <string name="interaction_category_title" msgid="5712424978503035872">"Suhtlus"</string>
+    <string name="interaction_category_title" msgid="5712424978503035872">"Interaktsioonid"</string>
     <string name="automation_intelligence_category_title" msgid="1154006517484412196">"Automaatika ja intellekt"</string>
     <string name="system_management_category_title" msgid="5405726452116686478">"Süsteemihaldus"</string>
     <string name="manage_data_category_title" msgid="1663320047422544008">"Andmete haldamine"</string>
@@ -5815,7 +5815,7 @@
     <string name="primary_sim_calls_title" msgid="4961189133582615685">"Kõned"</string>
     <string name="primary_sim_texts_title" msgid="1287584042733097749">"Tekstsõnumid"</string>
     <string name="primary_sim_automatic_data_title" msgid="1265528923229642480">"Automaatne andmeside vahetamine"</string>
-    <string name="primary_sim_automatic_data_msg" msgid="1612203837010785203">"Levialast ja saadavusest olenevalt kasutage mõlema SIM-i andmesidet"</string>
+    <string name="primary_sim_automatic_data_msg" msgid="1612203837010785203">"Levialast ja saadavusest olenevalt kasutage kummagi SIM-i andmesidet"</string>
     <string name="sim_action_restart_dialog_title" msgid="3507413479633430120">"Kahe SIM-i kasutamiseks taaskäivitage"</string>
     <string name="sim_action_restart_dialog_msg" msgid="4737611046767629774">"Kahe SIM-i korraga kasutamiseks taaskäivitage seade ja lülitage mõlemad SIM-id sisse"</string>
     <string name="sim_action_restart_dialog_cancel" msgid="665560106686565624">"Kasuta ainult pakkujat <xliff:g id="CARRIER_NAME">%1$s</xliff:g>"</string>
@@ -6187,7 +6187,7 @@
     <string name="reboot_dialog_reboot_now" msgid="235616015988522355">"Taaskäivita kohe"</string>
     <string name="reboot_dialog_reboot_later" msgid="4261717094186904568">"Taaskäivita hiljem"</string>
     <string name="bluetooth_details_spatial_audio_title" msgid="1368071116994002707">"Ruumiline heli"</string>
-    <string name="bluetooth_details_spatial_audio_summary" msgid="5026859623681482668">"Ühilduva meedia heli muutub ruumilisemaks."</string>
+    <string name="bluetooth_details_spatial_audio_summary" msgid="5026859623681482668">"Ühilduva meedia heli muutub ruumilisemaks"</string>
     <string name="bluetooth_details_head_tracking_title" msgid="5416972521040337799">"Pea jälgimine"</string>
     <string name="bluetooth_details_head_tracking_summary" msgid="3942238746595985395">"Heli muutub pead liigutades, et kõla oleks loomulikum"</string>
     <string name="bluetooth_details_audio_device_types_title" msgid="1889644189800180316">"Audioseadme tüüp"</string>
@@ -6310,12 +6310,12 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"Heli jagamine"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"Heli jagamine"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"Kõned ja äratused"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"Andke inimestele võimalus kuulata meediasisu koos teiega. Kuulajatel on vaja enda LE Audio kõrvaklappe."</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"Andke inimestele võimalus kuulata heli koos teiega. Kuulajatel on vaja enda LE Audio kõrvaklappe."</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"Aktiivsed meediaseadmed"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"Telefonikõne heliväljund"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"Esitatakse ainult seadmes <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
     <string name="audio_sharing_test_sound_title" msgid="6438868185641027763">"Testheli esitamine"</string>
-    <string name="audio_sharing_test_sound_description" msgid="4072462502371937399">"Kõik kuulajad peaksid seda kuulma"</string>
+    <string name="audio_sharing_test_sound_description" msgid="4072462502371937399">"Kõik kuulajad peaksid seda kuulma."</string>
     <string name="audio_sharing_stream_settings_title" msgid="1374391898689242036">"Helivoo seaded"</string>
     <string name="audio_sharing_stream_name_title" msgid="8156859441897180940">"Nimi"</string>
     <string name="audio_sharing_stream_password_title" msgid="7026649168165764602">"Parool"</string>
@@ -6798,7 +6798,7 @@
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"Ennetava abi kasutamine"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"Seade peab ennetava abi funktsiooni toetama."</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"Ennetav abi pole selles seadmes saadaval."</string>
-    <string name="personal_context_app_inclusion_title" msgid="3322663249668785785">"Kasuta soovituste jaoks rakenduse sisu"</string>
+    <string name="personal_context_app_inclusion_title" msgid="3322663249668785785">"Soovituste jaoks rakenduste sisu kasutamine"</string>
     <string name="personal_context_app_inclusion_summary" msgid="2751333015847548864">"Valige, millised rakendused saavad soovituste saamiseks ennetava abiga ekraanisisu ja märguandeid jagada."</string>
     <string name="personal_context_assistant_apps_category_title" msgid="4094106549653602173">"Assistendi rakendused"</string>
     <string name="personal_context_default_assistant_title" msgid="910114882543691078">"Digitaalse assistendi vaikerakendus"</string>

@@ -114,27 +114,27 @@
     <string name="bluetooth_audio_routing_footer_summary" msgid="410260713589309293">"Por defecto, a saída de audio determínaa cada aplicación"</string>
     <string name="bluetooth_audio_codec_default_selection" msgid="4753278792700664175">"Usar selección do sistema (opción predeterminada)"</string>
   <string-array name="bluetooth_a2dp_codec_lhdc_playback_quality_titles">
-    <item msgid="2440721775331877844">"64 kbps (BAIXA 0)"</item>
-    <item msgid="3289906567183034685">"160 kbps (BAIXA 1)"</item>
-    <item msgid="3419056377199422857">"192 kbps (BAIXA 2)"</item>
-    <item msgid="163135169357309452">"256 kbps (BAIXA 3)"</item>
-    <item msgid="186826465089604406">"320 kbps (BAIXA 4)"</item>
-    <item msgid="6990815510931634606">"400 kbps (BAIXO)"</item>
-    <item msgid="3177616454603843139">"500 kbps (MEDIA)"</item>
-    <item msgid="4053722053042592239">"900 kbps (ALTA)"</item>
-    <item msgid="2624343354064845834">"1000 kbps (ALTA 1)"</item>
+    <item msgid="2440721775331877844">"64 kb/s (BAIXA 0)"</item>
+    <item msgid="3289906567183034685">"160 kb/s (BAIXA 1)"</item>
+    <item msgid="3419056377199422857">"192 kb/s (BAIXA 2)"</item>
+    <item msgid="163135169357309452">"256 kb/s (BAIXA 3)"</item>
+    <item msgid="186826465089604406">"320 kb/s (BAIXA 4)"</item>
+    <item msgid="6990815510931634606">"400 kb/s (BAIXO)"</item>
+    <item msgid="3177616454603843139">"500 kb/s (MEDIA)"</item>
+    <item msgid="4053722053042592239">"900 kb/s (ALTA)"</item>
+    <item msgid="2624343354064845834">"1000 kb/s (ALTA 1)"</item>
     <item msgid="6089902233351530920">"Mellores resultados (taxa de bits adaptable)"</item>
   </string-array>
   <string-array name="bluetooth_a2dp_codec_lhdc_playback_quality_summaries">
-    <item msgid="8060758497544323964">"64 kbps"</item>
-    <item msgid="9059306779973859459">"160 kbps"</item>
-    <item msgid="6800099209099575100">"192 kbps"</item>
-    <item msgid="3888769705196508362">"256 kbps"</item>
-    <item msgid="1896440738923036171">"320 kbps"</item>
-    <item msgid="6913460762631802428">"400 kbps"</item>
-    <item msgid="3227019052088824665">"500 kbps"</item>
-    <item msgid="7660801138282536088">"900 kbps"</item>
-    <item msgid="7099036041579846792">"1000 kbps"</item>
+    <item msgid="8060758497544323964">"64 kb/s"</item>
+    <item msgid="9059306779973859459">"160 kb/s"</item>
+    <item msgid="6800099209099575100">"192 kb/s"</item>
+    <item msgid="3888769705196508362">"256 kb/s"</item>
+    <item msgid="1896440738923036171">"320 kb/s"</item>
+    <item msgid="6913460762631802428">"400 kb/s"</item>
+    <item msgid="3227019052088824665">"500 kb/s"</item>
+    <item msgid="7660801138282536088">"900 kb/s"</item>
+    <item msgid="7099036041579846792">"1000 kb/s"</item>
     <item msgid="5100791392830935494">"Mellores resultados"</item>
   </string-array>
     <string name="bluetooth_select_a2dp_codec_playback_quality" msgid="3417625198251324356">"Calidade de reprodución de audio por Bluetooth"</string>
@@ -366,10 +366,10 @@
     <string name="time_format_12_hour" msgid="4212243396629600426">"Formato de 12 horas"</string>
     <string name="time_format_24_hour" msgid="8284408904130498347">"Formato de 24 horas"</string>
     <string name="date_time_set_timezone_title" msgid="790404320569600222">"Fuso horario"</string>
-    <string name="home_time_zone_title" msgid="3824736095532816255">"Fuso horario da casa"</string>
+    <string name="home_time_zone_title" msgid="3824736095532816255">"Fuso horario habitual"</string>
     <string name="home_time_zone_select_title" msgid="9158012099148340770">"Seleccionar un fuso horario"</string>
-    <string name="home_time_zone_summary" msgid="1494773352044636274">"Define un fuso horario da casa para cando esteas fóra"</string>
-    <string name="use_home_time_zone_title" msgid="8026361707497256390">"Usar fuso horario da casa"</string>
+    <string name="home_time_zone_summary" msgid="1494773352044636274">"Define un fuso horario habitual para cando esteas noutro lugar"</string>
+    <string name="use_home_time_zone_title" msgid="8026361707497256390">"Usar fuso horario habitual"</string>
     <string name="suggestions_category_title" msgid="669819615912272575">"Suxestións"</string>
     <string name="date_time_set_timezone" msgid="2915125337941495746">"Elixir fuso horario"</string>
     <string name="date_time_search_time_zone" msgid="7373967602009974399">"Busca o fuso horario"</string>
@@ -2219,7 +2219,7 @@
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"Configuración"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"Idioma"</string>
     <string name="ime_switcher_button_in_navbar_title" msgid="7621223403921969001">"Mostrar o interruptor de cambio de teclado"</string>
-    <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Permite que se mostre o botón do selector de teclado na barra de navegación cando se seleccione un campo de entrada"</string>
+    <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Permite que se mostre o conmutador de teclado na barra de navegación cando se seleccione un campo de entrada"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"Aplicacións de teclado"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"Configuración de aplicación e idioma para <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
     <string name="keywords_keyboard_apps" msgid="6327299584806558596">"métodos de entrada, aplicacións de teclado, idiomas do teclado, deseños do teclado"</string>
@@ -2472,7 +2472,7 @@
     <string name="accessibility_color_and_motion_title" msgid="1085072332445818494">"Cor e movemento"</string>
     <string name="accessibility_color_and_motion_subtext" msgid="1150281881647191503">"Tema escuro, corrección da cor, quitar animacións"</string>
     <string name="accessibility_pointer_and_touchpad_title" msgid="5703454643194245909">"Cursor e accesibilidade do panel táctil"</string>
-    <string name="accessibility_pointer_and_touchpad_summary" msgid="8588221231953604340">"Tamaño, cor, tipo"</string>
+    <string name="accessibility_pointer_and_touchpad_summary" msgid="8588221231953604340">"Tamaño, cor e tipo"</string>
     <string name="accessibility_pointer_color_customization_title" msgid="2841888132681075999">"Cor do cursor"</string>
     <string name="accessibility_pointer_title" msgid="7427650233669997010">"Cursor"</string>
     <string name="accessibility_touchpad_title" msgid="5798458334122685642">"Panel táctil"</string>
@@ -3827,7 +3827,7 @@
     <string name="network_dashboard_title" msgid="788543070557731240">"Rede e Internet"</string>
     <string name="network_dashboard_summary_no_mobile" msgid="4022575916334910790">"Wifi, zona wifi"</string>
     <string name="connected_devices_dashboard_title" msgid="19868275519754895">"Dispositivos conectados"</string>
-    <string name="connected_devices_dashboard_default_summary" msgid="7211769956193710397">"Bluetooth, vinculación"</string>
+    <string name="connected_devices_dashboard_default_summary" msgid="7211769956193710397">"Bluetooth e vinculación"</string>
     <string name="connected_devices_dashboard_desktop_summary" msgid="1469743321159687426">"Emisión, impresión, uso compartido, servizos multidispositivo"</string>
     <string name="connected_devices_dashboard_summary" msgid="6927727617078296491">"Bluetooth, modo de condución, NFC"</string>
     <string name="connected_devices_dashboard_no_nfc_summary" msgid="8424794257586524040">"Bluetooth, modo de condución"</string>
@@ -4138,7 +4138,7 @@
     <string name="work_sync_dialog_yes" msgid="5785488304957707534">"Confirmar"</string>
     <string name="work_sync_dialog_message" msgid="5066178064994040223">"O teu perfil de traballo usará os mesmos sons que o teu perfil persoal"</string>
     <string name="configure_notification_settings" msgid="1492820231694314376">"Notificacións"</string>
-    <string name="notification_dashboard_summary" msgid="7530169251902320652">"Historial de notificacións, conversas"</string>
+    <string name="notification_dashboard_summary" msgid="7530169251902320652">"Historial de notificacións e conversas"</string>
     <string name="conversation_notifs_category" msgid="2549844862379963273">"Conversas"</string>
     <string name="general_notification_header" msgid="3669031068980713359">"Xestión"</string>
     <string name="app_notification_field" msgid="3208079070539894909">"Notificacións das aplicacións"</string>
@@ -4369,7 +4369,7 @@
     <string name="notification_app_level_bundle_title" msgid="2154075763770894707">"Organizador de notificacións"</string>
     <string name="notification_app_level_bundle_subtext" msgid="8652218688050450291">"Agrupa e silencia as notificacións de menor prioridade"</string>
     <string name="notification_bundle_manage_excluded_apps_title" msgid="6825808714530730009">"Xestionar aplicacións para o organizador de notificacións"</string>
-    <string name="notification_bundle_expansion_category_title" msgid="3539828718885113409">"Despregar paquetes"</string>
+    <string name="notification_bundle_expansion_category_title" msgid="3539828718885113409">"Expansión de agrupacións"</string>
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"Selección automática"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"Despregar sempre"</string>
     <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"Non despregar nunca"</string>
@@ -6312,7 +6312,7 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"Audio compartido"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"Compartir audio"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"Chamadas e alarmas"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"Permite que outras persoas escoiten o teu contido multimedia canda ti. Deberán ter os seus propios auriculares de audio de baixo consumo."</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"Permite que outras persoas escoiten o teu audio canda ti. Deberán ter os seus propios auriculares de audio de baixo consumo."</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"Activar os dispositivos multimedia"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"Audio da chamada"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"Reproducir só en <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>

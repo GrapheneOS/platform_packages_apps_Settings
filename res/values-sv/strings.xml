@@ -729,7 +729,7 @@
     <string name="private_space_install_apps_text" msgid="8072027796190028830"><b>"Installera appar"</b>\n"Installera appar som du vill hålla privata i utrymmet"</string>
     <string name="private_space_keep_in_mind_text" msgid="7721081172657563800">"Viktigt att tänka på"</string>
     <string name="private_space_apps_stopped_text" msgid="4034574118911250169"><b>"Appar stoppas när du låser ditt privata utrymme"</b>\n"När du låser ditt privata utrymme stoppas apparna i utrymmet och du får inga aviseringar från dem"</string>
-    <string name="private_space_apps_permission_text" msgid="4416201648436201393">"Privata utrymmen lämpar sig inte för appar som måste köras i bakgrunden eller skicka viktig information, till exempel medicinska appar. Detta beror på att aviseringar och aktivitet i bakgrunden stoppas när du låser utrymmet.\n\nAppar som finns i ditt privata utrymme visas inte i behörighetshanteraren, på integritetsöversikten eller i andra inställningar när utrymmet är låst.\n\nDet går inte att flytta ditt privata utrymme till en ny enhet. Du måste ställa in ett nytt privat utrymme om du vill använda det på en annan enhet.\n\nAlla som ansluter din enhet till en dator eller installerar skadliga appar på enheten kanske kan få åtkomst till ditt privata utrymme."</string>
+    <string name="private_space_apps_permission_text" msgid="4416201648436201393">"Privata utrymmen lämpar sig inte för appar som måste köras i bakgrunden eller skicka viktig information, till exempel medicinska appar. Detta beror på att aviseringar och aktivitet i bakgrunden stoppas när du låser utrymmet.\n\nAppar som finns i ditt privata utrymme visas inte i behörighetshanteraren, på integritetsöversikten eller i andra inställningar när utrymmet är låst.\n\nDet går inte att flytta ditt privata utrymme till en ny enhet. Du måste ställa in ett nytt privat utrymme om du vill använda det på en annan enhet.\n\nAlla som ansluter din enhet till en dator eller installerar skadliga appar på enheten kan kanske få åtkomst till ditt privata utrymme."</string>
     <string name="private_space_settings_footer_text" msgid="3742468470394835356">"Privata utrymmen lämpar sig inte för appar som måste köras i bakgrunden eller skicka viktig information, till exempel medicinska appar. Detta beror på att aviseringar och aktivitet i bakgrunden stoppas när du låser utrymmet.\n\nAppar som finns i ditt privata utrymme visas inte i behörighetshanteraren, på integritetsöversikten eller i andra inställningar när utrymmet är låst.\n\nDet går inte att återställa ditt privata utrymme på en ny enhet. Du måste ställa in ett nytt utrymme om du vill använda det på en annan enhet.\n\nOm någon ansluter din enhet till en dator eller installerar skadliga appar på enheten kan det hända att hen får åtkomst till ditt privata utrymme."</string>
     <string name="private_space_learn_more_text" msgid="5314198983263277586">"Läs mer om privat utrymme"</string>
     <string name="private_space_few_moments_text" msgid="7166883272914424011">"Detta tar en stund"</string>
@@ -933,7 +933,7 @@
     <string name="bluetooth_connecting_error_message" msgid="3941893154784152112">"Det gick inte att ansluta till <xliff:g id="DEVICE_NAME">%1$s</xliff:g>."</string>
     <string name="bluetooth_preference_found_media_devices" msgid="830061195998352840">"Tillgängliga enheter"</string>
     <string name="bluetooth_device_context_connect" msgid="4913860372216815855">"Anslut"</string>
-    <string name="bluetooth_device_context_disconnect" msgid="4464167389972513232">"Koppla ifrån"</string>
+    <string name="bluetooth_device_context_disconnect" msgid="4464167389972513232">"Koppla från"</string>
     <string name="bluetooth_device_context_pair_connect" msgid="2406032703622371826">"Parkoppla och anslut"</string>
     <string name="bluetooth_connecting" msgid="5315496594905010438">"Ansluter"</string>
     <string name="bluetooth_disconnecting" msgid="1643422701532873735">"Kopplar från"</string>
@@ -2585,7 +2585,7 @@
     <string name="accessibility_screen_magnification_state_navbar_gesture" msgid="8067042663897802231">"Förstora med genväg och tryck snabbt tre gånger"</string>
     <string name="accessibility_introduction_title" msgid="8834950581512452348">"Om <xliff:g id="SERVICE">%1$s</xliff:g>"</string>
     <string name="accessibility_text_reading_options_title" msgid="2059907327364152763">"Visnings- och textstorlek"</string>
-    <string name="accessibility_text_reading_options_subtext" msgid="3480489973093251705">"Teckenstorlek, visningsstorlek, fetstil, kontur runt text"</string>
+    <string name="accessibility_text_reading_options_subtext" msgid="3480489973093251705">"Fontstorlek, visningsstorlek, fetstil, kontur runt text"</string>
     <string name="accessibility_text_reading_options_suggestion_title" msgid="2492155642665312733">"Ändra hur text visas"</string>
     <string name="accessibility_text_reading_preview_mail_subject" msgid="4597374768612733616">"Ämne: Utformning av varmluftsballonger"</string>
     <string name="accessibility_text_reading_preview_mail_from" msgid="1797499780365288020">"Från: Kalle"</string>
@@ -2601,7 +2601,7 @@
     <string name="accessibility_screen_magnification_short_summary" msgid="2207048420669939150">"Tryck tre gånger om du vill zooma"</string>
     <string name="accessibility_screen_magnification_navbar_short_summary" msgid="4885018322430052037">"Tryck på en knapp för att zooma"</string>
     <string name="accessibility_screen_magnification_intro_text" msgid="3856180549393526339">"Zooma in snabbt så att innehåll på skärmen förstoras"</string>
-    <string name="accessibility_screen_magnification_summary" msgid="8267672508057326959">"&lt;b&gt;Så här zoomar du in:&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Starta förstoring med genvägen&lt;br/&gt; {1,number,integer}. Tryck på skärmen&lt;br/&gt; {2,number,integer}. Navigera på skärmen genom att dra med två fingrar&lt;br/&gt; {3,number,integer}. Nyp med två fingrar för att justera zoomnivån&lt;br/&gt; {4,number,integer}. Stoppa förstoringen med genvägen&lt;br/&gt;&lt;br/&gt; &lt;b&gt;Så här zoomar du in tillfälligt:&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Kontrollera att förstoringstyp är inställd som helskärm&lt;br/&gt; {1,number,integer}. Starta förstoring med genvägen&lt;br/&gt; {2,number,integer}. Tryck länge var som helst på skärmen&lt;br/&gt; {3,number,integer}. Navigera på skärmen genom att dra med fingret&lt;br/&gt; {4,number,integer}. Stoppa förstoringen genom att lyfta fingret"</string>
+    <string name="accessibility_screen_magnification_summary" msgid="8267672508057326959">"&lt;b&gt;Så här zoomar du in:&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Starta förstoring med genvägen.&lt;br/&gt; {1,number,integer}. Tryck på skärmen.&lt;br/&gt; {2,number,integer}. Navigera på skärmen genom att dra med två fingrar.&lt;br/&gt; {3,number,integer}. Nyp med två fingrar för att justera zoomnivån.&lt;br/&gt; {4,number,integer}. Stoppa förstoringen med genvägen.&lt;br/&gt;&lt;br/&gt; &lt;b&gt;Så här zoomar du in tillfälligt:&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Kontrollera att förstoringstyp är inställd som helskärm.&lt;br/&gt; {1,number,integer}. Starta förstoring med genvägen.&lt;br/&gt; {2,number,integer}. Tryck länge var som helst på skärmen.&lt;br/&gt; {3,number,integer}. Navigera på skärmen genom att dra med fingret.&lt;br/&gt; {4,number,integer}. Stoppa förstoringen genom att lyfta fingret."</string>
     <string name="accessibility_screen_magnification_keyboard_summary" msgid="5376202602229533488">"&lt;b&gt;Zooma in:&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Använd kortkommandot eller tryck på &lt;xliff:g id=meta&gt;%1$s&lt;/xliff:g&gt; + &lt;xliff:g id=alt&gt;%2$s&lt;/xliff:g&gt; + M för att starta förstoring&lt;br/&gt; {1,number,integer}. Tryck på &lt;xliff:g id=meta&gt;%1$s&lt;/xliff:g&gt; + &lt;xliff:g id=alt&gt;%2$s&lt;/xliff:g&gt; + piltangenterna för att navigera på skärmen&lt;br/&gt; {2,number,integer}. Tryck på &lt;xliff:g id=meta&gt;%1$s&lt;/xliff:g&gt; + &lt;xliff:g id=alt&gt;%2$s&lt;/xliff:g&gt; och + eller – för att justera zoom&lt;br/&gt; {3,number,integer}. Använd kortkommandot eller tryck på &lt;xliff:g id=meta&gt;%1$s&lt;/xliff:g&gt; + &lt;xliff:g id=alt&gt;%2$s&lt;/xliff:g&gt; + M för att stoppa förstoring"</string>
     <string name="accessibility_screen_magnification_keyboard_touch_summary" msgid="7623681880843239997">"&lt;b&gt;Tangentbord&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Använd kortkommandot eller tryck på &lt;xliff:g id=meta&gt;%1$s&lt;/xliff:g&gt; + &lt;xliff:g id=alt&gt;%2$s&lt;/xliff:g&gt; + M för att starta förstoring&lt;br/&gt; {1,number,integer}. Tryck på &lt;xliff:g id=meta&gt;%1$s&lt;/xliff:g&gt; + &lt;xliff:g id=alt&gt;%2$s&lt;/xliff:g&gt; + piltangenterna för att navigera på skärmen&lt;br/&gt; {2,number,integer}. Tryck på &lt;xliff:g id=meta&gt;%1$s&lt;/xliff:g&gt; + &lt;xliff:g id=alt&gt;%2$s&lt;/xliff:g&gt; och + eller – för att justera zoom&lt;br/&gt; {3,number,integer}. Använd kortkommandot eller tryck på &lt;xliff:g id=meta&gt;%1$s&lt;/xliff:g&gt; + &lt;xliff:g id=alt&gt;%2$s&lt;/xliff:g&gt; + M för att stoppa förstoring&lt;br/&gt;&lt;br/&gt; &lt;b&gt;Pekskärm&lt;/b&gt;&lt;br/&gt; Zooma in:&lt;br/&gt; {0,number,integer}. Starta förstoring med kortkommando&lt;br/&gt; {1,number,integer}. Tryck på skärmen&lt;br/&gt; {2,number,integer}. Navigera på skärmen genom att dra med två fingrar&lt;br/&gt; {3,number,integer}. Nyp med två fingrar för att justera zoomnivån&lt;br/&gt; {4,number,integer}. Använd kortkommandot för att stoppa förstoring&lt;br/&gt;&lt;br/&gt; Zooma in tillfälligt:&lt;br/&gt; {0,number,integer}. Kontrollera att hela skärmen har ställts in som förstoringstyp&lt;br/&gt; {1,number,integer}. Använd kortkommandot för att starta förstoring&lt;br/&gt; {2,number,integer}. Tryck länge var som helst på skärmen&lt;br/&gt; {3,number,integer}. Navigera på skärmen genom att dra med fingret&lt;br/&gt; {4,number,integer}. Lyft fingret för att stoppa förstorning"</string>
     <string name="accessibility_screen_magnification_summary_one_finger_panning_off" msgid="1779959623535122324">"&lt;b&gt;Så här zoomar du in:&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Starta förstoring med kortkommando&lt;br/&gt; {1,number,integer}. Tryck på skärmen&lt;br/&gt; {2,number,integer}. Navigera på skärmen genom att dra med två fingrar&lt;br/&gt; {3,number,integer}. Nyp med två fingrar för att justera zoomnivån&lt;br/&gt; {4,number,integer}. Stoppa förstoring med kortkommando&lt;br/&gt;&lt;br/&gt; Du kan även zooma in tillfälligt med mera."</string>
@@ -3277,7 +3277,7 @@
     <string name="network_security_item_timeline_summary" msgid="8963654287025742651">"Se säkerhetshändelser på din mobilnätverksanslutning"</string>
     <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"Läs mer om nätverkssäkerhetshändelser"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
-    <string name="cellular_security_information_title" msgid="2597573792789527526">"Säkerhetsinformation för <xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>"</string>
+    <string name="cellular_security_information_title" msgid="2597573792789527526">"Säkerhetsinfo för <xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>"</string>
     <string name="cellular_security_information_summary" msgid="6431541288141393415">"Information om kryptering och integritetsverifiering för din aktuella SIM-anslutning. Endast anslutningar som har gjorts sedan den senaste omstarten visas."</string>
     <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"2G-kryptering"</string>
     <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"3G-kryptering"</string>
@@ -4038,7 +4038,7 @@
     <string name="zen_mode_settings_schedules_summary" msgid="2047688589286811617">"{count,plural, =0{Inga}=1{1 schema har ställts in}other{# scheman har ställts in}}"</string>
     <string name="zen_mode_settings_title" msgid="682676757791334259">"Stör ej"</string>
     <string name="zen_modes_list_title" msgid="4796033710444068729">"Lägen"</string>
-    <string name="zen_modes_list_intro" msgid="1879511587535247228">"Minimera distraktioner med lägen för när du sover, jobbar, kör och allt däremellan"</string>
+    <string name="zen_modes_list_intro" msgid="1879511587535247228">"Minimera distraktioner med lägen för sömn, arbete, bilkörning och allt däremellan"</string>
     <string name="zen_modes_add_mode" msgid="5926457160307593664">"Skapa ditt eget läge"</string>
     <string name="zen_mode_settings_summary" msgid="6040862775514495191">"Få bara aviseringar från viktiga personer och appar"</string>
     <string name="zen_mode_select_schedule" msgid="663163931596092952">"Ställ in ett schema"</string>
@@ -4367,7 +4367,7 @@
     <string name="notification_app_level_bundle_title" msgid="2154075763770894707">"Organisera aviseringar"</string>
     <string name="notification_app_level_bundle_subtext" msgid="8652218688050450291">"Gruppera och stäng av ljudet för aviseringar med lägre prioritet"</string>
     <string name="notification_bundle_manage_excluded_apps_title" msgid="6825808714530730009">"Hantera appar för Organisera aviseringar"</string>
-    <string name="notification_bundle_expansion_category_title" msgid="3539828718885113409">"Paketutökning"</string>
+    <string name="notification_bundle_expansion_category_title" msgid="3539828718885113409">"Utökning av grupp"</string>
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"Automatiskt"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"Utöka alltid"</string>
     <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"Utöka aldrig"</string>
@@ -5389,10 +5389,10 @@
     <string name="oem_unlock_enable_disabled_summary_sim_locked_device" msgid="168124660162907358">"Ej tillgängligt på operatörslåsta enheter."</string>
     <string name="oem_lock_info_message" msgid="8843145669619429197">"Starta om enheten om du vill aktivera funktionen enhetsskydd."</string>
     <string name="automatic_storage_manager_freed_bytes" msgid="706230592123831676">"<xliff:g id="SIZE">%1$s</xliff:g> blev tillgängligt totalt\n\nKördes senast den <xliff:g id="DATE">%2$s</xliff:g>"</string>
-    <string name="web_action_enable_title" msgid="6654581786741216382">"Snabbappar"</string>
+    <string name="web_action_enable_title" msgid="6654581786741216382">"Instant Apps"</string>
     <string name="web_action_enable_summary" msgid="2658930257777545990">"Öppna länkar i appar, även om de inte har installerats"</string>
-    <string name="web_action_section_title" msgid="994717569424234098">"Snabbappar"</string>
-    <string name="instant_apps_settings" msgid="4280942494969957858">"Snabbapp-inställningar"</string>
+    <string name="web_action_section_title" msgid="994717569424234098">"Instant Apps"</string>
+    <string name="instant_apps_settings" msgid="4280942494969957858">"Instant Apps-inställningar"</string>
     <string name="domain_url_section_title" msgid="9028890472923474958">"Installerade appar"</string>
     <string name="automatic_storage_manager_activation_warning" msgid="170508173207142665">"Ditt lagringsutrymme hanteras nu av lagringshanteraren"</string>
     <string name="account_for_section_header" msgid="7466759342105251096">"Konton som tillhör <xliff:g id="USER_NAME">%1$s</xliff:g>"</string>
@@ -5815,7 +5815,7 @@
     <string name="primary_sim_calls_title" msgid="4961189133582615685">"Samtal"</string>
     <string name="primary_sim_texts_title" msgid="1287584042733097749">"Sms"</string>
     <string name="primary_sim_automatic_data_title" msgid="1265528923229642480">"Automatiskt databyte"</string>
-    <string name="primary_sim_automatic_data_msg" msgid="1612203837010785203">"Använd data från båda SIM-korten beroende på täckning och tillgänglighet"</string>
+    <string name="primary_sim_automatic_data_msg" msgid="1612203837010785203">"Använd data från vilket som helst av SIM-korten beroende på täckning och tillgänglighet"</string>
     <string name="sim_action_restart_dialog_title" msgid="3507413479633430120">"Starta om för att använda två SIM-kort"</string>
     <string name="sim_action_restart_dialog_msg" msgid="4737611046767629774">"Om du vill använda två SIM-kort samtidigt måste du första starta om enheten och sedan aktivera båda SIM-korten"</string>
     <string name="sim_action_restart_dialog_cancel" msgid="665560106686565624">"Använd endast <xliff:g id="CARRIER_NAME">%1$s</xliff:g>"</string>
@@ -6310,7 +6310,7 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"Ljuddelning"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"Dela ljud"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"Samtal och alarm"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"Låt andra lyssna på media tillsammans med dig. Lyssnare behöver sina egna LE Audio-hörlurar."</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"Låt andra lyssna på ljud tillsammans med dig. Lyssnare behöver sina egna LE Audio-hörlurar."</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"Aktiva medieenheter"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"Samtalsljud"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"Spela endast på <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
@@ -6790,7 +6790,7 @@
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"Ljudstreamen har avslutats"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"Proaktiv hjälp"</string>
     <string name="personal_context_dashboard_summary" msgid="8688449343344761879">"Anpassade förslag vid rätt tidpunkt"</string>
-    <string name="personal_context_settings_summary" msgid="9191666604626251274">"Du kan använda Proaktiv hjälp för att få anpassade förslag vid rätt tidpunkt. Proaktiv hjälp kan komma åt information som"</string>
+    <string name="personal_context_settings_summary" msgid="9191666604626251274">"Du kan använda Proaktiv hjälp för att få anpassade förslag vid rätt tidpunkt. Proaktiv hjälp kan komma åt information som:"</string>
     <string name="personal_context_intro_screen_content" msgid="7598453372161761748">"Det som visas på skärmen"</string>
     <string name="personal_context_intro_notifications" msgid="927803858600066410">"Aviseringar"</string>
     <string name="personal_context_intro_location" msgid="3129592373001452293">"Plats"</string>

@@ -6200,7 +6200,7 @@
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"ୱାଚ"</string>
     <string name="bluetooth_details_audio_device_type_glasses" msgid="316135771673671523">"ଗ୍ଲାସ"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"ଡିଭାଇସର ପ୍ରକାରକୁ ଚୟନ କରନ୍ତୁ"</string>
-    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"ଏକ ଡିଭାଇସ ପ୍ରକାର ଚୟନ କରିବା ଫଳରେ ଏକାଧିକ ଡିଭାଇସ କନେକ୍ଟ ହୋଇଥିବା ସମୟରେ ଅଡିଓକୁ ରାଉଟ କରିବାରେ ଏହା ସାହାଯ୍ୟ କରେ"</string>
+    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"ଏକ ଡିଭାଇସ ପ୍ରକାର ଚୟନ କରିବା ଫଳରେ ଏକାଧିକ ଡିଭାଇସ କନେକ୍ଟ ହୋଇଥିବା ସମୟରେ ଅଡିଓକୁ ରୁଟ କରିବାରେ ଏହା ସାହାଯ୍ୟ କରେ"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"ନେଟୱାର୍କ ଡାଉନଲୋଡ ରେଟ ସୀମା"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"ଇଣ୍ଟର୍ନେଟ କନେକ୍ଟିଭିଟି ପ୍ରଦାନ କରୁଥିବା ସମସ୍ତ ନେଟୱାର୍କରେ ଲାଗୁ ହେଉଥିବା ନେଟୱାର୍କ ବ୍ୟାଣ୍ଡୱିଡଥ ଇନଗ୍ରେସ ରେଟ ସୀମାକୁ କନଫିଗର କରନ୍ତୁ।"</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"ନେଟୱାର୍କ ଡାଉନଲୋଡ ରେଟ ସୀମାକୁ କନଫିଗର କରନ୍ତୁ"</string>
@@ -6310,7 +6310,7 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"ଅଡିଓ ସେୟାରିଂ"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"ଅଡିଓ ସେୟାର କରନ୍ତୁ"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"କଲ ଏବଂ ଆଲାରାମଗୁଡ଼ିକ"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"ଲୋକମାନଙ୍କୁ ଆପଣଙ୍କ ସହିତ ଆପଣଙ୍କର ମିଡିଆ ଶୁଣିବାକୁ ଦିଅନ୍ତୁ। ଶ୍ରୋତାମାନେ ସେମାନଙ୍କର ନିଜର LE ଅଡିଓ ହେଡଫୋନ ଆବଶ୍ୟକ କରନ୍ତି।"</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"ଲୋକମାନଙ୍କୁ ଆପଣଙ୍କ ସହିତ ଆପଣଙ୍କର ଅଡିଓ ଶୁଣିବାକୁ ଦିଅନ୍ତୁ। ଶ୍ରୋତାମାନେ ସେମାନଙ୍କର ନିଜର LE ଅଡିଓ ହେଡଫୋନ ଆବଶ୍ୟକ କରନ୍ତି।"</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"ସକ୍ରିୟ ମିଡିଆ ଡିଭାଇସ"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"କଲ ଅଡିଓ"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"କେବଳ <xliff:g id="DEVICE_NAME">%1$s</xliff:g>ରେ ପ୍ଲେ କରନ୍ତୁ"</string>

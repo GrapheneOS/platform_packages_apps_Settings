@@ -368,7 +368,7 @@
     <string name="date_time_set_timezone_title" msgid="790404320569600222">"Временска зона"</string>
     <string name="home_time_zone_title" msgid="3824736095532816255">"Домашна временска зона"</string>
     <string name="home_time_zone_select_title" msgid="9158012099148340770">"Изберете временска зона"</string>
-    <string name="home_time_zone_summary" msgid="1494773352044636274">"Поставете домашна временска зона за кога сте излезени"</string>
+    <string name="home_time_zone_summary" msgid="1494773352044636274">"Поставете домашна временска зона за кога сте во странство"</string>
     <string name="use_home_time_zone_title" msgid="8026361707497256390">"Користи домашна временска зона"</string>
     <string name="suggestions_category_title" msgid="669819615912272575">"Предлози"</string>
     <string name="date_time_set_timezone" msgid="2915125337941495746">"Изберете временска зона"</string>
@@ -6310,7 +6310,7 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"Споделување аудио"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"Споделувај аудио"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"Повици и аларми"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"Дозволете им на луѓето да ги слушаат вашите аудиовизуелни содржини заедно со вас. Слушателите треба да имаат сопствени слушалки со LE Audio."</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"Дозволете им на луѓето да го слушаат вашето аудио заедно со вас. Слушателите треба да имаат свои слушалки со LE Audio."</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"Активни преносливи уреди"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"Аудио од повик"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"Пушти само на <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>

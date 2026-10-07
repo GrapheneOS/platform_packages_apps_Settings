@@ -2032,7 +2032,7 @@
     <string name="lockpattern_continue_button_text" msgid="5253269556259503537">"បន្ត"</string>
     <string name="lockpattern_settings_title" msgid="9223165804553269083">"លំនាំ​ដោះ​សោ"</string>
     <string name="lockpattern_settings_enable_title" msgid="7401197111303283723">"ទាមទារ​លំនាំ"</string>
-    <string name="lockpattern_settings_enable_visible_pattern_title" msgid="3340969054395584754">"ធ្វើ​ឲ្យ​​មើល​ឃើញលំនាំ"</string>
+    <string name="lockpattern_settings_enable_visible_pattern_title" msgid="3340969054395584754">"ធ្វើ​ឱ្យមើល​ឃើញលំនាំ"</string>
     <string name="lockpattern_settings_enhanced_pin_privacy_title" msgid="7172693275721931683">"ឯកជនភាពកូដ PIN ដែលបានធ្វើឱ្យប្រសើរឡើង"</string>
     <string name="lockpattern_settings_enhanced_pin_privacy_summary" msgid="8639588868341114740">"បិទរូបមានចលនា ពេលបញ្ចូលកូដ PIN"</string>
     <string name="lockpattern_settings_enable_visible_pattern_title_profile" msgid="5138189101808127489">"ធ្វើឲ្យមើលឃើញលំនាំប្រវត្តិរូប"</string>
@@ -4316,7 +4316,7 @@
     <string name="notification_conversation_summary_low" msgid="6352818857388412326">"គ្មានសំឡេង​ឬការញ័រ និងបង្ហាញ​ទាបជាង​នៅក្នុង​ផ្នែកសន្ទនា"</string>
     <string name="notification_channel_summary_default" msgid="1168420867670390611">"អាចរោទ៍ ឬញ័រ ដោយផ្អែកលើ​ការកំណត់ឧបករណ៍"</string>
     <string name="notification_switch_label" msgid="8029371325967501557">"ការជូនដំណឹង​ទាំងអស់ពី \"<xliff:g id="APP_NAME">%1$s</xliff:g>\""</string>
-    <string name="notification_app_switch_label" msgid="4422902423925084193">"ការជូនដំណឹង​ទាំងអស់ពី​<xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
+    <string name="notification_app_switch_label" msgid="4422902423925084193">"ការជូនដំណឹង​ទាំងអស់ពី​ <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
     <string name="notifications_sent_daily" msgid="10274479224185437">"{count,plural, =1{ការជូនដំណឹងប្រហែល # ក្នុងមួយថ្ងៃ}other{ការជូនដំណឹងប្រហែល # ក្នុងមួយថ្ងៃ}}"</string>
     <string name="notifications_sent_weekly" msgid="7895656213187555346">"{count,plural, =1{ការជូនដំណឹងប្រហែល # ក្នុងមួយសប្ដាហ៍}other{ការជូនដំណឹងប្រហែល # ក្នុងមួយសប្ដាហ៍}}"</string>
     <string name="notifications_sent_never" msgid="9081278709126812062">"កុំឱ្យសោះ"</string>
@@ -6310,7 +6310,7 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"ការស្ដាប់សំឡេងរួមគ្នា"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"ស្ដាប់សំឡេងរួមគ្នា"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"ការហៅទូរសព្ទ និងម៉ោងរោទ៍"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"ឱ្យអ្នកផ្សេងស្ដាប់មេឌៀរបស់អ្នកព្រមគ្នាជាមួយអ្នក។ អ្នកស្ដាប់ត្រូវមានកាស LE Audio ផ្ទាល់ខ្លួនរបស់ពួកគេ។"</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"ឱ្យអ្នកផ្សេងស្ដាប់សំឡេងរបស់អ្នកព្រមគ្នាជាមួយអ្នក។ អ្នកស្ដាប់ត្រូវមានកាស LE Audio ផ្ទាល់ខ្លួនរបស់ពួកគេ។"</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"ឧបករណ៍មេឌៀសកម្ម"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"សំឡេង​នៃ​ការហៅ​ទូរសព្ទ"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"ចាក់តែនៅលើ <xliff:g id="DEVICE_NAME">%1$s</xliff:g> ប៉ុណ្ណោះ"</string>

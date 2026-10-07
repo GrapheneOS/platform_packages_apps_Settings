@@ -6310,7 +6310,7 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"অডিও শেয়ার করা"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"অডিও শেয়ার করুন"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"কল ও অ্যালার্ম"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"লোকজনকে আপনার সাথেই আপনার মিডিয়া শুনতে দিন। শ্রোতাদের নিজস্ব LE অডিও হেডফোন থাকতে হবে।"</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"আপনার পছন্দের অডিও অন্যদের সাথে মিলে উপভোগ করুন। শ্রোতাদের নিজস্ব LE অডিও হেডফোন থাকতে হবে।"</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"চালু থাকা মিডিয়া ডিভাইস"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"অডিও কল"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>-এ চালান"</string>

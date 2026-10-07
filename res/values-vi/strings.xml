@@ -388,7 +388,7 @@
     <string name="zone_menu_by_offset" msgid="543648951618438204">"Chọn theo độ lệch GMT"</string>
     <string name="time_feedback_category_title" msgid="5942621686512255208">"Ý kiến phản hồi"</string>
     <string name="keywords_time_feedback_category" msgid="4553921538559830393">"ý kiến phản hồi, lỗi, giờ, múi, múi giờ"</string>
-    <string name="time_feedback_title" msgid="7720948068042783614">"Gửi ý kiến phản hồi về múi giờ"</string>
+    <string name="time_feedback_title" msgid="7720948068042783614">"Gửi phản hồi về chức năng giờ"</string>
     <string name="keywords_time_feedback" msgid="929965356597294030">"ý kiến phản hồi, lỗi, giờ, múi, múi giờ"</string>
     <string name="lock_after_timeout" msgid="8682769000437403444">"Khoá sau khi hết thời gian chờ"</string>
     <string name="lock_after_timeout_summary" msgid="4869265514658147304">"<xliff:g id="TIMEOUT_STRING">%1$s</xliff:g> sau khi hết thời gian chờ"</string>
@@ -494,7 +494,7 @@
     <string name="security_settings_fingerprint_v2_enroll_introduction_message_setup" msgid="6255210343107484206">"Khi thấy biểu tượng này, hãy dùng vân tay để xác thực, chẳng hạn như khi bạn đăng nhập vào ứng dụng hoặc phê duyệt một giao dịch mua"</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_title_1" msgid="4360262371633254407">"Lưu ý"</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_title_2" msgid="2580899232734177771">"Cách thức hoạt động"</string>
-    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_2" msgid="5909924864816776516">"Tính năng Mở khóa bằng vân tay sẽ tạo một mẫu vân tay duy nhất để xác minh danh tính của bạn. Để tạo mẫu vân tay này trong khi thiết lập, bạn cần chụp ảnh vân tay của mình ở nhiều vị trí."</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_2" msgid="5909924864816776516">"Tính năng Mở khoá bằng vân tay sẽ tạo một mẫu vân tay duy nhất để xác minh danh tính của bạn. Để tạo mẫu vân tay này trong khi thiết lập, bạn cần chụp ảnh vân tay của mình ở nhiều vị trí."</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_2" msgid="3493356605815124807">"Tính năng Mở khóa bằng vân tay sẽ tạo một mẫu vân tay duy nhất để xác minh danh tính của con bạn. Để tạo mẫu vân tay này trong khi thiết lập, con bạn cần chụp ảnh vân tay của mình ở nhiều vị trí."</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_6" msgid="5314031490467481499">"Để đạt kết quả tốt nhất, hãy sử dụng miếng bảo vệ màn hình có chứng nhận Made for Google. Với các miếng bảo vệ màn hình khác, thiết bị có thể không nhận dạng được dấu vân tay của bạn."</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_6" msgid="3563942520716110478">"Để đạt kết quả tốt nhất, hãy sử dụng miếng bảo vệ màn hình có chứng nhận Made for Google. Với các miếng bảo vệ màn hình khác, thiết bị có thể không nhận dạng được dấu vân tay của con bạn."</string>
@@ -2528,7 +2528,7 @@
     <string name="bt_force_service_discovery_title" msgid="4035113413487236062">"Buộc khám phá dịch vụ"</string>
     <string name="bt_force_service_discovery_summary" msgid="6978752955602579845">"Ghi lại cơ sở dữ liệu GATT trong nhật ký qua mạng không dây"</string>
     <string name="talkback_title" msgid="8756080454514251327">"Talkback"</string>
-    <string name="talkback_summary" msgid="5820927220378864281">"Trình đọc màn hình chủ yếu dành cho những người khiếm thị và thị lực kém"</string>
+    <string name="talkback_summary" msgid="5820927220378864281">"Trình đọc màn hình chủ yếu dành cho người khiếm thị và thị lực kém"</string>
     <string name="select_to_speak_summary" msgid="1995285446766920925">"Nhấn vào các mục trên màn hình để nghe hệ thống đọc to những mục đó"</string>
     <string name="accessibility_captioning_title" msgid="4561871958958925225">"Tuỳ chọn phụ đề"</string>
     <string name="accessibility_captioning_about_title" msgid="3542171637334191563">"Giới thiệu các tuỳ chọn phụ đề"</string>
@@ -2596,7 +2596,7 @@
     <string name="accessibility_text_reading_confirm_dialog_reset_button" msgid="8215800137850243736">"Đặt lại"</string>
     <string name="accessibility_text_reading_conversation_message_1" msgid="7883952203831957831">"Cuối tuần này có kế hoạch gì chưa?"</string>
     <string name="accessibility_text_reading_conversation_message_2" msgid="8112160435318635856">"Tớ đi biển, cậu có muốn đi cùng không?"</string>
-    <string name="accessibility_screen_option" msgid="8465307075278878145">"Tùy chọn"</string>
+    <string name="accessibility_screen_option" msgid="8465307075278878145">"Tuỳ chọn"</string>
     <string name="accessibility_preference_magnification_summary" msgid="2875518904115896888">"Phóng to trên màn hình"</string>
     <string name="accessibility_screen_magnification_short_summary" msgid="2207048420669939150">"Nhấn 3 lần để thu phóng"</string>
     <string name="accessibility_screen_magnification_navbar_short_summary" msgid="4885018322430052037">"Nhấn vào nút để thu phóng"</string>
@@ -2699,7 +2699,7 @@
     <string name="dark_theme_timing_category" msgid="8115211396437085819">"Hẹn giờ"</string>
     <string name="accessibility_standard_dark_theme_title" msgid="7755139172613415921">"Tiêu chuẩn"</string>
     <string name="accessibility_standard_dark_theme_title_in_search" msgid="3200639364802344024">"Giao diện tối tiêu chuẩn"</string>
-    <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"Bật giao diện tối cho thiết bị và các ứng dụng hỗ trợ giao diện tối"</string>
+    <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"Bật giao diện tối cho thiết bị và các ứng dụng có hỗ trợ giao diện tối"</string>
     <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"Mở rộng"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"Giao diện tối mở rộng"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_title_in_search" msgid="8550943565595277196">"Ứng dụng cá nhân"</string>
@@ -2711,7 +2711,7 @@
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"Chế độ cài đặt giao diện tối mở rộng"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"Mở chế độ cài đặt giao diện tối mở rộng"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_header_description" msgid="7803346084270796410">"Giao diện tối mở rộng sẽ tự động làm tối nhiều ứng dụng hơn giúp dễ đọc hơn.\n\nHãy bật nút chuyển của một ứng dụng để dùng giao diện tối mở rộng. Nếu một ứng dụng không hiển thị đúng cách, hãy tắt nút chuyển của ứng dụng đó để dùng giao diện riêng của ứng dụng."</string>
-    <string name="accessibility_disable_animations" msgid="2993529829457179058">"Xóa hiệu ứng động"</string>
+    <string name="accessibility_disable_animations" msgid="2993529829457179058">"Xoá hiệu ứng động"</string>
     <string name="accessibility_disable_animations_summary" msgid="5828228669556554565">"Giảm chuyển động trên màn hình"</string>
     <string name="accessibility_text_cursor_blink_rate_title" msgid="2560387611012958520">"Tốc độ nhấp nháy con trỏ văn bản"</string>
     <string name="accessibility_text_cursor_blink_rate_summary" msgid="6629885087638846245">"Điều chỉnh tốc độ nhấp nháy của con trỏ văn bản hoặc tắt chế độ nhấp nháy. Có thể chỉ được hỗ trợ trên một số ứng dụng/trang web."</string>
@@ -2731,7 +2731,7 @@
     <string name="accessibility_setting_item_control_timeout_title" msgid="440329006568158530">"Thời gian thực hiện hành động"</string>
     <string name="accessibility_control_timeout_about_title" msgid="4623566336931917463">"Giới thiệu về thời gian thực hiện hành động"</string>
     <string name="accessibility_control_timeout_footer_learn_more_content_description" msgid="7670936958864741134">"Tìm hiểu thêm về thời gian thực hiện hành động"</string>
-    <string name="accessibility_control_timeout_preference_summary" msgid="4037051091059316310">"Không phải ứng dụng nào cũng hỗ trợ tuỳ chọn hiển thị thời gian này"</string>
+    <string name="accessibility_control_timeout_preference_summary" msgid="4037051091059316310">"Không phải ứng dụng nào cũng hỗ trợ tuỳ chọn thời gian này"</string>
     <string name="accessibility_control_timeout_preference_intro_text" msgid="1398116710556762245">"Chọn khoảng thời gian hiện thông báo tạm thời yêu cầu bạn hành động"</string>
     <string name="accessibility_long_press_timeout_preference_title" msgid="5237764682976688855">"Thời gian chờ cho cử chỉ chạm và giữ"</string>
     <string name="accessibility_long_press_timeout_option_short" msgid="8850261347613740070">"Ngắn"</string>
@@ -3674,7 +3674,7 @@
     <string name="work_profile_confirm_remove_message_with_esim" msgid="1169605178915445183">"Nếu bạn tiếp tục, mọi ứng dụng và dữ liệu trong hồ sơ này, bao gồm cả eSIM công việc, sẽ bị xoá."</string>
     <string name="user_profile_confirm_remove_message" msgid="3641289528179850718">"Mọi ứng dụng và dữ liệu sẽ bị xóa."</string>
     <string name="user_adding_new_user" msgid="7439602720177181412">"Đang thêm người dùng mới..."</string>
-    <string name="user_delete_user_description" msgid="7764153465503821011">"Xóa người dùng"</string>
+    <string name="user_delete_user_description" msgid="7764153465503821011">"Xoá người dùng"</string>
     <string name="user_delete_button" msgid="3833498650182594653">"Xóa"</string>
     <string name="user_exit_guest_confirm_message" msgid="8995296853928816554">"Tất cả ứng dụng và dữ liệu trong phiên này sẽ bị xóa."</string>
     <string name="user_exit_guest_dialog_remove" msgid="7067727314172605181">"Xóa"</string>
@@ -3693,7 +3693,7 @@
     <string name="enable_guest_calling_summary" msgid="4748224917641204782">"Nhật ký cuộc gọi sẽ được chia sẻ với người dùng khách"</string>
     <string name="user_enable_calling_sms" msgid="8546430559552381324">"Bật cuộc gọi điện thoại và SMS"</string>
     <string name="user_grant_admin" msgid="5942118263054572074">"Đặt người dùng này làm quản trị viên"</string>
-    <string name="user_remove_user" msgid="8468203789739693845">"Xóa người dùng"</string>
+    <string name="user_remove_user" msgid="8468203789739693845">"Xoá người dùng"</string>
     <string name="user_enable_calling_and_sms_confirm_title" msgid="4041510268838725520">"Bật cuộc gọi điện thoại và SMS?"</string>
     <string name="user_enable_calling_and_sms_confirm_message" msgid="367792286597449922">"Nhật ký cuộc gọi và tin nhắn SMS sẽ được chia sẻ với người dùng này."</string>
     <string name="user_revoke_admin_confirm_title" msgid="3057842401861731863">"Xoá đặc quyền của quản trị viên?"</string>
@@ -4038,7 +4038,7 @@
     <string name="zen_mode_settings_schedules_summary" msgid="2047688589286811617">"{count,plural, =0{Không có}=1{Đã đặt 1 lịch biểu}other{Đã đặt # lịch biểu}}"</string>
     <string name="zen_mode_settings_title" msgid="682676757791334259">"Không làm phiền"</string>
     <string name="zen_modes_list_title" msgid="4796033710444068729">"Chế độ"</string>
-    <string name="zen_modes_list_intro" msgid="1879511587535247228">"Bớt phân tâm và tập trung hơn nhờ các chế độ khi ngủ, làm việc, lái xe và nhiều hoạt động khác"</string>
+    <string name="zen_modes_list_intro" msgid="1879511587535247228">"Giảm thiểu phân tâm và tập trung hơn nhờ các chế độ khi ngủ, làm việc, lái xe và nhiều hoạt động khác"</string>
     <string name="zen_modes_add_mode" msgid="5926457160307593664">"Tạo chế độ của riêng bạn"</string>
     <string name="zen_mode_settings_summary" msgid="6040862775514495191">"Chỉ nhận thông báo của những người và ứng dụng quan trọng"</string>
     <string name="zen_mode_select_schedule" msgid="663163931596092952">"Đặt một lịch biểu"</string>
@@ -4217,7 +4217,7 @@
     <string name="notification_system_highlight_no_apps_desc" msgid="7359346763448741067">"Không có ứng dụng nào được miễn tuân theo quy tắc này"</string>
     <string name="live_notifications" msgid="4650406646292963831">"Thông báo trực tiếp"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"Thông tin cập nhật trực tiếp"</string>
-    <string name="live_notifications_desc" msgid="6857161077319125625">"Hiện thông báo hiển thị liên tục, có giới hạn thời gian trên thanh trạng thái và màn hình khoá"</string>
+    <string name="live_notifications_desc" msgid="6857161077319125625">"Hiện thông báo hiển thị liên tục, cần chú ý kịp thời trên thanh trạng thái và màn hình khoá"</string>
     <string name="notification_bubbles_title" msgid="5681506665322329301">"Bong bóng"</string>
     <string name="bubbles_app_toggle_title" msgid="5319021259954576150">"Bong bóng"</string>
     <string name="bubbles_conversation_toggle_title" msgid="5225039214083311316">"Hiện cuộc trò chuyện này ở dạng bong bóng"</string>
@@ -4241,7 +4241,7 @@
     <string name="silent_notifications_status_bar" msgid="6113307620588767516">"Ẩn các thông báo im lặng trong thanh trạng thái"</string>
     <string name="notification_pulse_title" msgid="8013178454646671529">"Nhấp nháy đèn"</string>
     <string name="lock_screen_notifications_title" msgid="2876323153692406203">"Quyền riêng tư"</string>
-    <string name="lockscreen_bypass_title" msgid="6519964196744088573">"Bỏ qua màn hình khóa"</string>
+    <string name="lockscreen_bypass_title" msgid="6519964196744088573">"Bỏ qua màn hình khoá"</string>
     <string name="keywords_lockscreen_bypass" msgid="41035425468915498">"Khóa màn hình, Màn hình khóa, Bỏ qua"</string>
     <string name="locked_work_profile_notification_title" msgid="279367321791301499">"Khi hồ sơ công việc bị khóa"</string>
     <string name="lock_screen_notif_minimalism" msgid="5556871004042668149">"Giảm thiểu thông báo trên màn hình khoá"</string>
@@ -4339,7 +4339,7 @@
     <string name="nls_feature_modes_settings_summary" msgid="70022458305195595">"Ứng dụng này có thể quản lý và kích hoạt Chế độ, cũng như thay đổi các chế độ cài đặt liên quan."</string>
     <string name="notification_listener_disable_modes_warning_summary" msgid="7528432011433844158">"Nếu bạn tắt quyền truy cập của <xliff:g id="NOTIFICATION_LISTENER_NAME">%1$s</xliff:g> vào thông báo, thì quyền truy cập vào Chế độ cũng có thể bị tắt."</string>
     <string name="notification_listener_disable_warning_confirm" msgid="841492108402184976">"Tắt"</string>
-    <string name="notification_listener_disable_warning_cancel" msgid="8802784105045594324">"Hủy"</string>
+    <string name="notification_listener_disable_warning_cancel" msgid="8802784105045594324">"Huỷ"</string>
     <string name="notif_type_ongoing" msgid="135675014223627555">"Theo thời gian thực"</string>
     <string name="notif_type_conversation" msgid="4383931408641374979">"Cuộc trò chuyện"</string>
     <string name="notif_type_conversation_summary" msgid="179142405410217101">"SMS, tin nhắn văn bản và các thông tin liên lạc khác"</string>
@@ -4355,7 +4355,7 @@
     <string name="notif_listener_not_migrated" msgid="6265206376374278226">"Ứng dụng này không hỗ trợ chế độ cài đặt nâng cao"</string>
     <string name="notif_listener_more_settings" msgid="1348409392307208921">"Chế độ cài đặt khác"</string>
     <string name="notif_listener_more_settings_desc" msgid="7995492074281663658">"Các chế độ cài đặt khác có sẵn trong ứng dụng này"</string>
-    <string name="notification_polite_title" msgid="6121016426991791557">"Giảm dần âm lượng cho thông báo"</string>
+    <string name="notification_polite_title" msgid="6121016426991791557">"Giảm dần âm lượng thông báo"</string>
     <string name="notification_polite_main_control_title" msgid="5812529809151927149">"Dùng tính năng giảm dần âm lượng thông báo"</string>
     <string name="notification_polite_description" msgid="6137533404978878957">"Khi bạn nhận được nhiều thông báo trong một thời gian ngắn, thiết bị của bạn sẽ hạ âm lượng và giảm thiểu cảnh báo trong tối đa 1 phút. Cuộc gọi, chuông báo và cuộc trò chuyện ưu tiên sẽ không bị ảnh hưởng. \n\nBạn có thể kéo xuống từ đầu màn hình để xem các thông báo nhận được trong lúc giảm dần âm lượng thông báo."</string>
     <string name="notification_polite_work" msgid="8823596456640216391">"Áp dụng cho hồ sơ công việc"</string>
@@ -4848,7 +4848,7 @@
     <string name="default_browser_title" msgid="8342074390782390458">"Ứng dụng trình duyệt"</string>
     <string name="default_phone_title" msgid="7616730756650803827">"Ứng dụng điện thoại"</string>
     <string name="system_app" msgid="1863291702508355041">"(Hệ thống)"</string>
-    <string name="apps_storage" msgid="643866814746927111">"Bộ nhớ ứng dụng"</string>
+    <string name="apps_storage" msgid="643866814746927111">"Bộ nhớ cho ứng dụng"</string>
     <string name="usage_access" msgid="640680494210288246">"Dữ liệu sử dụng ứng dụng"</string>
     <string name="permit_usage_access" msgid="1590518257313260262">"Cho phép truy cập dữ liệu sử dụng ứng dụng"</string>
     <string name="time_spent_in_app_pref_title" msgid="25327097913383330">"Thời gian sử dụng thiết bị"</string>
@@ -5311,7 +5311,7 @@
     <string name="system_navigation_title" msgid="4890381153527184636">"Chế độ điều hướng"</string>
     <string name="update_device_category_title" msgid="6588608879793647296">"Cập nhật thiết bị"</string>
     <string name="interaction_category_title" msgid="5712424978503035872">"Tương tác"</string>
-    <string name="automation_intelligence_category_title" msgid="1154006517484412196">"Tự động hoá và thông tin"</string>
+    <string name="automation_intelligence_category_title" msgid="1154006517484412196">"Tự động hoá và tính năng thông minh"</string>
     <string name="system_management_category_title" msgid="5405726452116686478">"Quản lý hệ thống"</string>
     <string name="manage_data_category_title" msgid="1663320047422544008">"Quản lý dữ liệu"</string>
     <string name="swipe_up_to_switch_apps_title" msgid="6677266952021118342">"Điều hướng bằng 2 nút"</string>
@@ -5392,7 +5392,7 @@
     <string name="web_action_enable_title" msgid="6654581786741216382">"Ứng dụng tức thì"</string>
     <string name="web_action_enable_summary" msgid="2658930257777545990">"Mở đường liên kết trong ứng dụng ngay cả khi ứng dụng không được cài đặt"</string>
     <string name="web_action_section_title" msgid="994717569424234098">"Ứng dụng tức thì"</string>
-    <string name="instant_apps_settings" msgid="4280942494969957858">"Tùy chọn Ứng dụng tức thì"</string>
+    <string name="instant_apps_settings" msgid="4280942494969957858">"Lựa chọn ưu tiên về ứng dụng tức thì"</string>
     <string name="domain_url_section_title" msgid="9028890472923474958">"Ứng dụng đã cài đặt"</string>
     <string name="automatic_storage_manager_activation_warning" msgid="170508173207142665">"Bộ nhớ của bạn hiện đang được quản lý bởi trình quản lý bộ nhớ"</string>
     <string name="account_for_section_header" msgid="7466759342105251096">"Tài khoản của <xliff:g id="USER_NAME">%1$s</xliff:g>"</string>
@@ -6310,7 +6310,7 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"Chia sẻ âm thanh"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"Chia sẻ âm thanh"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"Cuộc gọi và chuông báo"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"Hãy để người khác cùng nghe nội dung nghe nhìn cùng bạn. Người nghe cần có tai nghe Âm thanh năng lượng thấp của riêng họ."</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"Hãy để mọi người nghe âm thanh cùng bạn. Người nghe cần có tai nghe Âm thanh năng lượng thấp của riêng mình."</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"Thiết bị đa phương tiện đang hoạt động"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"Âm thanh cuộc gọi"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"Chỉ phát trên <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
@@ -6441,7 +6441,7 @@
     <string name="contacts_storage_first_time_add_account_message" msgid="5161093169928132323">"Thêm một tài khoản để bắt đầu"</string>
     <string name="contacts_storage_account_category_title" msgid="6427149157377815586">"Vị trí lưu thông tin liên hệ"</string>
     <string name="search_gesture_feature_title" msgid="7037117019612710960">"Khoanh tròn để tìm kiếm"</string>
-    <string name="search_gesture_feature_summary" msgid="1793056495030564014">"Chạm và giữ nút Màn hình chính hoặc thanh điều hướng để tìm kiếm bằng nội dung có trên màn hình của mình."</string>
+    <string name="search_gesture_feature_summary" msgid="1793056495030564014">"Chạm và giữ nút Màn hình chính hoặc thanh điều hướng để tìm kiếm bằng nội dung có trên màn hình."</string>
     <string name="search_gesture_feature_summary_desktop" msgid="6425486443697126983">"Giữ nút Hành động trên Thanh tác vụ hoặc nhấn phím Hành động + A để tìm kiếm bằng nội dung trên màn hình"</string>
     <string name="device_detail_icon_content_description" msgid="6699151424374841937">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>. Định cấu hình thông tin chi tiết về thiết bị."</string>
     <string name="supervision_settings_title" msgid="8507163323870367711">"Chế độ kiểm soát của cha mẹ"</string>

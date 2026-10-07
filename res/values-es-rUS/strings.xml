@@ -416,7 +416,7 @@
     <string name="security_status_title" msgid="6958004275337618656">"Estado de seguridad"</string>
     <string name="security_dashboard_summary" msgid="7571035662779425918">"Bloqueo de pantalla, Encontrar mi dispositivo, seguridad de la app"</string>
     <string name="safety_center_title" msgid="7732397372178774777">"Seguridad y privacidad"</string>
-    <string name="safety_center_summary" msgid="3554867379951053869">"Seguridad de apps, bloqueo del dispositivo, permisos"</string>
+    <string name="safety_center_summary" msgid="3554867379951053869">"Seguridad de apps, bloqueo del dispositivo y permisos"</string>
     <string name="security_settings_face_preference_summary" msgid="6675126437396914838">"Se agregó el rostro"</string>
     <string name="security_settings_face_preference_summary_none" msgid="523320857738436024">"Se requiere configuración"</string>
     <string name="security_settings_face_preference_summary_none_new" msgid="1963253146734002815">"Agrega un rostro"</string>
@@ -2311,7 +2311,7 @@
     <string name="trackpad_settings" msgid="2071131324087677005">"Panel táctil"</string>
     <string name="trackpad_mouse_settings" msgid="136226693583218429">"Panel táctil y mouse"</string>
     <string name="mouse_settings" msgid="7301671756721327122">"Mouse"</string>
-    <string name="mouse_settings_summary" msgid="2593803007491750229">"Velocidad del cursor, personalización de botones"</string>
+    <string name="mouse_settings_summary" msgid="2593803007491750229">"Velocidad del cursor y personalización de botones"</string>
     <string name="trackpad_settings_summary" msgid="2984582991609553396">"Velocidad del cursor, gestos"</string>
     <string name="trackpad_tap_to_click" msgid="1938230946542070746">"Presionar para hacer clic"</string>
     <string name="trackpad_tap_dragging_title" msgid="4198317837427535015">"Presionar y arrastrar para mover elementos"</string>
@@ -2443,7 +2443,7 @@
     <string name="user_dict_settings_more_languages" msgid="5378870726809672319">"Más idiomas..."</string>
     <string name="testing" msgid="6294172343766732037">"Probando"</string>
     <string name="keyboard_settings_summary" msgid="5513613701144979051">"Apps de teclado, herramientas"</string>
-    <string name="keyboard_settings_with_physical_keyboard_summary" msgid="449934856451727476">"Apps de teclado, teclados físicos, herramientas"</string>
+    <string name="keyboard_settings_with_physical_keyboard_summary" msgid="449934856451727476">"Apps de teclado, teclados físicos y herramientas"</string>
     <string name="physical_keyboards_list_title" msgid="2062417895303139252">"Teclados físicos"</string>
     <string name="enabled_locales_keyboard_layout" msgid="3939886151098958639">"Diseño"</string>
     <string name="gadget_picker_title" msgid="7615902510050731400">"Elegir gadget"</string>
@@ -2528,7 +2528,7 @@
     <string name="bt_force_service_discovery_title" msgid="4035113413487236062">"Fuerza el descubrimiento de servicios"</string>
     <string name="bt_force_service_discovery_summary" msgid="6978752955602579845">"Captura la base de datos de GATT en registros inalámbricos"</string>
     <string name="talkback_title" msgid="8756080454514251327">"Talkback"</string>
-    <string name="talkback_summary" msgid="5820927220378864281">"Lector de pantalla, principalmente, para personas con ceguera o visión reducida"</string>
+    <string name="talkback_summary" msgid="5820927220378864281">"Lector de pantalla, principalmente para personas con ceguera o visión reducida"</string>
     <string name="select_to_speak_summary" msgid="1995285446766920925">"Presiona cualquier elemento de la pantalla para que se lea en voz alta"</string>
     <string name="accessibility_captioning_title" msgid="4561871958958925225">"Preferencias de subtítulos"</string>
     <string name="accessibility_captioning_about_title" msgid="3542171637334191563">"Acerca de las preferencias de subtitulado"</string>
@@ -2733,7 +2733,7 @@
     <string name="accessibility_control_timeout_footer_learn_more_content_description" msgid="7670936958864741134">"Más información sobre el tiempo de acción"</string>
     <string name="accessibility_control_timeout_preference_summary" msgid="4037051091059316310">"Esta preferencia de tiempo no es compatible con todas las apps"</string>
     <string name="accessibility_control_timeout_preference_intro_text" msgid="1398116710556762245">"Selecciona el tiempo de visualización de los mensajes temporales que te solicitan que realices una acción"</string>
-    <string name="accessibility_long_press_timeout_preference_title" msgid="5237764682976688855">"Tiempo de respuesta táctil"</string>
+    <string name="accessibility_long_press_timeout_preference_title" msgid="5237764682976688855">"Tiempo para mantener presionado"</string>
     <string name="accessibility_long_press_timeout_option_short" msgid="8850261347613740070">"Corto"</string>
     <string name="accessibility_long_press_timeout_option_medium" msgid="8887553723343603449">"Medio"</string>
     <string name="accessibility_long_press_timeout_option_long" msgid="5174318185201698155">"Largo"</string>
@@ -5359,7 +5359,7 @@
     <string name="keywords_button_navigation_settings" msgid="7888812253110553920">"navegación, botón de inicio"</string>
     <string name="one_handed_title" msgid="2584414010282746195">"Modo de una mano"</string>
     <string name="one_handed_mode_enabled" msgid="3396864848786359651">"Usar modo de una mano"</string>
-    <string name="one_handed_mode_shortcut_title" msgid="1847871530184067369">"Atajo para el modo de una mano"</string>
+    <string name="one_handed_mode_shortcut_title" msgid="1847871530184067369">"Atajo para modo de una mano"</string>
     <string name="keywords_one_handed" msgid="969440592493034101">"accesibilidad"</string>
     <string name="one_handed_mode_swipe_down_category" msgid="110178629274462484">"Deslizar hacia abajo para"</string>
     <string name="one_handed_mode_use_shortcut_category" msgid="1414714099339147711">"Usa la combinación de teclas para"</string>
@@ -6310,7 +6310,7 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"Compartir audio"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"Compartir audio"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"Llamadas y alarmas"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"Permite que otras personas escuchen tu contenido multimedia contigo. Para ello, deberán tener sus propios auriculares compatibles con LE Audio."</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"Permite que otras personas escuchen tu audio contigo. Para ello, deberán tener sus propios auriculares compatibles con LE Audio."</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"Dispositivos multimedia activos"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"Audio de llamadas"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"Reproducir solo en <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>

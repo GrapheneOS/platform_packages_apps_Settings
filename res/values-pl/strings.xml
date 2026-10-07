@@ -361,7 +361,7 @@
     <string name="time_more_settings_category_title" msgid="8304427350974443921">"Więcej ustawień"</string>
     <string name="time_format_subtitle" msgid="7291642514630113614">"Aplikacje będą używać formatu godziny na podstawie tego ustawienia"</string>
     <string name="time_format_options_category_title" msgid="8323377746209428543">"Wybierz format czasu"</string>
-    <string name="time_format_automatic" msgid="8627801531369181488">"Automatycznie"</string>
+    <string name="time_format_automatic" msgid="8627801531369181488">"Automatyczny"</string>
     <string name="time_format_automatic_summary" msgid="4373100143829400876">"Aplikacje używają formatu 12-godzinnego lub 24-godzinnego w zależności od języka aplikacji"</string>
     <string name="time_format_12_hour" msgid="4212243396629600426">"Format 12-godzinny"</string>
     <string name="time_format_24_hour" msgid="8284408904130498347">"Format 24-godzinny"</string>
@@ -725,8 +725,8 @@
     <string name="private_space_hide_apps_summary" msgid="4418722947376042418">"Ukryj lub zablokuj aplikacje prywatne w osobnym obszarze. Aby zwiększyć bezpieczeństwo, skorzystaj z oddzielnego konta Google."</string>
     <string name="private_space_setup_sub_header" msgid="550476876393954356">"Jak to działa"</string>
     <string name="private_space_separate_account_text" msgid="790319706810190320"><b>"Utwórz konto Google dla swojej przestrzeni"</b>\n"Jeśli używasz oddzielnego konta, najlepiej jest zatrzymać synchronizację plików, zdjęć i e-maili poza przestrzenią"</string>
-    <string name="private_space_protected_lock_text" msgid="9123250938334372735"><b>"Ustaw blokadę"</b>\n"Zablokuj swoją przestrzeń, żeby inni nie mogli jej otworzyć."</string>
-    <string name="private_space_install_apps_text" msgid="8072027796190028830"><b>"Instalowanie aplikacji"</b>\n"Zainstaluj w swojej przestrzeni aplikacje, które mają pozostać prywatne"</string>
+    <string name="private_space_protected_lock_text" msgid="9123250938334372735"><b>"Ustaw blokadę"</b>\n"Zablokuj swoją przestrzeń, żeby inni nie mogli jej otworzyć"</string>
+    <string name="private_space_install_apps_text" msgid="8072027796190028830"><b>"Zainstaluj aplikacje"</b>\n"Zainstaluj w swojej przestrzeni aplikacje, które mają pozostać prywatne"</string>
     <string name="private_space_keep_in_mind_text" msgid="7721081172657563800">"Pamiętaj"</string>
     <string name="private_space_apps_stopped_text" msgid="4034574118911250169"><b>"Aplikacje przestają działać, gdy blokujesz swoją przestrzeń"</b>\n"Gdy zablokujesz przestrzeń, działające w niej aplikacje zostaną zatrzymane i nie będziesz otrzymywać powiadomień z nich"</string>
     <string name="private_space_apps_permission_text" msgid="4416201648436201393">"Przestrzenie prywatne nie są odpowiednie dla aplikacji, które muszą działać w tle lub wysyłać krytyczne powiadomienia (jak np. aplikacje medyczne). Wynika to z tego, że działanie w tle i powiadomienia są wstrzymywane, gdy przestrzeń jest zablokowana.\n\nZablokowanie przestrzeni prywatnej spowoduje też, że umieszczone w niej aplikacje nie będą widoczne w menedżerze uprawnień, panelu prywatności ani innych ustawieniach.\n\nPrzestrzeni prywatnej nie można przenieść na inne urządzenie. Jeśli chcesz z niej korzystać na innym urządzeniu, musisz utworzyć nową przestrzeń.\n\nKażdy, kto połączy Twoje urządzenie z komputerem lub zainstaluje na urządzeniu szkodliwe aplikacje, będzie mógł uzyskać dostęp do Twojej przestrzeni prywatnej."</string>
@@ -1023,7 +1023,7 @@
     <string name="external_display_pause_topology_hint" msgid="1128908588539457600">"Wstrzymaj animację cykliczną tekstu instrukcji"</string>
     <string name="external_display_topology_hint" msgid="885396727047321347">"Przytrzymaj i przeciągnij, aby zmienić kolejność wyświetlaczy"</string>
     <string name="external_display_tap_to_show_arrows" msgid="1480025395601660444">"Wybierz, aby wyświetlić strzałki nawigacji"</string>
-    <string name="external_display_tap_arrows_to_rearrange" msgid="3517265712470380313">"Wybierz strzałki, aby zmienić układ wyświetlaczy"</string>
+    <string name="external_display_tap_arrows_to_rearrange" msgid="3517265712470380313">"Użyj strzałek, aby zmienić układ wyświetlaczy"</string>
     <string name="external_display_mirroring_title" msgid="2688288527687724603">"Pokaż odbicie lustrzane wbudowanego wyświetlacza"</string>
     <string name="external_display_resolution_change_dialog_title" msgid="8834095214420638411">"Użyć nowych ustawień?"</string>
     <string name="external_display_resolution_change_dialog_description" msgid="813174417182932956">"Jeśli wyświetlacz nie działa zgodnie z oczekiwaniami, możesz przywrócić poprzednie ustawienia"</string>
@@ -2000,7 +2000,7 @@
     <string name="lockpassword_confirm_your_password_header_frp" msgid="7932240547542564033">"Zweryfikuj hasło"</string>
     <string name="lockpassword_remote_validation_header" msgid="4992647285784962073">"Potwierdź tożsamość"</string>
     <string name="lockpassword_remote_validation_pattern_details" msgid="8348747138206521324">"Podaj wzór do odblokowania innego urządzenia, aby przenieść konta Google, ustawienia i inne dane. Wzór jest zaszyfrowany."</string>
-    <string name="lockpassword_remote_validation_pin_details" msgid="174386531179588449">"Podaj kod PIN do innego urządzenia, aby przenieść konta Google, ustawienia i inne dane. Kod PIN jest zaszyfrowany."</string>
+    <string name="lockpassword_remote_validation_pin_details" msgid="174386531179588449">"Podaj kod PIN swojego drugiego urządzenia, aby przenieść konta Google, ustawienia i inne dane. Kod PIN jest zaszyfrowany."</string>
     <string name="lockpassword_remote_validation_password_details" msgid="2015394005797749659">"Podaj hasło do innego urządzenia, aby przenieść konta Google, ustawienia i inne dane. Hasło jest zaszyfrowane."</string>
     <string name="lockpassword_remote_validation_set_pattern_as_screenlock" msgid="8904754912508423524">"Użyj tego samego wzoru do odblokowania urządzenia"</string>
     <string name="lockpassword_remote_validation_set_pin_as_screenlock" msgid="5342076966047671535">"Użyj tego samego kodu PIN do odblokowania urządzenia"</string>
@@ -2565,7 +2565,7 @@
     <string name="accessibility_magnification_area_settings_message" msgid="8498648925928109462">"Powiększ pełny ekran lub konkretny obszar bądź przełączaj się między tymi opcjami"</string>
     <string name="accessibility_magnification_area_settings_full_screen_summary" msgid="2728962784113713010">"Pełny ekran"</string>
     <string name="accessibility_magnification_area_settings_window_screen_summary" msgid="9191632962955877019">"Częściowy ekran"</string>
-    <string name="accessibility_magnification_area_settings_all_summary" msgid="8107511976748799455">"Przełączanie pełnego i częściowego ekranu"</string>
+    <string name="accessibility_magnification_area_settings_all_summary" msgid="8107511976748799455">"Przełączaj się między pełnym a częściowym ekranem"</string>
     <string name="accessibility_magnification_mode_dialog_title" msgid="9151027667059878578">"Wybierz sposób powiększania"</string>
     <string name="accessibility_magnification_mode_dialog_option_full_screen" msgid="4892487869954032029">"Powiększ pełny ekran"</string>
     <string name="accessibility_magnification_mode_dialog_option_window" msgid="4492443201099153362">"Powiększ część ekranu"</string>
@@ -3271,7 +3271,7 @@
     <string name="cellular_security_notifications_controller_title" msgid="4853056963523277847">"Powiadomienia dotyczące sieci"</string>
     <string name="cellular_security_notifications_controller_summary" msgid="8339863845393759958">"Otrzymuj powiadomienia, gdy Twoje urządzenie połączy się z niezaszyfrowaną siecią lub gdy sieć zarejestruje Twój unikalny identyfikator urządzenia lub karty SIM."</string>
     <string name="cellular_security_2G_network_generation_header" msgid="4567150840947599522">"Generacje sieci"</string>
-    <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"Funkcja ochrony przed sieciami 2G zapobiega łączeniu się z tymi sieciami, ponieważ są mniej bezpieczne. Może to ograniczyć łączność w niektórych miejscach. Sieci 2G są zawsze dozwolone w przypadku połączeń alarmowych, ale połączenia mogą nie być nawiązywane, jeśli korzystasz z roamingu międzynarodowego."</string>
+    <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"Funkcja ochrony przed sieciami 2G zapobiega łączeniu się z tymi sieciami, ponieważ są mniej bezpieczne. Może to ograniczyć łączność w niektórych miejscach. Korzystanie z sieci 2G jest zawsze dozwolone w przypadku połączeń alarmowych, ale połączenia mogą nie być nawiązywane, jeśli korzystasz z roamingu międzynarodowego."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"Ochrona przed sieciami 2G"</string>
     <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"SIM %1$s"</string>
     <string name="network_security_item_timeline_summary" msgid="8963654287025742651">"Wyświetl zdarzenia związane z bezpieczeństwem połączenia z siecią komórkową"</string>
@@ -3293,13 +3293,13 @@
     <string name="data_transfer_encryption_title" msgid="2336551072624947713">"Przenoszenie danych (AS)"</string>
     <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"Mechanizm szyfrowania: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nWeryfikacja: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
     <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"Nie dotyczy"</string>
-    <string name="cellular_security_timeline_title" msgid="2151423696647708074">"Oś czasu zabezpieczeń sieci"</string>
+    <string name="cellular_security_timeline_title" msgid="2151423696647708074">"Oś czasu bezpieczeństwa sieci"</string>
     <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"Zdarzenia związane z bezpieczeństwem wykryte w połączeniach z siecią komórkową."</string>
     <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"Wszystkie karty SIM"</string>
     <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"Zapisywanie podejrzanego identyfikatora IMSI"</string>
     <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"Zapisywanie podejrzanego numeru IMEI"</string>
     <string name="cellular_identifier_suspicious_suci_recording" msgid="8736477222532114351">"Zapisywanie podejrzanego identyfikatora SUCI"</string>
-    <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"Zapisano identyfikator IMSI"</string>
+    <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"Zarejestrowano identyfikator IMSI"</string>
     <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"Zapisano numer IMEI"</string>
     <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"Zapisano identyfikator SUCI"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Połączono z niezaszyfrowaną siecią"</string>
@@ -4038,7 +4038,7 @@
     <string name="zen_mode_settings_schedules_summary" msgid="2047688589286811617">"{count,plural, =0{Brak}=1{Ustawiono 1 harmonogram}few{Ustawiono # harmonogramy}many{Ustawiono # harmonogramów}other{Ustawiono # harmonogramu}}"</string>
     <string name="zen_mode_settings_title" msgid="682676757791334259">"Nie przeszkadzać"</string>
     <string name="zen_modes_list_title" msgid="4796033710444068729">"Tryby"</string>
-    <string name="zen_modes_list_intro" msgid="1879511587535247228">"Tryby używane m.in. w czasie snu, pracy czy prowadzenia samochodu pozwalają ograniczać czynniki rozpraszające uwagę"</string>
+    <string name="zen_modes_list_intro" msgid="1879511587535247228">"Zmniejsz liczbę czynników rozpraszających uwagę i zwiększ skupienie dzięki trybom dostosowanym do m.in. pory snu, pracy czy jazdy samochodem"</string>
     <string name="zen_modes_add_mode" msgid="5926457160307593664">"Utwórz własny tryb"</string>
     <string name="zen_mode_settings_summary" msgid="6040862775514495191">"Otrzymuj powiadomienia tylko od ważnych osób i z kluczowych aplikacji"</string>
     <string name="zen_mode_select_schedule" msgid="663163931596092952">"Ustaw harmonogram"</string>
@@ -4167,7 +4167,7 @@
     <string name="notification_badging_title" msgid="5469616894819568917">"Kropka powiadomienia na ikonie aplikacji"</string>
     <string name="notification_bundles" msgid="496852738958148317">"Narzędzie do porządkowania powiadomień"</string>
     <string name="notification_bundle_promotions_summary" msgid="3196830882575438887">"Wyprzedaże, nowe funkcje i inne"</string>
-    <string name="notification_bundle_news_summary" msgid="2524877244105778120">"Najpopularniejsze artykuły, materiały redakcyjne i inne"</string>
+    <string name="notification_bundle_news_summary" msgid="2524877244105778120">"Najpopularniejsze artykuły, artykuły wstępne i inne treści"</string>
     <string name="notification_bundle_social_summary" msgid="1880042768055317701">"Polubienia, posty i inne"</string>
     <string name="notification_bundle_recs_summary" msgid="9200357300848343691">"Newslettery, polecane media i inne"</string>
     <string name="notification_bundle_no_apps_desc" msgid="6357770877341582580">"Wszystkie aplikacje korzystają obecnie z narzędzia do porządkowania powiadomień"</string>
@@ -4367,7 +4367,7 @@
     <string name="notification_app_level_bundle_title" msgid="2154075763770894707">"Narzędzie do porządkowania powiadomień"</string>
     <string name="notification_app_level_bundle_subtext" msgid="8652218688050450291">"Grupuj i wyciszaj powiadomienia o niższym priorytecie"</string>
     <string name="notification_bundle_manage_excluded_apps_title" msgid="6825808714530730009">"Zarządzaj aplikacjami w narzędziu do porządkowania powiadomień"</string>
-    <string name="notification_bundle_expansion_category_title" msgid="3539828718885113409">"Rozwijanie pakietu"</string>
+    <string name="notification_bundle_expansion_category_title" msgid="3539828718885113409">"Rozwijanie grupy"</string>
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"Automatycznie"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"Zawsze rozwijaj"</string>
     <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"Nigdy nie rozwijaj"</string>
@@ -4598,7 +4598,7 @@
     <string name="zen_mode_blurb_immersive" msgid="5884004861848687869">"Ogranicz rozpraszające uwagę powiadomienia z urządzenia, aby lepiej się skupić"</string>
     <string name="zen_mode_blurb_theater" msgid="2999237960059524225">"Zadbaj o odpowiednie warunki, wyciszając rozpraszające uwagę powiadomienia"</string>
     <string name="zen_mode_blurb_managed" msgid="5473921634985032149">"Spersonalizuj ustawienia i działanie urządzenia dla różnych użytkowników"</string>
-    <string name="zen_mode_blurb_transit" msgid="2386017200578600792">"Uprzyjemnij sobie jazdę transportem publicznym dzięki automatycznym funkcjom, takim jak regulacja głośności, Bluetooth i nie tylko"</string>
+    <string name="zen_mode_blurb_transit" msgid="2386017200578600792">"Uprzyjemnij sobie jazdę transportem publicznym dzięki automatycznym funkcjom takim jak regulacja głośności czy Bluetooth"</string>
     <string name="zen_mode_blurb_generic" msgid="3041601339807075625">"Ogranicz rozpraszające uwagę powiadomienia, zezwalając tylko na te od najważniejszych osób i z niezbędnych aplikacji"</string>
     <string name="zen_mode_inspiration_schedule_time" msgid="5596540503159096153">"Ustaw tryb działający według zwyczajowego harmonogramu"</string>
     <string name="zen_mode_inspiration_schedule_calendar" msgid="3678727180860212700">"Synchronizuj urządzenie z wydarzeniami dnia"</string>
@@ -4755,7 +4755,7 @@
     <string name="unused_apps_category" msgid="8954930958175500851">"Ustawienia nieużywanych aplikacji"</string>
     <string name="unused_apps_switch" msgid="7595419855882245772">"Wstrzymuj aktywność w aplikacji, jeśli jest nieużywana"</string>
     <string name="unused_apps_switch_summary" msgid="2171098908014596802">"Usuń uprawnienia i pliki tymczasowe oraz zatrzymaj powiadomienia"</string>
-    <string name="unused_apps_switch_v2" msgid="7464060328451454469">"Zarządzaj nieużywanymi aplikacjami"</string>
+    <string name="unused_apps_switch_v2" msgid="7464060328451454469">"Zarządzaj aplikacją, gdy jest nieużywana"</string>
     <string name="unused_apps_switch_summary_v2" msgid="3182898279622036805">"Usuń uprawnienia i pliki tymczasowe, zatrzymaj powiadomienia i zarchiwizuj aplikację"</string>
     <string name="task_continuity_category" msgid="3736049711007817178">"Ciągłość zadań"</string>
     <string name="continue_across_devices_switch" msgid="3276869201367526007">"Zadania aplikacji"</string>
@@ -4974,8 +4974,8 @@
     <string name="allow_manage_assistant_audio_description" msgid="3090517177803003151">"Zezwól tej aplikacji na zarządzanie dźwiękiem asystenta na tym urządzeniu."</string>
     <string name="manage_contacts_title" msgid="3597149426290234565">"Zarządzanie kontaktami"</string>
     <string name="keywords_manage_contacts" msgid="646928967965510697">"kontakty, osoby, książka adresowa"</string>
-    <string name="allow_manage_contacts" msgid="3015575000169009697">"Zezwól na zarządzanie wszystkimi kontaktami"</string>
-    <string name="allow_manage_contacts_description" msgid="9072918712533691064">"Zezwól tej aplikacji na odczytywanie, modyfikowanie i usuwanie wszystkich kontaktów na tym urządzeniu, w tym połączonych woluminach przechowywania. Ta aplikacja może mieć też dostęp do informacji o Twoich połączonych kontaktach, które zostały udostępnione przez inne aplikacje. Jeśli przyznasz to uprawnienie, aplikacja będzie mieć dostęp do kontaktów w dowolnym momencie."</string>
+    <string name="allow_manage_contacts" msgid="3015575000169009697">"Zezwalaj na zarządzanie wszystkimi kontaktami"</string>
+    <string name="allow_manage_contacts_description" msgid="9072918712533691064">"Zezwól tej aplikacji na odczytywanie, modyfikowanie i usuwanie wszystkich kontaktów na tym urządzeniu, w tym połączonych woluminach pamięci. Ta aplikacja może mieć też dostęp do informacji o Twoich połączonych kontaktach, które zostały udostępnione przez inne aplikacje. Jeśli przyznasz to uprawnienie, aplikacja będzie mieć dostęp do kontaktów w dowolnym momencie."</string>
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Zezwól na zarządzanie wszystkimi plikami"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Zezwól tej aplikacji na odczytywanie, modyfikowanie i usuwanie plików na tym urządzeniu oraz wszelkich połączonych woluminach pamięci. Aplikacje z tymi uprawnieniami mogą korzystać z dostępu do plików bez konieczności wyraźnego informowania Cię o tym."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Ma dostęp do wszystkich plików"</string>
@@ -5046,7 +5046,7 @@
     <string name="external_source_ask_every_time" msgid="3903100749829747758">"Zawsze pytaj"</string>
     <string name="in_call_restricted_summary" msgid="714598201326562213">"Tych ustawień nie można zmienić podczas aktywnego połączenia."</string>
     <string name="install_apps_from_unknown_sources_warning" msgid="8425189713089905714">"Zezwolenie na instalowanie aplikacji z tego źródła może narazić Twoje urządzenie i dane na ryzyko."</string>
-    <string name="install_apps" msgid="8377745566047304320">"Zainstaluj aplikacje"</string>
+    <string name="install_apps" msgid="8377745566047304320">"Instalowanie aplikacji"</string>
     <string name="camera_gesture_title" msgid="5559439253128696180">"Dwukrotny obrót otwiera aparat"</string>
     <string name="camera_gesture_desc" msgid="7557645057320805328">"Otwórz aplikację aparatu, obracając dwukrotnie nadgarstkiem"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"Rozmiar wyświetlanych elementów"</string>
@@ -5324,10 +5324,10 @@
     <string name="shade_panels_combined_title" msgid="2812149031368941984">"Połączony (klasyczny)"</string>
     <string name="shade_panels_combined_summary" msgid="5884627562590432068">"Przesuń palcem z góry ekranu w dół, aby otworzyć klasyczny panel z powiadomieniami i Szybkimi ustawieniami."</string>
     <string name="shade_panels_foldables_footer_message" msgid="3974376428811063936">"Widok połączony (klasyczny) jest ograniczony do zewnętrznego ekranu składanego urządzenia"</string>
-    <string name="emergency_settings_preference_title" msgid="6183455153241187148">"Bezpieczeństwo i tryb alarmowy"</string>
+    <string name="emergency_settings_preference_title" msgid="6183455153241187148">"Bezpieczeństwo i sytuacje alarmowe"</string>
     <string name="emergency_dashboard_summary" msgid="401033951074039302">"Połączenie alarmowe, informacje medyczne, alerty"</string>
     <string name="edge_to_edge_navigation_title" msgid="714427081306043819">"Nawigacja przy użyciu gestów"</string>
-    <string name="edge_to_edge_navigation_summary" msgid="818109176611921504">"Aby wyświetlić ekran główny, przesuń palcem od dołu ekranu w górę. Aby przełączyć aplikacje, przesuń palcem od dołu ekranu, przytrzymaj i zwolnij. Aby przejść wstecz, przesuń palcem od lewej lub prawej krawędzi."</string>
+    <string name="edge_to_edge_navigation_summary" msgid="818109176611921504">"Aby wyświetlić ekran główny, przesuń palcem od dołu ekranu w górę. Aby przełączyć aplikacje, przesuń palcem od dołu ekranu, przytrzymaj i puść. Aby przejść wstecz, przesuń palcem od lewej lub prawej krawędzi."</string>
     <string name="legacy_navigation_title" msgid="7877402855994423727">"Nawigacja przy użyciu 3 przycisków"</string>
     <string name="legacy_navigation_summary" msgid="5905301067778326433">"Przyciski u dołu ekranu umożliwiają przechodzenie wstecz, otwieranie ekranu głównego i przełączanie aplikacji."</string>
     <string name="nav_tutorial_button_description" msgid="7195363082216233970">"Rozpocznij samouczek na temat nawigacji przy użyciu gestów."</string>
@@ -6189,7 +6189,7 @@
     <string name="reboot_dialog_reboot_now" msgid="235616015988522355">"Uruchom teraz"</string>
     <string name="reboot_dialog_reboot_later" msgid="4261717094186904568">"Uruchom później"</string>
     <string name="bluetooth_details_spatial_audio_title" msgid="1368071116994002707">"Dźwięk przestrzenny"</string>
-    <string name="bluetooth_details_spatial_audio_summary" msgid="5026859623681482668">"Jeszcze lepsza jakość dźwięku z kompatybilnych multimediów"</string>
+    <string name="bluetooth_details_spatial_audio_summary" msgid="5026859623681482668">"Jeszcze lepsza jakość dźwięku ze zgodnych multimediów"</string>
     <string name="bluetooth_details_head_tracking_title" msgid="5416972521040337799">"Monitorowanie ruchów głowy"</string>
     <string name="bluetooth_details_head_tracking_summary" msgid="3942238746595985395">"Dźwięk zmienia się, kiedy poruszasz głową, aby brzmieć bardziej naturalnie"</string>
     <string name="bluetooth_details_audio_device_types_title" msgid="1889644189800180316">"Typ urządzenia audio"</string>
@@ -6312,7 +6312,7 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"Udostępnianie dźwięku"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"Udostępniaj dźwięk"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"Połączenia i alarmy"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"Słuchaj multimediów razem z innymi. Osoby te muszą mieć własne słuchawki obsługujące LE Audio."</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"Pozwól innym słuchać razem z Tobą. Słuchacze potrzebują własnych słuchawek, które obsługują LE Audio."</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"Aktywne urządzenia multimedialne"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"Dźwięk rozmowy"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"Odtwarzaj tylko na urządzeniu <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
@@ -6802,7 +6802,7 @@
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"Proaktywna pomoc jest niedostępna na tym urządzeniu"</string>
     <string name="personal_context_app_inclusion_title" msgid="3322663249668785785">"Użyj treści aplikacji do pokazywania sugestii"</string>
     <string name="personal_context_app_inclusion_summary" msgid="2751333015847548864">"Wybierz aplikacje, które mogą udostępniać zawartość ekranu i powiadomienia proaktywnej pomocy, aby mogła wyświetlać sugestie"</string>
-    <string name="personal_context_assistant_apps_category_title" msgid="4094106549653602173">"Aplikacje Asystenta"</string>
+    <string name="personal_context_assistant_apps_category_title" msgid="4094106549653602173">"Aplikacje asystujące"</string>
     <string name="personal_context_default_assistant_title" msgid="910114882543691078">"Domyślny asystent cyfrowy"</string>
     <string name="personal_context_default_assistant_summary" msgid="5601414948287255906">"Zmień domyślnego asystenta cyfrowego"</string>
     <string name="personal_context_apps_category_title" msgid="1636842622935365016">"Informacje używane do generowania sugestii"</string>

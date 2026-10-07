@@ -365,7 +365,7 @@
     <string name="time_format_automatic_summary" msgid="4373100143829400876">"აპები იყენებს 12-საათიან / 24-საათიან ფორმატს აპის ენის მიხედვით"</string>
     <string name="time_format_12_hour" msgid="4212243396629600426">"12-საათიანი ფორმატი"</string>
     <string name="time_format_24_hour" msgid="8284408904130498347">"24-საათიანი ფორმატი"</string>
-    <string name="date_time_set_timezone_title" msgid="790404320569600222">"დროის სარტყელი"</string>
+    <string name="date_time_set_timezone_title" msgid="790404320569600222">"სასაათო სარტყელი"</string>
     <string name="home_time_zone_title" msgid="3824736095532816255">"სახლის სასაათო სარტყელი"</string>
     <string name="home_time_zone_select_title" msgid="9158012099148340770">"აირჩიეთ სასაათო სარტყელი"</string>
     <string name="home_time_zone_summary" msgid="1494773352044636274">"დააყენეთ სახლის სასაათო სარტყელი, როცა სახლში არ ხართ"</string>
@@ -989,7 +989,7 @@
     <string name="wireless_display_connecting" msgid="4531933093633877521">"მიმდინარეობს დაკავშირება"</string>
     <string name="builtin_display_settings_category" msgid="3441388849060771885">"ჩაშენებული ეკრანი"</string>
     <string name="builtin_display_settings_universal_cursor_title" msgid="209064877333151313">"უნივერსალური კურსორი"</string>
-    <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"ამოძრავეთ თქვენი მაუსი ეკრანებს შორის"</string>
+    <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"ამოძრავეთ მაუსი ეკრანებს შორის"</string>
     <string name="external_display_use_title" msgid="8198257340836261386">"გარე ეკრანის გამოყენება"</string>
     <string name="external_display_resolution_settings_title" msgid="2446784716488289268">"ეკრანის გარჩევადობა"</string>
     <string name="external_display_resolution_refresh_rate_settings_title" msgid="4331709890849304277">"გარჩევადობა და განახლების სიხშირე"</string>
@@ -1645,7 +1645,7 @@
     <string name="manufactured_year" msgid="3401517138700926475">"წარმოების წელი"</string>
     <string name="fcc_equipment_id" msgid="6596668314025646129">"მოწყობილობის ID"</string>
     <string name="baseband_version" msgid="2600182227599835857">"Baseband-ის ვერსია"</string>
-    <string name="kernel_version" msgid="3513538109381366881">"kernel-ის ვერსია"</string>
+    <string name="kernel_version" msgid="3513538109381366881">"Kernel-ის ვერსია"</string>
     <string name="build_number" msgid="9009733242117579826">"ანაწყობის ნომერი"</string>
     <string name="module_version" msgid="1787518340082046658">"Google Play სისტემის განახლება"</string>
     <string name="battery_info" msgid="7873528123969546728">"ინფორმაცია ბატარეის შესახებ"</string>
@@ -2640,7 +2640,7 @@
     <string name="accessibility_shortcut_edit_dialog_summary_software_floating" msgid="4459254227203203324"><annotation id="link">"სხვა ვარიანტები"</annotation></string>
     <string name="footer_learn_more_content_description" msgid="8843798273152131341">"შეიტყვეთ მეტი <xliff:g id="SERVICE">%1$s</xliff:g>-ის შესახებ"</string>
     <string name="accessibility_shortcut_edit_dialog_title_quick_settings" msgid="140959604014177304">"სწრაფი პარამეტრები"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_quick_settings" msgid="739883998754165940">"{count,plural, =1{გადაფურცლეთ ეკრანის ზემოდან ქვემოთ}other{გადაფურცლეთ # თითით ეკრანის ზემოდან ქვემოთ}}"</string>
+    <string name="accessibility_shortcut_edit_dialog_summary_quick_settings" msgid="739883998754165940">"{count,plural, =1{გადაფურცლეთ ეკრანის ზემოდან}other{გადაფურცლეთ # თითით ეკრანის ზემოდან ქვემოთ}}"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{გადაფურცლეთ ეკრანის ზემოდან ქვემოთ ეს მალსახმობი ხელმისაწვდომი იქნება მოწყობილობის დაყენების დასრულების შემდეგ.}other{გადაფურცლეთ # თითით ეკრანის ზემოდან ქვემოთ. ეს მალსახმობი ხელმისაწვდომი იქნება მოწყობილობის დაყენების დასრულების შემდეგ.}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9022115060607425597">"ზედა მწკრივის კლავიში"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8774906725220342116">"დააჭირეთ მისაწვდომობის კლავიშს თქვენი კლავიატურის ზედა მწკრივში"</string>
@@ -4217,7 +4217,7 @@
     <string name="notification_system_highlight_no_apps_desc" msgid="7359346763448741067">"ამ წესიდან გამონაკლისი აპები არ არის"</string>
     <string name="live_notifications" msgid="4650406646292963831">"პირდაპირი შეტყობინებები"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"განახლებები რეალურ დროში"</string>
-    <string name="live_notifications_desc" msgid="6857161077319125625">"მიმდინარე Display, დროზე დამოკიდებული შეტყობინებების ჩვენება სტატუსის ზოლსა და ჩაკეტილ ეკრანზე"</string>
+    <string name="live_notifications_desc" msgid="6857161077319125625">"მიმდინარე, დროზე დამოკიდებული შეტყობინებების ჩვენება სტატუსის ზოლსა და ჩაკეტილ ეკრანზე"</string>
     <string name="notification_bubbles_title" msgid="5681506665322329301">"ბუშტები"</string>
     <string name="bubbles_app_toggle_title" msgid="5319021259954576150">"ბუშტები"</string>
     <string name="bubbles_conversation_toggle_title" msgid="5225039214083311316">"ამ მიმოწერის ბუშტად ჩვენება"</string>
@@ -6310,7 +6310,7 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"აუდიოს გაზიარება"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"აუდიოს გაზიარება"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"ზარები და მაღვიძარები"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"მიეცით სხვა პირებს თქვენთან ერთად თქვენი მედიის მოსმენის საშუალება. მსმენელებს თავიანთი LE-აუდიო ყურსასმენები დასჭირდებათ."</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"მიეცით სხვა პირებს თქვენთან ერთად თქვენი აუდიოს მოსმენის საშუალება. მსმენელებს თავიანთი LE-აუდიო ყურსასმენები დასჭირდებათ."</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"აქტიური მედია მოწყობილობები"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"ზარის აუდიო"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"დაუკარით მხოლოდ მოწყობილობაზე: <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>

@@ -4975,7 +4975,7 @@
     <string name="manage_contacts_title" msgid="3597149426290234565">"Správa kontaktů"</string>
     <string name="keywords_manage_contacts" msgid="646928967965510697">"kontakty, lidé, adresář"</string>
     <string name="allow_manage_contacts" msgid="3015575000169009697">"Povolit přístup ke správě všech kontaktů"</string>
-    <string name="allow_manage_contacts_description" msgid="9072918712533691064">"Povolte aplikaci číst, upravovat a mazat všechny kontakty na tomto zařízení včetně připojených úložišť. Tato aplikace může mít přístup i k informacím o vašich připojených lidech, které byly poskytnuty z aplikací. Pokud bude uděleno, aplikace bude mít přístup ke kontaktům kdykoli."</string>
+    <string name="allow_manage_contacts_description" msgid="9072918712533691064">"Povolte aplikaci číst, upravovat a mazat všechny kontakty na tomto zařízení včetně připojených úložišť. Tato aplikace může mít přístup i k informacím o vašich připojených lidech, které byly poskytnuty z aplikací. Pokud tuto možnost povolíte, aplikace bude mít přístup ke kontaktům kdykoli."</string>
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Povolit přístup ke správě všech souborů"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Když tuto možnost povolíte, aplikace bude moct načítat, upravovat a mazat soubory v tomto zařízení a v připojených úložištích. Aplikace bude mít přístup k souborům i bez vašeho vědomí."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Mají přístup ke všem souborům"</string>
@@ -6312,7 +6312,7 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"Sdílení zvuku"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"Sdílet zvuk"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"Hovory a budíky"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"Umožněte lidem poslouchat vaše média spolu s vámi. Posluchači potřebují vlastní sluchátka LE Audio."</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"Umožněte lidem poslouchat váš zvuk spolu s vámi. Posluchači potřebují vlastní sluchátka LE Audio."</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"Aktivní mediální zařízení"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"Zvuk hovoru"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"Přehrávat pouze na zařízení <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
@@ -6800,9 +6800,9 @@
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"Používat proaktivní pomoc"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"Zařízení musí podporovat proaktivní pomoc"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"Proaktivní pomoc není na tomto zařízení k dispozici"</string>
-    <string name="personal_context_app_inclusion_title" msgid="3322663249668785785">"Používat obsah aplikací k návrhům"</string>
+    <string name="personal_context_app_inclusion_title" msgid="3322663249668785785">"Používat obsah aplikace k návrhům"</string>
     <string name="personal_context_app_inclusion_summary" msgid="2751333015847548864">"Vyberte, které aplikace můžou sdílet obsah obrazovky a oznámení s proaktivní pomocí za účelem poskytování návrhů"</string>
-    <string name="personal_context_assistant_apps_category_title" msgid="4094106549653602173">"Aplikace Asistenta"</string>
+    <string name="personal_context_assistant_apps_category_title" msgid="4094106549653602173">"Aplikace asistentů"</string>
     <string name="personal_context_default_assistant_title" msgid="910114882543691078">"Výchozí digitální asistent"</string>
     <string name="personal_context_default_assistant_summary" msgid="5601414948287255906">"Změnit výchozího digitálního asistenta"</string>
     <string name="personal_context_apps_category_title" msgid="1636842622935365016">"Informace používané k návrhům"</string>

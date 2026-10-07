@@ -336,7 +336,7 @@
     <string name="share" msgid="8502235338607613795">"共有"</string>
     <string name="add" msgid="8335206931421683426">"追加"</string>
     <string name="verify" msgid="6452664472920137535">"確認"</string>
-    <string name="remove" msgid="1028414219245072102">"削除"</string>
+    <string name="remove" msgid="1028414219245072102">"解除"</string>
     <string name="process" msgid="2614220641928709668">"プロセス"</string>
     <string name="dismiss" msgid="7878176050401175851">"閉じる"</string>
     <string name="settings_label" msgid="943294133671632976">"設定"</string>
@@ -368,7 +368,7 @@
     <string name="date_time_set_timezone_title" msgid="790404320569600222">"タイムゾーン"</string>
     <string name="home_time_zone_title" msgid="3824736095532816255">"自宅タイムゾーン"</string>
     <string name="home_time_zone_select_title" msgid="9158012099148340770">"タイムゾーンの選択"</string>
-    <string name="home_time_zone_summary" msgid="1494773352044636274">"外出時に自宅タイムゾーンを設定する"</string>
+    <string name="home_time_zone_summary" msgid="1494773352044636274">"外出時用に自宅タイムゾーンを設定します"</string>
     <string name="use_home_time_zone_title" msgid="8026361707497256390">"自宅タイムゾーンを使用"</string>
     <string name="suggestions_category_title" msgid="669819615912272575">"候補"</string>
     <string name="date_time_set_timezone" msgid="2915125337941495746">"タ⁠イ⁠ム⁠ゾ⁠ー⁠ン⁠を選⁠択"</string>
@@ -722,14 +722,14 @@
     <string name="private_space_cancel_label" msgid="379259667396956886">"キャンセル"</string>
     <string name="private_space_setup_button_label" msgid="2094882154623560585">"設定"</string>
     <string name="private_space_setup_title" msgid="2272968244329821450">"プライベート スペース"</string>
-    <string name="private_space_hide_apps_summary" msgid="4418722947376042418">"隔離スペースでプライベート アプリをロックまたは非表示にできます。セキュリティを強化するには、専用の Google アカウントを使用してください。"</string>
+    <string name="private_space_hide_apps_summary" msgid="4418722947376042418">"個別のスペースでプライベート アプリをロックまたは非表示にできます。セキュリティを強化するには、専用の Google アカウントを使用してください。"</string>
     <string name="private_space_setup_sub_header" msgid="550476876393954356">"仕組み"</string>
     <string name="private_space_separate_account_text" msgid="790319706810190320"><b>"スペース用の Google アカウントを作成する"</b>\n"専用のアカウントを使用することで、同期済みのファイル、写真、メールがスペースの外部で表示されないようにできます"</string>
     <string name="private_space_protected_lock_text" msgid="9123250938334372735"><b>"ロックを設定する"</b>\n"スペースをロックして、他のユーザーが開けないようにできます"</string>
     <string name="private_space_install_apps_text" msgid="8072027796190028830"><b>"アプリをインストールする"</b>\n"スペース内で非公開にするアプリをインストールします"</string>
     <string name="private_space_keep_in_mind_text" msgid="7721081172657563800">"注意事項"</string>
     <string name="private_space_apps_stopped_text" msgid="4034574118911250169"><b>"スペースをロックするとアプリが停止する"</b>\n"スペースをロックするとアプリが停止して、アプリからの通知が届かなくなります"</string>
-    <string name="private_space_apps_permission_text" msgid="4416201648436201393">"プライベート スペースは、バックグラウンドでの実行や重要な通知の送信が必要なアプリ（医療アプリなど）には適していません。その理由は、スペースがロックされている場合、通知とバックグラウンド アクティビティが停止するためです。\n\nプライベート スペースがロックされている場合、プライベート スペース内のアプリは権限マネージャー、プライバシー ダッシュボード、その他の設定に表示されません。\n\nプライベート スペースを新しいデバイスに移動することはできません。別のデバイスで使用したい場合は、別のプライベート スペースを設定する必要があります。\n\n誰かがあなたのデバイスをパソコンに接続したり、あなたのデバイスに有害なアプリをインストールしたりすると、そのユーザーもあなたのプライベート スペースにアクセスできる可能性があります。"</string>
+    <string name="private_space_apps_permission_text" msgid="4416201648436201393">"プライベート スペースは、バックグラウンドでの実行や重要な通知の送信が必要なアプリ（医療アプリなど）には適していません。その理由は、スペースがロックされている場合、通知とバックグラウンド アクティビティが停止するためです。\n\nプライベート スペースがロックされている場合、プライベート スペース内のアプリは権限マネージャー、プライバシー ダッシュボード、その他の設定に表示されません。\n\nプライベート スペースを新しいデバイスに移動することはできません。別のデバイスで使用したい場合は、別のプライベート スペースを設定する必要があります。\n\nあなたのデバイスをパソコンに接続した人物や、あなたのデバイスに有害なアプリをインストールした人物も、あなたのプライベート スペースにアクセスできる可能性があります。"</string>
     <string name="private_space_settings_footer_text" msgid="3742468470394835356">"プライベート スペースは、バックグラウンドでの実行や重要な通知の送信が必要なアプリ（医療アプリなど）には適していません。その理由は、スペースがロックされている場合、通知とバックグラウンド アクティビティが停止するためです。\n\nプライベート スペースがロックされている場合、プライベート スペース内のアプリは権限マネージャー、プライバシー ダッシュボード、その他の設定に表示されません。\n\nプライベート スペースを新しいデバイスに復元することはできません。別のデバイスで使用したい場合は、別のスペースを設定する必要があります。\n\n誰かがあなたのデバイスをパソコンに接続したり、あなたのデバイスに悪意のあるアプリをインストールしたりすると、そのユーザーもあなたのプライベート スペースにアクセスできる可能性があります。"</string>
     <string name="private_space_learn_more_text" msgid="5314198983263277586">"プライベート スペースの詳細"</string>
     <string name="private_space_few_moments_text" msgid="7166883272914424011">"しばらくお待ちください"</string>
@@ -788,9 +788,9 @@
     <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"顔認証によるロック解除のセットアップ"</string>
     <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"セキュリティ保護のため、このデバイスのロック解除用に顔認証を設定してください"</string>
     <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"セットアップ"</string>
-    <string name="biometric_safety_issue_coax_fingerprint_title" msgid="6411028877194674455">"指紋認証を設定する"</string>
+    <string name="biometric_safety_issue_coax_fingerprint_title" msgid="6411028877194674455">"指紋認証の設定"</string>
     <string name="biometric_safety_issue_coax_fingerprint_text" msgid="2762453955688826361">"マスクを着用しているときや暗い場所にいるときの代替手段として、指紋認証を設定しておくと便利です"</string>
-    <string name="biometric_safety_issue_coax_face_title" msgid="8934778424520448658">"顔認証を設定する"</string>
+    <string name="biometric_safety_issue_coax_face_title" msgid="8934778424520448658">"顔認証の設定"</string>
     <string name="biometric_safety_issue_coax_face_text" msgid="4234408220167494050">"このデバイスのロック解除方法として、顔認証を設定しておくと便利です"</string>
     <string name="biometric_safety_issue_coax_add_more_fingerprints_title" msgid="2976940133172543669">"他の指紋を追加する"</string>
     <string name="biometric_safety_issue_coax_add_more_fingerprints_text" msgid="1600006172662069577">"指紋を追加すると、ロック解除がさらに便利になります"</string>
@@ -1949,7 +1949,7 @@
     <string name="settings_safetylegal_activity_loading" msgid="1757860124583063395">"読み込み中..."</string>
     <string name="lockpassword_choose_your_password_header" msgid="2407205113298094824">"パスワードを設定"</string>
     <string name="lockpassword_choose_your_profile_password_header" msgid="7038997227611893312">"仕事用パスワードを設定してください"</string>
-    <string name="lockpassword_choose_your_pin_header" msgid="7754265746504679473">"PIN を設定"</string>
+    <string name="lockpassword_choose_your_pin_header" msgid="7754265746504679473">"PIN の設定"</string>
     <string name="lockpassword_choose_your_profile_pin_header" msgid="4581749963670819048">"仕事用 PIN を設定してください"</string>
     <string name="lockpassword_choose_your_pattern_header" msgid="5674909390779586252">"パターンを設定"</string>
     <string name="lockpassword_choose_your_pattern_description" msgid="6808109256008481046">"セキュリティ強化のため、デバイスをロック解除するためのパターンを設定してください"</string>
@@ -2221,7 +2221,7 @@
     <string name="ime_switcher_button_in_navbar_title" msgid="7621223403921969001">"キーボードの切り替えボタンを表示"</string>
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"入力フィールドが選択されているときに、ナビゲーション バーにキーボード切り替えボタンが表示されるようにします"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"キーボード アプリ"</string>
-    <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"<xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g> の言語とアプリの設定"</string>
+    <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"<xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>の言語とアプリの設定"</string>
     <string name="keywords_keyboard_apps" msgid="6327299584806558596">"入力方法, キーボード アプリ, キーボード言語, キーボード レイアウト"</string>
     <string name="available_keyboard_apps_category" msgid="7665966484500890112">"利用可能なキーボード アプリ"</string>
     <string name="keyboard_options_category" msgid="8040137073401152608">"オプション"</string>
@@ -2269,7 +2269,7 @@
     <string name="mouse_scrolling_speed_make_slower_description" msgid="349335653732016736">"スクロールを遅くする"</string>
     <string name="mouse_pointer_speed_make_faster_desc" msgid="7764518379488092305">"カーソルの速度を速くする"</string>
     <string name="mouse_pointer_speed_make_slower_desc" msgid="5833674987434163839">"カーソルの速度を遅くする"</string>
-    <string name="mouse_swap_primary_button" msgid="4798006242525441304">"マウスのメイン ボタンを右にする"</string>
+    <string name="mouse_swap_primary_button" msgid="4798006242525441304">"マウスのメイン ボタンを入れ替え"</string>
     <string name="mouse_swap_primary_button_summary" msgid="3276638019321067902">"左のマウスボタンを右のマウスボタンとして使用します"</string>
     <string name="mouse_pointer_acceleration" msgid="388336576055293329">"カーソル アクセラレーション"</string>
     <string name="mouse_pointer_acceleration_summary" msgid="6954407061360045792">"マウスをより速く動かすとカーソルの移動幅が大きくなります"</string>
@@ -2312,7 +2312,7 @@
     <string name="trackpad_mouse_settings" msgid="136226693583218429">"タッチパッドとマウス"</string>
     <string name="mouse_settings" msgid="7301671756721327122">"マウス"</string>
     <string name="mouse_settings_summary" msgid="2593803007491750229">"カーソルの速度、ボタンのカスタマイズ"</string>
-    <string name="trackpad_settings_summary" msgid="2984582991609553396">"カーソルの速度、操作"</string>
+    <string name="trackpad_settings_summary" msgid="2984582991609553396">"カーソルの速度、ジェスチャー"</string>
     <string name="trackpad_tap_to_click" msgid="1938230946542070746">"タップしてクリック"</string>
     <string name="trackpad_tap_dragging_title" msgid="4198317837427535015">"タップしてドラッグでアイテムを移動"</string>
     <string name="trackpad_tap_dragging_summary" msgid="5605534150661601073">"タッチパッドをダブルタップしてからドラッグして要素を移動します"</string>
@@ -2492,7 +2492,7 @@
     <string name="color_contrast_about_title" msgid="5939566801408667867">"色のコントラストについて"</string>
     <string name="accessibility_turn_screen_darker_title" msgid="5986223133285858349">"画面を暗くする"</string>
     <string name="interaction_control_category_title" msgid="2696474616743882372">"操作のコントロール"</string>
-    <string name="accessibility_tap_assistance_title" msgid="1058913033421048284">"タイミングを調節"</string>
+    <string name="accessibility_tap_assistance_title" msgid="1058913033421048284">"タイミング調節"</string>
     <string name="accessibility_tap_assistance_subtext" msgid="1805279944665087799">"長押しする時間、操作までの時間"</string>
     <string name="accessibility_system_controls_title" msgid="6403287349518987624">"システム操作"</string>
     <string name="accessibility_system_controls_subtext" msgid="2722046038429586174">"ナビゲーション モード、片手モード、画面の回転"</string>
@@ -2551,7 +2551,7 @@
     <string name="accessibility_screen_magnification_nav_ime_title" msgid="8804501318161774285">"キーボードを拡大"</string>
     <string name="accessibility_screen_magnification_nav_ime_summary" msgid="2102651227079047801">"全画面拡大の使用時にキーボードを拡大して絵文字や文字を表示します"</string>
     <string name="accessibility_screen_magnification_nav_ime_unavailable_summary" msgid="2248787024685382054">"画面の一部のみを拡大している間は利用できません"</string>
-    <string name="accessibility_screen_magnification_always_on_title" msgid="3814297443759580936">"アプリを切り替えても ON の状態を維持"</string>
+    <string name="accessibility_screen_magnification_always_on_title" msgid="3814297443759580936">"アプリを切り替えても ON のまま"</string>
     <string name="accessibility_screen_magnification_always_on_summary" msgid="642275893256862796">"アプリの切り替え時に拡大鏡が ON の状態でズームアウトします"</string>
     <string name="accessibility_screen_magnification_always_on_unavailable_summary" msgid="3844732482037416038">"画面の一部のみを拡大している間は利用できません"</string>
     <string name="accessibility_screen_magnification_joystick_title" msgid="1803769708582404964">"ジョイスティック"</string>
@@ -4057,7 +4057,7 @@
     <string name="zen_mode_new_option_custom" msgid="1060993879440003341">"カスタム"</string>
     <string name="zen_mode_action_activate" msgid="4832626715234966484">"今すぐ ON にする"</string>
     <string name="zen_mode_action_deactivate" msgid="5922468877447186921">"OFF にする"</string>
-    <string name="zen_mode_enable_switch" msgid="5294656516190730364">"<xliff:g id="MODE">%1$s</xliff:g> モードを許可する"</string>
+    <string name="zen_mode_enable_switch" msgid="5294656516190730364">"<xliff:g id="MODE">%1$s</xliff:g>モードを許可する"</string>
     <string name="zen_mode_not_found_text" msgid="692090778655810329">"モードが見つかりません"</string>
     <string name="zen_mode_slice_subtitle" msgid="6849372107272604160">"割り込みを制限する"</string>
     <string name="zen_mode_setup_page_summary" msgid="7568908001205193154">"集中の妨げになるものをブロックします"</string>
@@ -4365,11 +4365,11 @@
     <string name="notification_bundle_title" msgid="6679586974995981433">"通知オーガナイザー"</string>
     <string name="notification_bundle_summary" msgid="8924550009829960969">"優先度の低い通知をまとめてミュートします"</string>
     <string name="notification_bundle_main_control_title" msgid="6413211155343788835">"通知オーガナイザーを使用する"</string>
-    <string name="notification_bundle_description" msgid="4202633316211056848">"作業の妨げにならないよう、ミュートする通知の種類を選択してまとめます。\n\nこのオーガナイザーはデバイス上の AI を使用しているため、不正確な情報が表示されることがあります。通知の内容が Google に送信されることはありません。"</string>
+    <string name="notification_bundle_description" msgid="4202633316211056848">"作業の妨げにならないよう、ミュートしてまとめる通知の種類を選択します。\n\nこのオーガナイザーはデバイス上の AI を使用しており、正しく動作しないことがあります。通知の内容が Google に送信されることはありません。"</string>
     <string name="notification_app_level_bundle_title" msgid="2154075763770894707">"通知オーガナイザー"</string>
     <string name="notification_app_level_bundle_subtext" msgid="8652218688050450291">"優先度の低い通知をまとめてミュートします"</string>
     <string name="notification_bundle_manage_excluded_apps_title" msgid="6825808714530730009">"通知オーガナイザーの対象アプリを管理する"</string>
-    <string name="notification_bundle_expansion_category_title" msgid="3539828718885113409">"バンドルの展開"</string>
+    <string name="notification_bundle_expansion_category_title" msgid="3539828718885113409">"まとめた通知の開き方"</string>
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"自動"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"常に開く"</string>
     <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"開かない"</string>
@@ -6200,7 +6200,7 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"車"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"その他"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"スマートウォッチ"</string>
-    <string name="bluetooth_details_audio_device_type_glasses" msgid="316135771673671523">"グラス"</string>
+    <string name="bluetooth_details_audio_device_type_glasses" msgid="316135771673671523">"スマートグラス"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"デバイスタイプを選択"</string>
     <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"デバイスの種類を選択すると、複数のデバイスが接続されている場合に音声を適切に転送できます"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"ネットワーク ダウンロード速度制限"</string>
@@ -6312,7 +6312,7 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"音声の共有"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"音声を共有"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"通話とアラーム"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"周囲の人と一緒にメディアを楽しめます。聴くには LE Audio 対応ヘッドフォンが必要です。"</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"他の人も一緒に音声をお楽しみいただけます。聴くには LE Audio 対応ヘッドフォンが必要です。"</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"有効なメディア デバイス"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"通話の音声"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>でのみ再生されます"</string>

@@ -724,7 +724,7 @@
     <string name="private_space_setup_title" msgid="2272968244329821450">"پرائیویٹ اسپیس"</string>
     <string name="private_space_hide_apps_summary" msgid="4418722947376042418">"‏نجی ایپس کو الگ اسپیس میں چھپائیں یا مقفل کریں۔ اضافی سیکیورٹی کے لیے ایک مخصوص Google اکاؤنٹ استعمال کریں۔"</string>
     <string name="private_space_setup_sub_header" msgid="550476876393954356">"یہ کیسے کام کرتی ہے"</string>
-    <string name="private_space_separate_account_text" msgid="790319706810190320">"‏"<b>"اپنی اسپیس کیلئے ایک Google اکاؤنٹ بنائیں"</b>\n"اگر آپ ایک وقف شدہ اکاؤنٹ استعمال کرتے ہیں تو اس سے آپ کی اسپیس کے باہر دکھائی دینے والی سنک کردہ فائلز، تصاویر اور ای میلز کو روکنے میں مدد ملتی ہے"</string>
+    <string name="private_space_separate_account_text" msgid="790319706810190320">"‏"<b>"اپنی اسپیس کیلئے ایک Google اکاؤنٹ بنائیں"</b>\n"اگر آپ ایک مخصوص اکاؤنٹ استعمال کرتے ہیں تو اس سے آپ کی اسپیس کے باہر دکھائی دینے والی سنک کردہ فائلز، تصاویر اور ای میلز کو روکنے میں مدد ملتی ہے"</string>
     <string name="private_space_protected_lock_text" msgid="9123250938334372735"><b>"ایک قفل سیٹ کریں"</b>\n" دوسرے لوگوں کو اسے کھولنے سے روکنے کے لیے اپنی اسپیس کو مقفل کریں"</string>
     <string name="private_space_install_apps_text" msgid="8072027796190028830"><b>"ایپس انسٹال کریں"</b>\n"وہ ایپس انسٹال کریں جنہیں آپ اپنی اسپیس میں نجی رکھنا چاہتے ہیں"</string>
     <string name="private_space_keep_in_mind_text" msgid="7721081172657563800">"یاد رکھیں"</string>
@@ -3303,11 +3303,11 @@
     <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"‏‫IMEI ریکارڈ کیا گیا"</string>
     <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"‏‫SUCI ریکارڈ کیا گیا"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"غیر مرموز کردہ نیٹ ورک سے منسلک ہے"</string>
-    <string name="network_security_alert_downgrade_detected" msgid="8391569750180578118">"نیٹ ورک ڈاؤن گریڈ کا پتہ چلا"</string>
+    <string name="network_security_alert_downgrade_detected" msgid="8391569750180578118">"نیٹ ورک ڈاؤن گریڈ کا پتا چلا"</string>
     <string name="network_security_alert_downgrade_not_detected" msgid="8366039905747834450">"نیٹ ورک ڈاؤن گریڈ کا اب مزید پتا نہیں چلا"</string>
     <string name="network_security_alert_downgrade_detected_blocked" msgid="6276412347246231660">"نیٹ ورک ڈاؤن گریڈ کا پتا چلا اور بلاک کیا گیا"</string>
     <string name="network_security_alert_downgrade_detected_avoided" msgid="4342763185369486810">"نیٹ ورک ڈاؤن گریڈ کا پتا چلا اور اس سے بچا گیا"</string>
-    <string name="network_security_alert_downgrade_detected_resolved" msgid="6318396621533858917">"نیٹ ورک ڈاؤن گریڈ کا پتہ چلا اور اسے حل کیا گیا"</string>
+    <string name="network_security_alert_downgrade_detected_resolved" msgid="6318396621533858917">"نیٹ ورک ڈاؤن گریڈ کا پتا چلا اور اسے حل کیا گیا"</string>
     <string name="network_security_alert_downgrade_2g_detected" msgid="5514214211820708182">"‏نیٹ ورک 2G ڈاؤن گریڈ کا پتا چلا"</string>
     <string name="network_security_alert_downgrade_2g_not_detected" msgid="5793825420660791799">"‏نیٹ ورک 2G ڈاؤن گریڈ کا مزید پتا نہیں چلا"</string>
     <string name="network_security_alert_downgrade_2g_detected_blocked" msgid="531551724676253701">"‏نیٹ ورک 2G ڈاؤن گریڈ کا پتا چلا اور اسے بلاک کیا گیا"</string>
@@ -3327,8 +3327,8 @@
     <string name="network_security_alert_imprisonment_not_detected" msgid="2338847589667578747">"سیل ٹاور لاک کا مزید پتا نہیں چلا"</string>
     <string name="network_security_alert_imprisonment_detected_blocked" msgid="3993891491397836926">"سیل ٹاور لاک کا پتا چلا اور بلاک کیا گیا"</string>
     <string name="network_security_alert_imprisonment_detected_avoided" msgid="6243837857572898507">"سیل ٹاور لاک کا پتا چلا اور اس سے بچا گیا"</string>
-    <string name="network_security_alert_imprisonment_detected_resolved" msgid="7764335464602642602">"سیل ٹاور لاک کا پتہ چلا اور اسے حل کیا گیا"</string>
-    <string name="network_security_alert_dos_attack_detected" msgid="3502309784353671945">"سیلولر سروس کو بلاک کرنے کا پتہ چلا"</string>
+    <string name="network_security_alert_imprisonment_detected_resolved" msgid="7764335464602642602">"سیل ٹاور لاک کا پتا چلا اور اسے حل کیا گیا"</string>
+    <string name="network_security_alert_dos_attack_detected" msgid="3502309784353671945">"سیلولر سروس کو بلاک کرنے کا پتا چلا"</string>
     <string name="network_security_alert_dos_attack_not_detected" msgid="9023738174931090284">"سیلولر سروس کو بلاک کرنے کا مزید پتا نہیں چلا"</string>
     <string name="network_security_alert_dos_attack_detected_blocked" msgid="4618336825212546459">"سیلولر سروس کو بلاک کرنے کا پتا چلا اور اسے بلاک کیا گیا"</string>
     <string name="network_security_alert_dos_attack_detected_avoided" msgid="5687996475790245901">"سیلولر سروس کو بلاک کرنے کا پتا چلا اور اس سے بچا گیا"</string>
@@ -3336,13 +3336,13 @@
     <string name="network_security_alert_attractive_cell_detected" msgid="2331707895890290582">"مشکوک سیل ٹاور کی سرگرمی کا پتا چلا"</string>
     <string name="network_security_alert_attractive_cell_not_detected" msgid="6520639980132847863">"مشکوک سیل ٹاور کی سرگرمی کا مزید پتہ نہیں چلا"</string>
     <string name="network_security_alert_attractive_cell_detected_blocked" msgid="6286248909711957398">"مشکوک سیل ٹاور کی سرگرمی کا پتہ چلا اور اسے بلاک کیا گیا"</string>
-    <string name="network_security_alert_attractive_cell_detected_avoided" msgid="5556157867436811931">"مشکوک سیل ٹاور کی سرگرمی کا پتہ چلا اور اس سے بچا گیا"</string>
-    <string name="network_security_alert_attractive_cell_detected_resolved" msgid="3623666832997011539">"مشکوک سیل ٹاور کی سرگرمی کا پتہ چلا اور اسے حل کیا گیا"</string>
+    <string name="network_security_alert_attractive_cell_detected_avoided" msgid="5556157867436811931">"مشکوک سیل ٹاور کی سرگرمی کا پتا چلا اور اس سے بچا گیا"</string>
+    <string name="network_security_alert_attractive_cell_detected_resolved" msgid="3623666832997011539">"مشکوک سیل ٹاور کی سرگرمی کا پتا چلا اور اسے حل کیا گیا"</string>
     <string name="network_security_alert_jamming_detected" msgid="8330070615231609048">"نیٹ ورک کی مداخلت کا پتا چلا"</string>
-    <string name="network_security_alert_jamming_not_detected" msgid="52246259832835462">"نیٹ ورک کی مداخلت کا مزید پتہ نہیں چلا"</string>
+    <string name="network_security_alert_jamming_not_detected" msgid="52246259832835462">"نیٹ ورک کی مداخلت کا مزید پتا نہیں چلا"</string>
     <string name="network_security_alert_jamming_detected_blocked" msgid="4316886064218886222">"نیٹ ورک کی مداخلت کا پتا چلا اور اسے بلاک کر دیا گیا"</string>
     <string name="network_security_alert_jamming_detected_avoided" msgid="3118362087841906326">"نیٹ ورک کی مداخلت کا پتا چلا اور اس سے بچا گیا"</string>
-    <string name="network_security_alert_jamming_detected_resolved" msgid="9116703271378652603">"نیٹ ورک کی مداخلت کا پتہ چلا اور اسے حل کر دیا گیا"</string>
+    <string name="network_security_alert_jamming_detected_resolved" msgid="9116703271378652603">"نیٹ ورک کی مداخلت کا پتا چلا اور اسے حل کر دیا گیا"</string>
     <string name="network_security_alert_location_tracking_detected" msgid="3881425551115468872">"مقام کی ٹریکنگ کا پتا چلا"</string>
     <string name="network_security_alert_location_tracking_not_detected" msgid="5224990279257943047">"مقام کی ٹریکنگ کا اب مزید پتا نہیں چلا"</string>
     <string name="network_security_alert_location_tracking_detected_blocked" msgid="6312729957862145523">"مقام کی ٹریکنگ کا پتا چلا اور اسے بلاک کیا گیا"</string>
@@ -3631,7 +3631,7 @@
     <string name="user_credential_title" msgid="4686178602575567298">"اسناد کی تفصیلات"</string>
     <string name="user_credential_removed" msgid="4087675887725394743">"سند ہٹا دی گئی: <xliff:g id="CREDENTIAL_NAME">%s</xliff:g>"</string>
     <string name="user_credential_none_installed" msgid="918620912366836994">"کوئی صارف اسناد انسٹال نہیں ہیں"</string>
-    <string name="spellcheckers_settings_title" msgid="2799021700580591443">"سپیل چیکر"</string>
+    <string name="spellcheckers_settings_title" msgid="2799021700580591443">"املا جانچ کنندہ"</string>
     <string name="spellcheckers_settings_for_work_title" msgid="6471603934176062893">"دفتر کیلئے املا جانچ کنندہ"</string>
     <string name="current_backup_pw_prompt" msgid="4962276598546381140">"اپنا موجودہ مکمل بیک اپ پاس ورڈ یہاں ٹائپ کریں"</string>
     <string name="new_backup_pw_prompt" msgid="4884439230209419503">"یہاں مکمل بیک اپس کیلئے ایک نیا پاس ورڈ ٹائپ کریں"</string>
@@ -6310,7 +6310,7 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"آڈیو کا اشتراک"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"آڈیو کا اشتراک کریں"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"کالز اور الارمز"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"‏لوگوں کو اجازت دیں کہ وہ آپ کا میڈیا آپ کے ساتھ سن سکیں۔ سننے والوں کو ان کے اپنے LE آڈیو ہیڈ فونز کی ضرورت ہے۔"</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"‏لوگوں کو اپنے ساتھ اپنی آڈیو سننے دیں۔ سننے والوں کے پاس اپنے LE آڈیو ہیڈ فونز ہونا ضروری ہیں۔"</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"فعال میڈیا آلات"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"کال آڈیو"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"صرف <xliff:g id="DEVICE_NAME">%1$s</xliff:g> پر چلائیں"</string>

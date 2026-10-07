@@ -1620,7 +1620,7 @@
     <string name="sim_pin_attempts_left" msgid="5941834348285316689">"{count,plural, =1{# saiakera gelditzen da}other{# saiakera gelditzen dira}}"</string>
     <string name="enter_sim_pin_to_continue_attempts_left" msgid="357697486792433603">"{count,plural, =1{Aurrera egiteko, idatzi SIMaren PINa (# saiakera geratzen zaizu).}other{Aurrera egiteko, idatzi SIMaren PINa (# saiakera geratzen zaizkizu).}}"</string>
     <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"Idatzi SIMaren PIN berria"</string>
-    <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"Idatzi berriro SIMaren PIN berria"</string>
+    <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"Idatzi berriro PIN berria"</string>
     <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"Idatzi SIMaren oraingo PINa"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"SIM txarteletarako lehenengo zirrikitua"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"SIM txarteletarako bigarren zirrikitua"</string>
@@ -2731,7 +2731,7 @@
     <string name="accessibility_setting_item_control_timeout_title" msgid="440329006568158530">"Zerbait egiteko denbora"</string>
     <string name="accessibility_control_timeout_about_title" msgid="4623566336931917463">"Zerbait egiteko denborari buruz"</string>
     <string name="accessibility_control_timeout_footer_learn_more_content_description" msgid="7670936958864741134">"Lortu zerbait egiteko denborari buruzko informazio gehiago"</string>
-    <string name="accessibility_control_timeout_preference_summary" msgid="4037051091059316310">"Aplikazio guztiek ez dute onartzen denboraren hobespen hau"</string>
+    <string name="accessibility_control_timeout_preference_summary" msgid="4037051091059316310">"Aplikazio guztiek ez dute onartzen denboraren hobespen hori"</string>
     <string name="accessibility_control_timeout_preference_intro_text" msgid="1398116710556762245">"Aukeratu zenbat denboraz erakutsi behar diren zerbait egiteko eskatzen duten aldi baterako mezuak"</string>
     <string name="accessibility_long_press_timeout_preference_title" msgid="5237764682976688855">"Sakatuta edukitzearen atzerapena"</string>
     <string name="accessibility_long_press_timeout_option_short" msgid="8850261347613740070">"Laburra"</string>
@@ -3277,7 +3277,7 @@
     <string name="network_security_item_timeline_summary" msgid="8963654287025742651">"Ikusi sare mugikorreko konexioaren segurtasun-gertaerak"</string>
     <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"Lortu sarearen segurtasun-gertaerei buruzko informazioa"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
-    <string name="cellular_security_information_title" msgid="2597573792789527526">"<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g> operadorearen segurtasun-informazioa"</string>
+    <string name="cellular_security_information_title" msgid="2597573792789527526">"<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>: segurtasun-informazioa"</string>
     <string name="cellular_security_information_summary" msgid="6431541288141393415">"Oraingo SIM bidezko konexioaren enkriptatze- eta osotasun-egiaztapenen xehetasunak. Azken berrabiaraztetik egindako konexioak soilik agertzen dira."</string>
     <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"2G sarearen enkriptatzea"</string>
     <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"3G sarearen enkriptatzea"</string>
@@ -3293,7 +3293,7 @@
     <string name="data_transfer_encryption_title" msgid="2336551072624947713">"Datu-transferentzia (AS)"</string>
     <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"Enkriptatze-katea: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nEgiaztapena: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
     <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"E.a."</string>
-    <string name="cellular_security_timeline_title" msgid="2151423696647708074">"Sarearen segurtasunaren kronologia"</string>
+    <string name="cellular_security_timeline_title" msgid="2151423696647708074">"Sare-segurtasunaren kronologia"</string>
     <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"Sare mugikorreko konexioetan hautemandako segurtasun-gertaerak."</string>
     <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"SIM guztiak"</string>
     <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"IMSIaren erregistro bat susmagarria da"</string>
@@ -5295,8 +5295,8 @@
     <string name="double_tap_power_target_action_category" msgid="2568741597095863728">"Sakatu birritan etengailua hau irekitzeko:"</string>
     <string name="double_tap_power_camera_action_title" msgid="6641206739933181509">"Kamera"</string>
     <string name="double_tap_power_camera_action_summary" msgid="4942585540579590444">"Ireki Kamera"</string>
-    <string name="double_tap_power_wallet_action_title" msgid="2460162990983117189">"Diru-zorroa"</string>
-    <string name="double_tap_power_wallet_action_summary" msgid="3463748484407928770">"Ireki Diru-zorroa"</string>
+    <string name="double_tap_power_wallet_action_title" msgid="2460162990983117189">"Wallet"</string>
+    <string name="double_tap_power_wallet_action_summary" msgid="3463748484407928770">"Ireki Wallet"</string>
     <string name="double_tap_power_lockscreen_shortcut_tip_title" msgid="9210589521260265387">"Pantaila blokeatuaren lasterbidea aldatu nahi duzu?"</string>
     <string name="double_tap_power_lockscreen_shortcut_tip_description" msgid="7572626485518591928">"<xliff:g id="DOUBLE_TAP_POWER_TARGET_ACTION">%1$s</xliff:g> pantaila blokeaturako lasterbidea da ere. Sakatu aldatzeko."</string>
     <string name="double_tap_power_wallet_footer_title" msgid="4626950875173822614">"Diru-zorro lehenetsiak ez du onartzen keinu hau"</string>
@@ -6310,7 +6310,7 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"Audioa partekatzea"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"Partekatu audioa"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"Deiak eta alarmak"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"Eman zurekin batera multimedia-edukia entzuteko aukera jendeari. Entzuleek kontsumo txikiko audioko entzungailuak beharko dituzte."</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"Eman zurekin batera audioa entzuteko aukera jendeari. Entzuleek kontsumo txikiko audioko entzungailuak beharko dituzte."</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"Multimedia-gailu aktiboak"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"Deiaren audioa"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"Erreproduzitu <xliff:g id="DEVICE_NAME">%1$s</xliff:g> gailuan soilik"</string>

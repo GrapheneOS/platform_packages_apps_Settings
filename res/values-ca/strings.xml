@@ -1949,7 +1949,7 @@
     <string name="settings_safetylegal_activity_loading" msgid="1757860124583063395">"S\'està carregant…"</string>
     <string name="lockpassword_choose_your_password_header" msgid="2407205113298094824">"Defineix una contrasenya"</string>
     <string name="lockpassword_choose_your_profile_password_header" msgid="7038997227611893312">"Defineix una contrasenya de treball"</string>
-    <string name="lockpassword_choose_your_pin_header" msgid="7754265746504679473">"Defineix un PIN"</string>
+    <string name="lockpassword_choose_your_pin_header" msgid="7754265746504679473">"Estableix un PIN"</string>
     <string name="lockpassword_choose_your_profile_pin_header" msgid="4581749963670819048">"Defineix un PIN de treball"</string>
     <string name="lockpassword_choose_your_pattern_header" msgid="5674909390779586252">"Defineix un patró"</string>
     <string name="lockpassword_choose_your_pattern_description" msgid="6808109256008481046">"Per a més seguretat, defineix un patró per desbloquejar el dispositiu"</string>
@@ -2633,7 +2633,7 @@
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture" msgid="8078659880723370597">"Llisca cap amunt amb 2 dits"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture_talkback" msgid="7422753388389160524">"Llisca cap amunt amb 3 dits"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software" msgid="6505512764022389951">"Botó d\'accessibilitat"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_floating_button" msgid="1178960332248007363">"Selecciona el botó flotant"</string>
+    <string name="accessibility_shortcut_edit_dialog_summary_floating_button" msgid="1178960332248007363">"Selecciona el botó flotant."</string>
     <string name="accessibility_shortcut_edit_dialog_title_software_by_gesture" msgid="4775049370625630546">"Gest d\'accessibilitat"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_software" msgid="8315934725362849788">"Toca el botó d\'accessibilitat <xliff:g id="ACCESSIBILITY_ICON">%s</xliff:g> a la part inferior de la pantalla. Per canviar d\'una funció a una altra, mantén premut el botó d\'accessibilitat."</string>
     <string name="accessibility_shortcut_edit_dialog_summary_gesture" msgid="2081123009255579884">"{count,plural, =1{Llisca cap amunt des de la part inferior de la pantalla. Per canviar d\'una funció a una altra, llisca cap amunt i mantén premut.}other{Llisca cap amunt amb # dits des de la part inferior de la pantalla. Per canviar d\'una funció a una altra, llisca cap amunt amb # dits i mantén premut.}}"</string>
@@ -2648,7 +2648,7 @@
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"Configuració ràpida"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"Tecles de volum"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"tecles de volum"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_hardware" msgid="1341248971498381886">"Mantén premudes les dues tecles de volum"</string>
+    <string name="accessibility_shortcut_edit_dialog_summary_hardware" msgid="1341248971498381886">"Mantén premudes les dues tecles de volum."</string>
     <string name="accessibility_shortcut_edit_screen_title_triple_tap" msgid="3314488747597058942">"Fes triple toc"</string>
     <string name="accessibility_shortcut_edit_screen_summary_triple_tap" msgid="387169602299548488">"Toca ràpidament la pantalla tres vegades. Aquesta acció pot alentir el dispositiu."</string>
     <string name="accessibility_shortcut_triple_tap_keyword" msgid="5359347130888464334">"fer triple toc"</string>
@@ -3296,7 +3296,7 @@
     <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"Xifratge: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nVerificació: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
     <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"N/A"</string>
     <string name="cellular_security_timeline_title" msgid="2151423696647708074">"Cronologia de seguretat de xarxes"</string>
-    <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"S\'han detectat esdeveniments de seguretat a les connexions de xarxa mòbil."</string>
+    <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"S\'han detectat esdeveniments de seguretat a les teves connexions de xarxa mòbil."</string>
     <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"Totes les SIM"</string>
     <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"Registre d\'IMSI sospitós"</string>
     <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"Registre d\'IMEI sospitós"</string>
@@ -3330,11 +3330,11 @@
     <string name="network_security_alert_imprisonment_detected_blocked" msgid="3993891491397836926">"S\'ha detectat i bloquejat un bloqueig de la torre de telecomunicacions"</string>
     <string name="network_security_alert_imprisonment_detected_avoided" msgid="6243837857572898507">"S\'ha detectat i evitat un bloqueig de la torre de telecomunicacions"</string>
     <string name="network_security_alert_imprisonment_detected_resolved" msgid="7764335464602642602">"S\'ha detectat i resolt un bloqueig de la torre de telecomunicacions"</string>
-    <string name="network_security_alert_dos_attack_detected" msgid="3502309784353671945">"S\'ha detectat un bloqueig del servei de dades mòbils"</string>
-    <string name="network_security_alert_dos_attack_not_detected" msgid="9023738174931090284">"Ja no es detecta el bloqueig del servei de dades mòbils"</string>
-    <string name="network_security_alert_dos_attack_detected_blocked" msgid="4618336825212546459">"S\'ha detectat i bloquejat un bloqueig del servei de dades mòbils"</string>
-    <string name="network_security_alert_dos_attack_detected_avoided" msgid="5687996475790245901">"S\'ha detectat i evitat un bloqueig del servei de dades mòbils"</string>
-    <string name="network_security_alert_dos_attack_detected_resolved" msgid="91776527749377136">"S\'ha detectat i resolt un bloqueig del servei de dades mòbils"</string>
+    <string name="network_security_alert_dos_attack_detected" msgid="3502309784353671945">"S\'ha detectat un bloqueig del servei mòbil"</string>
+    <string name="network_security_alert_dos_attack_not_detected" msgid="9023738174931090284">"Ja no es detecta el bloqueig del servei mòbil"</string>
+    <string name="network_security_alert_dos_attack_detected_blocked" msgid="4618336825212546459">"S\'ha detectat i bloquejat un bloqueig del servei mòbil"</string>
+    <string name="network_security_alert_dos_attack_detected_avoided" msgid="5687996475790245901">"S\'ha detectat i evitat un bloqueig del servei mòbil"</string>
+    <string name="network_security_alert_dos_attack_detected_resolved" msgid="91776527749377136">"S\'ha detectat i resolt un bloqueig del servei mòbil"</string>
     <string name="network_security_alert_attractive_cell_detected" msgid="2331707895890290582">"S\'ha detectat activitat sospitosa de la torre de telecomunicacions"</string>
     <string name="network_security_alert_attractive_cell_not_detected" msgid="6520639980132847863">"Ja no es detecta activitat sospitosa de la torre de telecomunicacions"</string>
     <string name="network_security_alert_attractive_cell_detected_blocked" msgid="6286248909711957398">"S\'ha detectat i bloquejat activitat sospitosa de la torre de telecomunicacions"</string>
@@ -4417,7 +4417,7 @@
     <string name="channel_group_notifications_off_desc" msgid="9096417708500595424">"Tal com has sol·licitat, Android està bloquejant aquest grup de notificacions perquè no apareguin al dispositiu"</string>
     <string name="app_notifications_not_send_desc" msgid="5683060986735070528">"Aquesta aplicació no envia notificacions"</string>
     <string name="app_notification_settings" msgid="2848603567344392693">"Configuració de l\'aplicació"</string>
-    <string name="notification_channels" msgid="8080872820677975820">"Categories de notificació"</string>
+    <string name="notification_channels" msgid="8080872820677975820">"Categories de les notificacions"</string>
     <string name="notification_channels_other" msgid="18159805343647908">"Altres"</string>
     <string name="no_channels" msgid="4716199078612071915">"Aquesta aplicació no ha publicat cap notificació"</string>
     <string name="no_recent_channels" msgid="5068574296267584043">"Mostra les categories no utilitzades"</string>
@@ -4675,7 +4675,7 @@
     <string name="abt_boot_state_verified_explanation" msgid="6617847364139469390">"L\'estat d\'inici Verificat indica un sistema operatiu oficial i sense modificacions que ajuda a prevenir canvis no autoritzats a la configuració.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Amb firma automàtica"</string>
     <string name="abt_boot_state_self_signed_explanation" msgid="5475252449723777608">"L\'estat d\'inici Amb firma automàtica indica que el sistema operatiu s\'ha signat amb una clau personalitzada en lloc de la clau oficial del fabricant. Això sol passar amb el programari personalitzat que has instal·lat, però pot comportar riscos si no ho has autoritzat personalment.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
-    <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Sense verificar"</string>
+    <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"No verificat"</string>
     <string name="abt_boot_state_unverified_explanation" msgid="5556785965225403775">"Un estat d\'inici sense verificar suggereix que el bootloader del dispositiu està desbloquejat. Un bootloader desbloquejat permet que el programari del sistema es modifiqui i exposa les teves dades a un risc més elevat d\'amenaces de seguretat.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Error"</string>
     <string name="abt_boot_state_failed_explanation" msgid="7457139704994074616">"Un estat d\'inici fallit suggereix que el programari del dispositiu s\'ha modificat o manipulat. És possible que el dispositiu no s\'iniciï amb normalitat o que no protegeixi la seguretat de les teves dades.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
@@ -4973,11 +4973,11 @@
     <string name="manage_assistant_audio_title" msgid="7004031577684565235">"Gestiona l\'àudio de l\'assistent"</string>
     <string name="keywords_manage_assistant_audio" msgid="560527074921417030">"assistent, mle"</string>
     <string name="allow_manage_assistant_audio" msgid="3206584003951861888">"Permet gestionar l\'àudio de l\'assistent"</string>
-    <string name="allow_manage_assistant_audio_description" msgid="3090517177803003151">"Permet que aquesta aplicació gestioni l\'àudio de l\'Assistent en aquest dispositiu."</string>
+    <string name="allow_manage_assistant_audio_description" msgid="3090517177803003151">"Permet que aquesta aplicació gestioni l\'àudio de l\'assistent en aquest dispositiu."</string>
     <string name="manage_contacts_title" msgid="3597149426290234565">"Gestiona els contactes"</string>
     <string name="keywords_manage_contacts" msgid="646928967965510697">"contactes, persones, llibreta d\'adreces"</string>
     <string name="allow_manage_contacts" msgid="3015575000169009697">"Permet l\'accés per gestionar tots els contactes"</string>
-    <string name="allow_manage_contacts_description" msgid="9072918712533691064">"Permet que aquesta aplicació llegeixi, modifiqui i suprimeixi tots els contactes d\'aquest dispositiu, inclosos els volums d\'emmagatzematge connectats. És possible que aquesta aplicació també accedeixi a la informació sobre les persones amb qui estàs connectat que s\'hagi proporcionat des d\'altres aplicacions. Si es concedeix, aquesta aplicació podrà accedir als contactes en qualsevol moment."</string>
+    <string name="allow_manage_contacts_description" msgid="9072918712533691064">"Permet que aquesta aplicació llegeixi, modifiqui i suprimeixi tots els contactes d\'aquest dispositiu, inclosos els volums d\'emmagatzematge connectats. És possible que aquesta aplicació també accedeixi a la informació sobre els teus contactes que s\'hagi proporcionat des d\'altres aplicacions. Si es concedeix, aquesta aplicació podrà accedir als contactes en qualsevol moment."</string>
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Permet l\'accés per gestionar tots els fitxers"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Permet que aquesta aplicació llegeixi, modifiqui i suprimeixi tots els fitxers d\'aquest dispositiu o de qualsevol volum d\'emmagatzematge connectat. L\'aplicació podrà accedir als fitxers sense el teu coneixement explícit."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Pot accedir a tots els fitxers"</string>
@@ -6312,7 +6312,7 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"Compartició d\'àudio"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"Comparteix l\'àudio"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"Trucades i alarmes"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"Permet que altres persones escoltin el contingut multimèdia amb tu. Els oients han de tenir els seus propis auriculars LE Audio."</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"Permet que altres persones escoltin l\'àudio amb tu. Els oients han de tenir els seus propis auriculars LE Audio."</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"Dispositius multimèdia actius"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"Àudio de la trucada"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"Reprodueix només a <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
@@ -6800,9 +6800,9 @@
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"Utilitza Assistència proactiva"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"El dispositiu ha de ser compatible amb Assistència proactiva"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"Assistència proactiva no està disponible en aquest dispositiu"</string>
-    <string name="personal_context_app_inclusion_title" msgid="3322663249668785785">"Utilitza contingut de l\'app per a suggeriments"</string>
+    <string name="personal_context_app_inclusion_title" msgid="3322663249668785785">"Utilitza contingut d\'apps per als suggeriments"</string>
     <string name="personal_context_app_inclusion_summary" msgid="2751333015847548864">"Tria quines aplicacions poden compartir contingut de la pantalla i notificacions amb Assistència proactiva per obtenir suggeriments"</string>
-    <string name="personal_context_assistant_apps_category_title" msgid="4094106549653602173">"Aplicacions de l\'Assistent"</string>
+    <string name="personal_context_assistant_apps_category_title" msgid="4094106549653602173">"Aplicacions d\'assistent"</string>
     <string name="personal_context_default_assistant_title" msgid="910114882543691078">"Assistent digital predeterminat"</string>
     <string name="personal_context_default_assistant_summary" msgid="5601414948287255906">"Canvia l\'assistent digital predeterminat"</string>
     <string name="personal_context_apps_category_title" msgid="1636842622935365016">"Informació que s\'utilitza per als suggeriments"</string>

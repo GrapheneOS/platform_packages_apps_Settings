@@ -722,14 +722,14 @@
     <string name="private_space_cancel_label" msgid="379259667396956886">"取消"</string>
     <string name="private_space_setup_button_label" msgid="2094882154623560585">"设置"</string>
     <string name="private_space_setup_title" msgid="2272968244329821450">"私密空间"</string>
-    <string name="private_space_hide_apps_summary" msgid="4418722947376042418">"将私密应用放在可以隐藏或锁定的独立空间中。使用专属 Google 账号来提高安全性。"</string>
+    <string name="private_space_hide_apps_summary" msgid="4418722947376042418">"将私密应用放在可以隐藏或锁定的独立空间中。使用专用 Google 账号来提高安全性。"</string>
     <string name="private_space_setup_sub_header" msgid="550476876393954356">"运作方式"</string>
     <string name="private_space_separate_account_text" msgid="790319706810190320"><b>"为私密空间创建 Google 账号"</b>\n"使用专用账号，防止已同步的文件、照片和邮件出现在私密空间之外"</string>
     <string name="private_space_protected_lock_text" msgid="9123250938334372735"><b>"设置锁定方式"</b>\n"锁定私密空间，防止他人打开"</string>
     <string name="private_space_install_apps_text" msgid="8072027796190028830"><b>"安装应用"</b>\n"将不想公开的应用安装在私密空间中"</string>
     <string name="private_space_keep_in_mind_text" msgid="7721081172657563800">"注意事项"</string>
     <string name="private_space_apps_stopped_text" msgid="4034574118911250169"><b>"锁定私密空间后，应用将停止运行"</b>\n"锁定私密空间后，其中的应用将停止运行，您不会再收到来自这些应用的通知"</string>
-    <string name="private_space_apps_permission_text" msgid="4416201648436201393">"私密空间不适合需要在后台运行或发送重要通知的应用，如医疗应用。这是因为，当私密空间处于锁定状态时，通知和后台活动将停止运行。\n\n私密空间处于锁定状态时，其中的应用不会显示在权限管理器、隐私信息中心和其他设置中。\n\n私密空间无法转移到新设备。若要在其他设备上使用私密空间，您需要在相应设备上再设置一个私密空间。\n\n如果有人将您的设备连接到电脑，或在您的设备上安装了有害应用，他们或许能够访问您的私密空间。"</string>
+    <string name="private_space_apps_permission_text" msgid="4416201648436201393">"私密空间不适合需要在后台运行或发送重要通知的应用（例如医疗应用）。因为当私密空间处于锁定状态时，通知和后台活动将停止运行。\n\n私密空间处于锁定状态时，其中的应用不会显示在权限管理器、隐私信息中心和其他设置中。\n\n私密空间无法转移到新设备。若要在其他设备上使用私密空间，您需要在相应设备上再设置一个私密空间。\n\n如果有人将您的设备连接到电脑，或在您的设备上安装了有害应用，便有可能访问您的私密空间。"</string>
     <string name="private_space_settings_footer_text" msgid="3742468470394835356">"私密空间不适合需要在后台运行或发送重要通知的应用，如医疗应用。这是因为，当私密空间处于锁定状态时，通知和后台活动将停止运行。\n\n私密空间处于锁定状态时，其中的应用不会显示在权限管理器、隐私信息中心和其他设置中。\n\n私密空间无法恢复到新设备。若要在其他设备上使用私密空间，您需要在相应设备上再设置一个私密空间。\n\n如果有人将您的设备连接到电脑，或在您的设备上安装了恶意应用，他们或许能够访问您的私密空间。"</string>
     <string name="private_space_learn_more_text" msgid="5314198983263277586">"详细了解私密空间"</string>
     <string name="private_space_few_moments_text" msgid="7166883272914424011">"请稍等片刻"</string>
@@ -772,7 +772,7 @@
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"设置屏锁"</string>
     <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"为提升安全性，请为此设备设置解锁图案、数字密码或混合密码"</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"为提升安全性，请为此设备设置数字密码或混合密码。"</string>
-    <string name="no_screen_lock_issue_summary_elevated_severity" msgid="4775569698091040766">"为保障安全，请为此设备设置 PIN 码、解锁图案或密码。"</string>
+    <string name="no_screen_lock_issue_summary_elevated_severity" msgid="4775569698091040766">"为保障安全，请为此设备设置数字密码、解锁图案或混合密码。"</string>
     <string name="no_screen_lock_issue_summary_without_pattern_elevated_severity" msgid="1786566736418654172">"为保障安全，请为此设备设置 PIN 码或密码。"</string>
     <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"设置屏锁"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"设置屏锁"</string>
@@ -882,7 +882,7 @@
     <string name="lockpassword_password_too_short" msgid="1938086368137797700">"{count,plural, =1{必须包含至少 # 个字符}other{必须至少为 # 个字符}}"</string>
     <string name="lockpassword_password_too_short_all_numeric" msgid="4301294924022401502">"{count,plural, =1{如果仅使用数字，则必须至少包含 1 个数字}other{如果仅使用数字，则必须至少包含 # 个数字}}"</string>
     <string name="lockpassword_pin_too_short" msgid="8910105226463085689">"{count,plural, =1{PIN 码必须包含至少 # 位数}other{PIN 码必须至少为 # 位数}}"</string>
-    <string name="lockpassword_pin_too_short_autoConfirm_extra_message" msgid="3271351502900762571">"{count,plural, =1{数字密码至少需 # 位数字，为进一步保障安全，建议设置 {minAutoConfirmLen} 位的数字密码}other{数字密码至少需 # 位数字，为进一步保障安全，建议设置 {minAutoConfirmLen} 位的数字密码}}"</string>
+    <string name="lockpassword_pin_too_short_autoConfirm_extra_message" msgid="3271351502900762571">"{count,plural, =1{数字密码至少为 # 位，但建议设为 {minAutoConfirmLen} 位，安全性更高}other{数字密码至少为 # 位，但建议设为 {minAutoConfirmLen} 位，安全性更高}}"</string>
     <string name="lockpassword_password_too_long" msgid="1940345313260498308">"{count,plural, =1{必须少于 # 个字符}other{必须少于 # 个字符}}"</string>
     <string name="lockpassword_pin_too_long" msgid="1678212054564388576">"{count,plural, =1{必须少于 # 位数}other{必须少于 # 位数}}"</string>
     <string name="lockpassword_pin_recently_used" msgid="6650277060998923465">"设备管理员不允许使用最近用过的 PIN 码"</string>
@@ -1022,7 +1022,7 @@
     <string name="external_display_navbar_mode_auto_summary" msgid="7528125189821901167">"根据触控板和内置显示屏导航设置显示"</string>
     <string name="external_display_pause_topology_hint" msgid="1128908588539457600">"暂停提示文字循环动画"</string>
     <string name="external_display_topology_hint" msgid="885396727047321347">"按住并拖动即可重新排列显示屏"</string>
-    <string name="external_display_tap_to_show_arrows" msgid="1480025395601660444">"选择即可显示导航箭头"</string>
+    <string name="external_display_tap_to_show_arrows" msgid="1480025395601660444">"选中即可显示导航箭头"</string>
     <string name="external_display_tap_arrows_to_rearrange" msgid="3517265712470380313">"选择箭头即可重新排列显示屏"</string>
     <string name="external_display_mirroring_title" msgid="2688288527687724603">"镜像显示内置显示屏上的内容"</string>
     <string name="external_display_resolution_change_dialog_title" msgid="8834095214420638411">"使用新设置？"</string>
@@ -1977,7 +1977,7 @@
     <string name="lockpassword_pattern_set_toast" msgid="3090582314362416762">"图案已设置"</string>
     <string name="lockpassword_choose_your_password_header_for_biometrics" msgid="2053366309272487015">"设置密码作为人脸/指纹解锁的备用解锁方式"</string>
     <string name="lockpassword_choose_your_pattern_header_for_biometrics" msgid="4038476475293734905">"设置解锁图案作为人脸/指纹解锁之外的备用解锁方式"</string>
-    <string name="lockpassword_choose_your_pin_header_for_biometrics" msgid="9086039918921009380">"设置数字密码作为人脸/指纹解锁的备用解锁方式"</string>
+    <string name="lockpassword_choose_your_pin_header_for_biometrics" msgid="9086039918921009380">"为人脸/指纹解锁设置备用数字密码"</string>
     <string name="lockpassword_forgot_password" msgid="5730587692489737223">"忘记了密码？"</string>
     <string name="lockpassword_forgot_pattern" msgid="1196116549051927516">"忘记了图案？"</string>
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"忘了数字密码？"</string>
@@ -2000,7 +2000,7 @@
     <string name="lockpassword_confirm_your_password_header_frp" msgid="7932240547542564033">"验证密码"</string>
     <string name="lockpassword_remote_validation_header" msgid="4992647285784962073">"验证身份"</string>
     <string name="lockpassword_remote_validation_pattern_details" msgid="8348747138206521324">"您需要使用另一台设备的解锁图案，才能转移 Google 账号、设置等。系统会对解锁图案加密。"</string>
-    <string name="lockpassword_remote_validation_pin_details" msgid="174386531179588449">"您需要输入另一台设备的锁屏数字密码，才能转移 Google 账号、设置等。系统会对数字密码加密。"</string>
+    <string name="lockpassword_remote_validation_pin_details" msgid="174386531179588449">"您需要输入另一部设备的锁屏数字密码，才能转移 Google 账号、设置等。系统会对数字密码加密。"</string>
     <string name="lockpassword_remote_validation_password_details" msgid="2015394005797749659">"您需要输入另一台设备的密码，才能转移 Google 账号、设置等。系统会对密码加密。"</string>
     <string name="lockpassword_remote_validation_set_pattern_as_screenlock" msgid="8904754912508423524">"使用相同的解锁图案来解锁此设备"</string>
     <string name="lockpassword_remote_validation_set_pin_as_screenlock" msgid="5342076966047671535">"使用相同的锁屏数字密码来解锁此设备"</string>
@@ -2227,7 +2227,7 @@
     <string name="keyboard_options_category" msgid="8040137073401152608">"选项"</string>
     <string name="keyboard_a11y_category" msgid="8230758278046841469">"无障碍功能"</string>
     <string name="physical_keyboard_title" msgid="6597340453841961909">"实体键盘"</string>
-    <string name="physical_keyboard_summary" msgid="2751015358747795398">"<xliff:g id="PHYSICAL_KEYBOARDS_LIST">%1$s</xliff:g>的硬件设置"</string>
+    <string name="physical_keyboard_summary" msgid="2751015358747795398">"“<xliff:g id="PHYSICAL_KEYBOARDS_LIST">%1$s</xliff:g>”的硬件设置"</string>
     <string name="physical_keyboard_layout_picker_title" msgid="6538070154297781081">"布局选择器"</string>
     <string name="bounce_keys" msgid="7419450970351743904">"防抖键"</string>
     <string name="bounce_keys_summary" msgid="8890925059943636911">"忽略快速重复按下同一按键的操作"</string>
@@ -2261,7 +2261,7 @@
     <string name="mouse_keys_primary_keys_image_list_title" msgid="7470827693078490251">"如何使用主要按键"</string>
     <string name="mouse_keys_numpad_keys_image_list_title" msgid="6682341389811538017">"如何使用数字键盘"</string>
     <string name="mouse_keys_numpad_keys_image_list_summary" msgid="2186017679302722178">"开启数字锁定键 (Num Lock) 后，将一律使用数字键盘"</string>
-    <string name="mouse_reverse_vertical_scrolling_summary" msgid="4403637093982742165">"当您向下滚动时内容向上移动"</string>
+    <string name="mouse_reverse_vertical_scrolling_summary" msgid="4403637093982742165">"当您向下滚动时，内容向上移动"</string>
     <string name="mouse_scrolling_category_title" msgid="2992126595687187296">"滚动"</string>
     <string name="mouse_scrolling_acceleration" msgid="7119758828203396430">"受控滚动"</string>
     <string name="mouse_scrolling_speed" msgid="3999483025392860903">"滚动速度"</string>
@@ -2528,7 +2528,7 @@
     <string name="bt_force_service_discovery_title" msgid="4035113413487236062">"强制服务发现"</string>
     <string name="bt_force_service_discovery_summary" msgid="6978752955602579845">"在空中日志中捕获 GATT 数据库"</string>
     <string name="talkback_title" msgid="8756080454514251327">"TalkBack"</string>
-    <string name="talkback_summary" msgid="5820927220378864281">"主要适用于盲人和视力不佳者的屏幕阅读器"</string>
+    <string name="talkback_summary" msgid="5820927220378864281">"主要面向盲人和视力不佳者的屏幕阅读器"</string>
     <string name="select_to_speak_summary" msgid="1995285446766920925">"点按屏幕上的内容即可听取系统朗读"</string>
     <string name="accessibility_captioning_title" msgid="4561871958958925225">"字幕偏好设置"</string>
     <string name="accessibility_captioning_about_title" msgid="3542171637334191563">"关于字幕偏好设置"</string>
@@ -2714,7 +2714,7 @@
     <string name="accessibility_disable_animations" msgid="2993529829457179058">"移除动画"</string>
     <string name="accessibility_disable_animations_summary" msgid="5828228669556554565">"减少屏幕动画"</string>
     <string name="accessibility_text_cursor_blink_rate_title" msgid="2560387611012958520">"文本光标闪烁"</string>
-    <string name="accessibility_text_cursor_blink_rate_summary" msgid="6629885087638846245">"调整文本光标的闪烁速度或关闭闪烁功能。部分应用或网站可能不支持此功能。"</string>
+    <string name="accessibility_text_cursor_blink_rate_summary" msgid="6629885087638846245">"调整文本光标的闪烁速度或关闭闪烁。部分应用或网站可能不支持修改。"</string>
     <string name="accessibility_text_cursor_blink_rate_slower_desc" msgid="5255697869959801747">"降低闪烁速度"</string>
     <string name="accessibility_text_cursor_blink_rate_faster_desc" msgid="5236406089575390876">"提高闪烁速度"</string>
     <string name="accessibility_text_cursor_blink_rate_reset_button_label" msgid="393679766407314372">"重置"</string>
@@ -3057,7 +3057,7 @@
     <string name="battery_advance_info_learn_more" msgid="4401302692578050024"></string>
     <string name="battery_advance_info_menu" msgid="6173903535851330645"></string>
     <string name="battery_usage_screen_advance_footer" msgid="5883766314661065580">"手机充电时，系统不会衡量电池用量和屏幕使用时间"</string>
-    <string name="battery_details_title" msgid="3289680399291090588">"应用的电池使用情况"</string>
+    <string name="battery_details_title" msgid="3289680399291090588">"应用电池使用"</string>
     <string name="details_subtitle" msgid="2550872569652785527">"详细使用情况"</string>
     <string name="controls_subtitle" msgid="3759606830916441564">"省电提示"</string>
     <string name="packages_subtitle" msgid="8687690644931499428">"包含的软件包"</string>
@@ -3163,7 +3163,7 @@
     <string name="battery_percentage_description" msgid="2321465139126125541">"在状态栏中显示电池电量百分比"</string>
     <string name="battery_usage_chart_graph_hint_last_full_charge" msgid="6570336408060566877">"自上次充满电后的电池电量"</string>
     <string name="battery_usage_chart_graph_hint" msgid="9182079098173323005">"过去 24 小时内的电池电量变化"</string>
-    <string name="battery_app_usage" msgid="8976453608783133770">"自上次充满电后应用的电池使用情况"</string>
+    <string name="battery_app_usage" msgid="8976453608783133770">"自上次充满电后应用的使用情况"</string>
     <string name="battery_app_usage_for_past_24" msgid="1234770810563940656">"过去 24 小时内的应用耗电量"</string>
     <string name="battery_system_usage" msgid="1395943945140097585">"自上次充满电后的系统耗电量"</string>
     <string name="battery_system_usage_for_past_24" msgid="3341520273114616263">"过去 24 小时内的系统耗电量"</string>
@@ -3294,7 +3294,7 @@
     <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"加密：<xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\n验证：<xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
     <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"不适用"</string>
     <string name="cellular_security_timeline_title" msgid="2151423696647708074">"网络安全时间轴"</string>
-    <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"在您的移动网络连接中检测到安全事件。"</string>
+    <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"在您的移动网络连接中检测到的安全事件。"</string>
     <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"所有 SIM 卡"</string>
     <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"可疑的 IMSI 记录"</string>
     <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"可疑的 IMEI 记录"</string>
@@ -3689,7 +3689,7 @@
     <string name="remove_guest_on_exit_dialog_title" msgid="2310442892536079416">"要删除访客活动记录吗？"</string>
     <string name="remove_guest_on_exit_dialog_message" msgid="8112409834021851883">"此访客会话中的应用和数据将会立即删除；日后您每次退出访客模式时，系统都会删除访客活动记录"</string>
     <string name="remove_guest_on_exit_keywords" msgid="4961310523576166193">"删除, 访客, 活动, 移除, 数据, 访问者, 清除, delete, guest, activity, remove, data, visitor, erase"</string>
-    <string name="enable_guest_calling" msgid="4620657197834392094">"允许访客打电话"</string>
+    <string name="enable_guest_calling" msgid="4620657197834392094">"允许访客拨打电话"</string>
     <string name="enable_guest_calling_summary" msgid="4748224917641204782">"将与访客用户共享通话记录"</string>
     <string name="user_enable_calling_sms" msgid="8546430559552381324">"开启通话和短信功能"</string>
     <string name="user_grant_admin" msgid="5942118263054572074">"将此用户设为管理员"</string>
@@ -4363,7 +4363,7 @@
     <string name="notification_bundle_title" msgid="6679586974995981433">"通知整理助手"</string>
     <string name="notification_bundle_summary" msgid="8924550009829960969">"整合优先级较低的通知并设为静音"</string>
     <string name="notification_bundle_main_control_title" msgid="6413211155343788835">"启用通知整理助手"</string>
-    <string name="notification_bundle_description" msgid="4202633316211056848">"选择要将哪些类型的通知静音并归为一组来减少干扰。\n\n通知整理助手会在设备上使用 AI，因此有时可能会出错。系统绝不会将您的通知发送给 Google。"</string>
+    <string name="notification_bundle_description" msgid="4202633316211056848">"选择要将哪些类型的通知静音并归为一组，以便尽量减少干扰。\n\n通知整理助手会在设备上使用 AI，因此有时可能会出错。系统绝不会将您的通知发送给 Google。"</string>
     <string name="notification_app_level_bundle_title" msgid="2154075763770894707">"通知整理助手"</string>
     <string name="notification_app_level_bundle_subtext" msgid="8652218688050450291">"对优先级较低的通知进行整合并静音"</string>
     <string name="notification_bundle_manage_excluded_apps_title" msgid="6825808714530730009">"管理用于整理通知的应用"</string>
@@ -4579,7 +4579,7 @@
     <string name="zen_mode_edit_name_empty_error" msgid="5788063278827188275">"模式名称不能为空"</string>
     <string name="zen_mode_edit_choose_icon_title" msgid="6452801577128788362">"选择一个图标"</string>
     <string name="zen_mode_trigger_title_schedule_calendar" msgid="9206609438617550331">"日历活动"</string>
-    <string name="zen_mode_trigger_title_bedtime" msgid="3287241454965736913">"“睡觉”日常安排"</string>
+    <string name="zen_mode_trigger_title_bedtime" msgid="3287241454965736913">"睡眠模式触发"</string>
     <string name="zen_mode_trigger_title_driving" msgid="7890990983453164403">"驾车时"</string>
     <string name="zen_mode_trigger_title_transit" msgid="8057977953808989285">"搭乘公共交通工具时"</string>
     <string name="zen_mode_trigger_title_generic" msgid="1347753445938095789">"应用设置"</string>
@@ -4598,7 +4598,7 @@
     <string name="zen_mode_blurb_immersive" msgid="5884004861848687869">"屏蔽来自设备的干扰/打扰，聚精会神"</string>
     <string name="zen_mode_blurb_theater" msgid="2999237960059524225">"消除所有干扰，打造安静的环境"</string>
     <string name="zen_mode_blurb_managed" msgid="5473921634985032149">"针对不同用户提供个性化设备体验和设置"</string>
-    <string name="zen_mode_blurb_transit" msgid="2386017200578600792">"通过音量调节、蓝牙等自动化功能，提升您的公共交通出行体验"</string>
+    <string name="zen_mode_blurb_transit" msgid="2386017200578600792">"借助自动音量调节、蓝牙等智能功能，提升公共交通出行体验"</string>
     <string name="zen_mode_blurb_generic" msgid="3041601339807075625">"仅允许来自重要联系人和应用的通知，尽量减少干扰"</string>
     <string name="zen_mode_inspiration_schedule_time" msgid="5596540503159096153">"设置一个遵循固定时间表的模式"</string>
     <string name="zen_mode_inspiration_schedule_calendar" msgid="3678727180860212700">"让设备与您当天的活动保持同步"</string>
@@ -4971,11 +4971,11 @@
     <string name="manage_assistant_audio_title" msgid="7004031577684565235">"管理助理音频"</string>
     <string name="keywords_manage_assistant_audio" msgid="560527074921417030">"助理, LLM, assistant, llm"</string>
     <string name="allow_manage_assistant_audio" msgid="3206584003951861888">"允许管理助理音频"</string>
-    <string name="allow_manage_assistant_audio_description" msgid="3090517177803003151">"允许此应用在此设备上管理助理音频。"</string>
+    <string name="allow_manage_assistant_audio_description" msgid="3090517177803003151">"允许此应用管理本设备的助理音频。"</string>
     <string name="manage_contacts_title" msgid="3597149426290234565">"管理联系人"</string>
     <string name="keywords_manage_contacts" msgid="646928967965510697">"联系人, 人员, 通讯簿, contacts, people, address book"</string>
     <string name="allow_manage_contacts" msgid="3015575000169009697">"允许管理所有联系人"</string>
-    <string name="allow_manage_contacts_description" msgid="9072918712533691064">"允许此应用读取、修改和删除此设备（包括连接的存储卷）上的所有联系人。此应用还可能会访问由其他应用提供的、与您有关联的人员信息。如果授予此权限，此应用可随时访问联系人。"</string>
+    <string name="allow_manage_contacts_description" msgid="9072918712533691064">"允许此应用读取、修改和删除本设备及所连接存储卷中的所有联系人。此应用还可能会访问其他应用提供的关联联系人信息。一旦授权，此应用可能会随时访问您的通讯录。"</string>
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"授予管理所有文件的权限"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"允许此应用读取、修改和删除此设备或任何已连接的存储设备上的所有文件。如果您授予该权限，应用无需明确通知您即可访问文件。"</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"可以访问所有文件"</string>
@@ -5187,7 +5187,7 @@
     <string name="battery_saver_on_summary" msgid="4605146593966255848">"已开启"</string>
     <string name="battery_saver_off_scheduled_summary" msgid="2193875981740829819">"将在电量剩余 <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g> 时开启"</string>
     <string name="battery_saver_off_summary" msgid="4411561435493109261">"已关闭"</string>
-    <string name="app_battery_usage_title" msgid="346558380609793334">"应用的电池使用情况"</string>
+    <string name="app_battery_usage_title" msgid="346558380609793334">"应用电池使用"</string>
     <string name="app_battery_usage_summary" msgid="6349965904306339539">"设置应用如何使用电池"</string>
     <string name="battery_tips_card_action_button" msgid="4897793527424711648">"查看设置"</string>
     <string name="battery_tips_card_action_button_check" msgid="1535140204105479318">"检查"</string>
@@ -5329,7 +5329,7 @@
     <string name="edge_to_edge_navigation_title" msgid="714427081306043819">"手势导航"</string>
     <string name="edge_to_edge_navigation_summary" msgid="818109176611921504">"从屏幕底部向上滑动，可前往主屏幕；从屏幕底部向上滑动并按住，然后松开，可切换应用；从屏幕左侧或右侧边缘向另一侧滑动，可返回上一个画面。"</string>
     <string name="legacy_navigation_title" msgid="7877402855994423727">"“三按钮”导航"</string>
-    <string name="legacy_navigation_summary" msgid="5905301067778326433">"使用屏幕底部的按钮即可轻松返回上一个画面、前往主屏幕和切换应用。"</string>
+    <string name="legacy_navigation_summary" msgid="5905301067778326433">"点按屏幕底部的按钮，即可轻松返回上一个画面、前往主屏幕或切换应用。"</string>
     <string name="nav_tutorial_button_description" msgid="7195363082216233970">"开始学习手势导航教程。"</string>
     <string name="keywords_system_navigation" msgid="3131782378486554934">"系统导航, “双按钮”导航, “三按钮”导航, 手势导航, 滑动"</string>
     <string name="assistant_gesture_category_title" msgid="2478251256585807920">"数字助理"</string>
@@ -5815,7 +5815,7 @@
     <string name="primary_sim_calls_title" msgid="4961189133582615685">"通话"</string>
     <string name="primary_sim_texts_title" msgid="1287584042733097749">"短信"</string>
     <string name="primary_sim_automatic_data_title" msgid="1265528923229642480">"自动切换数据网络"</string>
-    <string name="primary_sim_automatic_data_msg" msgid="1612203837010785203">"根据信号覆盖和剩余流量情况，自动选择一张最合适的 SIM 卡"</string>
+    <string name="primary_sim_automatic_data_msg" msgid="1612203837010785203">"根据信号覆盖和网络可用情况，自动切换 SIM 卡"</string>
     <string name="sim_action_restart_dialog_title" msgid="3507413479633430120">"重启后可以使用 2 个 SIM 卡"</string>
     <string name="sim_action_restart_dialog_msg" msgid="4737611046767629774">"若要同时使用 2 个 SIM 卡，请重启您的设备，然后开启这两个 SIM 卡"</string>
     <string name="sim_action_restart_dialog_cancel" msgid="665560106686565624">"仅使用<xliff:g id="CARRIER_NAME">%1$s</xliff:g>"</string>
@@ -5933,7 +5933,7 @@
     <string name="sim_combination_warning_notification_title" msgid="1365401631492986487">"SIM 卡组合功能发生问题"</string>
     <string name="dual_cdma_sim_warning_notification_summary" msgid="2826474790710586487">"如果您使用<xliff:g id="OPERATOR_NAMES">%1$s</xliff:g>，这项功能可能会因此受限。点按即可了解详情。"</string>
     <string name="dual_cdma_sim_warning_notification_channel_title" msgid="1049161096896074364">"SIM 卡组合"</string>
-    <string name="work_policy_privacy_settings" msgid="2702644843505242596">"您的工作政策信息"</string>
+    <string name="work_policy_privacy_settings" msgid="2702644843505242596">"工作政策信息"</string>
     <string name="work_policy_privacy_settings_summary" msgid="690118670737638405">"由 IT 管理员管理的设置"</string>
     <string name="track_frame_time_keywords" msgid="7885340257945922239">"GPU"</string>
     <string name="enable_16k_pages" msgid="1758111531461408337">"以 16KB 页面大小启动设备"</string>
@@ -6200,7 +6200,7 @@
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"手表"</string>
     <string name="bluetooth_details_audio_device_type_glasses" msgid="316135771673671523">"眼镜"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"选择设备类型"</string>
-    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"选择设备类型有助于在连接多个设备的情况下路由音频"</string>
+    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"选择设备类型有助于在连接多个设备时正确路由音频"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"网络下载速率限制"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"配置网络带宽入站流量速率限制，此速率限制将应用到提供互联网连接的所有网络中。"</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"配置网络下载速率限制"</string>
@@ -6310,7 +6310,7 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"音频分享"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"分享音频"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"来电和闹钟"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"允许他人和您一起收听您的媒体内容。收听者需要自备 LE 音频耳机。"</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"允许他人和您一起收听您的音频。收听者需自备 LE 音频耳机。"</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"正在使用的媒体设备"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"通话音频"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"仅在“<xliff:g id="DEVICE_NAME">%1$s</xliff:g>”上播放"</string>
@@ -6790,21 +6790,21 @@
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"音频串流已结束"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"主动协助"</string>
     <string name="personal_context_dashboard_summary" msgid="8688449343344761879">"适时提供个性化建议"</string>
-    <string name="personal_context_settings_summary" msgid="9191666604626251274">"借助“主动协助”，您可以适时获得个性化建议。“主动协助”可以访问以下信息："</string>
+    <string name="personal_context_settings_summary" msgid="9191666604626251274">"启用“主动协助”功能，适时获取个性化建议。此功能可访问以下信息："</string>
     <string name="personal_context_intro_screen_content" msgid="7598453372161761748">"屏幕上显示的内容"</string>
     <string name="personal_context_intro_notifications" msgid="927803858600066410">"通知"</string>
     <string name="personal_context_intro_location" msgid="3129592373001452293">"位置"</string>
     <string name="personal_context_settings_learn_more" msgid="2220394985177163989">"详细了解使用“主动协助”的功能"</string>
-    <string name="personal_context_main_switch_title" msgid="8180045818716974016">"使用主动协助"</string>
+    <string name="personal_context_main_switch_title" msgid="8180045818716974016">"启用主动协助"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"设备必须支持主动协助"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"此设备不支持主动协助"</string>
     <string name="personal_context_app_inclusion_title" msgid="3322663249668785785">"根据应用内容提供建议"</string>
-    <string name="personal_context_app_inclusion_summary" msgid="2751333015847548864">"选择哪些应用可以与“主动协助”分享屏幕内容和通知，以便系统提供建议"</string>
+    <string name="personal_context_app_inclusion_summary" msgid="2751333015847548864">"选择哪些应用可以与“主动协助”功能分享屏幕内容和通知，以便系统提供建议"</string>
     <string name="personal_context_assistant_apps_category_title" msgid="4094106549653602173">"助理应用"</string>
     <string name="personal_context_default_assistant_title" msgid="910114882543691078">"默认数字助理"</string>
     <string name="personal_context_default_assistant_summary" msgid="5601414948287255906">"更改默认数字助理"</string>
-    <string name="personal_context_apps_category_title" msgid="1636842622935365016">"提出建议的参考信息"</string>
-    <string name="personal_context_settings_footer_off" msgid="1308505122026732586">"“主动协助”处于关闭状态时，无法使用您的数据来提供建议"</string>
+    <string name="personal_context_apps_category_title" msgid="1636842622935365016">"提供建议的参考信息"</string>
+    <string name="personal_context_settings_footer_off" msgid="1308505122026732586">"“主动协助”功能处于关闭状态时，无法使用您的数据来提供建议"</string>
     <string name="ras_store_details_title" msgid="6596931503438352871">"商店详情"</string>
     <string name="ras_store_details_summary" msgid="4454827046530351388">"商店条款、政策和支持"</string>
     <string name="ras_store_description_text" msgid="2322267269546801065">"此应用商店已在 Android 系统中注册，可以在您的设备上安装和管理应用。任何应用评价、下载和更新都由开发者管理。"</string>
