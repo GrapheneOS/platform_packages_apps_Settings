@@ -417,7 +417,7 @@
     <string name="security_dashboard_summary" msgid="7571035662779425918">"স্ক্ৰীন লক, Find My Device, এপৰ সুৰক্ষা"</string>
     <string name="safety_center_title" msgid="7732397372178774777">"সুৰক্ষা আৰু গোপনীয়তা"</string>
     <string name="safety_center_summary" msgid="3554867379951053869">"এপৰ সুৰক্ষা, ডিভাইচৰ লক, অনুমতি"</string>
-    <string name="security_settings_face_preference_summary" msgid="6675126437396914838">"চেহেৰা যোগ কৰা হ\'ল"</string>
+    <string name="security_settings_face_preference_summary" msgid="6675126437396914838">"মুখাৱয়ব যোগ কৰা হ’ল"</string>
     <string name="security_settings_face_preference_summary_none" msgid="523320857738436024">"ছেটআপৰ আৱশ্যক"</string>
     <string name="security_settings_face_preference_summary_none_new" msgid="1963253146734002815">"মুখাৱয়ব যোগ দিয়ক"</string>
     <string name="security_settings_face_preference_title_new" msgid="7680231874730796331">"মুখাৱয়ব"</string>
@@ -4128,7 +4128,7 @@
     <string name="sound_work_settings" msgid="752627453846309092">"কৰ্মস্থানৰ প্ৰ’ফাইলৰ ধ্বনিসমূহ"</string>
     <string name="work_use_personal_sounds_title" msgid="7729428677919173609">"ব্যক্তিগত প্ৰ’ফাইলৰ ধ্বনি ব্যৱহাৰ কৰক"</string>
     <string name="work_use_personal_sounds_summary" msgid="608061627969077231">"আপোনাৰ ব্যক্তিগত প্ৰ’ফাইলৰ দৰে একেই ধ্বনি ব্যৱহাৰ কৰক"</string>
-    <string name="work_ringtone_title" msgid="4810802758746102589">"কৰ্মস্থানৰ ফ\'নৰ ৰিংট\'ন"</string>
+    <string name="work_ringtone_title" msgid="4810802758746102589">"কৰ্মস্থানৰ ফ’নৰ ৰিংট’ন"</string>
     <string name="work_notification_ringtone_title" msgid="2955312017013255515">"কৰ্মস্থানৰ জাননী সম্পৰ্কীয় ডিফ\'ল্ট ধ্বনি"</string>
     <string name="work_alarm_ringtone_title" msgid="3369293796769537392">"ডিফ’ল্ট কৰ্মস্থানৰ এলাৰ্মৰ ধ্বনি"</string>
     <string name="work_sound_same_as_personal" msgid="1836913235401642334">"ব্যক্তিগত প্ৰ’ফাইলৰ দৰে একেই"</string>
@@ -4309,7 +4309,7 @@
     <string name="allow_interruption" msgid="5237201780159482716">"ব্যাঘাত জন্মাবলৈ অনুমতি দিয়ক"</string>
     <string name="allow_interruption_summary" msgid="9044131663518112543">"এই এপ্‌টোক স্ক্ৰীনত ধ্বনি, কম্পন কৰিবলৈ আৰু/অথবা জাননী দেখুওৱাবলৈ দিয়ক"</string>
     <string name="notification_priority_title" msgid="5554834239080425229">"অগ্ৰাধিকাৰ"</string>
-    <string name="notification_channel_summary_priority" msgid="7225362351439076913">"বাৰ্তালাপ শাখাটোৰ শীৰ্ষত দেখুৱায়, ওপঙা বাবল হিচাপে দেখা পোৱা যায়, লক স্ক্ৰীনত প্ৰ’ফাইলৰ চিত্ৰ প্ৰদৰ্শন কৰে"</string>
+    <string name="notification_channel_summary_priority" msgid="7225362351439076913">"বাৰ্তালাপ শাখাটোৰ শীৰ্ষত দেখুৱায়, ফ্ল’টিং বাবল হিচাপে দেখা পোৱা যায়, লক স্ক্ৰীনত প্ৰ’ফাইলৰ চিত্ৰ প্ৰদৰ্শন কৰে"</string>
     <string name="convo_not_supported_summary" msgid="4285471045268268048">"<xliff:g id="APP_NAME">%1$s</xliff:g>এ সৰহসংখ্যক বাৰ্তালাপৰ সুবিধা সমর্থন নকৰে। আপুনি এটা বাৰ্তালাপক অগ্ৰাধিকাৰ হিচাপে ছেট কৰিব নোৱাৰে আৰু বাৰ্তালাপসমূহ ওপঙা বাবল হিচাপে দেখা পোৱা নাযায়।"</string>
     <string name="notification_channel_summary_min" msgid="8823399508450176842">"পুল-ডাউন শ্বেডত জাননীবোৰ এটা শাৰীলৈ সংকোচন কৰক"</string>
     <string name="notification_channel_summary_low" msgid="5549662596677692000">"কোনো ধ্বনি অথবা কম্পন নাই"</string>
@@ -6310,7 +6310,7 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"অডিঅ’ শ্বেয়াৰ কৰা"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"অডিঅ’ শ্বেয়াৰ কৰক"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"কল আৰু এলাৰ্ম"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"আপোনাৰ সৈতে অন্য লোকক আপোনাৰ মিডিয়া শুনিবলৈ দিয়ক। শ্ৰোতাসকলক নিজৰ LE অডিঅ’ হেডফ’নৰ আৱশ্যক।"</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"আপোনাৰ সৈতে অন্য লোকক আপোনাৰ অডিঅ’ শুনিবলৈ দিয়ক। শ্ৰোতাসকলক নিজৰ LE অডিঅ’ হেডফ’নৰ আৱশ্যক।"</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"সক্ৰিয় মিডিয়া ডিভাইচ"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"কলৰ অডিঅ’"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"কেৱল <xliff:g id="DEVICE_NAME">%1$s</xliff:g>ত প্লে’ কৰক"</string>

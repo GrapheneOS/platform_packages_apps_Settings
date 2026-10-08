@@ -761,7 +761,7 @@
     <string name="usb_use_file_transfers" product="desktop" msgid="237241307335820660">"نقل الملفات"</string>
     <string name="unrestricted_data_saver" product="default" msgid="7134117340601036608">"استخدام غير محدود لبيانات الجوّال"</string>
     <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"‏استخدام غير محدود لبيانات الجوّال وبيانات Wi-Fi التي تفرض تكلفة استخدام"</string>
-    <string name="lockscreen_bypass_summary" product="default" msgid="5467133243288651427">"بعد فتح القفل، انتقل مباشرةً إلى آخر شاشة استخدمتها. لن تظهر الإشعارات على شاشة القفل. لعرضها، يمكنك التمرير سريعًا من أعلى الشاشة لأسفلها."</string>
+    <string name="lockscreen_bypass_summary" product="default" msgid="5467133243288651427">"بعد فتح القفل، يُرجى الانتقال مباشرةً إلى آخر شاشة استخدمتها. لن تظهر الإشعارات على شاشة القفل. لعرضها، يمكنك التمرير سريعًا من أعلى الشاشة لأسفلها."</string>
     <string name="lockscreen_bypass_summary" product="desktop" msgid="6179924222901803079">"بعد فتح القفل، يُرجى الانتقال مباشرةً إلى آخر شاشة مُستخدَمة. لن تظهر الإشعارات على شاشة القفل."</string>
     <string name="allow_mock_modem_summary" product="default" msgid="8013471191675735292">"يمكنك السماح لهذا الجهاز بتشغيل خدمة المودم الوهمي من أجل اختبارات قياس حالة التطبيق. ننصحك بعدم تفعيل هذه الخدمة أثناء الاستخدام العادي للهاتف"</string>
     <string name="allow_mock_modem_summary" product="desktop" msgid="7392081342604439774">"يمكنك السماح لهذا الجهاز بتشغيل خدمة المودم الوهمي من أجل اختبارات قياس حالة التطبيق. يُرجى عدم تفعيل هذه الخدمة أثناء الاستخدام العادي للجهاز"</string>

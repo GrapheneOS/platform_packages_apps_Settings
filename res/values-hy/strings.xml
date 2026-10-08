@@ -722,14 +722,14 @@
     <string name="private_space_cancel_label" msgid="379259667396956886">"Չեղարկել"</string>
     <string name="private_space_setup_button_label" msgid="2094882154623560585">"Կարգավորել"</string>
     <string name="private_space_setup_title" msgid="2272968244329821450">"Մասնավոր տարածք"</string>
-    <string name="private_space_hide_apps_summary" msgid="4418722947376042418">"Թաքցրեք կամ կողպեք մասնավոր հավելվածները առանձին տարածքում։ Անվտանգության նկատառումներից ելնելով՝ օգտագործեք առանձին Google հաշիվ։"</string>
+    <string name="private_space_hide_apps_summary" msgid="4418722947376042418">"Թաքցրեք կամ կողպեք մասնավոր հավելվածները առանձին տարածքում։ Լրացուցիչ անվտանգության համար օգտագործեք առանձին Google հաշիվ։"</string>
     <string name="private_space_setup_sub_header" msgid="550476876393954356">"Ինչպես է դա աշխատում"</string>
     <string name="private_space_separate_account_text" msgid="790319706810190320"><b>"Ստեղծեք Google հաշիվ ձեր տարածքի համար"</b>\n"Եթե առանձին հաշիվ եք օգտագործում, դա կօգնի կանխել համաժամացված ֆայլերի, լուսանկարների և էլ. նամակների հայտնվելը ձեր տարածքից դուրս"</string>
-    <string name="private_space_protected_lock_text" msgid="9123250938334372735"><b>"Կարգավորեք կողպում"</b>\n"Կողպեք ձեր տարածքը, որպեսզի մյուսները չկարողանան բացել այն"</string>
-    <string name="private_space_install_apps_text" msgid="8072027796190028830"><b>"Տեղադրեք հավելվածներ"</b>\n"Ձեր տարածքում տեղադրեք հավելվածներ, որոնք չեք ուզում, որ ցուցադրվեն"</string>
+    <string name="private_space_protected_lock_text" msgid="9123250938334372735"><b>"Սահմանեք կողպում"</b>\n"Կողպեք ձեր տարածքը, որպեսզի մյուսները չկարողանան բացել այն"</string>
+    <string name="private_space_install_apps_text" msgid="8072027796190028830"><b>"Տեղադրեք հավելվածներ"</b>\n"Ձեր տարածքում տեղադրեք այն հավելվածները, որոնք ցանկանում եք մասնավոր պահել։"</string>
     <string name="private_space_keep_in_mind_text" msgid="7721081172657563800">"Հիշեք"</string>
     <string name="private_space_apps_stopped_text" msgid="4034574118911250169"><b>"Եթե կողպեք տարածքը, հավելվածները կդադարեն աշխատել"</b>\n"Երբ կողպեք ձեր տարածքը, տարածքի հավելվածները կդադարեն աշխատել, և դուք դրանցից ծանուցումներ չեք ստանա"</string>
-    <string name="private_space_apps_permission_text" msgid="4416201648436201393">"Մասնավոր տարածքները հարմար չեն հավելվածների համար, որոնք պետք է աշխատեն ֆոնային ռեժիմում և ուղարկեն կարևոր ծանուցումներ, օրինակ՝ բժշկական հավելվածների։ Պատճառն այն է, որ ծանուցումները և ֆոնային ռեժիմում աշխատանքը դադարում են, երբ ձեր տարածքը կողպվում է։\n\nՁեր մասնավոր տարածքի հավելվածները չեն հայտնվի թույլտվությունների կառավարչում, թույլտվությունների կառավարման վահանակում և այլ կարգավորումներում, երբ մասնավոր տարածքը կողպված է։\n\nՄասնավոր տարածքը հնարավոր չի լինի վերականգնել նոր սարքում։ Դուք պետք է այլ մասնավոր տարածք կարգավորեք, եթե ուզում եք այն օգտագործել ուրիշ սարքում։\n\nՑանկացած մեկը, ով ձեր սարքը միացնի համակարգչի կամ վնասաբեր հավելվածներ տեղադրի ձեր սարքում, կկարողանա բացել ձեր մասնավոր տարածքը։"</string>
+    <string name="private_space_apps_permission_text" msgid="4416201648436201393">"Մասնավոր տարածքները հարմար չեն հավելվածների համար, որոնք պետք է աշխատեն ֆոնային ռեժիմում և ուղարկեն կարևոր ծանուցումներ, օրինակ՝ բժշկական հավելվածների։ Պատճառն այն է, որ ծանուցումները և ֆոնային ռեժիմում աշխատանքը դադարում են, երբ ձեր տարածքը կողպվում է։\n\nՁեր մասնավոր տարածքի հավելվածները չեն հայտնվի թույլտվությունների կառավարիչում, գաղտնիության կառավարման վահանակում և այլ կարգավորումներում, երբ մասնավոր տարածքը կողպված է։\n\nՄասնավոր տարածքը հնարավոր չէ տեղափոխել նոր սարք։ Եթե ցանկանում եք այն օգտագործել այլ սարքում, պետք է այնտեղ նոր մասնավոր տարածք կարգավորեք։\n\nՑանկացած մեկը, ով ձեր սարքը միացնի համակարգչի կամ վնասաբեր հավելվածներ տեղադրի ձեր սարքում, կարող է հասանելիություն ստանալ ձեր մասնավոր տարածքին։"</string>
     <string name="private_space_settings_footer_text" msgid="3742468470394835356">"Մասնավոր տարածքները հարմար չեն հավելվածների համար, որոնք պետք է աշխատեն ֆոնային ռեժիմում և ուղարկեն կարևոր ծանուցումներ, օրինակ՝ բժշկական հավելվածների։ Պատճառն այն է, որ ծանուցումները և ֆոնային ռեժիմում աշխատանքը դադարում են, երբ ձեր տարածքը կողպվում է։\n\nՁեր մասնավոր տարածքի հավելվածները չեն հայտնվի թույլտվությունների կառավարչում, թույլտվությունների կառավարման վահանակում և այլ կարգավորումներում, երբ մասնավոր տարածքը կողպված է։\n\nՄասնավոր տարածքը հնարավոր չի լինի վերականգնել նոր սարքում։ Դուք պետք է այլ տարածք կարգավորեք, եթե ուզում եք այն օգտագործել ուրիշ սարքում։\n\nՑանկացած մեկը, ով ձեր սարքը միացնի համակարգչի կամ վնասաբեր հավելվածներ տեղադրի ձեր սարքում, կկարողանա բացել ձեր մասնավոր տարածքը։"</string>
     <string name="private_space_learn_more_text" msgid="5314198983263277586">"Իմանալ ավելին մասնավոր տարածքի մասին"</string>
     <string name="private_space_few_moments_text" msgid="7166883272914424011">"Դա կտևի մի քանի րոպե"</string>
@@ -961,7 +961,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"Հեռացնել կապը"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"Չեղարկե՞լ հավելվածի կապը"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"<xliff:g id="APP_NAME">%1$s</xliff:g> հավելվածն այլևս չի միանա <xliff:g id="DEVICE_NAME">%2$s</xliff:g> սարքին"</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"Աուդիոյի փոխանցման, Auracast-ի և ցածր հապաղման խաղային ռեժիմի աջակցում"</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"Աուդիոյի փոխանցման, Auracast-ի և ցածր հապաղմամբ խաղային ռեժիմի աջակցություն"</string>
     <string name="device_details_battery" msgid="5466987755790847884">"Մարտկոց"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"Մարտկոց, լիցքավորվում է"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> սարքը դրեք զուգակցման ռեժիմում և նորից փորձեք միանալ։\n\nԵթե այս սարքը մոտակայքում չէ, ձեզնից որևէ գործողություն չի պահանջվում։"</string>
@@ -1639,7 +1639,7 @@
     <string name="system_update_settings_list_item_title" msgid="3398346836439366350">"Համակարգի թարմացումներ"</string>
     <string name="system_update_settings_list_item_summary" msgid="6703752298349642101"></string>
     <string name="firmware_version" msgid="1606901586501447275">"Android-ի տարբերակը"</string>
-    <string name="security_patch" msgid="4071756145347865382">"Android-ի անվտանգության համակարգի թարմացում"</string>
+    <string name="security_patch" msgid="4071756145347865382">"Android-ի անվտանգության թարմացում"</string>
     <string name="model_info" msgid="8997566254717810904">"Մոդել"</string>
     <string name="hardware_revision" msgid="3454709180861965025">"Սարքակազմի տարբերակ"</string>
     <string name="manufactured_year" msgid="3401517138700926475">"Արտադրման տարի"</string>
@@ -2551,7 +2551,7 @@
     <string name="accessibility_screen_magnification_nav_ime_title" msgid="8804501318161774285">"Խոշորացնել ստեղնաշարը"</string>
     <string name="accessibility_screen_magnification_nav_ime_summary" msgid="2102651227079047801">"Խոշորացնել ստեղնաշարը լիաէկրան ռեժիմում՝ էմոջիներն ու տառերն ավելի լավ տեսնելու համար"</string>
     <string name="accessibility_screen_magnification_nav_ime_unavailable_summary" msgid="2248787024685382054">"Հասանելի չէ, երբ էկրանը մասնակի է խոշորացվում"</string>
-    <string name="accessibility_screen_magnification_always_on_title" msgid="3814297443759580936">"Ֆոնային ռեժիմ"</string>
+    <string name="accessibility_screen_magnification_always_on_title" msgid="3814297443759580936">"Միացված պահել հավելվածները փոխելիս"</string>
     <string name="accessibility_screen_magnification_always_on_summary" msgid="642275893256862796">"Խոշորացույցը միացած է մնում և փոքրացնում է մասշտաբը, երբ մի հավելվածից անցնում եք մյուսին"</string>
     <string name="accessibility_screen_magnification_always_on_unavailable_summary" msgid="3844732482037416038">"Հասանելի չէ, երբ միայն էկրանի մի մասն է խոշորացվում"</string>
     <string name="accessibility_screen_magnification_joystick_title" msgid="1803769708582404964">"Ջոյսթիք"</string>
@@ -2601,7 +2601,7 @@
     <string name="accessibility_screen_magnification_short_summary" msgid="2207048420669939150">"Հպել 3 անգամ՝ մեծացնելու համար"</string>
     <string name="accessibility_screen_magnification_navbar_short_summary" msgid="4885018322430052037">"Հպել որևէ կոճակի՝ մեծացնելու համար"</string>
     <string name="accessibility_screen_magnification_intro_text" msgid="3856180549393526339">"Արագ խոշորացրեք էկրանը՝ բովանդակությունն ավելի պարզ տեսնելու համար"</string>
-    <string name="accessibility_screen_magnification_summary" msgid="8267672508057326959">"&lt;b&gt;Խոշորացնելու համար՝&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Օգտագործեք դյուրանցումը&lt;br/&gt; {1,number,integer}. Հպեք էկրանին&lt;br/&gt; {2,number,integer}. Քաշեք երկու մատով՝ էկրանի վրա տեղաշարժվելու համար&lt;br/&gt; {3,number,integer}. Շարժեք երկու մատը՝ խոշորացումը կարգավորելու համար&lt;br/&gt; {4,number,integer}. Դյուրանցման միջոցով դադարեցրեք խոշորացումը&lt;br/&gt;&lt;br/&gt; &lt;b&gt;Ժամանակավորապես խոշորացնելու համար՝&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Համոզվեք, որ խոշորացման համար նշված է լիաէկրան ռեժիմը&lt;br/&gt; {1,number,integer}. Օգտագործեք դյուրանցումը&lt;br/&gt; {2,number,integer}. Հպեք էկրանի որևէ մասի և պահեք&lt;br/&gt; {3,number,integer}. Քաշեք մատով՝ էկրանի վրա տեղաշարժվելու համար&lt;br/&gt; {4,number,integer}. Հեռացրեք մատը էկրանից՝ խոշորացումը դադարեցնելու համար"</string>
+    <string name="accessibility_screen_magnification_summary" msgid="8267672508057326959">"&lt;b&gt;Խոշորացնելու համար՝&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Օգտագործեք դյուրանցումը՝ խոշորացումը միացնելու համար&lt;br/&gt; {1,number,integer}. Հպեք էկրանին&lt;br/&gt; {2,number,integer}. Քաշեք երկու մատով՝ էկրանի վրա տեղաշարժվելու համար&lt;br/&gt; {3,number,integer}. Երկու մատը մոտեցրեք իրար կամ հեռացրեք իրարից՝ խոշորացումը կարգավորելու համար։&lt;br/&gt; {4,number,integer}. Դյուրանցման միջոցով դադարեցրեք խոշորացումը&lt;br/&gt;&lt;br/&gt; &lt;b&gt;Ժամանակավորապես խոշորացնելու համար՝&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Համոզվեք, որ խոշորացման համար նշված է լիաէկրան ռեժիմը&lt;br/&gt; {1,number,integer}. Օգտագործեք դյուրանցումը՝ խոշորացումը միացնելու համար&lt;br/&gt; {2,number,integer}. Հպեք էկրանի որևէ մասի և պահեք&lt;br/&gt; {3,number,integer}. Քաշեք մատով՝ էկրանի վրա տեղաշարժվելու համար&lt;br/&gt; {4,number,integer}. Հեռացրեք մատը էկրանից՝ խոշորացումը դադարեցնելու համար"</string>
     <string name="accessibility_screen_magnification_keyboard_summary" msgid="5376202602229533488">"&lt;b&gt;Մեծացնելու համար՝&lt;/b&gt;&lt;br/&gt; {0,number,integer}․ Օգտագործեք դյուրանցումը կամ սեղմեք &lt;xliff:g id=meta&gt;%1$s&lt;/xliff:g&gt; + &lt;xliff:g id=alt&gt;%2$s&lt;/xliff:g&gt; + M՝ խոշորացումը գործարկելու համար&lt;br/&gt; {1,number,integer}։ Սեղմեք &lt;xliff:g id=meta&gt;%1$s&lt;/xliff:g&gt; + &lt;xliff:g id=alt&gt;%2$s&lt;/xliff:g&gt; + սլաքների ստեղներ՝ էկրանով տեղաշարժվելու համար&lt;br/&gt; {2,number,integer}։ Սեղմեք &lt;xliff:g id=meta&gt;%1$s&lt;/xliff:g&gt; + &lt;xliff:g id=alt&gt;%2$s&lt;/xliff:g&gt; և «+» կամ «–»՝ մասշտաբը կարգավորելու համար&lt;br/&gt; {3,number,integer}։ Օգտագործեք դյուրանցում կամ &lt;xliff:g id=meta&gt;%1$s&lt;/xliff:g&gt; + &lt;xliff:g id=alt&gt;%2$s&lt;/xliff:g&gt; + M՝ խոշորացումը կանգնեցնելու համար"</string>
     <string name="accessibility_screen_magnification_keyboard_touch_summary" msgid="7623681880843239997">"&lt;b&gt;Ստեղնաշար&lt;/b&gt;&lt;br/&gt; {0,number,integer}։ Օգտագործեք դյուրանցումը կամ սեղմեք &lt;xliff:g id=meta&gt;%1$s&lt;/xliff:g&gt; + &lt;xliff:g id=alt&gt;%2$s&lt;/xliff:g&gt; + M՝ խոշորացումը գործարկելու համար&lt;br/&gt; {1,number,integer}։ Սեղմեք &lt;xliff:g id=meta&gt;%1$s&lt;/xliff:g&gt; + &lt;xliff:g id=alt&gt;%2$s&lt;/xliff:g&gt; + սլաքների ստեղներ՝ էկրանով տեղաշարժվելու համար&lt;br/&gt; {2,number,integer}։ Սեղմեք &lt;xliff:g id=meta&gt;%1$s&lt;/xliff:g&gt; + &lt;xliff:g id=alt&gt;%2$s&lt;/xliff:g&gt; և «+» կամ «–»՝ մասշտաբը կարգավորելու համար&lt;br/&gt; {3,number,integer}։ Օգտագործեք դյուրանցումը կամ &lt;xliff:g id=meta&gt;%1$s&lt;/xliff:g&gt; + &lt;xliff:g id=alt&gt;%2$s&lt;/xliff:g&gt; + M՝ խոշորացումը կանգնեցնելու համար&lt;br/&gt;&lt;br/&gt; &lt;b&gt;Հպէկրան&lt;/b&gt;&lt;br/&gt; Մեծացնելու համար՝&lt;br/&gt; {0,number,integer}։ Օգտագործեք դյուրանցումը&lt;br/&gt; {1,number,integer}. Հպեք էկրանին&lt;br/&gt; {2,number,integer}. Քաշեք երկու մատով՝ էկրանի վրա տեղաշարժվելու համար&lt;br/&gt; {3,number,integer}. Շարժեք երկու մատը՝ խոշորացումը կարգավորելու համար&lt;br/&gt; {4,number,integer}. Օգտագործեք դյուրանցումը՝ խոշորացումը կանգնեցնելու համար&lt;br/&gt;&lt;br/&gt; Ժամանակավորապես մեծացնելու համար՝&lt;br/&gt; {0,number,integer}։ Համոզվեք, որ խոշորացման համար նշված է լիաէկրան ռեժիմը&lt;br/&gt; {1,number,integer}. Օգտագործեք դյուրանցումը&lt;br/&gt; {2,number,integer}. Հպեք էկրանի որևէ մասի և պահեք&lt;br/&gt; {3,number,integer}. Քաշեք մատով՝ էկրանի վրա տեղաշարժվելու համար&lt;br/&gt; {4,number,integer}. Հեռացրեք մատը էկրանից՝ խոշորացումը դադարեցնելու համար"</string>
     <string name="accessibility_screen_magnification_summary_one_finger_panning_off" msgid="1779959623535122324">"&lt;b&gt;Մեծացնելու համար՝&lt;/b&gt;&lt;br/&gt; {0,number,integer}․ Օգտագործեք դյուրանցումը՝ խոշորացումը սկսելու համար&lt;br/&gt; {1,number,integer}. Հպեք էկրանին&lt;br/&gt; {2,number,integer}. Քաշեք երկու մատով՝ էկրանի վրա տեղաշարժվելու համար&lt;br/&gt; {3,number,integer}. Շարժեք երկու մատը՝ խոշորացումը կարգավորելու համար&lt;br/&gt; {4,number,integer}. Օգտագործեք դյուրանցումը՝ խոշորացումը կանգնեցնելու համար&lt;br/&gt;&lt;br/&gt; Կարող եք նաև ժամանակավորապես մեծացնել և այլ գործողություններ կատարել։"</string>
@@ -3299,7 +3299,7 @@
     <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"IMSI-ի կասկածելի գրանցում"</string>
     <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"IMEI-ի կասկածելի գրանցում"</string>
     <string name="cellular_identifier_suspicious_suci_recording" msgid="8736477222532114351">"SUCI-ի կասկածելի գրանցում"</string>
-    <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"IMSI-ը գրանցված է"</string>
+    <string name="cellular_identifier_imsi_recorded" msgid="6572701120455388264">"IMSI-ն գրանցվել է"</string>
     <string name="cellular_identifier_imei_recorded" msgid="1085820802733769839">"IMEI-ը գրանցված է"</string>
     <string name="cellular_identifier_suci_recorded" msgid="2729916804232263619">"SUCI-ը գրանցված է"</string>
     <string name="cellular_security_unencrypted_network" msgid="4283240969663664762">"Միացած է չգաղտնագրված ցանցի"</string>
@@ -4130,7 +4130,7 @@
     <string name="work_use_personal_sounds_summary" msgid="608061627969077231">"Օգտագործել նույն ձայները, ինչ անձնական պրոֆիլում"</string>
     <string name="work_ringtone_title" msgid="4810802758746102589">"Հեռախոսի զանգերանգը"</string>
     <string name="work_notification_ringtone_title" msgid="2955312017013255515">"Աշխատանքային պրոֆիլի ծանուցման կանխադրված զանգերանգը"</string>
-    <string name="work_alarm_ringtone_title" msgid="3369293796769537392">"Աշխատանքային պրոֆիլի զարթուցիչի կանխադրված զանգերանգը"</string>
+    <string name="work_alarm_ringtone_title" msgid="3369293796769537392">"Աշխատանքային պրոֆիլի զարթուցիչի կանխադրված ձայն"</string>
     <string name="work_sound_same_as_personal" msgid="1836913235401642334">"Նույնը, ինչ անձնական պրոֆիլի համար"</string>
     <string name="work_sync_dialog_title" msgid="7810248132303515469">"Օգտագործե՞լ անձնական պրոֆիլի ձայները"</string>
     <string name="work_sync_dialog_yes" msgid="5785488304957707534">"Հաստատել"</string>
@@ -4975,7 +4975,7 @@
     <string name="manage_contacts_title" msgid="3597149426290234565">"Կառավարել կոնտակտները"</string>
     <string name="keywords_manage_contacts" msgid="646928967965510697">"կոնտակտներ, մարդիկ, հասցեագիրք"</string>
     <string name="allow_manage_contacts" msgid="3015575000169009697">"Թույլատրել բոլոր կոնտակտների կառավարումը"</string>
-    <string name="allow_manage_contacts_description" msgid="9072918712533691064">"Դուք կարող եք թույլատրել այս հավելվածին կարդալ, փոփոխել և ջնջել սարքի կամ միացված կրիչների բոլոր կոնտակտները։ Հավելվածը կարող է նաև օգտագործել կապված մարդկանց մասին տեղեկությունները, որոնք տրամադրվել են հավելվածների կողմից։ Եթե տրամադրեք թույլտվությունը, հավելվածը ցանկացած ժամանակ կկարողանա օգտագործել կոնտակտների մասին տվյալները։"</string>
+    <string name="allow_manage_contacts_description" msgid="9072918712533691064">"Դուք կարող եք թույլատրել այս հավելվածին կարդալ, փոփոխել և ջնջել սարքի կամ միացված կրիչների բոլոր կոնտակտները։ Հավելվածը կարող է նաև հասանելիություն ստանալ այլ հավելվածների տրամադրած՝ ձեր կոնտակտների մասին տեղեկություններին։ Եթե տրամադրեք թույլտվությունը, հավելվածը ցանկացած ժամանակ կարող է հասանելիություն ստանալ կոնտակտներին։"</string>
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Բոլոր ֆայլերը կառավարելու թույլտվություն տալ"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Դուք կարող եք թույլատրել այս հավելվածին կարդալ, փոփոխել և ջնջել այս սարքի կամ միացված կրիչների բոլոր ֆայլերը։ Եթե թույլատրեք, հավելվածը կկարողանա օգտվել ֆայյլերից առանց ձեր իմացության։"</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Հասանելիություն ունեն բոլոր ֆայլերին"</string>
@@ -5037,7 +5037,7 @@
     <string name="filter_install_sources_apps" msgid="6930762738519588431">"Կարող են այլ հավելվածներ տեղադրել"</string>
     <string name="filter_write_settings_apps" msgid="4754994984909024093">"Կարող են փոփոխել համակարգի կարգավորումները"</string>
     <string name="write_settings_title" msgid="3011034187823288557">"Կարող են փոփոխել համակարգի կարգավորումները"</string>
-    <string name="write_system_settings" msgid="5555707701419757421">"Համակարգային կարգավորումներ"</string>
+    <string name="write_system_settings" msgid="5555707701419757421">"Փոփոխել համակարգի կարգավորումները"</string>
     <string name="permit_write_settings" msgid="3113056800709924871">"Թույլատրել կարգավորումների փոփոխումը"</string>
     <string name="write_settings_description" msgid="1474881759793261146">"Միացնելով այս թույլտվությունը՝ թույլ եք տալիս հավելվածին փոփոխել համակարգի կարգավորումները:"</string>
     <string name="external_source_switch_title" msgid="101571983954849473">"Թույլ տալ այս աղբյուրից"</string>
@@ -5046,7 +5046,7 @@
     <string name="external_source_ask_every_time" msgid="3903100749829747758">"Ամեն անգամ հարցնել"</string>
     <string name="in_call_restricted_summary" msgid="714598201326562213">"Այս կարգավորումները հնարավոր չէ փոխել ակտիվ զանգի ընթացքում։"</string>
     <string name="install_apps_from_unknown_sources_warning" msgid="8425189713089905714">"Եթե թույլատրեք այս աղբյուրին հավելվածներ տեղադրել, սարքն ու տվյալները կարող են վտանգի ենթարկվել։"</string>
-    <string name="install_apps" msgid="8377745566047304320">"Տեղադրել հավելվածներ"</string>
+    <string name="install_apps" msgid="8377745566047304320">"Հավելվածների տեղադրում"</string>
     <string name="camera_gesture_title" msgid="5559439253128696180">"Տեսախցիկի բացում կրկնակի պտտման միջոցով"</string>
     <string name="camera_gesture_desc" msgid="7557645057320805328">"Տեսախցիկի բացում դաստակի կրկնակի պտտման միջոցով"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"Ցուցադրման չափս"</string>
@@ -6200,7 +6200,7 @@
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Ժամացույց"</string>
     <string name="bluetooth_details_audio_device_type_glasses" msgid="316135771673671523">"Ակնոց"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Ընտրեք սարքի տեսակը"</string>
-    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"Նշելով սարքի տեսակը՝ դուք կօգնեք աուդիոյի երթուղավորմանը, երբ մի քանի սարքեր միացված լինեն"</string>
+    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"Սարքի տեսակն ընտրելն օգնում է աուդիոն փոխանցել համապատասխան սարքին, երբ մի քանի սարք է միացված։"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Մուտքային թրաֆիկի սահմանաչափ"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"Կարգավորել մուտքային թրաֆիկի թողունակության սահմանաչափ։ Այս կարգավորումը կիրառվում է բոլոր ցանցերի նկատմամբ, որոնք տրամադրում են ինտերնետ կապ։"</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"Կարգավորեք մուտքային թրաֆիկի սահմանաչափ"</string>
@@ -6220,7 +6220,7 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Հավելվածներ, որոնք տեղադրվել են վերջին # ամսվա ընթացքում}one{Հավելվածներ, որոնք տեղադրվել են վերջին # ամսվա ընթացքում}other{Հավելվածներ, որոնք տեղադրվել են վերջին # ամսվա ընթացքում}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Հավելվածներ, որոնք տեղադրվել են ավելի քան # ամիս առաջ}one{Հավելվածներ, որոնք տեղադրվել են ավելի քան # ամիս առաջ}other{Հավելվածներ, որոնք տեղադրվել են ավելի քան # ամիս առաջ}}"</string>
     <string name="ai_assist_category" msgid="3045843855759015186">"Խելացի օգնություն"</string>
-    <string name="personal_context_title" msgid="3572588451312430079">"Հավելվածների բովանդակության օգտագործում հուշումների համար"</string>
+    <string name="personal_context_title" msgid="3572588451312430079">"Օգտագործել հավելվածի բովանդակությունը հուշումների համար"</string>
     <string name="personal_context_switch_summary" msgid="1767089121898477343">"Թույլատրեք այս հավելվածին խելացի օգնության հետ կիսվել էկրանի բովանդակությամբ և ծանուցումներով՝ հուշումներ ցուցադրելու համար"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Կողմերի հարաբերություն"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Եթե հավելվածը օպտիմալացված չէ <xliff:g id="DEVICE_NAME">%1$s</xliff:g> սարքի համար, ապա փորձեք կողմերի համապատասխան հարաբերությունը"</string>
@@ -6310,7 +6310,7 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"Աուդիոյի փոխանցում"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"Փոխանցել աուդիոն"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"Զանգեր և զարթուցիչներ"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"Թույլ տվեք մարդկանք ձեզ հետ միասին լսել ձեր մեդիա ֆայլերը։ Լսողները պետք է իրենց LE Audio ականջակալն ունենան։"</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"Թույլ տվեք մարդկանց ձեզ հետ միասին լսել ձեր աուդիոն։ Լսողները պետք է իրենց LE Audio ականջակալն ունենան։"</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"Ակտիվ մեդիա սարքեր"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"Զանգի ձայներանգ"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"Նվագարկել միայն <xliff:g id="DEVICE_NAME">%1$s</xliff:g> սարքում"</string>
@@ -6414,7 +6414,7 @@
     <string name="audio_streams_qr_code_page_description" msgid="1317961663706630428">"<xliff:g id="STREAM_NAME">%1$s</xliff:g> հոսքը լսելու համար այլ մարդիկ կարող են համատեղելի ականջակալ միացնել իրենց սարքին։ Այնուհետև կարող են սկանավորել այս QR կոդը։"</string>
     <string name="audio_streams_preference_subtitle" msgid="4098552511880220046">"Լսեք Auracast-ի հեռարձակումը"</string>
     <string name="audio_streams_preference_subtitle_audio_sharing_on" msgid="2382924714414148028">"Աուդիո հոսքեր գտնելու համար անջատեք աուդիոյի փոխանցումը"</string>
-    <string name="audio_streams_main_page_title" msgid="1838380471076527639">"Գտեք աուդիո հոսք"</string>
+    <string name="audio_streams_main_page_title" msgid="1838380471076527639">"Գտնել աուդիո հոսք"</string>
     <string name="audio_streams_main_page_subtitle" msgid="3251995732921981539">"Լսեք սարքի աուդիո հոսք կամ մոտակայքում հեռարձակվող Auracast-ը"</string>
     <string name="audio_streams_main_page_device_title" msgid="2635744035523908253">"Ձեր աուդիո սարքը"</string>
     <string name="audio_streams_main_page_no_device_summary" msgid="2936000845397406389">"Միացրեք համատեղելի ականջակալ"</string>

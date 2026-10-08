@@ -6310,7 +6310,7 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"အသံမျှဝေခြင်း"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"အသံမျှဝေရန်"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"ခေါ်ဆိုမှုနှင့် နှိုးစက်များ"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"လူများအား သင့်မီဒီယာကို သင်နှင့်အတူ နားထောင်ခွင့်ပေးသည်။ နားထောင်သူများသည် သူတို့ကိုယ်ပိုင် LE Audio နားကြပ် လိုအပ်သည်။"</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"လူများအား သင့်အသံကို သင်နှင့်အတူ နားထောင်ခွင့်ပေးသည်။ နားထောင်သူများသည် သူတို့၏ ကိုယ်ပိုင် LE Audio နားကြပ် လိုအပ်သည်။"</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"လက်ရှိ မီဒီယာ စက်ပစ္စည်းများ"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"ဖုန်းခေါ်ဆိုမှု အသံ"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> တွင်သာ ဖွင့်နိုင်သည်"</string>

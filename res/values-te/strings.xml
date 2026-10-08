@@ -368,7 +368,7 @@
     <string name="date_time_set_timezone_title" msgid="790404320569600222">"టైమ్ జోన్"</string>
     <string name="home_time_zone_title" msgid="3824736095532816255">"హోమ్ టైమ్‌జోన్"</string>
     <string name="home_time_zone_select_title" msgid="9158012099148340770">"టైమ్ జోన్‌ను ఎంచుకోండి"</string>
-    <string name="home_time_zone_summary" msgid="1494773352044636274">"మీరు దూరంగా ఉన్నప్పుడు హోమ్ టైమ్ జోన్‌ను సెట్ చేయండి"</string>
+    <string name="home_time_zone_summary" msgid="1494773352044636274">"మీరు వేరే టైం జోన్‌లో ఉన్నప్పుడు ఉపయోగపడేలా, హోమ్ టైమ్ జోన్‌ను సెట్ చేయండి"</string>
     <string name="use_home_time_zone_title" msgid="8026361707497256390">"హోమ్ టైమ్‌జోన్‌ను ఉపయోగించండి"</string>
     <string name="suggestions_category_title" msgid="669819615912272575">"సూచనలు"</string>
     <string name="date_time_set_timezone" msgid="2915125337941495746">"టైమ్ జోన్‌ను ఎంచుకోండి"</string>
@@ -2221,7 +2221,7 @@
     <string name="ime_switcher_button_in_navbar_title" msgid="7621223403921969001">"కీబోర్డ్ స్విచర్ బటన్‌ను చూపండి"</string>
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"ఏదైనా ఒక ఇన్‌పుట్ ఫీల్డ్‌ను ఎంచుకున్నప్పుడు నావిగేషన్ బార్‌లో కీబోర్డ్ స్విచర్ బటన్‌ను చూపేందుకు అనుమతిని ఇవ్వండి"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"కీబోర్డ్ యాప్‌లు"</string>
-    <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"<xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>‌కు సంబంధించిన లాంగ్వేజ్ &amp; యాప్ సెట్టింగ్‌లు"</string>
+    <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"<xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>‌కు సంబంధించిన భాష &amp; యాప్ సెట్టింగ్‌లు"</string>
     <string name="keywords_keyboard_apps" msgid="6327299584806558596">"ఇన్‌పుట్ విధానాలు, కీ బోర్డ్ యొక్క - యాప్స్, భాషలు, లేఅవుట్‌లు"</string>
     <string name="available_keyboard_apps_category" msgid="7665966484500890112">"అందుబాటులో ఉన్న కీబోర్డ్ యాప్‌లు"</string>
     <string name="keyboard_options_category" msgid="8040137073401152608">"ఆప్షన్‌లు"</string>
@@ -3689,7 +3689,7 @@
     <string name="remove_guest_on_exit_dialog_title" msgid="2310442892536079416">"గెస్ట్ యాక్టివిటీని తొలగించాలా?"</string>
     <string name="remove_guest_on_exit_dialog_message" msgid="8112409834021851883">"ఈ గెస్ట్ సెషన్‌లోని యాప్‌లు, డేటా ఇప్పుడు తొలగించబడతాయి, మీరు గెస్ట్ మోడ్ నుండి నిష్క్రమించిన ప్రతిసారీ భవిష్యత్ గెస్ట్ యాక్టివిటీ మొత్తం తొలగించబడుతుంది"</string>
     <string name="remove_guest_on_exit_keywords" msgid="4961310523576166193">"తొలగించండి, గెస్ట్, యాక్టివిటీ, తీసివేయండి, డేటా, సందర్శకులు, ఫ్యాక్టరీ రీసెట్"</string>
-    <string name="enable_guest_calling" msgid="4620657197834392094">"ఫోన్ కాల్స్ కోసం గెస్ట్‌ను అనుమతించండి"</string>
+    <string name="enable_guest_calling" msgid="4620657197834392094">"ఫోన్ కాల్స్ చేసేలా గెస్ట్‌ను అనుమతించండి"</string>
     <string name="enable_guest_calling_summary" msgid="4748224917641204782">"కాల్ హిస్టరీ, గెస్ట్ యూజర్‌తో షేర్ చేయబడుతుంది"</string>
     <string name="user_enable_calling_sms" msgid="8546430559552381324">"ఫోన్ కాల్స్‌ &amp; SMS ఆన్ చేయండి"</string>
     <string name="user_grant_admin" msgid="5942118263054572074">"ఈ యూజర్‌ను అడ్మిన్ చేయండి"</string>
@@ -4755,7 +4755,7 @@
     <string name="unused_apps_category" msgid="8954930958175500851">"ఉపయోగించని యాప్ సెట్టింగ్‌లు"</string>
     <string name="unused_apps_switch" msgid="7595419855882245772">"యాప్‌ను ఉపయోగించకపోతే దాని యాక్టివిటీని పాజ్ చేయండి"</string>
     <string name="unused_apps_switch_summary" msgid="2171098908014596802">"అనుమతులను తీసివేయండి, తాత్కాలిక ఫైళ్లను తొలగించండి, అలాగే నోటిఫికేషన్‌లను ఆపివేయండి"</string>
-    <string name="unused_apps_switch_v2" msgid="7464060328451454469">"యాప్‌ను ఉపయోగించకపోతే, మేనేజ్ చేయండి"</string>
+    <string name="unused_apps_switch_v2" msgid="7464060328451454469">"ఉపయోగించని యాప్‌లను మేనేజ్ చేయడం"</string>
     <string name="unused_apps_switch_summary_v2" msgid="3182898279622036805">"అనుమతులను తీసివేయండి, తాత్కాలిక ఫైల్స్‌ను తొలగించండి, నోటిఫికేషన్‌లను ఆపివేయండి, యాప్‌ను ఆర్కైవ్ చేయండి"</string>
     <string name="task_continuity_category" msgid="3736049711007817178">"టాస్క్ కొనసాగింపు"</string>
     <string name="continue_across_devices_switch" msgid="3276869201367526007">"యాప్ టాస్క్‌లు"</string>
@@ -4972,7 +4972,7 @@
     <string name="keywords_manage_assistant_audio" msgid="560527074921417030">"అసిస్టెంట్, llm"</string>
     <string name="allow_manage_assistant_audio" msgid="3206584003951861888">"అసిస్టెంట్ ఆడియోను మేనేజ్ చేయడానికి అనుమతి"</string>
     <string name="allow_manage_assistant_audio_description" msgid="3090517177803003151">"ఈ డివైజ్‌లో అసిస్టెంట్ ఆడియోను మేనేజ్ చేయడానికి ఈ యాప్‌ను అనుమతించండి."</string>
-    <string name="manage_contacts_title" msgid="3597149426290234565">"కాంటాక్ట్‌లను నిర్వహించండి"</string>
+    <string name="manage_contacts_title" msgid="3597149426290234565">"కాంటాక్ట్‌లను మేనేజ్ చేయడం"</string>
     <string name="keywords_manage_contacts" msgid="646928967965510697">"కాంటాక్ట్‌లు, వ్యక్తులు, అడ్రస్ బుక్"</string>
     <string name="allow_manage_contacts" msgid="3015575000169009697">"కాంటాక్ట్‌లన్నింటినీ మేనేజ్ చేయడానికి యాక్సెస్‌ ఇవ్వండి"</string>
     <string name="allow_manage_contacts_description" msgid="9072918712533691064">"కనెక్ట్ అయిన స్టోరేజ్ వాల్యూమ్‌లతో సహా ఈ డివైజ్‌లోని అన్ని కాంటాక్ట్‌లను చదవడానికి, మార్చడానికి, తొలగించడానికి ఈ యాప్‌ను అనుమతించండి. యాప్‌ల నుండి అందించిన మీ కనెక్ట్ అయిన వ్యక్తుల గురించిన సమాచారాన్ని కూడా ఈ యాప్ యాక్సెస్ చేయవచ్చు. అనుమతిస్తే, ఈ యాప్ ఎల్లప్పుడూ కాంటాక్ట్‌లను యాక్సెస్ చేయవచ్చు."</string>
@@ -5046,7 +5046,7 @@
     <string name="external_source_ask_every_time" msgid="3903100749829747758">"ప్రతిసారి అడగండి"</string>
     <string name="in_call_restricted_summary" msgid="714598201326562213">"యాక్టివ్ కాల్‌లో ఉన్నప్పుడు ఈ సెట్టింగ్‌లను మార్చడం సాధ్యపడదు."</string>
     <string name="install_apps_from_unknown_sources_warning" msgid="8425189713089905714">"యాప్‌లను ఇన్‌స్టాల్ చేయడానికి ఈ సోర్స్‌ను అనుమతించడం ద్వారా మీ డివైజ్, డేటా ప్రమాదంలో పడవచ్చు."</string>
-    <string name="install_apps" msgid="8377745566047304320">"యాప్‌లు ఇన్‌స్టాల్ చేయండి"</string>
+    <string name="install_apps" msgid="8377745566047304320">"యాప్‌లను ఇన్‌స్టాల్ చేయడం"</string>
     <string name="camera_gesture_title" msgid="5559439253128696180">"కెమెరా కోసం రెండు సార్లు తిప్పడం"</string>
     <string name="camera_gesture_desc" msgid="7557645057320805328">"మీ ఫోన్ పట్టుకున్న ముంజేతిని రెండు సార్లు తిప్పితే కెమెరా యాప్ తెరవబడుతుంది"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"డిస్‌ప్లే సైజ్‌"</string>
@@ -6310,7 +6310,7 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"ఆడియో షేరింగ్"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"ఆడియోను షేర్ చేయండి"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"కాల్స్, అలారాలు"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"మీ మీడియా ఫైళ్లను మీతో పాటు ఇతరులు వినగలిగేలా అనుమతించండి. లిజనర్స్ వద్ద, వారికి స్వంతమైన LE ఆడియో హెడ్‌ఫోన్స్ ఉండాలి."</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"వ్యక్తులు మీతో పాటు మీ ఆడియోను విననివ్వండి. లిజనర్స్‌కు వారి స్వంత LE ఆడియో హెడ్‌ఫోన్స్ అవసరం."</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"యాక్టివ్‌గా ఉన్న మీడియా డివైజ్‌లు"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"కాల్ ఆడియో"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>‌లో మాత్రమే ప్లే చేయండి"</string>

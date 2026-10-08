@@ -1234,7 +1234,7 @@
     <string name="lost_internet_access_switch" msgid="7935665847081706202">"Passer au réseau cellulaire"</string>
     <string name="lost_internet_access_cancel" msgid="1981171269794585284">"Rester connecté au Wi-Fi"</string>
     <string name="lost_internet_access_persist" msgid="6813604557672782197">"Ne plus afficher"</string>
-    <string name="wifi_connect" msgid="2481467560349907397">"Connecter"</string>
+    <string name="wifi_connect" msgid="2481467560349907397">"Se connecter"</string>
     <string name="wifi_connected_to_message" msgid="8976048616505112896">"Connecté à <xliff:g id="NETWORK_NAME">%1$s</xliff:g>"</string>
     <string name="wifi_connecting" msgid="7450277833386859724">"Connexion en cours…"</string>
     <string name="wifi_failed_connect_message" msgid="8538000546604347894">"Échec de la connexion au réseau."</string>
@@ -4166,7 +4166,7 @@
     <string name="snooze_options_title" msgid="2109795569568344617">"Autoriser le report des notifications"</string>
     <string name="notification_badging_title" msgid="5469616894819568917">"Pastille de notification sur l\'icône de l\'appli"</string>
     <string name="notification_bundles" msgid="496852738958148317">"Organisateur de notifications"</string>
-    <string name="notification_bundle_promotions_summary" msgid="3196830882575438887">"Ventes, nouvelles fonctionnalités et plus encore"</string>
+    <string name="notification_bundle_promotions_summary" msgid="3196830882575438887">"Soldes, nouvelles fonctionnalités et plus encore"</string>
     <string name="notification_bundle_news_summary" msgid="2524877244105778120">"Principales actualités, contenu non publicitaire et plus encore"</string>
     <string name="notification_bundle_social_summary" msgid="1880042768055317701">"Mentions J\'aime, publications et plus encore"</string>
     <string name="notification_bundle_recs_summary" msgid="9200357300848343691">"Bulletins d\'information, contenu multimédia recommandé et plus encore"</string>
@@ -5392,7 +5392,7 @@
     <string name="web_action_enable_title" msgid="6654581786741216382">"Applis instantanées"</string>
     <string name="web_action_enable_summary" msgid="2658930257777545990">"Ouvrez les liens dans les applis, même si elles ne sont pas installées"</string>
     <string name="web_action_section_title" msgid="994717569424234098">"Applis instantanées"</string>
-    <string name="instant_apps_settings" msgid="4280942494969957858">"Préf. applis instantanées"</string>
+    <string name="instant_apps_settings" msgid="4280942494969957858">"Préférences des applis instantanées"</string>
     <string name="domain_url_section_title" msgid="9028890472923474958">"Applis installées"</string>
     <string name="automatic_storage_manager_activation_warning" msgid="170508173207142665">"Votre espace de stockage est maintenant géré par le gestionnaire de stockage"</string>
     <string name="account_for_section_header" msgid="7466759342105251096">"Comptes pour <xliff:g id="USER_NAME">%1$s</xliff:g>"</string>
@@ -6310,7 +6310,7 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"Partage audio"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"Partager l\'audio"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"Appels et alarmes"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"Laissez les gens écouter votre contenu multimédia en même temps que vous. Les auditeurs doivent disposer de leurs propres écouteurs LE Audio."</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"Laissez les gens écouter votre contenu audio en même temps que vous. Les auditeurs doivent disposer de leurs propres écouteurs LE Audio."</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"Appareils de diffusion multimédia actifs"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"Audio des appels"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"Lecture sur <xliff:g id="DEVICE_NAME">%1$s</xliff:g> uniquement"</string>
@@ -6790,7 +6790,7 @@
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"Fin du flux audio"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"Assistance proactive"</string>
     <string name="personal_context_dashboard_summary" msgid="8688449343344761879">"Suggestions personnalisées au bon moment"</string>
-    <string name="personal_context_settings_summary" msgid="9191666604626251274">"Vous pouvez utiliser l\'assistance proactive pour obtenir des suggestions personnalisées au moment opportun. L\'assistance proactive peut accéder à des informations telles que :"</string>
+    <string name="personal_context_settings_summary" msgid="9191666604626251274">"Vous pouvez utiliser l\'assistance proactive pour obtenir des suggestions personnalisées au moment opportun. L\'assistance proactive peut accéder à des informations telles que les suivantes :"</string>
     <string name="personal_context_intro_screen_content" msgid="7598453372161761748">"Ce qui se trouve sur votre écran"</string>
     <string name="personal_context_intro_notifications" msgid="927803858600066410">"Notifications"</string>
     <string name="personal_context_intro_location" msgid="3129592373001452293">"Emplacement"</string>

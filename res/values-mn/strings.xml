@@ -725,7 +725,7 @@
     <string name="private_space_hide_apps_summary" msgid="4418722947376042418">"Тусдаа орон зайд хувийн аппуудыг нуух эсвэл түгжинэ үү. Нэмэлт хамгаалалтад зориулалтын Google Бүртгэл ашиглана уу."</string>
     <string name="private_space_setup_sub_header" msgid="550476876393954356">"Энэ хэрхэн ажилладаг вэ?"</string>
     <string name="private_space_separate_account_text" msgid="790319706810190320"><b>"Орон зайдаа зориулж Google Бүртгэл үүсгэх"</b>\n"Хэрэв та зориулалтын бүртгэл ашиглавал энэ нь синк хийсэн файл, зураг, имэйлийг таны орон зайнаас гадуур харагдахыг зогсооход тусална"</string>
-    <string name="private_space_protected_lock_text" msgid="9123250938334372735"><b>"Түгжээ тохируулах"</b>\n"Орон зайгаа түгжиж, бусад хүнийг үүнийг нээхийг зогсоогоорой"</string>
+    <string name="private_space_protected_lock_text" msgid="9123250938334372735"><b>"Түгжээ тохируулах"</b>\n"Орон зайгаа түгжиж, бусад хүнийг үүнийг нээхийг зогсооно уу"</string>
     <string name="private_space_install_apps_text" msgid="8072027796190028830"><b>"Аппуудыг суулгах"</b>\n"Та орон зайдаа хувийн байлгахыг хүсэж буй аппуудаа суулгана уу"</string>
     <string name="private_space_keep_in_mind_text" msgid="7721081172657563800">"Санамж"</string>
     <string name="private_space_apps_stopped_text" msgid="4034574118911250169"><b>"Таныг орон зайгаа түгжихэд аппууд зогсдог"</b>\n"Таныг орон зайгаа түгжихэд таны орон зай дахь аппууд зогсох бөгөөд та тухайн аппуудаас мэдэгдэл хүлээн авахгүй"</string>
@@ -6310,7 +6310,7 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"Аудио хуваалцах"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"Аудиог хуваалцах"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"Дуудлага болон сэрүүлгүүд"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"Хүмүүст өөрийн хамтаар аудиогоо сонсгоно уу. Сонсогчдод өөрийн гэсэн LE Аудио чихэвч шаардлагатай."</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"Бусадтай хамт аудиогоо сонсоорой. Сонсогчдод өөрийн гэсэн LE Аудио чихэвч шаардлагатай."</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"Идэвхтэй медиа төхөөрөмжүүд"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"Дуудлагын аудио"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"Зөвхөн <xliff:g id="DEVICE_NAME">%1$s</xliff:g> дээр тоглуулна уу"</string>

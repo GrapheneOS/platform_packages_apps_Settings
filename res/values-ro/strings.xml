@@ -2269,7 +2269,7 @@
     <string name="mouse_scrolling_speed_make_slower_description" msgid="349335653732016736">"Scade viteza de derulare"</string>
     <string name="mouse_pointer_speed_make_faster_desc" msgid="7764518379488092305">"Fă cursorul mai rapid"</string>
     <string name="mouse_pointer_speed_make_slower_desc" msgid="5833674987434163839">"Fă cursorul mai lent"</string>
-    <string name="mouse_swap_primary_button" msgid="4798006242525441304">"Comută butonul principal al mouse-ului"</string>
+    <string name="mouse_swap_primary_button" msgid="4798006242525441304">"Schimbă butonul principal al mouse-ului"</string>
     <string name="mouse_swap_primary_button_summary" msgid="3276638019321067902">"Folosește butonul stâng al mouse-ului ca pe cel drept"</string>
     <string name="mouse_pointer_acceleration" msgid="388336576055293329">"Accelerarea cursorului"</string>
     <string name="mouse_pointer_acceleration_summary" msgid="6954407061360045792">"Mișcările mai rapide ale mouse-ului vor deplasa mai mult cursorul"</string>
@@ -2311,7 +2311,7 @@
     <string name="trackpad_settings" msgid="2071131324087677005">"Touchpad"</string>
     <string name="trackpad_mouse_settings" msgid="136226693583218429">"Touchpad și mouse"</string>
     <string name="mouse_settings" msgid="7301671756721327122">"Mouse"</string>
-    <string name="mouse_settings_summary" msgid="2593803007491750229">"Viteză cursor,personalizare butoane"</string>
+    <string name="mouse_settings_summary" msgid="2593803007491750229">"Viteza cursorului, personalizarea butoanelor"</string>
     <string name="trackpad_settings_summary" msgid="2984582991609553396">"Viteza cursorului, gesturi"</string>
     <string name="trackpad_tap_to_click" msgid="1938230946542070746">"Atinge pentru clic"</string>
     <string name="trackpad_tap_dragging_title" msgid="4198317837427535015">"Atinge și trage pentru a muta"</string>
@@ -2551,7 +2551,7 @@
     <string name="accessibility_screen_magnification_nav_ime_title" msgid="8804501318161774285">"Mărește tastatura"</string>
     <string name="accessibility_screen_magnification_nav_ime_summary" msgid="2102651227079047801">"Mărește tastatura pentru a vedea emojiuri și litere când folosești mărirea pe ecran complet"</string>
     <string name="accessibility_screen_magnification_nav_ime_unavailable_summary" msgid="2248787024685382054">"Opțiune indisponibilă dacă se mărește o parte a ecranului"</string>
-    <string name="accessibility_screen_magnification_always_on_title" msgid="3814297443759580936">"Menține-o activată când schimbi între aplicații"</string>
+    <string name="accessibility_screen_magnification_always_on_title" msgid="3814297443759580936">"Menține lupa activată când schimbi între aplicații"</string>
     <string name="accessibility_screen_magnification_always_on_summary" msgid="642275893256862796">"Lupa rămâne activată și micșorează când treci de la o aplicație la alta"</string>
     <string name="accessibility_screen_magnification_always_on_unavailable_summary" msgid="3844732482037416038">"Indisponibil dacă se mărește numai o parte a ecranului"</string>
     <string name="accessibility_screen_magnification_joystick_title" msgid="1803769708582404964">"Joystick"</string>
@@ -2565,11 +2565,11 @@
     <string name="accessibility_magnification_area_settings_message" msgid="8498648925928109462">"Mărește tot ecranul sau o anumită zonă ori comută între cele două opțiuni"</string>
     <string name="accessibility_magnification_area_settings_full_screen_summary" msgid="2728962784113713010">"Ecran complet"</string>
     <string name="accessibility_magnification_area_settings_window_screen_summary" msgid="9191632962955877019">"Ecran parțial"</string>
-    <string name="accessibility_magnification_area_settings_all_summary" msgid="8107511976748799455">"Comută între ecranul complet și cel parțial"</string>
+    <string name="accessibility_magnification_area_settings_all_summary" msgid="8107511976748799455">"Schimbă între ecranul complet și cel parțial"</string>
     <string name="accessibility_magnification_mode_dialog_title" msgid="9151027667059878578">"Alege tipul de mărire"</string>
     <string name="accessibility_magnification_mode_dialog_option_full_screen" msgid="4892487869954032029">"Mărește la ecran complet"</string>
     <string name="accessibility_magnification_mode_dialog_option_window" msgid="4492443201099153362">"Mărește o parte a ecranului"</string>
-    <string name="accessibility_magnification_mode_dialog_option_switch" msgid="561043521011229424">"Comută între ecranul complet și cel parțial"</string>
+    <string name="accessibility_magnification_mode_dialog_option_switch" msgid="561043521011229424">"Schimbă între ecranul complet și cel parțial"</string>
     <string name="accessibility_magnification_area_settings_mode_switch_summary" msgid="2885238806099080966">"Atinge butonul de comutare pentru a alege între cele două opțiuni"</string>
     <string name="accessibility_magnification_triple_tap_warning_title" msgid="8484669851397296597">"Poate încetini funcționarea tastaturii"</string>
     <string name="accessibility_magnification_triple_tap_warning_message" msgid="2008671502848936410">"Când folosești trei atingeri pentru a mări o parte a ecranului, este posibil să observi probleme cu tastatura.\n\nPentru a le evita, înlocuiește comanda rapidă de mărire cu trei atingeri cu o altă opțiune.\n"<annotation id="link">"Modifică setarea"</annotation></string>
@@ -4055,7 +4055,7 @@
     <string name="zen_mode_new_option_custom" msgid="1060993879440003341">"Personalizat"</string>
     <string name="zen_mode_action_activate" msgid="4832626715234966484">"Activează acum"</string>
     <string name="zen_mode_action_deactivate" msgid="5922468877447186921">"Dezactivează"</string>
-    <string name="zen_mode_enable_switch" msgid="5294656516190730364">"Permite <xliff:g id="MODE">%1$s</xliff:g>"</string>
+    <string name="zen_mode_enable_switch" msgid="5294656516190730364">"Permite modul <xliff:g id="MODE">%1$s</xliff:g>"</string>
     <string name="zen_mode_not_found_text" msgid="692090778655810329">"Modul nu a fost găsit"</string>
     <string name="zen_mode_slice_subtitle" msgid="6849372107272604160">"Limitează întreruperile"</string>
     <string name="zen_mode_setup_page_summary" msgid="7568908001205193154">"Blochează întreruperile și perturbările"</string>
@@ -6309,9 +6309,9 @@
     <string name="sync_across_devices_title" msgid="3447757705383089345">"Sincronizează pe dispozitive"</string>
     <string name="device_diagnostics_title" msgid="2914523189695727897">"Diagnosticarea dispozitivului"</string>
     <string name="audio_sharing_title" msgid="4144157137502923821">"Permiterea accesului la audio"</string>
-    <string name="audio_sharing_switch_title" msgid="7052827328670825701">"Trimite audio"</string>
+    <string name="audio_sharing_switch_title" msgid="7052827328670825701">"Permite accesul la conținutul audio"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"Apeluri și alarme"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"Permite altor persoane să asculte conținut media împreună cu tine. Ascultătorii au nevoie de propriul set de căști LE Audio."</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"Permite altor persoane să asculte conținut audio împreună cu tine. Ascultătorii au nevoie de propriul set de căști LE Audio."</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"Dispozitive media active"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"Apel audio"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"Redă numai pe <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>

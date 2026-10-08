@@ -987,7 +987,7 @@
     <string name="wireless_display_no_devices_found_summary" msgid="7189339844819782658">"Skontrolujte, či je obrazovka nablízku a v rovnakej sieti Wi‑Fi"</string>
     <string name="wireless_display_available" msgid="3917755695406365516">"K dispozícii"</string>
     <string name="wireless_display_connecting" msgid="4531933093633877521">"Pripája sa"</string>
-    <string name="builtin_display_settings_category" msgid="3441388849060771885">"Vstavaná obraU+00ADzovka"</string>
+    <string name="builtin_display_settings_category" msgid="3441388849060771885">"Vstavaná obrazovka"</string>
     <string name="builtin_display_settings_universal_cursor_title" msgid="209064877333151313">"Univerzálny kurzor"</string>
     <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"Presúvať myš medzi obrazovkami"</string>
     <string name="external_display_use_title" msgid="8198257340836261386">"Použiť externú obrazovku"</string>
@@ -1620,7 +1620,7 @@
     <string name="sim_pin_attempts_left" msgid="5941834348285316689">"{count,plural, =1{Zostáva # pokus}few{Zostávajú # pokusy}many{# attempts left}other{Zostáva # pokusov}}"</string>
     <string name="enter_sim_pin_to_continue_attempts_left" msgid="357697486792433603">"{count,plural, =1{Ak chcete pokračovať, zadajte PIN SIM karty (zostáva # pokus).}few{Ak chcete pokračovať, zadajte PIN SIM karty (zostávajú # pokusy).}many{Enter your SIM PIN to continue (# attempts left).}other{Ak chcete pokračovať, zadajte PIN SIM karty (zostáva # pokusov).}}"</string>
     <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"Zadajte nový PIN SIM karty"</string>
-    <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"Opäť zadajte nový PIN SIM karty"</string>
+    <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"Znova zadajte nový PIN"</string>
     <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"Zadajte aktuálny PIN SIM karty"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Prvá priehradka na SIM kartu"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Priehradka na druhú SIM kartu"</string>
@@ -3277,7 +3277,7 @@
     <string name="network_security_item_timeline_summary" msgid="8963654287025742651">"Zobrazte si bezpečnostné udalosti v pripojení k mobilnej sieti"</string>
     <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"Ďalšie informácie o udalostiach zabezpečenia sietí"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
-    <string name="cellular_security_information_title" msgid="2597573792789527526">"Informácie o zabezpečení od operátora <xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>"</string>
+    <string name="cellular_security_information_title" msgid="2597573792789527526">"Info o zabezpečení (<xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>)"</string>
     <string name="cellular_security_information_summary" msgid="6431541288141393415">"Podrobnosti o šifrovaní a overení integrity pre pripojenie aktuálnej SIM karty. Zobrazujú sa iba pripojenia vytvorené od posledného reštartu."</string>
     <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"Šifrovanie 2G"</string>
     <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"Šifrovanie 3G"</string>
@@ -3669,7 +3669,7 @@
     <string name="user_confirm_remove_title" msgid="2451438397598327243">"Chcete odobrať používateľa?"</string>
     <string name="user_profile_confirm_remove_title" msgid="3131574314149375354">"Odstrániť tento profil?"</string>
     <string name="work_profile_confirm_remove_title" msgid="6229618888167176036">"Odstrániť pracovný profil?"</string>
-    <string name="user_confirm_remove_message" msgid="5736520363045559017">"Všetky aplikácie a dáta budú odstránené"</string>
+    <string name="user_confirm_remove_message" msgid="5736520363045559017">"Všetky aplikácie a dáta budú natrvalo odstránené"</string>
     <string name="work_profile_confirm_remove_message" msgid="1037294114103024478">"Ak budete pokračovať, všetky aplikácie a údaje v tomto profile budú odstránené."</string>
     <string name="work_profile_confirm_remove_message_with_esim" msgid="1169605178915445183">"Ak budete pokračovať, všetky aplikácie a údaje v tomto profile (vrátane pracovných eSIM kariet) budú odstránené."</string>
     <string name="user_profile_confirm_remove_message" msgid="3641289528179850718">"Všetky aplikácie a dáta budú odstránené."</string>
@@ -6312,7 +6312,7 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"Zdieľanie zvuku"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"Zdieľať zvuk"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"Hovory a budíky"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"Umožnite ľuďom počúvať vaše médiá spolu s vami. Poslucháči potrebujú vlastné slúchadlá podporujúce LE Audio."</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"Umožnite ľuďom počúvať zvuk spolu s vami. Poslucháči potrebujú vlastné slúchadlá podporujúce LE Audio."</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"Aktívne mediálne zariadenia"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"Zvuk hovoru"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"Prehrávať iba v zariadení <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>

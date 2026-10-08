@@ -1621,7 +1621,7 @@
     <string name="enter_sim_pin_to_continue_attempts_left" msgid="357697486792433603">"{count,plural, =1{Sláðu inn PIN-númer SIM-kortsins til að halda áfram (# tilraun eftir).}one{Sláðu inn PIN-númer SIM-kortsins til að halda áfram (# tilraun eftir).}other{Sláðu inn PIN-númer SIM-kortsins til að halda áfram (# tilraunir eftir).}}"</string>
     <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"Sláðu inn nýtt PIN-númer SIM-kortsins"</string>
     <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"Sláðu nýja PIN-númer SIM-kortsins inn aftur"</string>
-    <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"Sláðu inn núverandi PIN-númer SIM-kortsins"</string>
+    <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"Sláðu inn PIN-númer"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Fyrsta SIM-kortarauf"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Annað SIM-kortahólf"</string>
     <string name="sim_pin_reset_to_original_success" msgid="8846298655251634781">"PIN-númer SIM-korts endurstillt í fyrra PIN-númer"</string>
@@ -2549,7 +2549,7 @@
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"Fylgja fókus lyklaborðs"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_summary" msgid="2379353603675828805">"Stækkunarglerið fylgir atriðinu í fókus meðan þú vafrar með lyklaborðinu"</string>
     <string name="accessibility_screen_magnification_nav_ime_title" msgid="8804501318161774285">"Stækka lyklaborð"</string>
-    <string name="accessibility_screen_magnification_nav_ime_summary" msgid="2102651227079047801">"Stækkaðu lyklaborðið til að sjá emoji og stafi á meðan þú notar stækkun á öllum skjánum"</string>
+    <string name="accessibility_screen_magnification_nav_ime_summary" msgid="2102651227079047801">"Stækka lyklaborðið til að sjá emoji og stafi þegar stækkun er notuð á öllum skjánum"</string>
     <string name="accessibility_screen_magnification_nav_ime_unavailable_summary" msgid="2248787024685382054">"Ótiltækt þegar aðeins hluti skjásins er stækkaður"</string>
     <string name="accessibility_screen_magnification_always_on_title" msgid="3814297443759580936">"Hafa kveikt þegar skipt er um forrit"</string>
     <string name="accessibility_screen_magnification_always_on_summary" msgid="642275893256862796">"Stækkunarglerið verður áfram í notkun og minnkar aðdrátt þegar þú skiptir á milli forrita"</string>
@@ -2557,7 +2557,7 @@
     <string name="accessibility_screen_magnification_joystick_title" msgid="1803769708582404964">"Stýripinni"</string>
     <string name="accessibility_screen_magnification_joystick_summary" msgid="4640300148573982720">"Virkjaðu og færðu stækkunarglerið með stýripinna á skjánum. Haltu inni og dragðu svo stýripinnann til að stjórna stækkunarglerinu. Ýttu og dragðu til að færa stýripinnann sjálfan."</string>
     <string name="accessibility_screen_magnification_about_title" msgid="8857919020223505415">"Nánar um stækkun"</string>
-    <string name="accessibility_screen_magnification_footer_learn_more_content_description" msgid="924848332575978463">"Frekari upplýsingar um stækkun"</string>
+    <string name="accessibility_screen_magnification_footer_learn_more_content_description" msgid="924848332575978463">"Nánar um stækkun"</string>
     <string name="accessibility_magnification_mode_title" msgid="8446475127807168063">"Stækkunaraðferð"</string>
     <string name="accessibility_screen_magnification_show_panel_button_title" msgid="8724717629938555111">"Sýna fljótandi stillingasvæði"</string>
     <string name="accessibility_screen_magnification_show_panel_button_summary" msgid="5382371868338048031">"Sýna svæði ofan á efni sem þú ert að stækka"</string>
@@ -4759,7 +4759,7 @@
     <string name="unused_apps_switch_summary_v2" msgid="3182898279622036805">"Fjarlægja heimildir, eyða tímabundnum skrám, stöðva tilkynningar og setja forritið í geymslu"</string>
     <string name="task_continuity_category" msgid="3736049711007817178">"Samfella verkefnis"</string>
     <string name="continue_across_devices_switch" msgid="3276869201367526007">"Forritsverkefni"</string>
-    <string name="continue_across_devices_switch_summary" msgid="1967904656230859035">"Haltu áfram þar sem frá var horfið í öðrum tækjum"</string>
+    <string name="continue_across_devices_switch_summary" msgid="1967904656230859035">"Halda áfram þar sem frá var horfið í öðrum tækjum"</string>
     <string name="filter_all_apps" msgid="6645539744080251371">"Öll forrit"</string>
     <string name="filter_enabled_apps" msgid="8868356616126759124">"Uppsett forrit"</string>
     <string name="filter_instant_apps" msgid="2292108467020380068">"Skyndiforrit"</string>
@@ -6310,7 +6310,7 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"Hljóði deilt"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"Deila hljóði"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"Símtöl og vekjarar"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"Leyfðu fólki að hlusta á margmiðlunarefnið þitt með þér. Hlustendur þurfa sín eigin heyrnartól fyrir LE-hljóð."</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"Leyfðu fólki að hlusta á hljóðið þitt með þér. Hlustendur þurfa sín eigin heyrnartól fyrir LE-hljóð."</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"Virk margmiðlunartæki"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"Símtalshljóð"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"Spila eingöngu í <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>

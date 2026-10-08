@@ -356,7 +356,7 @@
     <string name="date_time_24hour_auto" msgid="6583078135067804252">"Bruk lokal standard"</string>
     <string name="date_time_24hour" msgid="286679379105653406">"Bruk 24-timers format"</string>
     <string name="date_time_set_time_title" msgid="2870083415922991906">"Tid"</string>
-    <string name="time_format_category_title" msgid="3122743852067365261">"12-timers/24-timers format"</string>
+    <string name="time_format_category_title" msgid="3122743852067365261">"12-timers-/24-timersformat"</string>
     <string name="time_format_page_title" msgid="2599662358219245734">"Tidsformat"</string>
     <string name="time_more_settings_category_title" msgid="8304427350974443921">"Flere innstillinger"</string>
     <string name="time_format_subtitle" msgid="7291642514630113614">"Apper bruker tidsformatet basert på denne innstillingen"</string>
@@ -369,7 +369,7 @@
     <string name="home_time_zone_title" msgid="3824736095532816255">"Hjemmetidssone"</string>
     <string name="home_time_zone_select_title" msgid="9158012099148340770">"Velg en tidssone"</string>
     <string name="home_time_zone_summary" msgid="1494773352044636274">"Angi en tidssone for hjemmet når du er borte"</string>
-    <string name="use_home_time_zone_title" msgid="8026361707497256390">"Bruk egen tidssone"</string>
+    <string name="use_home_time_zone_title" msgid="8026361707497256390">"Bruk hjemmetidssonen"</string>
     <string name="suggestions_category_title" msgid="669819615912272575">"Forslag"</string>
     <string name="date_time_set_timezone" msgid="2915125337941495746">"Velg tidssone"</string>
     <string name="date_time_search_time_zone" msgid="7373967602009974399">"Tidssone for søk"</string>
@@ -390,10 +390,10 @@
     <string name="keywords_time_feedback_category" msgid="4553921538559830393">"tilbakemelding, feil, tid, sone, tidssone"</string>
     <string name="time_feedback_title" msgid="7720948068042783614">"Send tilbakemelding om tiden"</string>
     <string name="keywords_time_feedback" msgid="929965356597294030">"tilbakemelding, feil, tid, sone, tidssone"</string>
-    <string name="lock_after_timeout" msgid="8682769000437403444">"Lås etter aktivering av skjermsparer"</string>
+    <string name="lock_after_timeout" msgid="8682769000437403444">"Lås med automatisk skjermlås"</string>
     <string name="lock_after_timeout_summary" msgid="4869265514658147304">"<xliff:g id="TIMEOUT_STRING">%1$s</xliff:g> etter tidsavbrudd"</string>
     <string name="lock_immediately_summary_with_exception" msgid="40819611828339044">"Rett etter tidsavbrudd, med mindre den holdes opplåst av <xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g>"</string>
-    <string name="lock_after_timeout_summary_with_exception" msgid="3441806647509073124">"<xliff:g id="TIMEOUT_STRING">%1$s</xliff:g> etter tidsavbrudd, med mindre den holdes opplåst av <xliff:g id="TRUST_AGENT_NAME">%2$s</xliff:g>"</string>
+    <string name="lock_after_timeout_summary_with_exception" msgid="3441806647509073124">"<xliff:g id="TIMEOUT_STRING">%1$s</xliff:g> etter tidsavbrudd, med mindre enheten holdes opplåst av <xliff:g id="TRUST_AGENT_NAME">%2$s</xliff:g>"</string>
     <string name="owner_info_settings_title" msgid="3555626140700093017">"Legg til tekst på låseskjermen"</string>
     <string name="owner_info_settings_summary" msgid="347238313388083297">"Ingen"</string>
     <string name="owner_info_settings_edit_text_hint" msgid="841926875876050274">"F.eks. Petters Android."</string>
@@ -722,14 +722,14 @@
     <string name="private_space_cancel_label" msgid="379259667396956886">"Avbryt"</string>
     <string name="private_space_setup_button_label" msgid="2094882154623560585">"Konfigurer"</string>
     <string name="private_space_setup_title" msgid="2272968244329821450">"Privat område"</string>
-    <string name="private_space_hide_apps_summary" msgid="4418722947376042418">"Skjul eller lås private apper på et separat område. Bruk en egen Google-konto for å øke sikkerheten."</string>
+    <string name="private_space_hide_apps_summary" msgid="4418722947376042418">"Skjul eller lås private apper i et separat område. Bruk en egen Google-konto for å øke sikkerheten."</string>
     <string name="private_space_setup_sub_header" msgid="550476876393954356">"Slik fungerer det"</string>
     <string name="private_space_separate_account_text" msgid="790319706810190320"><b>"Opprett en Google-konto for området ditt"</b>\n"Hvis du bruker en separat konto, bidrar det til å hindre at synkroniserte filer, bilder og e-poster vises utenfor området"</string>
-    <string name="private_space_protected_lock_text" msgid="9123250938334372735"><b>"Angi en lås"</b>\n"Lås området ditt for å sørge for at andre ikke kan åpne det."</string>
+    <string name="private_space_protected_lock_text" msgid="9123250938334372735"><b>"Angi en lås"</b>\n"Lås området ditt for å hindre andre i å åpne det."</string>
     <string name="private_space_install_apps_text" msgid="8072027796190028830"><b>"Installer apper"</b>\n"Installer apper du vil holde private, i området ditt"</string>
     <string name="private_space_keep_in_mind_text" msgid="7721081172657563800">"Husk"</string>
     <string name="private_space_apps_stopped_text" msgid="4034574118911250169"><b>"Apper stopper når du låser området ditt"</b>\n"Når du låser området, blir apper i området stoppet, og du mottar ikke varsler fra dem."</string>
-    <string name="private_space_apps_permission_text" msgid="4416201648436201393">"Private områder egner seg ikke for apper som må kjøre i bakgrunnen eller sende kritiske varsler, for eksempel medisinske apper. Dette er fordi varsler og bakgrunnsaktivitet stoppes når området ditt låses.\n\nApper i det private området vises ikke i tillatelseskontrollen, personvernoversikten og andre innstillinger når det private området er låst.\n\nDet private området kan ikke flyttes til en ny enhet. Du må konfigurere et nytt privat område hvis du vil bruke det på en annen enhet.\n\nHvis noen kobler enheten din til en datamaskin eller installerer skadelige apper på enheten, kan de kanskje åpne det private området ditt."</string>
+    <string name="private_space_apps_permission_text" msgid="4416201648436201393">"Private områder egner seg ikke for apper som må kjøre i bakgrunnen eller sende kritiske varsler, for eksempel medisinske apper. Dette er fordi varsler og bakgrunnsaktivitet stoppes når området ditt låses.\n\nApper i det private området vises ikke i tillatelseskontrollen, personvernoversikten eller andre innstillinger når det private området er låst.\n\nDet private området kan ikke flyttes til en ny enhet. Du må konfigurere et nytt privat område hvis du vil bruke det på en annen enhet.\n\nHvis noen kobler enheten din til en datamaskin eller installerer skadelige apper på enheten, kan de kanskje åpne det private området ditt."</string>
     <string name="private_space_settings_footer_text" msgid="3742468470394835356">"Private områder egner seg ikke for apper som må kjøre i bakgrunnen eller sende kritiske varsler, for eksempel medisinske apper. Dette er fordi varsler og bakgrunnsaktivitet stoppes når området ditt låses.\n\nApper i det private området vises ikke i tillatelseskontrollen, personvernoversikten og andre innstillinger når det private området er låst.\n\nDet private området kan ikke gjenopprettes på en ny enhet. Du må konfigurere et nytt område hvis du vil bruke det på en annen enhet.\n\nHvis noen kobler enheten din til en datamaskin eller installerer skadelige apper på enheten, kan de kanskje åpne det private området ditt."</string>
     <string name="private_space_learn_more_text" msgid="5314198983263277586">"Finn ut mer om det private området"</string>
     <string name="private_space_few_moments_text" msgid="7166883272914424011">"Dette tar en liten stund"</string>
@@ -1980,7 +1980,7 @@
     <string name="lockpassword_choose_your_pin_header_for_biometrics" msgid="9086039918921009380">"Angi en PIN-kode for å bruke ansikt eller fingeravtrykk"</string>
     <string name="lockpassword_forgot_password" msgid="5730587692489737223">"Har du glemt passordet ditt?"</string>
     <string name="lockpassword_forgot_pattern" msgid="1196116549051927516">"Har du glemt mønsteret ditt?"</string>
-    <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"Har du glemt PIN-koden din?"</string>
+    <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"Har du glemt PIN-koden?"</string>
     <string name="lockpassword_enter_pin_to_continue" msgid="8871698217429001817">"Skriv inn PIN-koden din for å fortsette"</string>
     <string name="lockpassword_enter_password_to_continue" msgid="2340831110768414226">"Oppgi passordet ditt for å fortsette"</string>
     <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"Mønsteret ditt bekrefter at det er deg"</string>
@@ -2000,7 +2000,7 @@
     <string name="lockpassword_confirm_your_password_header_frp" msgid="7932240547542564033">"Bekreft passord"</string>
     <string name="lockpassword_remote_validation_header" msgid="4992647285784962073">"Bekreft at det er deg"</string>
     <string name="lockpassword_remote_validation_pattern_details" msgid="8348747138206521324">"Oppgi den andre enhetens mønster for å overføre bl.a. Google-kontoer og innstillinger. Mønsteret krypteres."</string>
-    <string name="lockpassword_remote_validation_pin_details" msgid="174386531179588449">"Oppgi den andre enhetens PIN-kode for å overføre bl.a. Google-kontoer og innstillinger. PIN-koden krypteres."</string>
+    <string name="lockpassword_remote_validation_pin_details" msgid="174386531179588449">"Oppgi PIN-koden for den andre enheten for å overføre bl.a. Google-kontoer og innstillinger. PIN-koden krypteres."</string>
     <string name="lockpassword_remote_validation_password_details" msgid="2015394005797749659">"Oppgi den andre enhetens passord for å overføre bl.a. Google-kontoer og innstillinger. Passordet krypteres."</string>
     <string name="lockpassword_remote_validation_set_pattern_as_screenlock" msgid="8904754912508423524">"Bruk det samme mønsteret for å låse opp denne enheten"</string>
     <string name="lockpassword_remote_validation_set_pin_as_screenlock" msgid="5342076966047671535">"Bruk den samme PIN-koden for å låse opp denne enheten"</string>
@@ -2545,14 +2545,14 @@
     <string name="accessibility_magnification_cursor_following_center_full_screen" msgid="3538627346302616503">"Flytt skjermen slik at musen blir værende midt på skjermen når du bruker forstørring i fullskjerm"</string>
     <string name="accessibility_magnification_cursor_following_edge_full_screen" msgid="1917891800108847319">"Flytt skjermen når musen berører kantene av skjermen når du bruker forstørring i fullskjerm"</string>
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"Følg skriving"</string>
-    <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"Forstørrelsesglasset følger teksten når du skriver"</string>
+    <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"Lupen følger teksten når du skriver"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"Følg tastaturfokuset"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_summary" msgid="2379353603675828805">"Lupen følger det fokuserte elementet når du navigerer med tastaturet"</string>
     <string name="accessibility_screen_magnification_nav_ime_title" msgid="8804501318161774285">"Forstørr tastaturet"</string>
     <string name="accessibility_screen_magnification_nav_ime_summary" msgid="2102651227079047801">"Zoom inn på tastaturet for å se emojier og bokstaver når du bruker forstørrelse i fullskjerm"</string>
     <string name="accessibility_screen_magnification_nav_ime_unavailable_summary" msgid="2248787024685382054">"Utilgjengelig ved forstørring av deler av skjermen"</string>
     <string name="accessibility_screen_magnification_always_on_title" msgid="3814297443759580936">"La være på ved appbytte"</string>
-    <string name="accessibility_screen_magnification_always_on_summary" msgid="642275893256862796">"Forstørrelsesglasset blir værende på og zoomer ut når du bytter app"</string>
+    <string name="accessibility_screen_magnification_always_on_summary" msgid="642275893256862796">"Lupen blir værende på og zoomer ut når du bytter app"</string>
     <string name="accessibility_screen_magnification_always_on_unavailable_summary" msgid="3844732482037416038">"Ikke tilgjengelig ved forstørring av bare en del av skjermen"</string>
     <string name="accessibility_screen_magnification_joystick_title" msgid="1803769708582404964">"Joystick"</string>
     <string name="accessibility_screen_magnification_joystick_summary" msgid="4640300148573982720">"Aktiver og flytt forstørringen med joysticken på skjermen. Trykk og hold og dra joysticken for å kontrollere forstørringen. Trykk og dra for å flytte selve joysticken."</string>
@@ -3682,7 +3682,7 @@
     <string name="user_category_title" msgid="4368580529662699083">"Brukere"</string>
     <string name="other_user_category_title" msgid="7089976887307643217">"Andre brukere"</string>
     <string name="remove_guest_on_exit" msgid="8202972371459611066">"Slett gjesteaktivitet"</string>
-    <string name="remove_guest_on_exit_summary" msgid="3969962695703280353">"Slett alle gjesteapper og -data når du avslutter gjestemodus"</string>
+    <string name="remove_guest_on_exit_summary" msgid="3969962695703280353">"Slett alle gjesteapper og -data når gjestemodus avsluttes"</string>
     <string name="add_guests_from_signin" msgid="7216948985431552154">"La gjester bruke enheten"</string>
     <string name="add_guests_from_signin_summary" msgid="5247734217614267234">"Alle gjesteapper og -data slettes når du avslutter gjestemodus"</string>
     <string name="add_guests_from_signin_keywords" msgid="9148491870475695341">"legg til, gjest"</string>
@@ -4128,9 +4128,9 @@
     <string name="sound_work_settings" msgid="752627453846309092">"Lyder i jobbprofilen"</string>
     <string name="work_use_personal_sounds_title" msgid="7729428677919173609">"Bruk lyder fra personlig profil"</string>
     <string name="work_use_personal_sounds_summary" msgid="608061627969077231">"Bruk de samme lydene som for den personlige profilen"</string>
-    <string name="work_ringtone_title" msgid="4810802758746102589">"Telefonringelyd for jobb"</string>
-    <string name="work_notification_ringtone_title" msgid="2955312017013255515">"Standard varsellyd for jobb"</string>
-    <string name="work_alarm_ringtone_title" msgid="3369293796769537392">"Standard alarmlyd for jobb"</string>
+    <string name="work_ringtone_title" msgid="4810802758746102589">"Ringelyd for jobb"</string>
+    <string name="work_notification_ringtone_title" msgid="2955312017013255515">"Standard jobb-varsellyd"</string>
+    <string name="work_alarm_ringtone_title" msgid="3369293796769537392">"Standard jobb-alarmlyd"</string>
     <string name="work_sound_same_as_personal" msgid="1836913235401642334">"Samme som den personlige profilen"</string>
     <string name="work_sync_dialog_title" msgid="7810248132303515469">"Vil du bruke lydene fra den personlige profilen?"</string>
     <string name="work_sync_dialog_yes" msgid="5785488304957707534">"Bekreft"</string>
@@ -4168,7 +4168,7 @@
     <string name="notification_bundles" msgid="496852738958148317">"Varselorganisering"</string>
     <string name="notification_bundle_promotions_summary" msgid="3196830882575438887">"Salg, nye funksjoner med mer"</string>
     <string name="notification_bundle_news_summary" msgid="2524877244105778120">"Hovedoppslag, redaksjonelle artikler med mer"</string>
-    <string name="notification_bundle_social_summary" msgid="1880042768055317701">"Liker-klikk, innlegg med mer"</string>
+    <string name="notification_bundle_social_summary" msgid="1880042768055317701">"Likerklikk, innlegg med mer"</string>
     <string name="notification_bundle_recs_summary" msgid="9200357300848343691">"Nyhetsbrev, anbefalt innhold med mer"</string>
     <string name="notification_bundle_no_apps_desc" msgid="6357770877341582580">"Alle apper bruker for øyeblikket organiseringsverktøyet for varsler"</string>
     <string name="notification_ai_features_title" msgid="2241618579100257538">"Administrer med AI"</string>
@@ -4315,7 +4315,7 @@
     <string name="notification_channel_summary_low" msgid="5549662596677692000">"Ingen lyd eller vibrering"</string>
     <string name="notification_conversation_summary_low" msgid="6352818857388412326">"Ingen lyd eller vibrering, og vises lavere i samtaledelen"</string>
     <string name="notification_channel_summary_default" msgid="1168420867670390611">"Kan ringe eller vibrere basert på enhetsinnstillingene"</string>
-    <string name="notification_switch_label" msgid="8029371325967501557">"«<xliff:g id="APP_NAME">%1$s</xliff:g>»: alle varsler"</string>
+    <string name="notification_switch_label" msgid="8029371325967501557">"Alle «<xliff:g id="APP_NAME">%1$s</xliff:g>»-varsler"</string>
     <string name="notification_app_switch_label" msgid="4422902423925084193">"Alle <xliff:g id="APP_NAME">%1$s</xliff:g>-varsler"</string>
     <string name="notifications_sent_daily" msgid="10274479224185437">"{count,plural, =1{Omtrent # varsel per dag}other{Omtrent # varsler per dag}}"</string>
     <string name="notifications_sent_weekly" msgid="7895656213187555346">"{count,plural, =1{Omtrent # varsel per uke}other{Omtrent # varsler per uke}}"</string>
@@ -4370,7 +4370,7 @@
     <string name="notification_bundle_expansion_category_title" msgid="3539828718885113409">"Utvidelse av pakke"</string>
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"Automatisk"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"Vis alltid"</string>
-    <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"Aldri vis"</string>
+    <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"Vis aldri"</string>
     <string name="notification_system_highlight_manage_excluded_apps_title" msgid="2889360209302213377">"Administrer apper for fremhevinger"</string>
     <string name="notification_adjustment_work_switch_title" msgid="5858034709870660002">"Bruk på apper i jobbprofilen"</string>
     <string name="vr_listeners_title" msgid="4960357292472540964">"Hjelpetjenester for VR"</string>
@@ -4975,7 +4975,7 @@
     <string name="manage_contacts_title" msgid="3597149426290234565">"Administrer kontakter"</string>
     <string name="keywords_manage_contacts" msgid="646928967965510697">"kontakter, personer, adressebok"</string>
     <string name="allow_manage_contacts" msgid="3015575000169009697">"Gi tillatelse til å administrere alle kontakter"</string>
-    <string name="allow_manage_contacts_description" msgid="9072918712533691064">"Gi denne appen tillatelse til å lese, endre og slette alle kontakter på denne enheten, inkludert tilkoblede lagringsvolum. Denne appen kan også lese informasjon om de tilknyttede personene dine som er hentet fra apper. Hvis du gir appen denne tillatelsen, kan den bruke kontakter når som helst."</string>
+    <string name="allow_manage_contacts_description" msgid="9072918712533691064">"Gi denne appen tillatelse til å lese, endre og slette alle kontakter på denne enheten, inkludert tilkoblede lagringsvolumer. Denne appen kan også lese informasjon fra andre apper om de tilknyttede personene dine. Hvis du gir appen denne tillatelsen, kan den bruke kontakter når som helst."</string>
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Kan administrere alle filer"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Gi denne appen tillatelse til å lese, endre og slette alle filer på denne enheten eller tilkoblede lagringsvolum. Hvis du gir appen denne tillatelsen, kan den få tilgang til filer uten at du er klar over det."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Har tilgang til alle filer"</string>
@@ -5045,7 +5045,7 @@
     <string name="external_source_always_allow" msgid="8295755876016144844">"Tillat alltid"</string>
     <string name="external_source_ask_every_time" msgid="3903100749829747758">"Spør hver gang"</string>
     <string name="in_call_restricted_summary" msgid="714598201326562213">"Disse innstillingene kan ikke endres under en aktiv samtale."</string>
-    <string name="install_apps_from_unknown_sources_warning" msgid="8425189713089905714">"Hvis du tillater at denne kilden installerer apper, kan det utgjøre en fare for enheten og dataene på den."</string>
+    <string name="install_apps_from_unknown_sources_warning" msgid="8425189713089905714">"Hvis du tillater at denne kilden installerer apper, kan det utgjøre en risiko for enheten og dataene på den."</string>
     <string name="install_apps" msgid="8377745566047304320">"Installer apper"</string>
     <string name="camera_gesture_title" msgid="5559439253128696180">"Vri to ganger for å åpne kameraet"</string>
     <string name="camera_gesture_desc" msgid="7557645057320805328">"Åpne kameraappen ved å vri to ganger på håndleddet"</string>
@@ -6310,7 +6310,7 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"Lyddeling"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"Del lyd"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"Anrop og alarmer"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"La andre lytte til medieinnholdet ditt sammen med deg. De må ha sine egne hodetelefoner med støtte for LE-lyd."</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"La andre lytte til lyden din sammen med deg. De må ha sine egne hodetelefoner med støtte for LE-lyd."</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"Aktive medieenheter"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"Samtalelyd"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"Spill bare på <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>

@@ -494,7 +494,7 @@
     <string name="security_settings_fingerprint_v2_enroll_introduction_message_setup" msgid="6255210343107484206">"यह आइकॉन दिखने पर, किसी ऐप में साइन इन करने या खरीदारी की मंज़ूरी देने के लिए, पहचान की पुष्टि करते समय फ़िंगरप्रिंट इस्तेमाल करें"</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_title_1" msgid="4360262371633254407">"ध्यान रखें"</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_title_2" msgid="2580899232734177771">"यह कैसे काम करता है"</string>
-    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_2" msgid="5909924864816776516">"फ़िंगरप्रिंट अनलॉक की सुविधा को सेटअप करते समय, आपके फ़िंगरप्रिंट का यूनीक मॉडल बनाया जाता है. इससे आपकी पहचान की पुष्टि करने में मदद मिलती है. फ़िंगरप्रिंट का मॉडल बनाने के लिए, आपको अलग-अलग ऐंगल से फ़िंगरप्रिंट कैप्चर करने होंगे."</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_2" msgid="5909924864816776516">"फ़िंगरप्रिंट अनलॉक के सेटअप की प्रोसेस के दौरान, आपके फ़िंगरप्रिंट का यूनीक मॉडल बनाया जाता है. इससे आपकी पहचान की पुष्टि करने में मदद मिलती है. फ़िंगरप्रिंट का मॉडल बनाने के लिए, आपको अलग-अलग ऐंगल से फ़िंगरप्रिंट कैप्चर करने होंगे."</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_2" msgid="3493356605815124807">"फ़िंगरप्रिंट से अनलॉक करने की सुविधा की मदद से, आपके बच्चे के फ़िंगरप्रिंट का एक खास मॉडल बनाया जाता है. इससे, पुष्टि करते समय उसके फ़िंगरप्रिंट की पहचान करने में मदद मिलती है. फ़िंगरप्रिंट से अनलॉक करने की सुविधा सेट अप करते समय, फ़िंगरप्रिंट का यह मॉडल बनाने के लिए आपके बच्चे को अलग-अलग ऐंगल से अपने फ़िंगरप्रिंट कैप्चर करने होंगे."</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_6" msgid="5314031490467481499">"बेहतरीन नतीजों के लिए, ऐसे स्क्रीन प्रोटेक्टर का इस्तेमाल करें जिसे Made for Google का सर्टिफ़िकेट मिला है. ऐसा हो सकता है कि दूसरे स्क्रीन प्रोटेक्टर के साथ, आपका फ़िंगरप्रिंट काम न करे."</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_6" msgid="3563942520716110478">"बेहतर नतीजों के लिए, ऐसे स्क्रीन प्राेटेक्टर का इस्तेमाल करें जिसे Made for Google का सर्टिफ़िकेट मिला है. हो सकता है कि दूसरे स्क्रीन प्राेटेक्टर पर आपके बच्चे का फ़िंगरप्रिंट काम न करे."</string>
@@ -718,7 +718,7 @@
     <string name="no_device_lock_title" msgid="1078223464721029954">"स्क्रीन लॉक सेट करें"</string>
     <string name="no_device_lock_summary" msgid="7436025227616244687">"प्राइवेट स्पेस इस्तेमाल करने के लिए, इस डिवाइस पर स्क्रीन लॉक सेट करें"</string>
     <string name="no_device_lock_action_label" msgid="2640487005629001288">"स्क्रीन लॉक सेट करें"</string>
-    <string name="no_device_lock_cancel" msgid="4412602160321228863">"अभी नहीं"</string>
+    <string name="no_device_lock_cancel" msgid="4412602160321228863">"रहने दें"</string>
     <string name="private_space_cancel_label" msgid="379259667396956886">"अभी नहीं"</string>
     <string name="private_space_setup_button_label" msgid="2094882154623560585">"सेट अप करें"</string>
     <string name="private_space_setup_title" msgid="2272968244329821450">"प्राइवेट स्पेस"</string>
@@ -790,7 +790,7 @@
     <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"सेट अप करें"</string>
     <string name="biometric_safety_issue_coax_fingerprint_title" msgid="6411028877194674455">"फ़िंगरप्रिंट अनलॉक की सुविधा सेट अप करें"</string>
     <string name="biometric_safety_issue_coax_fingerprint_text" msgid="2762453955688826361">"ज़्यादा सहूलियत के लिए, बैकअप के तौर पर फ़िंगरप्रिंट अनलॉक की सुविधा सेट अप करें. इससे, मास्क पहने होने के दौरान या अंधेरी जगह में होने पर भी डिवाइस को अनलॉक किया जा सकता है"</string>
-    <string name="biometric_safety_issue_coax_face_title" msgid="8934778424520448658">"फ़ेस अनलॉक की सुविधा सेट अप करें"</string>
+    <string name="biometric_safety_issue_coax_face_title" msgid="8934778424520448658">"फ़ेस अनलॉक सेट अप करें"</string>
     <string name="biometric_safety_issue_coax_face_text" msgid="4234408220167494050">"ज़्यादा सहूलियत के लिए, इस डिवाइस को अनलॉक करने के लिए फ़ेस अनलॉक की सुविधा सेट अप करें"</string>
     <string name="biometric_safety_issue_coax_add_more_fingerprints_title" msgid="2976940133172543669">"ज़्यादा फ़िंगरप्रिंट जोड़ें"</string>
     <string name="biometric_safety_issue_coax_add_more_fingerprints_text" msgid="1600006172662069577">"डिवाइस को आसानी से अनलॉक करने के लिए, ज़्यादा फ़िंगरप्रिंट जोड़ें"</string>
@@ -1465,7 +1465,7 @@
     <string name="night_display_not_currently_on" msgid="6600205753103093827">"नाइट लाइट इस समय चालू नहीं है"</string>
     <string name="twilight_mode_location_off_dialog_message" msgid="4559150893687124801">"आपके यहां सूरज उगने और डूबने का समय पता लगाने के लिए, डिवाइस की जगह की जानकारी की ज़रूरत है."</string>
     <string name="twilight_mode_launch_location" msgid="7799112373591153956">"जगह की जानकारी की सेटिंग"</string>
-    <string name="twilight_mode_pending_location" msgid="6829434234071614405">"जगह की जानकारी की सुविधा चालू है. लोकेशन का पता लगने पर, शेड्यूल की सुविधा चालू हो जाएगी."</string>
+    <string name="twilight_mode_pending_location" msgid="6829434234071614405">"जगह की जानकारी की सेटिंग चालू है. जगह की सही जानकारी पता चलने पर, मोड शेड्यूल करने की सुविधा चालू हो जाएगी."</string>
     <string name="dark_ui_activation_on_manual" msgid="1541006734577325234">"अभी चालू करें"</string>
     <string name="dark_ui_activation_off_manual" msgid="2395333709291250065">"अभी बंद करें"</string>
     <string name="dark_ui_activation_on_auto" msgid="4824339634784765049">"सूर्योदय तक के लिए चालू करें"</string>
@@ -1920,7 +1920,7 @@
     <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"आपके डिवाइस की जगह की जानकारी उपलब्ध होने पर, इसका इस्तेमाल टाइम ज़ोन को सेट करने के लिए किया जा सकता है"</string>
     <string name="time_notifications_title" msgid="8654754577463543558">"सूचनाएं"</string>
     <string name="time_zone_notifications_category_title" msgid="673306221965428960">"सामान्य"</string>
-    <string name="time_notifications_summary" msgid="5669901692108499323">"समय के अपने-आप बदलने पर सूचना पाएं"</string>
+    <string name="time_notifications_summary" msgid="5669901692108499323">"टाइम ज़ोन के अपने-आप बदलने पर सूचना पाएं"</string>
     <string name="time_zone_change_notifications_toggle_title" msgid="1043535997768918630">"टाइम ज़ोन बदले जाने की सूचना"</string>
     <string name="time_zone_change_notifications_toggle_summary" msgid="3262043415408639456">"टाइम ज़ोन अपने-आप अपडेट होने पर सूचना पाएं"</string>
     <string name="keywords_time_notification_category" msgid="2835103450233237372">"सूचना, समय, ज़ोन, टाइमज़ोन"</string>
@@ -2728,9 +2728,9 @@
     <string name="accessibility_timeout_30secs" msgid="7814673496724760684">"30 सेकंड"</string>
     <string name="accessibility_timeout_1min" msgid="4804644263166961262">"1 मिनट"</string>
     <string name="accessibility_timeout_2mins" msgid="7901692984522708679">"2 मिनट"</string>
-    <string name="accessibility_setting_item_control_timeout_title" msgid="440329006568158530">"कार्रवाई करने का मैसेज दिखने की समयावधि तय करने की सेटिंग"</string>
+    <string name="accessibility_setting_item_control_timeout_title" msgid="440329006568158530">"कार्रवाई करने का मैसेज दिखने की समयावधि"</string>
     <string name="accessibility_control_timeout_about_title" msgid="4623566336931917463">"कार्रवाई करने का मैसेज दिखने की समयावधि तय करने की सेटिंग के बारे में जानकारी"</string>
-    <string name="accessibility_control_timeout_footer_learn_more_content_description" msgid="7670936958864741134">"कार्रवाई करने का मैसेज दिखने की समयावधि तय करने की सेटिंग के बारे में ज़्यादा जानें"</string>
+    <string name="accessibility_control_timeout_footer_learn_more_content_description" msgid="7670936958864741134">"कार्रवाई करने की समयावधि तय करने की सेटिंग के बारे में ज़्यादा जानें"</string>
     <string name="accessibility_control_timeout_preference_summary" msgid="4037051091059316310">"किसी सुलभता कंट्रोल पर कार्रवाई करने से जुड़ी अवधि तय करने की सेटिंग, हर ऐप्लिकेशन में उपलब्ध नहीं होती"</string>
     <string name="accessibility_control_timeout_preference_intro_text" msgid="1398116710556762245">"चुनें कि कार्रवाई करने का मैसेज देने वाले प्रॉम्प्ट कितनी देर तक दिखें"</string>
     <string name="accessibility_long_press_timeout_preference_title" msgid="5237764682976688855">"दबाकर रखने की अवधि"</string>
@@ -4363,11 +4363,11 @@
     <string name="notification_bundle_title" msgid="6679586974995981433">"सूचनाएं अपने-आप व्यवस्थित होने की सुविधा"</string>
     <string name="notification_bundle_summary" msgid="8924550009829960969">"जो सूचनाएं ज़्यादा अहम नहीं हैं उन्हें बंडल करें और उनकी आवाज़ बंद करें"</string>
     <string name="notification_bundle_main_control_title" msgid="6413211155343788835">"सूचनाओं को व्यवस्थित करने की सेटिंग का इस्तेमाल करें"</string>
-    <string name="notification_bundle_description" msgid="4202633316211056848">"चुनें कि आपको किस तरह की सूचनाओं की आवाज़ बंद करनी है. सूचनाओं की वजह से आने वाली रुकावटें कम करने के लिए, उन्हें बंडल करें.\n\nसूचनाओं को व्यवस्थित करने के लिए, आपके डिवाइस पर एआई का इस्तेमाल किया जाता है. इसलिए, इसमें कभी-कभी गड़बड़ियां हो सकती हैं. Google को आपकी सूचनाओं की जानकारी कभी भी नहीं भेजी जाती."</string>
+    <string name="notification_bundle_description" msgid="4202633316211056848">"सूचनाओं की आवाज़ बंद करने और उन्हें बंडल करने के लिए, सूचनाओं के टाइप चुनें. इससे सूचनाओं की वजह से होने वाली रुकावटों को कम किया जा सकेगा.\n\nसूचनाओं को व्यवस्थित करने के लिए, आपके डिवाइस पर एआई का इस्तेमाल किया जाता है. इसलिए, इसमें कभी-कभी गड़बड़ियां हो सकती हैं. Google को आपकी सूचनाओं की जानकारी कभी भी नहीं भेजी जाती."</string>
     <string name="notification_app_level_bundle_title" msgid="2154075763770894707">"सूचनाएं अपने-आप व्यवस्थित होने की सुविधा"</string>
     <string name="notification_app_level_bundle_subtext" msgid="8652218688050450291">"जो सूचनाएं ज़्यादा अहम नहीं हैं उन्हें बंडल करें और उनकी आवाज़ बंद करें"</string>
     <string name="notification_bundle_manage_excluded_apps_title" msgid="6825808714530730009">"सूचनाओं को व्यवस्थित करने के लिए, ऐप्लिकेशन मैनेज करें"</string>
-    <string name="notification_bundle_expansion_category_title" msgid="3539828718885113409">"बंडल का दायरा बढ़ाएं"</string>
+    <string name="notification_bundle_expansion_category_title" msgid="3539828718885113409">"बंडल को बड़ा करें"</string>
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"ऑटोमैटिक"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"हमेशा बड़ा करके दिखाएं"</string>
     <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"कभी बड़ा न करें"</string>
@@ -4598,7 +4598,7 @@
     <string name="zen_mode_blurb_immersive" msgid="5884004861848687869">"फ़ोकस बढ़ाने के लिए, ऐसी सूचनाओं वगैरह को ब्लॉक करें जिनसे आपका ध्यान भटकता है या आपके काम में रुकावटें आती हैं"</string>
     <string name="zen_mode_blurb_theater" msgid="2999237960059524225">"शांत माहौल पाने के लिए, ध्यान भटकाने वाली सभी सूचनाओं वगैरह को बंद करें"</string>
     <string name="zen_mode_blurb_managed" msgid="5473921634985032149">"अलग-अलग उपयोगकर्ताओं के हिसाब से, डिवाइस का अनुभव और सेटिंग तय करें"</string>
-    <string name="zen_mode_blurb_transit" msgid="2386017200578600792">"मेट्रो, बस वगैरह में यात्रा के दौरान, आवाज़ को कम-ज़्यादा करने, ब्लूटूथ वगैरह जैसी अन्य ऑटोमैटिक सुविधाओं का आनंद लें"</string>
+    <string name="zen_mode_blurb_transit" msgid="2386017200578600792">"मेट्रो, बस वगैरह में यात्रा के दौरान, अपने-आप काम करने वाली सुविधाओं का आनंद लें. जैसे, आवाज़ को कम/ज़्यादा करना, ब्लूटूथ को चालू/बंद करना, और अन्य"</string>
     <string name="zen_mode_blurb_generic" msgid="3041601339807075625">"रुकावटें कम करने के लिए, सिर्फ़ अहम लोगों और ऐप्लिकेशन को सूचना वगैरह भेजने की अनुमति दें"</string>
     <string name="zen_mode_inspiration_schedule_time" msgid="5596540503159096153">"रेगुलर शेड्यूल के हिसाब से काम करने वाला कोई मोड सेट करें"</string>
     <string name="zen_mode_inspiration_schedule_calendar" msgid="3678727180860212700">"अपने डिवाइस को, दिन भर के इवेंट के साथ सिंक करके रखें"</string>
@@ -5679,7 +5679,7 @@
     <string name="carrier_settings_title" msgid="6959295328730560529">"मोबाइल और इंटरनेट सेवा देने वाली कंपनी से जुड़ी सेटिंग"</string>
     <string name="cdma_lte_data_service" msgid="6937443423651347345">"डेटा सेवा सेट अप करें"</string>
     <string name="mobile_data_settings_title" msgid="3927524078598009792">"मोबाइल डेटा"</string>
-    <string name="mobile_data_settings_summary" msgid="7323978798199919063">"डेटा ऐक्सेस करने के लिए, मोबाइल नेटवर्क का इस्तेमाल किया जाएगा"</string>
+    <string name="mobile_data_settings_summary" msgid="7323978798199919063">"मोबाइल डेटा का इस्तेमाल किया जाएगा"</string>
     <string name="mobile_data_settings_summary_unavailable" msgid="9176513507571883986">"कोई सिम उपलब्ध नहीं है"</string>
     <string name="calls_preference" msgid="2166481296066890129">"कॉल की सेटिंग"</string>
     <string name="sms_preference" msgid="7742964962568219351">"एसएमएस की सेटिंग"</string>
@@ -5814,8 +5814,8 @@
     <string name="primary_sim_title" msgid="2508161011657571566">"आपका मुख्य सिम"</string>
     <string name="primary_sim_calls_title" msgid="4961189133582615685">"कॉल"</string>
     <string name="primary_sim_texts_title" msgid="1287584042733097749">"मैसेज"</string>
-    <string name="primary_sim_automatic_data_title" msgid="1265528923229642480">"डेटा अपने-आप स्विच होना"</string>
-    <string name="primary_sim_automatic_data_msg" msgid="1612203837010785203">"नेटवर्क कवरेज या उसकी उपलब्धता के आधार पर, दोनों में से किसी भी सिम का डेटा इस्तेमाल किया जाएगा"</string>
+    <string name="primary_sim_automatic_data_title" msgid="1265528923229642480">"ऑटोमैटिक स्विच"</string>
+    <string name="primary_sim_automatic_data_msg" msgid="1612203837010785203">"जिस सिम का नेटवर्क या कवरेज होगा उसका डेटा इस्तेमाल किया जाएगा"</string>
     <string name="sim_action_restart_dialog_title" msgid="3507413479633430120">"दो सिम इस्तेमाल करने के लिए, डिवाइस को रीस्टार्ट करें"</string>
     <string name="sim_action_restart_dialog_msg" msgid="4737611046767629774">"एक बार में दो सिम इस्तेमाल करने के लिए, अपना डिवाइस रीस्टार्ट करें. इसके बाद, दोनों सिम चालू करें"</string>
     <string name="sim_action_restart_dialog_cancel" msgid="665560106686565624">"सिर्फ़ <xliff:g id="CARRIER_NAME">%1$s</xliff:g> का इस्तेमाल करें"</string>
@@ -6310,7 +6310,7 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"ऑडियो शेयर करने की सुविधा"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"ऑडियो शेयर करें"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"कॉल और अलार्म"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"दूसरे लोगों को भी अपना मीडिया कॉन्टेंट सुनने का मौका दें. इसके लिए, ज़रूरी है कि उनके पास भी LE Audio हेडफ़ोन हो."</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"दूसरों को भी अपने साथ ऑडियो सुनने का मौका दें. इसके लिए, उनके पास LE Audio वाला हेडफ़ोन होना ज़रूरी है."</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"चालू मीडिया डिवाइस"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"कॉल का ऑडियो"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"सिर्फ़ <xliff:g id="DEVICE_NAME">%1$s</xliff:g> पर चलाएं"</string>
@@ -6791,7 +6791,7 @@
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"अपने-आप मिलने वाली मदद"</string>
     <string name="personal_context_dashboard_summary" msgid="8688449343344761879">"सही समय पर, अपनी दिलचस्पी के हिसाब से सुझाव पाएं"</string>
     <string name="personal_context_settings_summary" msgid="9191666604626251274">"\'अपने-आप मिलने वाली मदद\' सुविधा चालू करके, सही समय पर अपनी दिलचस्पी के हिसाब से सुझाव पाए जा सकते हैं. \'अपने-आप मिलने वाली मदद\' सुविधा, इस तरह की जानकारी ऐक्सेस कर सकती है:"</string>
-    <string name="personal_context_intro_screen_content" msgid="7598453372161761748">"आपकी स्क्रीन पर क्या दिख रहा है"</string>
+    <string name="personal_context_intro_screen_content" msgid="7598453372161761748">"आपकी स्क्रीन पर मौजूद चीज़ें"</string>
     <string name="personal_context_intro_notifications" msgid="927803858600066410">"सूचनाएं"</string>
     <string name="personal_context_intro_location" msgid="3129592373001452293">"जगह"</string>
     <string name="personal_context_settings_learn_more" msgid="2220394985177163989">"\'अपने-आप मिलने वाली मदद\' सेटिंग का इस्तेमाल करने वाली सुविधाओं के बारे में ज़्यादा जानें"</string>
@@ -6803,7 +6803,7 @@
     <string name="personal_context_assistant_apps_category_title" msgid="4094106549653602173">"सहायक ऐप्लिकेशन"</string>
     <string name="personal_context_default_assistant_title" msgid="910114882543691078">"डिफ़ॉल्ट डिजिटल असिस्टेंट"</string>
     <string name="personal_context_default_assistant_summary" msgid="5601414948287255906">"अपने डिफ़ॉल्ट डिजिटल असिस्टेंट को बदलें"</string>
-    <string name="personal_context_apps_category_title" msgid="1636842622935365016">"सुझावों के लिए इस्तेमाल की गई जानकारी"</string>
+    <string name="personal_context_apps_category_title" msgid="1636842622935365016">"सुझावों के लिए इस्तेमाल की जाने वाली जानकारी"</string>
     <string name="personal_context_settings_footer_off" msgid="1308505122026732586">"\'अपने-आप मिलने वाली मदद\' सुविधा के बंद होने पर, यह सुझाव देने के लिए आपके डेटा का इस्तेमाल नहीं कर सकती"</string>
     <string name="ras_store_details_title" msgid="6596931503438352871">"स्टोर की जानकारी"</string>
     <string name="ras_store_details_summary" msgid="4454827046530351388">"स्टोर की नीतियां, सहायता के विकल्प, और इस्तेमाल की शर्तें"</string>

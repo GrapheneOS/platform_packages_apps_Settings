@@ -728,9 +728,9 @@
     <string name="private_space_protected_lock_text" msgid="9123250938334372735"><b>"Sperre einrichten"</b>\n"Du kannst dein vertrauliches Profil sperren, damit andere nicht darauf zugreifen können"</string>
     <string name="private_space_install_apps_text" msgid="8072027796190028830"><b>"Apps installieren"</b>\n"Du kannst in deinem Profil Apps installieren, die privat bleiben sollen"</string>
     <string name="private_space_keep_in_mind_text" msgid="7721081172657563800">"Wichtige Hinweise"</string>
-    <string name="private_space_apps_stopped_text" msgid="4034574118911250169"><b>"Apps werden beendet, wenn du dein Profil sperrst"</b>\n"Wenn du dein Profil sperrst, werden die Apps darin beendet und du erhältst von ihnen keine Benachrichtigungen"</string>
-    <string name="private_space_apps_permission_text" msgid="4416201648436201393">"Vertrauliche Profile eignen sich nicht für Apps, die im Hintergrund laufen oder wichtige Benachrichtigungen senden müssen, wie z. B. medizinische Apps. Das liegt daran, dass Benachrichtigungen und Hintergrundaktivitäten gestoppt werden, wenn dein Profil gesperrt ist.\n\nWenn dein vertrauliches Profil gesperrt ist, werden Apps darin nicht im Berechtigungsmanager, Privatsphäre-Dashboard und anderen Einstellungen angezeigt.\n\nDein vertrauliches Profil kann nicht auf ein neues Gerät übertragen werden. Du musst ein weiteres vertrauliches Profil einrichten, wenn du es auf einem anderen Gerät verwenden möchtest.\n\nJeder, der dein Gerät mit einem Computer verbindet oder auf dem Gerät schädliche Apps installiert, kann möglicherweise auf dein vertrauliches Profil zugreifen."</string>
-    <string name="private_space_settings_footer_text" msgid="3742468470394835356">"Vertrauliche Profile eignen sich nicht für Apps, die im Hintergrund laufen oder wichtige Benachrichtigungen senden müssen, wie z. B. medizinische Apps. Das liegt daran, dass Benachrichtigungen und Hintergrundaktivitäten gestoppt werden, wenn dein Profil gesperrt ist.\n\nWenn dein vertrauliches Profil gesperrt ist, werden Apps darin nicht im Berechtigungsmanager, Privatsphäre-Dashboard und anderen Einstellungen angezeigt.\n\nDein vertrauliches Profil kann nicht auf ein neues Gerät übertragen werden. Wenn du auf einem anderen Gerät ein vertrauliches Profil nutzen möchtest, musst du ein neues einrichten.\n\nPersonen, die dein Gerät mit einem Computer verbinden oder schädliche Apps auf deinem Gerät installieren, haben möglicherweise auch Zugriff auf dein vertrauliches Profil."</string>
+    <string name="private_space_apps_stopped_text" msgid="4034574118911250169"><b>"Apps werden beendet, wenn du dein Profil sperrst"</b>\n"In diesem Fall werden die entsprechenden Apps beendet, ohne dass du Benachrichtigungen von ihnen erhältst"</string>
+    <string name="private_space_apps_permission_text" msgid="4416201648436201393">"Vertrauliche Profile eignen sich nicht für Apps, die im Hintergrund laufen oder wichtige Benachrichtigungen senden müssen, wie z. B. medizinische Apps. Das liegt daran, dass Benachrichtigungen und Hintergrundaktivitäten durch das Sperren deines Profils gestoppt werden.\n\nWenn dein vertrauliches Profil gesperrt ist, werden die Apps darin nicht im Berechtigungsmanager, Privatsphäre-Dashboard und anderen Einstellungen angezeigt.\n\nDein vertrauliches Profil kann nicht auf ein neues Gerät übertragen werden. Du musst ein weiteres vertrauliches Profil einrichten, wenn du es auf einem anderen Gerät verwenden möchtest.\n\nJeder, der dein Gerät mit einem Computer verbindet oder auf dem Gerät schädliche Apps installiert, kann möglicherweise auf dein vertrauliches Profil zugreifen."</string>
+    <string name="private_space_settings_footer_text" msgid="3742468470394835356">"Vertrauliche Profile eignen sich nicht für Apps, die im Hintergrund laufen oder wichtige Benachrichtigungen senden müssen, wie z. B. medizinische Apps. Das liegt daran, dass Benachrichtigungen und Hintergrundaktivitäten durch das Sperren deines Profils gestoppt werden.\n\nWenn dein vertrauliches Profil gesperrt ist, werden die Apps darin nicht im Berechtigungsmanager, Privatsphäre-Dashboard und anderen Einstellungen angezeigt.\n\nDein vertrauliches Profil kann nicht auf ein neues Gerät übertragen werden. Du musst ein weiteres vertrauliches Profil einrichten, wenn du es auf einem anderen Gerät verwenden möchtest.\n\nJeder, der dein Gerät mit einem Computer verbindet oder auf dem Gerät schädliche Apps installiert, kann möglicherweise auf dein vertrauliches Profil zugreifen."</string>
     <string name="private_space_learn_more_text" msgid="5314198983263277586">"Informationen zum vertraulichen Profil"</string>
     <string name="private_space_few_moments_text" msgid="7166883272914424011">"Das kann einen Moment dauern"</string>
     <string name="private_space_setting_up_text" msgid="8458035555212009528">"Vertrauliches Profil wird eingerichtet…"</string>
@@ -1920,7 +1920,7 @@
     <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"Wenn der Standort deines Geräts verfügbar ist, kann er verwendet werden, um deine Zeitzone festzulegen"</string>
     <string name="time_notifications_title" msgid="8654754577463543558">"Benachrichtigungen"</string>
     <string name="time_zone_notifications_category_title" msgid="673306221965428960">"Allgemein"</string>
-    <string name="time_notifications_summary" msgid="5669901692108499323">"Benachrichtigen lassen, wenn sich die Zeit automatisch ändert"</string>
+    <string name="time_notifications_summary" msgid="5669901692108499323">"Du kannst dich benachrichtigen lassen, wenn sich die Zeit automatisch ändert"</string>
     <string name="time_zone_change_notifications_toggle_title" msgid="1043535997768918630">"Änderung der Zeitzone"</string>
     <string name="time_zone_change_notifications_toggle_summary" msgid="3262043415408639456">"Benachrichtigung erhalten, wenn die Zeitzone automatisch aktualisiert wird"</string>
     <string name="keywords_time_notification_category" msgid="2835103450233237372">"Benachrichtigung, Zeit, Uhrzeit, Zone, Zeitzone"</string>
@@ -2000,7 +2000,7 @@
     <string name="lockpassword_confirm_your_password_header_frp" msgid="7932240547542564033">"Passwort bestätigen"</string>
     <string name="lockpassword_remote_validation_header" msgid="4992647285784962073">"Identität bestätigen"</string>
     <string name="lockpassword_remote_validation_pattern_details" msgid="8348747138206521324">"Gib das Muster deines anderen Geräts ein, um unter anderem dein Google-Konto und deine Einstellungen zu übertragen. Dein Muster wird verschlüsselt."</string>
-    <string name="lockpassword_remote_validation_pin_details" msgid="174386531179588449">"Gib die PIN deines anderen Geräts ein, um unter anderem dein Google-Konto und deine Einstellungen zu übertragen. Deine PIN wird verschlüsselt."</string>
+    <string name="lockpassword_remote_validation_pin_details" msgid="174386531179588449">"Gib die PIN für dein anderes Gerät ein, um Google-Konten, Einstellungen und mehr zu übertragen. Deine PIN wird verschlüsselt."</string>
     <string name="lockpassword_remote_validation_password_details" msgid="2015394005797749659">"Gib das Passwort deines anderen Geräts ein, um unter anderem dein Google-Konto und deine Einstellungen zu übertragen. Dein Passwort wird verschlüsselt."</string>
     <string name="lockpassword_remote_validation_set_pattern_as_screenlock" msgid="8904754912508423524">"Dasselbe Muster zum Entsperren dieses Geräts verwenden"</string>
     <string name="lockpassword_remote_validation_set_pin_as_screenlock" msgid="5342076966047671535">"Dieselbe PIN zum Entsperren dieses Geräts verwenden"</string>
@@ -2648,7 +2648,7 @@
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"Schnelleinstellungen"</string>
     <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"Lautstärketasten"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"Lautstärketasten"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_hardware" msgid="1341248971498381886">"Halte beide Lautstärketasten gedrückt"</string>
+    <string name="accessibility_shortcut_edit_dialog_summary_hardware" msgid="1341248971498381886">"Beide Lautstärketasten gedrückt halten"</string>
     <string name="accessibility_shortcut_edit_screen_title_triple_tap" msgid="3314488747597058942">"3-mal tippen"</string>
     <string name="accessibility_shortcut_edit_screen_summary_triple_tap" msgid="387169602299548488">"Tippe schnell dreimal hintereinander auf den Bildschirm. Dadurch kann dein Gerät langsamer werden."</string>
     <string name="accessibility_shortcut_triple_tap_keyword" msgid="5359347130888464334">"3-mal tippen"</string>
@@ -3294,7 +3294,7 @@
     <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"Chiffre: <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nÜberprüfung: <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
     <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"–"</string>
     <string name="cellular_security_timeline_title" msgid="2151423696647708074">"Zeitachse für Netzwerksicherheit"</string>
-    <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"Sicherheitsereignisse in deinen Mobilfunknetzverbindungen erkannt."</string>
+    <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"Es wurden Sicherheitsereignisse in deinen Mobilfunknetzverbindungen erkannt."</string>
     <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"Alle SIMs"</string>
     <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"Verdächtige IMSI-Erfassung"</string>
     <string name="cellular_identifier_suspicious_imei_recording" msgid="155712119534717949">"Verdächtige IMEI-Erfassung"</string>
@@ -4128,9 +4128,9 @@
     <string name="sound_work_settings" msgid="752627453846309092">"Töne für Arbeitsprofil"</string>
     <string name="work_use_personal_sounds_title" msgid="7729428677919173609">"Töne des privaten Profils verwenden"</string>
     <string name="work_use_personal_sounds_summary" msgid="608061627969077231">"Dieselben Töne verwenden wie beim privaten Profil"</string>
-    <string name="work_ringtone_title" msgid="4810802758746102589">"Klingelton für Arbeitsprofil"</string>
+    <string name="work_ringtone_title" msgid="4810802758746102589">"Ton für Arbeitsprofil"</string>
     <string name="work_notification_ringtone_title" msgid="2955312017013255515">"Standard-Benachrichtigungston für Arbeitsprofil"</string>
-    <string name="work_alarm_ringtone_title" msgid="3369293796769537392">"Standard-Weckton für Arbeitsprofil"</string>
+    <string name="work_alarm_ringtone_title" msgid="3369293796769537392">"Weckton für Arbeitsprofil"</string>
     <string name="work_sound_same_as_personal" msgid="1836913235401642334">"Derselbe wie beim privaten Profil"</string>
     <string name="work_sync_dialog_title" msgid="7810248132303515469">"Töne des privaten Profils verwenden?"</string>
     <string name="work_sync_dialog_yes" msgid="5785488304957707534">"Bestätigen"</string>
@@ -4163,7 +4163,7 @@
     <string name="history_toggled_on_summary" msgid="9034278971358282728">"Hier findest du aktuelle und zurückgestellte Benachrichtigungen"</string>
     <string name="notification_history_view_settings" msgid="5269317798670449002">"Benachrichtigungseinstellungen anzeigen"</string>
     <string name="notification_history_open_notification" msgid="2655071846911258371">"Benachrichtigung öffnen"</string>
-    <string name="snooze_options_title" msgid="2109795569568344617">"Pausieren von Benachrichtigungen zulassen"</string>
+    <string name="snooze_options_title" msgid="2109795569568344617">"Zurückstellen von Benachrichtigungen zulassen"</string>
     <string name="notification_badging_title" msgid="5469616894819568917">"Benachrich­ti­gungs­punkt auf App-Symbol"</string>
     <string name="notification_bundles" msgid="496852738958148317">"Benachrichtigungs­-Manager"</string>
     <string name="notification_bundle_promotions_summary" msgid="3196830882575438887">"Angebote, neue Funktionen und mehr"</string>
@@ -4226,7 +4226,7 @@
     <string name="bubbles_feature_disabled_dialog_text" msgid="5275666953364031055">"Wenn du die Bubbles für diese App aktivierst, wird die Funktion auch auf deinem Gerät aktiviert.\n\nDies wirkt sich auch auf andere Apps oder Unterhaltungen aus, die als Bubble erscheinen können."</string>
     <string name="bubbles_feature_disabled_button_approve" msgid="2042628067101419871">"Aktivieren"</string>
     <string name="bubbles_feature_disabled_button_cancel" msgid="8963409459448350600">"Abbrechen"</string>
-    <string name="notifications_bubble_setting_on_summary" msgid="4641572377430901196">"An / Unterhaltungen können als unverankerte Symbole angezeigt werden"</string>
+    <string name="notifications_bubble_setting_on_summary" msgid="4641572377430901196">"An – Unterhaltungen können als unverankerte Symbole angezeigt werden"</string>
     <string name="notifications_bubble_setting_title" msgid="8287649393774855268">"Zulassen, dass Apps Bubbles anzeigen"</string>
     <string name="notifications_bubble_setting_description" msgid="7336770088735025981">"Einige Unterhaltungen erscheinen als unverankerte Symbole über anderen Apps"</string>
     <string name="bubble_app_setting_all" msgid="312524752846978277">"Alle Unterhaltungen können als Bubble erscheinen"</string>
@@ -4320,7 +4320,7 @@
     <string name="notifications_sent_daily" msgid="10274479224185437">"{count,plural, =1{Etwa # Benachrichtigung pro Tag}other{Etwa # Benachrichtigungen pro Tag}}"</string>
     <string name="notifications_sent_weekly" msgid="7895656213187555346">"{count,plural, =1{Etwa # Benachrichtigung pro Woche}other{Etwa # Benachrichtigungen pro Woche}}"</string>
     <string name="notifications_sent_never" msgid="9081278709126812062">"Nie"</string>
-    <string name="manage_notification_access_title" msgid="4154723216570646451">"Benachrichtigungen lesen, beantworten &amp; verwalten"</string>
+    <string name="manage_notification_access_title" msgid="4154723216570646451">"Benachrichtigungen lesen, beantworten und verwalten"</string>
     <string name="manage_notification_access_summary" msgid="2907135226478903997">"Festlegen, welche Apps und Geräte Benachrichtigungen lesen dürfen"</string>
     <string name="work_profile_notification_access_blocked_summary" msgid="8643809206612366067">"Zugriff auf Arbeitsprofil-Benachrichtigungen ist blockiert"</string>
     <string name="notification_assistant_title" msgid="5889201903272393099">"Erweiterte Benachrichtigungen"</string>
@@ -4367,7 +4367,7 @@
     <string name="notification_app_level_bundle_title" msgid="2154075763770894707">"Benachrichtigungs­-Manager"</string>
     <string name="notification_app_level_bundle_subtext" msgid="8652218688050450291">"Benachrichtigungen mit niedriger Priorität bündeln und stummschalten"</string>
     <string name="notification_bundle_manage_excluded_apps_title" msgid="6825808714530730009">"Apps für den Benachrichtigungs­-Manager verwalten"</string>
-    <string name="notification_bundle_expansion_category_title" msgid="3539828718885113409">"Set-Maximierung"</string>
+    <string name="notification_bundle_expansion_category_title" msgid="3539828718885113409">"Bundle-Maximierung"</string>
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"Automatisch"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"Immer maximieren"</string>
     <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"Nie maximieren"</string>
@@ -4410,7 +4410,7 @@
     <string name="manage_zen_modes_access_title" msgid="2520680004915648824">"Zugriff auf Modi"</string>
     <string name="zen_modes_access_detail_switch" msgid="4060429747631111299">"Zugriff auf Modi erlauben"</string>
     <string name="zen_modes_access_empty_text" msgid="8750927923904377110">"Keine installierte App hat Zugriff auf Modi angefordert"</string>
-    <string name="app_notifications_off_desc" msgid="2484843759466874201">"Von dieser App sind keine Benachrichtigungen zugelassen"</string>
+    <string name="app_notifications_off_desc" msgid="2484843759466874201">"Du hast keine Benachrichtigungen von dieser App erlaubt"</string>
     <string name="channel_notifications_off_desc" msgid="6202042207121633488">"Gemäß deinen Einstellungen unterbindet Android die Anzeige von Benachrichtigungen dieser Kategorie auf diesem Gerät."</string>
     <string name="channel_group_notifications_off_desc" msgid="9096417708500595424">"Gemäß deinen Einstellungen unterbindet Android die Anzeige von Benachrichtigungen dieser Gruppe auf diesem Gerät."</string>
     <string name="app_notifications_not_send_desc" msgid="5683060986735070528">"Diese App sendet keine Benachrichtigungen"</string>
@@ -4975,7 +4975,7 @@
     <string name="manage_contacts_title" msgid="3597149426290234565">"Kontakte verwalten"</string>
     <string name="keywords_manage_contacts" msgid="646928967965510697">"Kontakte, Personen, Adressbuch"</string>
     <string name="allow_manage_contacts" msgid="3015575000169009697">"Zugriff zum Verwalten aller Kontakte erlauben"</string>
-    <string name="allow_manage_contacts_description" msgid="9072918712533691064">"Du kannst dieser App erlauben, alle Kontakte auf diesem Gerät, einschließlich verbundener Speicherlaufwerke, zu lesen, zu ändern und zu löschen. Diese App kann auch auf Informationen zu deinen verbundenen Personen zugreifen, die von Apps bereitgestellt wurden. Wenn die Berechtigung erteilt wird, kann diese App jederzeit auf Kontakte zugreifen."</string>
+    <string name="allow_manage_contacts_description" msgid="9072918712533691064">"Du kannst dieser App erlauben, alle Kontakte auf diesem Gerät, einschließlich verbundener Speicherlaufwerke, zu lesen, zu ändern und zu löschen. Diese App kann auch auf Informationen zu mit dir verbundenen Personen zugreifen, die von Apps bereitgestellt wurden. Mit dieser Berechtigung kann diese App jederzeit auf deine Kontakte zugreifen."</string>
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Zugriff zum Verwalten aller Dateien zulassen"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Du kannst dieser App erlauben, alle Dateien auf diesem Gerät und auf allen verbundenen Laufwerken zu lesen, zu ändern und zu löschen. Sie kann dann ohne deine explizite Zustimmung auf Dateien zugreifen."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Auf alle Dateien zugreifen"</string>
@@ -5085,7 +5085,7 @@
     <string name="disabled_by_advanced_protection_title" msgid="9051476417559262469">"Vom erweiterten Sicherheitsprogramm eingeschränkt"</string>
     <string name="disabled_by_advanced_protection_setting_is_on_message" msgid="4242986779932956593">"Zu deinem Schutz muss diese Einstellung für das erweiterte Sicherheitsprogramm aktiviert bleiben"</string>
     <string name="disabled_by_advanced_protection_setting_is_off_message" msgid="7777487013672230696">"Zu deinem Schutz muss diese Einstellung für das erweiterte Sicherheitsprogramm deaktiviert bleiben"</string>
-    <string name="disabled_by_advanced_protection_action_message" msgid="7164789633582857150">"Diese Aktion wird von der erweiterten Sicherheit verhindert, um dich zu schützen"</string>
+    <string name="disabled_by_advanced_protection_action_message" msgid="7164789633582857150">"Zu deinem Schutz wird diese Aktion vom erweiterten Sicherheitsprogramm verhindert"</string>
     <string name="disabled_by_advanced_protection_help_button_title" msgid="6539346613660731777">"Einstellungen"</string>
     <string name="wifi_autojoin_disabled_title" msgid="2367026291219253993">"Automatische Verbindung wird nicht empfohlen"</string>
     <string name="wifi_autojoin_disabled_body" msgid="4209632501961503789">"Zum Schutz deines Geräts empfiehlt das erweiterte Sicherheitsprogramm, keine automatische Verbindung zu solchen ungesicherten Netzwerken herzustellen."</string>
@@ -5813,7 +5813,7 @@
     <string name="sim_onboarding_primary_sim_msg_no_call" msgid="6029535254047950858">"Du kannst auswählen, welche SIM-Karte standardmäßig für Nachrichten und Daten verwendet wird"</string>
     <string name="primary_sim_title" msgid="2508161011657571566">"Primäre SIM-Karten"</string>
     <string name="primary_sim_calls_title" msgid="4961189133582615685">"Anrufe"</string>
-    <string name="primary_sim_texts_title" msgid="1287584042733097749">"SMS"</string>
+    <string name="primary_sim_texts_title" msgid="1287584042733097749">"Nachrichten"</string>
     <string name="primary_sim_automatic_data_title" msgid="1265528923229642480">"SIM für Daten automatisch wechseln"</string>
     <string name="primary_sim_automatic_data_msg" msgid="1612203837010785203">"Festlegen, dass die für mobile Daten verwendete SIM automatisch gewechselt wird, wenn die andere SIM-Karte bei der aktuellen Abdeckung und Verfügbarkeit besser funktioniert"</string>
     <string name="sim_action_restart_dialog_title" msgid="3507413479633430120">"Neu starten, um zwei SIMs zu verwenden"</string>
@@ -6200,7 +6200,7 @@
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Smartwatch"</string>
     <string name="bluetooth_details_audio_device_type_glasses" msgid="316135771673671523">"Datenbrillen"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Gerätetyp auswählen"</string>
-    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"Wenn du einen Gerätetyp auswählst, verbessert sich die Audioweiterleitung, wenn mehrere Geräte verbunden sind"</string>
+    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"Durch die Auswahl eines Gerätetyps verbessert sich die Audioweiterleitung, wenn mehrere Geräte verbunden sind"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Ratenbegrenzung für Downloads im Netzwerk"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"Damit kannst du die Ratenbegrenzung für eingehenden Traffic über die Netzwerkbandbreite konfigurieren, die für alle Netzwerke angewendet wird, die eine Internetverbindung zur Verfügung stellen."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"Ratenbegrenzung für Downloads im Netzwerk konfigurieren"</string>
@@ -6310,7 +6310,7 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"Audiofreigabe"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"Audioinhalte freigeben"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"Anrufe und Wecker"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"Wenn du Medien abspielst, kannst du andere mithören lassen. Alle Zuhörer benötigen dazu eigene LE Audio-Kopfhörer."</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"Wenn du Audioinhalte abspielst, kannst du andere mithören lassen. Alle Zuhörer benötigen dazu eigene LE Audio-Kopfhörer."</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"Aktive Mediengeräte"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"Telefongespräche"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"Nur auf <xliff:g id="DEVICE_NAME">%1$s</xliff:g> abspielen"</string>
@@ -6790,12 +6790,12 @@
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"Audiostream beendet"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"Proaktive Unterstützung"</string>
     <string name="personal_context_dashboard_summary" msgid="8688449343344761879">"Personalisierte Vorschläge zum richtigen Zeitpunkt"</string>
-    <string name="personal_context_settings_summary" msgid="9191666604626251274">"Du kannst mit der proaktiven Unterstützung zur richtigen Zeit personalisierte Vorschläge erhalten. Die proaktive Unterstützung kann auf Informationen zugreifen wie:"</string>
+    <string name="personal_context_settings_summary" msgid="9191666604626251274">"Mit der proaktiven Unterstützung kannst du zur richtigen Zeit personalisierte Vorschläge erhalten. Diese Funktion kann z. B. auf folgende Informationen zugreifen:"</string>
     <string name="personal_context_intro_screen_content" msgid="7598453372161761748">"Was du auf deinem Bildschirm siehst"</string>
     <string name="personal_context_intro_notifications" msgid="927803858600066410">"Benachrichtigungen"</string>
     <string name="personal_context_intro_location" msgid="3129592373001452293">"Standort"</string>
     <string name="personal_context_settings_learn_more" msgid="2220394985177163989">"Weitere Informationen zu Funktionen, die die proaktive Unterstützung nutzen"</string>
-    <string name="personal_context_main_switch_title" msgid="8180045818716974016">"Die Proaktive Unterstützung verwenden"</string>
+    <string name="personal_context_main_switch_title" msgid="8180045818716974016">"Proaktive Unterstützung verwenden"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"Das Gerät muss proaktive Unterstützung unterstützen"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"Die proaktive Unterstützung ist auf diesem Gerät nicht verfügbar"</string>
     <string name="personal_context_app_inclusion_title" msgid="3322663249668785785">"App-Inhalte für Vorschläge verwenden"</string>

@@ -4367,7 +4367,7 @@
     <string name="notification_app_level_bundle_title" msgid="2154075763770894707">"Pengatur notifikasi"</string>
     <string name="notification_app_level_bundle_subtext" msgid="8652218688050450291">"Gabungkan dan senyapkan notifikasi dengan prioritas yang lebih rendah"</string>
     <string name="notification_bundle_manage_excluded_apps_title" msgid="6825808714530730009">"Kelola aplikasi untuk pengatur notifikasi"</string>
-    <string name="notification_bundle_expansion_category_title" msgid="3539828718885113409">"Perluasan paket"</string>
+    <string name="notification_bundle_expansion_category_title" msgid="3539828718885113409">"Perluasan gabungan notifikasi"</string>
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"Otomatis"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"Selalu luaskan"</string>
     <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"Jangan pernah luaskan"</string>
@@ -4968,11 +4968,11 @@
     <string name="allow_media_routing_control" msgid="4907036637509360616">"Izinkan aplikasi beralih output media"</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"Izinkan aplikasi ini memilih perangkat terhubung mana yang memutar audio atau video dari aplikasi lain. Jika diizinkan, aplikasi ini dapat mengakses daftar perangkat yang tersedia seperti headphone dan speaker, lalu memilih perangkat output mana yang digunakan untuk melakukan streaming atau transmisi audio atau video."</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"Akses semua file"</string>
-    <string name="manage_assistant_audio_title" msgid="7004031577684565235">"Kelola audio asisten"</string>
+    <string name="manage_assistant_audio_title" msgid="7004031577684565235">"Mengelola audio asisten"</string>
     <string name="keywords_manage_assistant_audio" msgid="560527074921417030">"asisten, llm"</string>
     <string name="allow_manage_assistant_audio" msgid="3206584003951861888">"Izinkan pengelolaan audio asisten"</string>
     <string name="allow_manage_assistant_audio_description" msgid="3090517177803003151">"Izinkan aplikasi ini mengelola audio asisten di perangkat ini."</string>
-    <string name="manage_contacts_title" msgid="3597149426290234565">"Kelola kontak"</string>
+    <string name="manage_contacts_title" msgid="3597149426290234565">"Mengelola kontak"</string>
     <string name="keywords_manage_contacts" msgid="646928967965510697">"kontak, orang, buku alamat"</string>
     <string name="allow_manage_contacts" msgid="3015575000169009697">"Izinkan akses untuk mengelola semua kontak"</string>
     <string name="allow_manage_contacts_description" msgid="9072918712533691064">"Izinkan aplikasi ini membaca, mengubah, dan menghapus semua kontak di perangkat ini, termasuk volume penyimpanan yang terhubung. Aplikasi ini juga dapat mengakses informasi tentang orang-orang yang terhubung dengan Anda yang telah disediakan dari berbagai aplikasi. Jika diizinkan, aplikasi ini dapat mengakses kontak kapan saja."</string>
@@ -5032,7 +5032,7 @@
     <string name="app_permission_summary_allowed" msgid="1155115629167757278">"Diizinkan"</string>
     <string name="app_permission_summary_not_allowed" msgid="2673793662439097900">"Tidak diizinkan"</string>
     <string name="keywords_install_other_apps" msgid="563895867658775580">"instal aplikasi dari sumber yang tidak dikenal"</string>
-    <string name="write_settings" msgid="6864794401614425894">"Ubah setelan sistem"</string>
+    <string name="write_settings" msgid="6864794401614425894">"Mengubah setelan sistem"</string>
     <string name="keywords_write_settings" msgid="6908708078855507813">"tulis ubah setelan sistem"</string>
     <string name="filter_install_sources_apps" msgid="6930762738519588431">"Dapat meng-install aplikasi lain"</string>
     <string name="filter_write_settings_apps" msgid="4754994984909024093">"Dapat mengubah setelan sistem"</string>
@@ -5046,7 +5046,7 @@
     <string name="external_source_ask_every_time" msgid="3903100749829747758">"Selalu tanya"</string>
     <string name="in_call_restricted_summary" msgid="714598201326562213">"Setelan ini tidak dapat diubah selama panggilan aktif."</string>
     <string name="install_apps_from_unknown_sources_warning" msgid="8425189713089905714">"Mengizinkan sumber ini menginstal aplikasi dapat mengancam keamanan perangkat dan data Anda."</string>
-    <string name="install_apps" msgid="8377745566047304320">"Instal aplikasi"</string>
+    <string name="install_apps" msgid="8377745566047304320">"Menginstal aplikasi"</string>
     <string name="camera_gesture_title" msgid="5559439253128696180">"Putar dua kali untuk kamera"</string>
     <string name="camera_gesture_desc" msgid="7557645057320805328">"Membuka aplikasi kamera dengan memutar pergelangan tangan dua kali"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"Ukuran tampilan"</string>
@@ -6198,7 +6198,7 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Mobil"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Lainnya"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Smartwatch"</string>
-    <string name="bluetooth_details_audio_device_type_glasses" msgid="316135771673671523">"Kacamata"</string>
+    <string name="bluetooth_details_audio_device_type_glasses" msgid="316135771673671523">"Kacamata pintar"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Pilih jenis perangkat"</string>
     <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"Memilih jenis perangkat membantu mengarahkan audio saat ada beberapa perangkat yang terhubung"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Batas kecepatan download jaringan"</string>
@@ -6310,7 +6310,7 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"Berbagi audio"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"Bagikan audio"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"Panggilan dan alarm"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"Izinkan orang lain mendengarkan media bersama Anda. Pendengar perlu memakai headphone LE Audio sendiri."</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"Izinkan orang lain mendengarkan audio bersama Anda. Pendengar harus menggunakan headphone LE Audio-nya sendiri."</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"Perangkat media yang aktif"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"Audio panggilan"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"Hanya diputar di <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>

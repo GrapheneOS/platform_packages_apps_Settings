@@ -5359,7 +5359,7 @@
     <string name="keywords_button_navigation_settings" msgid="7888812253110553920">"navigacija, gumb početnog zaslona"</string>
     <string name="one_handed_title" msgid="2584414010282746195">"Način rada jednom rukom"</string>
     <string name="one_handed_mode_enabled" msgid="3396864848786359651">"Koristi način rada jednom rukom"</string>
-    <string name="one_handed_mode_shortcut_title" msgid="1847871530184067369">"Prečac za način rada jednom rukom"</string>
+    <string name="one_handed_mode_shortcut_title" msgid="1847871530184067369">"Prečac za način jednom rukom"</string>
     <string name="keywords_one_handed" msgid="969440592493034101">"dostupnost"</string>
     <string name="one_handed_mode_swipe_down_category" msgid="110178629274462484">"Prijeđite prstom prema dolje za"</string>
     <string name="one_handed_mode_use_shortcut_category" msgid="1414714099339147711">"Upotreba prečaca za sljedeće"</string>
@@ -6311,7 +6311,7 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"Zajedničko slušanje"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"Dijeli zvuk"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"Pozivi i alarmi"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"Dopustite korisnicima da s vama slušaju medijske sadržaje. Slušatelji trebaju imati svoje LE Audio slušalice."</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"Dopustite korisnicima da slušaju vaše audiosadržaje zajedno s vama. Slušatelji trebaju imati svoje LE Audio slušalice."</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"Aktivni medijski uređaji"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"Zvuk poziva"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"Reproduciraj samo na uređaju <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>

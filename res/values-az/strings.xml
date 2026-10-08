@@ -393,7 +393,7 @@
     <string name="lock_after_timeout" msgid="8682769000437403444">"Ekran sönəndən sonra kilidlənsin"</string>
     <string name="lock_after_timeout_summary" msgid="4869265514658147304">"Vaxt limiti bitdikdən <xliff:g id="TIMEOUT_STRING">%1$s</xliff:g> sonra"</string>
     <string name="lock_immediately_summary_with_exception" msgid="40819611828339044">"<xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g> tərəfindən kilidsiz saxlanma müddətindən dərhal sonra"</string>
-    <string name="lock_after_timeout_summary_with_exception" msgid="3441806647509073124">"<xliff:g id="TRUST_AGENT_NAME">%2$s</xliff:g> tərəfindən kilidsiz saxlanma müddətindən <xliff:g id="TIMEOUT_STRING">%1$s</xliff:g> sonra"</string>
+    <string name="lock_after_timeout_summary_with_exception" msgid="3441806647509073124">"<xliff:g id="TRUST_AGENT_NAME">%2$s</xliff:g> tərəfindən kilid açıq saxlanıldığı hallar istisna olmaqla, vaxt limitindən <xliff:g id="TIMEOUT_STRING">%1$s</xliff:g> sonra"</string>
     <string name="owner_info_settings_title" msgid="3555626140700093017">"Kilid ekranına mətn əlavə edin"</string>
     <string name="owner_info_settings_summary" msgid="347238313388083297">"Heç biri"</string>
     <string name="owner_info_settings_edit_text_hint" msgid="841926875876050274">"Məs., İlkin Santak."</string>
@@ -494,7 +494,7 @@
     <string name="security_settings_fingerprint_v2_enroll_introduction_message_setup" msgid="6255210343107484206">"Tətbiqlərə daxil olmaq və ya alışı təsdiqləmək kimi hallarda bu ikonanı gördükdə kimlik doğrulaması üçün barmaq izinizi istifadə edin"</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_title_1" msgid="4360262371633254407">"Unutmayın"</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_title_2" msgid="2580899232734177771">"İşləmə qaydası"</string>
-    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_2" msgid="5909924864816776516">"Barmaq izi ilə kiliddən çıxarma sizi doğrulamaq üçün barmaq izinizin unikal modelini yaradır. Ayarlama zamanı bu barmaq izi modelini yaratmaq üçün müxtəlif bucaqlardan barmaq izinizin şəkillərini çəkəcəksiniz."</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_2" msgid="5909924864816776516">"Barmaqla Kiliddən Açma kimliyinizi doğrulamaq üçün barmaq izinizin unikal modelini yaradır. Ayarlama zamanı bu barmaq izi modelini yaratmaq üçün müxtəlif bucaqlardan barmaq izinizin şəkillərini çəkəcəksiniz."</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_2" msgid="3493356605815124807">"Barmaq izi ilə kiliddən çıxarma övladınızı doğrulamaq üçün onun barmaq izinin unikal modelini yaradır. Ayarlama zamanı bu barmaq izi modelini yaratmaq üçün , müxtəlif bucaqlardan barmaq izinin şəkillərini çəkəcək."</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_6" msgid="5314031490467481499">"Ən yaxşı nəticələr üçün \"Google üçün hazırlanıb\" sertifikatlı ekran qoruyucusu istifadə edin. Digər ekran qoruyucuları ilə barmaq iziniz işləməyə bilər."</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_6" msgid="3563942520716110478">"Ən yaxşı nəticələr üçün \"Google üçün hazırlanıb\" sertifikatlı ekran qoruyucusu istifadə edin. Digər ekran qoruyucuları ilə uşağınızın barmaq izi işləməyə bilər."</string>
@@ -663,12 +663,12 @@
     <string name="security_advanced_settings_no_work_profile_settings_summary" msgid="345336447137417638">"Şifrələmə, giriş məlumatları və s."</string>
     <string name="security_advanced_settings_keywords" msgid="5294945170370974974">"təhlükəsizlik, digər təhlükəsizlik ayarları, digər ayarlar, qabaqcıl təhlükəsizlik ayarları"</string>
     <string name="privacy_advanced_settings" msgid="8828215456566937719">"Digər məxfilik ayarları"</string>
-    <string name="more_security_privacy_settings" msgid="123465614090328851">"Güvənlik və məxfilik ayarlarının ardı"</string>
+    <string name="more_security_privacy_settings" msgid="123465614090328851">"Digər güvənlik və məxfilik ayarları"</string>
     <string name="security_header" msgid="961514795852103424">"Təhlükəsizlik"</string>
     <string name="privacy_header" msgid="5526002421324257007">"Məxfilik"</string>
     <string name="work_profile_category_header" msgid="85707750968948517">"İş profili"</string>
     <string name="private_space_title" msgid="1752064212078238723">"Məxfi sahə"</string>
-    <string name="private_space_summary" msgid="1889597096023175712">"Cihazı paylaşarkən də tətbiqləri gizlətmək üçün ayrıca sahə yaradın"</string>
+    <string name="private_space_summary" msgid="1889597096023175712">"Cihazı paylaşarkan belə tətbiqləri gizlətmək üçün ayrıca sahə yaradın"</string>
     <string name="private_space_description" msgid="4059594203775816136">"Məxfi tətbiqləri gizlədə və ya kilidləyə biləcəyiniz ayrı yerdə saxlayın"</string>
     <string name="private_space_authentication_precondition" msgid="5819811430104056727">"Şəxsi sahənin yaradılmasına administrator icazə verməlidir və profil yaratma limiti bitməməlidir"</string>
     <string name="private_space_creation_disabled_by_admin" msgid="4460910375294068836">"Şəxsi sahənin yaradılması administrator tərəfindən deaktiv edilib"</string>
@@ -772,9 +772,9 @@
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"Ekran kilidi ayarlayın"</string>
     <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"Güvənliyi artırmaq üçün bu cihazda PIN, model və ya parol ayarlayın."</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"Güvənliyi artırmaq üçün bu cihazda PIN və ya parol ayarlayın."</string>
-    <string name="no_screen_lock_issue_summary_elevated_severity" msgid="4775569698091040766">"Təhlükəsizliyiniz üçün bu cihazda PIN, model və ya parol ayarlayın."</string>
+    <string name="no_screen_lock_issue_summary_elevated_severity" msgid="4775569698091040766">"Təhlükəsizliyiniz üçün bu cihazda PIN, qrafik açar və ya parol ayarlayın."</string>
     <string name="no_screen_lock_issue_summary_without_pattern_elevated_severity" msgid="1786566736418654172">"Təhlükəsizliyiniz üçün bu cihazda PIN və ya parol ayarlayın."</string>
-    <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"Ekran kilidi quraşdırın"</string>
+    <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"Ekran kilidi ayarlayın"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"Ekran kilidi quraşdırın"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"Güvənliyi artırmaq üçün bu cihazda PIN, model və ya parol ayarlayın."</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"Güvənliyi artırmaq üçün bu cihazda PIN və ya parol ayarlayın."</string>
@@ -822,7 +822,7 @@
     <string name="unlock_set_unlock_off_title" msgid="2831957685685921667">"Heç biri"</string>
     <string name="unlock_set_unlock_none_title" msgid="2844029875174409728">"Sürüşdürmə"</string>
     <string name="unlock_set_unlock_pattern_title" msgid="8224895208452995332">"Qrafik açar"</string>
-    <string name="unlock_set_unlock_pin_title" msgid="5283636759362880407">"PİN"</string>
+    <string name="unlock_set_unlock_pin_title" msgid="5283636759362880407">"PIN"</string>
     <string name="unlock_set_unlock_password_title" msgid="2559842616268607041">"Parol"</string>
     <string name="unlock_set_do_later_title" msgid="6565575303676064364">"İndi yox"</string>
     <string name="current_screen_lock" msgid="1367883977261098017">"Cari ekran kilidi"</string>
@@ -841,7 +841,7 @@
     <string name="unlock_set_unlock_mode_off_new_without_pattern" msgid="1848366515765800557">"PIN, parol əlavə edin və ya sürüşdürün"</string>
     <string name="unlock_set_unlock_mode_none" msgid="5596049938457028214">"Sürüşdürmə"</string>
     <string name="unlock_set_unlock_mode_pattern" msgid="1926480143883094896">"Qrafik açar"</string>
-    <string name="unlock_set_unlock_mode_pin" msgid="9028659554829888373">"PİN"</string>
+    <string name="unlock_set_unlock_mode_pin" msgid="9028659554829888373">"PIN"</string>
     <string name="unlock_set_unlock_mode_password" msgid="8810609692771987513">"Parol"</string>
     <string name="unlock_disable_frp_warning_title" msgid="3046246176796242924">"Ekran kilidi silinsin?"</string>
     <string name="unlock_disable_warning_content_screen_lock" msgid="8534589430106176774">"Ekran kilidini silsəniz, başqaları datanıza daha asan daxil ola bilər.\n\nİdentifikasiya tələb edən funksiya və tətbiqlər düzgün işləməyə bilər. Bunlara oğurluqdan qoruma, pulqabınız və ya kontaktsız ödəmə daxil ola bilər."</string>
@@ -882,7 +882,7 @@
     <string name="lockpassword_password_too_short" msgid="1938086368137797700">"{count,plural, =1{Ən azı # simvol olmalıdır}other{Ən azı # simvol olmalıdır}}"</string>
     <string name="lockpassword_password_too_short_all_numeric" msgid="4301294924022401502">"{count,plural, =1{Yalnız rəqəmlərdən istifadə edirsinizsə, ən azı 1 rəqəm olmalıdır}other{Yalnız rəqəmlərdən istifadə edirsinizsə, ən azı # rəqəm olmalıdır}}"</string>
     <string name="lockpassword_pin_too_short" msgid="8910105226463085689">"{count,plural, =1{PIN ən azı # rəqəmdən ibarət olmalıdır}other{PIN ən azı # rəqəmdən ibarət olmalıdır}}"</string>
-    <string name="lockpassword_pin_too_short_autoConfirm_extra_message" msgid="3271351502900762571">"{count,plural, =1{PİN kod ən azı # rəqəmdən ibarət olmalıdır, lakin əlavə təhlükəsizlik üçün {minAutoConfirmLen} rəqəmli PİN kod tövsiyə edilir}other{PİN kod ən azı # rəqəmdən ibarət olmalıdır, lakin əlavə təhlükəsizlik üçün {minAutoConfirmLen} rəqəmli PİN kod tövsiyə edilir}}"</string>
+    <string name="lockpassword_pin_too_short_autoConfirm_extra_message" msgid="3271351502900762571">"{count,plural, =1{PIN ən azı # rəqəmdən ibarət olmalıdır, lakin əlavə təhlükəsizlik üçün {minAutoConfirmLen} rəqəmli PIN tövsiyə edilir}other{PIN ən azı # rəqəmdən ibarət olmalıdır, lakin əlavə təhlükəsizlik üçün {minAutoConfirmLen} rəqəmli PIN tövsiyə edilir}}"</string>
     <string name="lockpassword_password_too_long" msgid="1940345313260498308">"{count,plural, =1{# simvoldan az olmalıdır}other{# simvoldan az olmalıdır}}"</string>
     <string name="lockpassword_pin_too_long" msgid="1678212054564388576">"{count,plural, =1{# rəqəmdən az olmalıdır}other{# rəqəmdən az olmalıdır}}"</string>
     <string name="lockpassword_pin_recently_used" msgid="6650277060998923465">"Cihaz admini son vaxtlardakı PIN kodu istifadə etməyə icazə vermir"</string>
@@ -933,7 +933,7 @@
     <string name="bluetooth_connecting_error_message" msgid="3941893154784152112">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> cihazına qoşula bilmədi."</string>
     <string name="bluetooth_preference_found_media_devices" msgid="830061195998352840">"Əlçatan cihazlar"</string>
     <string name="bluetooth_device_context_connect" msgid="4913860372216815855">"Qoşulsun"</string>
-    <string name="bluetooth_device_context_disconnect" msgid="4464167389972513232">"Ayrılın"</string>
+    <string name="bluetooth_device_context_disconnect" msgid="4464167389972513232">"Ayırın"</string>
     <string name="bluetooth_device_context_pair_connect" msgid="2406032703622371826">"cütləndirin və əlaqə yaradın"</string>
     <string name="bluetooth_connecting" msgid="5315496594905010438">"Əlaqələndirilir"</string>
     <string name="bluetooth_disconnecting" msgid="1643422701532873735">"Əlaqə kəsilir"</string>
@@ -961,7 +961,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"Əlaqəni silin"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"Tətbiq ayrılsın?"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"<xliff:g id="APP_NAME">%1$s</xliff:g> tətbiqi artıq <xliff:g id="DEVICE_NAME">%2$s</xliff:g> cihazınıza qoşulmayacaq"</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"Audio paylaşma, Auracast və minimum gecikməli oyun üçün dəstək"</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"Audio paylaşımı, Auracast və minimum gecikməli oyun üçün dəstək"</string>
     <string name="device_details_battery" msgid="5466987755790847884">"Batareya"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"Batareya, şarj edilir"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> cihazını birləşdirmə rejiminə keçirin və yenidən qoşulmağa cəhd edin.\n\nBu cihaz yaxınlıqda olmasa, nəsə etməyə ehtiyac yoxdur."</string>
@@ -1471,7 +1471,7 @@
     <string name="dark_ui_activation_on_auto" msgid="4824339634784765049">"Gün çıxanadək aktiv olsun"</string>
     <string name="dark_ui_activation_off_auto" msgid="9136717444658505208">"Gün batanadək deaktiv olsun"</string>
     <string name="dark_ui_title" msgid="3373976268671557416">"Qaranlıq rejim"</string>
-    <string name="dark_ui_auto_mode_title" msgid="9027528859262295099">"Rejim"</string>
+    <string name="dark_ui_auto_mode_title" msgid="9027528859262295099">"Cədvəl"</string>
     <string name="dark_ui_auto_mode_never" msgid="3980412582267787662">"Yoxdur"</string>
     <string name="dark_ui_auto_mode_auto" msgid="6658909029498623375">"Gün çıxandan batanadək"</string>
     <string name="dark_ui_auto_mode_custom" msgid="3800138185265182170">"Seçilmiş vaxtda aktiv"</string>
@@ -2037,8 +2037,8 @@
     <string name="lockpattern_settings_enhanced_pin_privacy_summary" msgid="8639588868341114740">"PIN daxil edərkən animasiyaları deaktiv edin"</string>
     <string name="lockpattern_settings_enable_visible_pattern_title_profile" msgid="5138189101808127489">"Qrafik açar görünsün"</string>
     <string name="lockpattern_settings_enable_tactile_feedback_title" msgid="2273374883831956787">"Basarkən vibrasiya etdir"</string>
-    <string name="lockpattern_settings_enable_power_button_instantly_locks" msgid="1638619728773344099">"Qidalanma düyməsi ilə kilidlənsin"</string>
-    <string name="lockpattern_settings_power_button_instantly_locks_summary" msgid="2202430156268094229">"<xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g> tərəfindən kilidsiz saxlanma müddətindən dərhal sonra"</string>
+    <string name="lockpattern_settings_enable_power_button_instantly_locks" msgid="1638619728773344099">"Enerji düyməsi kilidləsin"</string>
+    <string name="lockpattern_settings_power_button_instantly_locks_summary" msgid="2202430156268094229">"<xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g> tərəfindən kilid açıq saxlanıldığı hallar istisna olmaqla"</string>
     <string name="lockpattern_settings_choose_lock_pattern" msgid="2193588309557281466">"Kilidi açmaq modeli ayarlayın"</string>
     <string name="lockpattern_settings_change_lock_pattern" msgid="7614155083815661347">"Kilidi açma modelini dəyişin"</string>
     <string name="lockpattern_settings_help_how_to_record" msgid="2093801939046625774">"Kilid modeli necə çəkilsin"</string>
@@ -2269,7 +2269,7 @@
     <string name="mouse_scrolling_speed_make_slower_description" msgid="349335653732016736">"Sürüşdürməni daha yavaş edin"</string>
     <string name="mouse_pointer_speed_make_faster_desc" msgid="7764518379488092305">"Kursoru sürətləndirin"</string>
     <string name="mouse_pointer_speed_make_slower_desc" msgid="5833674987434163839">"Kursoru yavaşladın"</string>
-    <string name="mouse_swap_primary_button" msgid="4798006242525441304">"Əsas maus düyməsini çəkin"</string>
+    <string name="mouse_swap_primary_button" msgid="4798006242525441304">"Əsas maus düyməsini dəyişin"</string>
     <string name="mouse_swap_primary_button_summary" msgid="3276638019321067902">"Mausun sol düyməsini sağ kimi istifadə edin"</string>
     <string name="mouse_pointer_acceleration" msgid="388336576055293329">"Kursor sürətləndirmə"</string>
     <string name="mouse_pointer_acceleration_summary" msgid="6954407061360045792">"Mausu daha sürətli hərəkət etdirmək kursoru daha irəli aparacaq"</string>
@@ -2423,7 +2423,7 @@
     <string name="keyboard_layout_picker_category_title" msgid="2312103369489003202">"Düzənlər"</string>
     <string name="user_dict_settings_title" msgid="680410651924276991">"Şəxsi lüğət"</string>
     <string name="user_dict_settings_for_work_title" msgid="1245315720684961770">"İş üçün şəxsi lüğət"</string>
-    <string name="user_dict_settings_summary" msgid="4939694372338975081">"Orfoqrafiya yoxlayan kimi tətbiqlərdə istifadə ediləcək sözlər əlavə edin"</string>
+    <string name="user_dict_settings_summary" msgid="4939694372338975081">"Orfoqrafiya yoxlayıcısı kimi tətbiqlərdə istifadə ediləcək sözlər əlavə edin"</string>
     <string name="user_dict_settings_add_menu_title" msgid="8046882347281382968">"Əlavə edin"</string>
     <string name="user_dict_settings_add_dialog_title" msgid="3485845465134083084">"Lüğətə əlavə edin"</string>
     <string name="user_dict_settings_add_screen_title" msgid="1866408024073475379">"İfadə"</string>
@@ -2492,7 +2492,7 @@
     <string name="color_contrast_about_title" msgid="5939566801408667867">"Rəng kontrastı haqqında"</string>
     <string name="accessibility_turn_screen_darker_title" msgid="5986223133285858349">"Ekranı qaraldın"</string>
     <string name="interaction_control_category_title" msgid="2696474616743882372">"Qarşılıqlı əlaqə nəzarəti"</string>
-    <string name="accessibility_tap_assistance_title" msgid="1058913033421048284">"Zamanlama üzrə idarə elementləri"</string>
+    <string name="accessibility_tap_assistance_title" msgid="1058913033421048284">"Vaxt nəzarətləri"</string>
     <string name="accessibility_tap_assistance_subtext" msgid="1805279944665087799">"Toxunun və saxlayın əməliyyatı üzrə gecikmə, tədbir görmək vaxtı"</string>
     <string name="accessibility_system_controls_title" msgid="6403287349518987624">"Sistem idarəçiliyi"</string>
     <string name="accessibility_system_controls_subtext" msgid="2722046038429586174">"Naviqasiya rejimi, bir əlli rejim, ekran rotasiyası"</string>
@@ -2639,7 +2639,7 @@
     <string name="accessibility_shortcut_edit_dialog_summary_gesture" msgid="2081123009255579884">"{count,plural, =1{Ekranın aşağısından yuxarı çəkin. Funksiyalar arasında keçid üçün yuxarı çəkib saxlayın.}other{Ekranın aşağısından # barmaqla yuxarı çəkin. Funksiyalar arasında keçid üçün # barmaqla yuxarı çəkib saxlayın.}}"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_software_floating" msgid="4459254227203203324"><annotation id="link">"Digər seçimlər"</annotation></string>
     <string name="footer_learn_more_content_description" msgid="8843798273152131341">"<xliff:g id="SERVICE">%1$s</xliff:g> haqqında ətraflı məlumat"</string>
-    <string name="accessibility_shortcut_edit_dialog_title_quick_settings" msgid="140959604014177304">"Cəld Ayarlar"</string>
+    <string name="accessibility_shortcut_edit_dialog_title_quick_settings" msgid="140959604014177304">"Sürətli Ayarlar"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings" msgid="739883998754165940">"{count,plural, =1{Ekranın yuxarısından aşağı çəkin}other{Ekranın yuxarısından # barmaqla aşağı çəkin}}"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{Ekranın yuxarısından aşağı çəkin. Bu qısayol cihaz quraşdırmasından sonra əlçatan olacaq.}other{Ekranın yuxarısından # barmaqla aşağı çəkin. Bu qısayol cihaz quraşdırmasından sonra əlçatan olacaq.}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9022115060607425597">"Yuxarı sətir düyməsi"</string>
@@ -2700,7 +2700,7 @@
     <string name="accessibility_standard_dark_theme_title" msgid="7755139172613415921">"Standart"</string>
     <string name="accessibility_standard_dark_theme_title_in_search" msgid="3200639364802344024">"Standart tünd tema"</string>
     <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"Cihazınız və tünd temanı dəstəkləyən tətbiqlər üçün tünd temanı aktivləşdirir"</string>
-    <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"Genişləndirildi"</string>
+    <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"Genişləndirilmiş"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"Genişləndirilmiş tünd tema"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_title_in_search" msgid="8550943565595277196">"İndividual tətbiqlər"</string>
     <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"Tünd temanı dəstəkləməyən əksər tətbiqlərə tünd temanı avtomatik tətbiq edərək əlçatanlığı yaxşılaşdırır"</string>
@@ -3631,7 +3631,7 @@
     <string name="user_credential_title" msgid="4686178602575567298">"Kredensial detalları"</string>
     <string name="user_credential_removed" msgid="4087675887725394743">"Etimadnamə silindi: <xliff:g id="CREDENTIAL_NAME">%s</xliff:g>"</string>
     <string name="user_credential_none_installed" msgid="918620912366836994">"İstifadəçi kimlik bilgiləri qurulmayıb"</string>
-    <string name="spellcheckers_settings_title" msgid="2799021700580591443">"Orfoqrafik yoxlama"</string>
+    <string name="spellcheckers_settings_title" msgid="2799021700580591443">"Orfoqrafiya yoxlayıcısı"</string>
     <string name="spellcheckers_settings_for_work_title" msgid="6471603934176062893">"İş üçün orfoqrafiya yoxlayan"</string>
     <string name="current_backup_pw_prompt" msgid="4962276598546381140">"Mövcud tam yedəkləmə parolunuzu bura daxil edin"</string>
     <string name="new_backup_pw_prompt" msgid="4884439230209419503">"Burada tam yedəkləmə etmək üçün yeni parol daxil edin"</string>
@@ -3691,7 +3691,7 @@
     <string name="remove_guest_on_exit_keywords" msgid="4961310523576166193">"sil, qonaq, fəaliyyət, sil, data, ziyarətçi, poz"</string>
     <string name="enable_guest_calling" msgid="4620657197834392094">"Qonağa telefon zəngi etmək icazəsi verin"</string>
     <string name="enable_guest_calling_summary" msgid="4748224917641204782">"Zəng tarixçəsi qonaq istifadəçi ilə paylaşılacaq"</string>
-    <string name="user_enable_calling_sms" msgid="8546430559552381324">"Telefon zəngləri &amp; SMS-i aktivləşdir"</string>
+    <string name="user_enable_calling_sms" msgid="8546430559552381324">"Telefon zəngləri və SMS-i aktiv edin"</string>
     <string name="user_grant_admin" msgid="5942118263054572074">"Bu istifadəçini admin edin"</string>
     <string name="user_remove_user" msgid="8468203789739693845">"İstifadəçini silin"</string>
     <string name="user_enable_calling_and_sms_confirm_title" msgid="4041510268838725520">"Telefon zəngləri &amp; SMS aktivləşdirilsin?"</string>
@@ -3825,7 +3825,7 @@
     <string name="network_dashboard_title" msgid="788543070557731240">"Şəbəkə və internet"</string>
     <string name="network_dashboard_summary_no_mobile" msgid="4022575916334910790">"Wi‑Fi, hotspot"</string>
     <string name="connected_devices_dashboard_title" msgid="19868275519754895">"Qoşulmuş cihazlar"</string>
-    <string name="connected_devices_dashboard_default_summary" msgid="7211769956193710397">"Bluetooth, bağlantı"</string>
+    <string name="connected_devices_dashboard_default_summary" msgid="7211769956193710397">"Bluetooth, birləşdirmə"</string>
     <string name="connected_devices_dashboard_desktop_summary" msgid="1469743321159687426">"Yayım, çap, paylaşım, cihazlararası xidmətlər"</string>
     <string name="connected_devices_dashboard_summary" msgid="6927727617078296491">"Bluetooth, sürücülük rejimi, NFC"</string>
     <string name="connected_devices_dashboard_no_nfc_summary" msgid="8424794257586524040">"Bluetooth, sürücülük rejimi"</string>
@@ -4053,7 +4053,7 @@
     <string name="zen_mode_disabled_by_user" msgid="138592173630683253">"Deaktiv"</string>
     <string name="zen_mode_new_title" msgid="4934720193004330740">"Rejim yaradın"</string>
     <string name="zen_mode_new_option_custom" msgid="1060993879440003341">"Fərdi"</string>
-    <string name="zen_mode_action_activate" msgid="4832626715234966484">"İndi yandırın"</string>
+    <string name="zen_mode_action_activate" msgid="4832626715234966484">"İndi aktiv edin"</string>
     <string name="zen_mode_action_deactivate" msgid="5922468877447186921">"Söndürün"</string>
     <string name="zen_mode_enable_switch" msgid="5294656516190730364">"<xliff:g id="MODE">%1$s</xliff:g> rejiminə icazə verin"</string>
     <string name="zen_mode_not_found_text" msgid="692090778655810329">"Rejim tapılmadı"</string>
@@ -4241,7 +4241,7 @@
     <string name="silent_notifications_status_bar" msgid="6113307620588767516">"Status panelində səssiz bildirişləri gizlədin"</string>
     <string name="notification_pulse_title" msgid="8013178454646671529">"Parıltı işığı"</string>
     <string name="lock_screen_notifications_title" msgid="2876323153692406203">"Məxfilik"</string>
-    <string name="lockscreen_bypass_title" msgid="6519964196744088573">"Kilid ekranını adlayın"</string>
+    <string name="lockscreen_bypass_title" msgid="6519964196744088573">"Kilid ekranını ötürün"</string>
     <string name="keywords_lockscreen_bypass" msgid="41035425468915498">"Ekran kilidi, ekrankilidi, keçin, ötürün"</string>
     <string name="locked_work_profile_notification_title" msgid="279367321791301499">"İş profili kilidləndikdə"</string>
     <string name="lock_screen_notif_minimalism" msgid="5556871004042668149">"Kilid ekranı bildirişlərinin minimalizmi"</string>
@@ -4367,7 +4367,7 @@
     <string name="notification_app_level_bundle_title" msgid="2154075763770894707">"Bildiriş düzənləyicisi"</string>
     <string name="notification_app_level_bundle_subtext" msgid="8652218688050450291">"Daha aşağı prioritetli bildirişləri qruplaşdırın və susdurun"</string>
     <string name="notification_bundle_manage_excluded_apps_title" msgid="6825808714530730009">"Bildiriş düzənləyicisi üçün tətbiqləri idarə edin"</string>
-    <string name="notification_bundle_expansion_category_title" msgid="3539828718885113409">"Paketin genişləndirilməsi"</string>
+    <string name="notification_bundle_expansion_category_title" msgid="3539828718885113409">"Qrupun genişləndirilməsi"</string>
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"Avtomatik"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"Həmişə genişləndirin"</string>
     <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"Heç vaxt genişləndirməyin"</string>
@@ -5327,9 +5327,9 @@
     <string name="emergency_settings_preference_title" msgid="6183455153241187148">"Təhlükəsizlik və təcili vəziyyət"</string>
     <string name="emergency_dashboard_summary" msgid="401033951074039302">"Təcili vəziyyət SOS-u, tibbi məlumatlar, xəbərdarlıqlar"</string>
     <string name="edge_to_edge_navigation_title" msgid="714427081306043819">"Jest naviqasiyası"</string>
-    <string name="edge_to_edge_navigation_summary" msgid="818109176611921504">"Ekranın aşağısından yuxarı sürüşdürərək əsas səhifəyə keçin. Tətbiqləri dəyişmək üçün aşağıdan yuxarı sürüşdürüb saxlayın və buraxın. Sol və ya sağ kənardan sürüşdürməklə geri qayıdın."</string>
+    <string name="edge_to_edge_navigation_summary" msgid="818109176611921504">"Ekranın aşağısından yuxarı sürüşdürərək əsas ekrana keçin. Tətbiqləri dəyişmək üçün aşağıdan yuxarı sürüşdürüb saxlayın və buraxın. Sol və ya sağ kənardan sürüşdürməklə geri qayıdın."</string>
     <string name="legacy_navigation_title" msgid="7877402855994423727">"3 düyməli naviqasiya"</string>
-    <string name="legacy_navigation_summary" msgid="5905301067778326433">"\"Geri qayıdın\", \"Əsas səhifə\" və ekranın aşağısındakı düymələrlə tətbiqləri dəyişin."</string>
+    <string name="legacy_navigation_summary" msgid="5905301067778326433">"\"Geri qayıdın\", \"Əsas ekran\" və ekranın aşağısındakı düymələrlə tətbiqləri dəyişin."</string>
     <string name="nav_tutorial_button_description" msgid="7195363082216233970">"Jest naviqasiyası təlimatına başlayın."</string>
     <string name="keywords_system_navigation" msgid="3131782378486554934">"sistem naviqasiyası, 2 düyməli naviqasiya, 3 düyməli naviqasiya, jest naviqasiyası, sürüşdürmə"</string>
     <string name="assistant_gesture_category_title" msgid="2478251256585807920">"Rəqəmsal assistent"</string>
@@ -5679,7 +5679,7 @@
     <string name="carrier_settings_title" msgid="6959295328730560529">"Operator ayarları"</string>
     <string name="cdma_lte_data_service" msgid="6937443423651347345">"Data xidmətini quraşdırın"</string>
     <string name="mobile_data_settings_title" msgid="3927524078598009792">"Mobil data"</string>
-    <string name="mobile_data_settings_summary" msgid="7323978798199919063">"Mobil internetə giriş"</string>
+    <string name="mobile_data_settings_summary" msgid="7323978798199919063">"Dataya mobil şəbəkə vasitəsilə daxil olun"</string>
     <string name="mobile_data_settings_summary_unavailable" msgid="9176513507571883986">"SIM əlçatan deyil"</string>
     <string name="calls_preference" msgid="2166481296066890129">"Zənglərin ayarlanması"</string>
     <string name="sms_preference" msgid="7742964962568219351">"SMS seçimi"</string>
@@ -6186,7 +6186,7 @@
     <string name="reboot_dialog_enable_desktop_mode_on_secondary_display" msgid="1153621881052401924">"Köməkçi displeylərdə sərbəst formalı pəncərələri aktivləşdirmək üçün yenidən yükləmə tələb olunur."</string>
     <string name="reboot_dialog_reboot_now" msgid="235616015988522355">"İndi yenidən başladın"</string>
     <string name="reboot_dialog_reboot_later" msgid="4261717094186904568">"Sonra yeniden başladın"</string>
-    <string name="bluetooth_details_spatial_audio_title" msgid="1368071116994002707">"Uzaysal Audio"</string>
+    <string name="bluetooth_details_spatial_audio_title" msgid="1368071116994002707">"Üçölçülü Audio"</string>
     <string name="bluetooth_details_spatial_audio_summary" msgid="5026859623681482668">"Uyğun mediadan gələn audio daha immersiv olur"</string>
     <string name="bluetooth_details_head_tracking_title" msgid="5416972521040337799">"Baş izləməsi"</string>
     <string name="bluetooth_details_head_tracking_summary" msgid="3942238746595985395">"Daha təbii səslənmək üçün başınızı hərəkət etdirdikcə səs dəyişir"</string>
@@ -6310,7 +6310,7 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"Audio paylaşımı"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"Audio paylaşın"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"Zəng və zəngli saatlar"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"Digərlərinə sizinlə birgə medianızı dinləmək imkanı verin. Dinləyicilərin öz LE Audio qulaqlıqları olmalıdır."</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"Digərlərinə sizinlə birgə audio dinləmək imkanı verin. Dinləyicilərin öz LE Audio qulaqlıqları olmalıdır."</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"Aktiv media cihazları"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"Zəng audiosu"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"Yalnız bu cihazda oxudun: <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
@@ -6563,7 +6563,7 @@
     <string name="identity_check_watch_promo_card_title" msgid="8159072228404620911">"Kimlik yoxlanılması və saat"</string>
     <string name="identity_check_promo_card_watch_summary" msgid="830666785343476988">"Güncəllənmələr:\n"<ul><li>"Saatı əlaqələndirərərək etibarlı olmayan yerdə olarkən tətbiqlərə daxil olmaq üçün biometrik məlumatlardan və ya PIN-dən istifadə edə bilərsiniz"</li>\n<li>"Zaman keçdikcə Kimlik yoxlanılması kimliyinizi doğrulamaq və tətbiqləri təhlükəsiz saxlamaq üçün daha çox yol əlavə edə bilər. "<a href="https://support.google.com/android?p=identity_check">"Nə vaxt və harada qorunduğunuz barədə ətraflı məlumat"</a></li></ul></string>
     <string name="more_security_privacy_category_title" msgid="6107292123094705732">"Digər ayarlar"</string>
-    <string name="more_security_privacy_summary" msgid="8049801531406061219">"Avto doldurma, bildirişlər və s."</string>
+    <string name="more_security_privacy_summary" msgid="8049801531406061219">"Avtodoldurma, bildirişlər və s."</string>
     <string name="privacy_sources_title" msgid="7648842637181479352">"Məxfilik nizamlayıcıları"</string>
     <string name="privacy_sources_summary" msgid="8795612902105833258">"İcazələr, nizamlayıcılar"</string>
     <string name="app_security_subpage_title" msgid="397183486243670441">"Tətbiq təhlükəsizliyi"</string>

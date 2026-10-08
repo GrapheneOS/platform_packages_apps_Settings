@@ -348,7 +348,7 @@
     <string name="roaming_enable" msgid="7845716016861535340">"Kumonekta sa mga serbisyo ng data kapag naka-roaming"</string>
     <string name="roaming_disable" msgid="729512894708689604">"Kumonekta sa mga serbisyo ng data kapag naka-roaming"</string>
     <string name="roaming_warning" msgid="7703647889040229013">"Puwedeng magkaroon ng mga singil sa roaming."</string>
-    <string name="date_time_auto" msgid="1759599045100040686">"Awtomatikong petsa at oras."</string>
+    <string name="date_time_auto" msgid="1759599045100040686">"Awtomatikong petsa at oras"</string>
     <string name="date_time_auto_summary" msgid="8294938565417729698">"Awtomatikong itakda gamit ang iyong network at mga wireless na signal"</string>
     <string name="zone_auto_title" msgid="3520584257065861479">"Awtomatikong time zone"</string>
     <string name="zone_auto_title_summary" msgid="6540356783943375071">"Awtomatikong itakda batay sa mga mobile network na malapit sa iyo"</string>
@@ -461,7 +461,7 @@
     <string name="security_settings_face_settings_require_attention" msgid="4395309855914391104">"I-require na nakadilat"</string>
     <string name="security_settings_face_settings_gaze" msgid="7539766717836085281"></string>
     <string name="security_settings_face_settings_gaze_details" msgid="1234235596091247119"></string>
-    <string name="security_settings_face_settings_require_confirmation" msgid="6603039421004198334">"Palaging humiling ng kumpirmasyon"</string>
+    <string name="security_settings_face_settings_require_confirmation" msgid="6603039421004198334">"Palaging mag-require ng kumpirmasyon"</string>
     <string name="security_settings_face_settings_remove_face_model" msgid="812920481303980846">"I-delete ang face model"</string>
     <string name="security_settings_face_settings_remove_dialog_title" msgid="2899669764446232715">"I-delete ang face model?"</string>
     <string name="security_settings_face_add" msgid="3118249538477856897">"Magdagdag ng mukha"</string>
@@ -494,7 +494,7 @@
     <string name="security_settings_fingerprint_v2_enroll_introduction_message_setup" msgid="6255210343107484206">"Kapag nakita mo ang icon na ito, gamitin ang iyong fingerprint para sa pag-authenticate, halimbawa, kapag nag-sign in ka sa mga app o nag-apruba ka ng pagbili"</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_title_1" msgid="4360262371633254407">"Tandaan"</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_title_2" msgid="2580899232734177771">"Paano ito gumagana"</string>
-    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_2" msgid="5909924864816776516">"Gumagawa ang Pag-unlock Gamit ang Fingerprint ng natatanging modelo ng iyong fingerprint para i-verify na ikaw ito. Para magawa ang modelo ng fingerprint na ito habang nagse-set up, kukuha ka ng mga larawan ng iyong fingerprint mula sa iba\'t ibang posisyon."</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_2" msgid="5909924864816776516">"Gumagawa ang Pag-unlock Gamit ang Fingerprint ng natatanging modelo ng iyong fingerprint para i-verify na ikaw ito. Para magawa ang modelo ng fingerprint na ito habang nagse-set up, kukuha ka ng mga larawan ng fingerprint mo mula sa iba\'t ibang posisyon."</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_2" msgid="3493356605815124807">"Gumagawa ang Pag-unlock Gamit ang Fingerprint ng natatanging modelo ng fingerprint ng iyong anak para i-verify na siya ito. Para magawa ang modelo ng fingerprint na ito habang nagse-set up, kukuha siya ng mga larawan ng kanyang fingerprint mula sa iba\'t ibang posisyon."</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_6" msgid="5314031490467481499">"Para sa pinakamahuhusay na resulta, gumamit ng screen protector na certified ng Made for Google. Posibleng hindi gumana ang iyong fingerprint gamit ang iba pang screen protector."</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_6" msgid="3563942520716110478">"Para sa pinakamahuhusay na resulta, gumamit ng screen protector na certified ng Made for Google. Posibleng hindi gumana ang fingerprint ng iyong anak gamit ang iba pang screen protector."</string>
@@ -722,15 +722,15 @@
     <string name="private_space_cancel_label" msgid="379259667396956886">"Kanselahin"</string>
     <string name="private_space_setup_button_label" msgid="2094882154623560585">"I-set up"</string>
     <string name="private_space_setup_title" msgid="2272968244329821450">"Pribadong space"</string>
-    <string name="private_space_hide_apps_summary" msgid="4418722947376042418">"I-hide o i-lock ang mga pribadong space sa isang hiwalay na space. Gumamit ng nakalaang Google Account para sa karagdagang seguridad."</string>
+    <string name="private_space_hide_apps_summary" msgid="4418722947376042418">"I-hide o i-lock ang mga pribadong app sa isang hiwalay na space. Gumamit ng nakalaang Google Account para sa karagdagang seguridad."</string>
     <string name="private_space_setup_sub_header" msgid="550476876393954356">"Paano ito gumagana"</string>
     <string name="private_space_separate_account_text" msgid="790319706810190320"><b>"Gumawa ng Google Account para sa iyong space"</b>\n"Kung gumagamit ka ng nakalaang account, nakakatulong ito para hindi makita sa labas ng iyong space ang mga naka-sync na file, larawan, at email"</string>
-    <string name="private_space_protected_lock_text" msgid="9123250938334372735"><b>"Magtakda ng lock"</b>\n"I-lock ang iyong space para mapigilan ang ibang taong buksan ito"</string>
+    <string name="private_space_protected_lock_text" msgid="9123250938334372735"><b>"Magtakda ng lock"</b>\n"I-lock ang iyong space para mapigilan ang iba pang tao na buksan ito"</string>
     <string name="private_space_install_apps_text" msgid="8072027796190028830"><b>"Mag-install ng mga app"</b>\n"Mag-install ng mga app na gusto mong panatilihing pribado sa iyong space"</string>
     <string name="private_space_keep_in_mind_text" msgid="7721081172657563800">"Tandaan"</string>
     <string name="private_space_apps_stopped_text" msgid="4034574118911250169"><b>"Hihinto ang mga app kapag na-lock mo ang iyong space"</b>\n"Kapag na-lock mo ang iyong space, hihinto ang mga app sa space mo at hindi ka makakatanggap ng mga notification mula sa mga iyon"</string>
-    <string name="private_space_apps_permission_text" msgid="4416201648436201393">"Hindi naaangkop ang mga pribadong space para sa mga app na kailangang gumana sa background o magpadala ng mga kritikal na notification, tulad ng mga medikal na app. Ito ay dahil hinihinto ang mga notification at aktibidad sa background kapag na-lock ang iyong space.\n\nHindi lalabas sa manager ng pahintulot, privacy dashboard, at iba pang setting ang mga app sa iyong pribadong space kapag na-lock ang pribadong space mo.\n\nHindi puwedeng ilipat sa bagong device ang iyong pribadong space. Kakailanganin mong mag-set up ng ibang pribadong space kung gusto mo itong gamitin sa ibang device.\n\nPosibleng ma-access ng sinumang magkokonekta ng iyong device sa computer o mag-i-install ng mga mapaminsalang app sa device mo ang iyong pribadong space."</string>
-    <string name="private_space_settings_footer_text" msgid="3742468470394835356">"Hindi naaangkop ang mga pribadong space para sa mga app na kailangang gumana sa background o magpadala ng mga kritikal na notification, tulad ng mga medikal na app. Ito ay dahil hinihinto ang mga notification at aktibidad sa background kapag na-lock ang iyong space.\n\nHindi lalabas sa manager ng pahintulot, privacy dashboard, at iba pang setting ang mga app sa iyong pribadong space kapag na-lock ang pribadong space.\n\nHindi puwedeng i-restore sa bagong device ang iyong pribadong space. Kakailanganin mong mag-set up ng ibang space kung gusto mo itong gamitin sa ibang device.\n\nPosibleng ma-access ng sinumang magkokonekta ng iyong device sa computer o mag-i-install ng mga nakakapinsalang app sa device mo ang iyong pribadong space."</string>
+    <string name="private_space_apps_permission_text" msgid="4416201648436201393">"Hindi naaangkop ang mga pribadong space para sa mga app na kailangang gumana sa background o magpadala ng mga kritikal na notification, tulad ng mga medikal na app. Ito ay dahil inihihinto ang mga notification at aktibidad sa background kapag na-lock ang iyong space.\n\nHindi lalabas sa manager ng pahintulot, privacy dashboard, at iba pang setting ang mga app sa iyong pribadong space kapag na-lock ang pribadong space mo.\n\nHindi puwedeng ilipat sa bagong device ang iyong pribadong space. Kakailanganin mong mag-set up ng ibang pribadong space kung gusto mo itong gamitin sa ibang device.\n\nPosibleng ma-access ng sinumang magkokonekta ng iyong device sa computer o mag-i-install ng mga mapaminsalang app sa device mo ang iyong pribadong space."</string>
+    <string name="private_space_settings_footer_text" msgid="3742468470394835356">"Hindi naaangkop ang mga pribadong space para sa mga app na kailangang gumana sa background o magpadala ng mga kritikal na notification, tulad ng mga medikal na app. Ito ay dahil inihihinto ang mga notification at aktibidad sa background kapag na-lock ang iyong space.\n\nHindi lalabas sa manager ng pahintulot, privacy dashboard, at iba pang setting ang mga app sa iyong pribadong space kapag na-lock ang pribadong space.\n\nHindi puwedeng i-restore sa bagong device ang iyong pribadong space. Kakailanganin mong mag-set up ng ibang space kung gusto mo itong gamitin sa ibang device.\n\nPosibleng ma-access ng sinumang magkokonekta ng iyong device sa computer o mag-i-install ng mga nakakapinsalang app sa device mo ang iyong pribadong space."</string>
     <string name="private_space_learn_more_text" msgid="5314198983263277586">"Matuto pa tungkol sa pribadong space"</string>
     <string name="private_space_few_moments_text" msgid="7166883272914424011">"Aabutin ito nang ilang sandali"</string>
     <string name="private_space_setting_up_text" msgid="8458035555212009528">"Sine-set up ang pribadong space…"</string>
@@ -769,12 +769,12 @@
     <string name="fingerprint_last_delete_message_profile_challenge" msgid="4104208067277655068">"Hindi mo magagamit ang iyong fingerprint para i-unlock ang profile mo sa trabaho, magpahintulot ng mga pagbili, o mag-sign in sa mga app para sa trabaho."</string>
     <string name="encryption_settings_title" msgid="2848716008695618360">"Pag-encrypt"</string>
     <string name="encrypted_summary" msgid="545623487587251207">"Naka-encrypt"</string>
-    <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"Magtakda ng lock ng screen"</string>
+    <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"Magtakda ng screen lock"</string>
     <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"Para sa karagdagang seguridad, magtakda ng PIN, pattern, o password para sa device na ito."</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"Para sa karagdagang seguridad, magtakda ng PIN o password para sa device na ito."</string>
     <string name="no_screen_lock_issue_summary_elevated_severity" msgid="4775569698091040766">"Para sa iyong seguridad, magtakda ng PIN, pattern, o password para sa device na ito."</string>
     <string name="no_screen_lock_issue_summary_without_pattern_elevated_severity" msgid="1786566736418654172">"Para sa iyong seguridad, magtakda ng PIN o password para sa device na ito."</string>
-    <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"Magtakda ng lock ng screen"</string>
+    <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"Magtakda ng screen lock"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"Magtakda ng lock ng screen"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"Para sa karagdagang seguridad, magtakda ng PIN, pattern, o password para sa device na ito."</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"Para sa karagdagang seguridad, magtakda ng PIN o password para sa device na ito."</string>
@@ -989,7 +989,7 @@
     <string name="wireless_display_connecting" msgid="4531933093633877521">"Kumokonekta"</string>
     <string name="builtin_display_settings_category" msgid="3441388849060771885">"Built-in na display"</string>
     <string name="builtin_display_settings_universal_cursor_title" msgid="209064877333151313">"Universal cursor"</string>
-    <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"Ilipat ang iyong mouse sa pagitan ng mga display"</string>
+    <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"Itapat ang iyong mouse sa mga display"</string>
     <string name="external_display_use_title" msgid="8198257340836261386">"Gumamit ng external na display"</string>
     <string name="external_display_resolution_settings_title" msgid="2446784716488289268">"Resolution ng display"</string>
     <string name="external_display_resolution_refresh_rate_settings_title" msgid="4331709890849304277">"Resolution at rate ng pag-refresh"</string>
@@ -1647,7 +1647,7 @@
     <string name="baseband_version" msgid="2600182227599835857">"Bersyon ng baseband"</string>
     <string name="kernel_version" msgid="3513538109381366881">"Bersyon ng kernel"</string>
     <string name="build_number" msgid="9009733242117579826">"Numero ng build"</string>
-    <string name="module_version" msgid="1787518340082046658">"Pag-update ng system ng Google Play"</string>
+    <string name="module_version" msgid="1787518340082046658">"Update sa system ng Google Play"</string>
     <string name="battery_info" msgid="7873528123969546728">"Impormasyon ng baterya"</string>
     <string name="device_info_not_available" msgid="4804474466616712326">"Hindi available"</string>
     <string name="storage_settings" msgid="7472188817781592677">"Storage"</string>
@@ -1889,7 +1889,7 @@
     <string name="location_app_level_permissions" msgid="907206607664629759">"Pahintulot sa lokasyon ng app"</string>
     <string name="location_app_permission_summary_location_off" msgid="2711822936853500335">"Naka-off ang lokasyon"</string>
     <string name="location_app_permission_summary_location_on" msgid="7552095451731948984">"{count,plural, =1{# sa {total} app ang may access sa lokasyon}one{# sa {total} app ang may access sa lokasyon}other{# sa {total} na app ang may access sa lokasyon}}"</string>
-    <string name="location_category_recent_location_access" msgid="2558063524482178146">"Kamakailang na-access"</string>
+    <string name="location_category_recent_location_access" msgid="2558063524482178146">"Kamakailang pag-access"</string>
     <string name="location_recent_location_access_see_all" msgid="4203102419355323325">"Tingnan lahat"</string>
     <string name="location_recent_location_access_view_details" msgid="5803264082558504544">"Tingnan ang mga detalye"</string>
     <string name="location_no_recent_apps" msgid="6814206631456177033">"Walang app na humiling ng lokasyon kamakailan"</string>
@@ -2218,7 +2218,7 @@
     <string name="spellchecker_security_warning" msgid="2016059050608271820">"Maaaring magawa ng spell checker na ito na makolekta ang lahat ng tektong iyong tina-type, kabilang ang personal na data katulad ng mga password at mga numero ng credit card. Nagmumula ito sa app na <xliff:g id="SPELLCHECKER_APPLICATION_NAME">%1$s</xliff:g>. Gamitin ang spell checker na ito?"</string>
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"Mga Setting"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"Wika"</string>
-    <string name="ime_switcher_button_in_navbar_title" msgid="7621223403921969001">"Ipakita ang switcher button ng keyboard"</string>
+    <string name="ime_switcher_button_in_navbar_title" msgid="7621223403921969001">"Ipakita ang button ng switcher ng keyboard"</string>
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Payagang ipakita ang button ng switcher ng keyboard sa navigation bar, kapag may piniling field ng input"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"Mga keyboard app"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"Mga setting ng wika at app para sa <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
@@ -2365,7 +2365,7 @@
     <string name="gesture_button_next" msgid="695288092704187356">"Susunod"</string>
     <string name="gesture_button_restart" msgid="1895850891992530133">"I-restart"</string>
     <string name="gesture_button_done" msgid="6387900351203032188">"Tapos na"</string>
-    <string name="action_corner_title" msgid="7411160165577367757">"I-customize ang mga shortcut ng sulok"</string>
+    <string name="action_corner_title" msgid="7411160165577367757">"I-customize ang mga shortcut sa sulok"</string>
     <string name="action_corner_summary" msgid="695618538930535335">"Gumamit ng mga cursor para mag-navigate sa system"</string>
     <string name="action_corner_intro" msgid="2170609118659718140">"Piliin ang mga sumusunod na bahagi para i-customize ang mga shortcut ng sulok"</string>
     <string name="action_corner_bottom_left_title" msgid="2857258272736432174">"Kaliwang sulok sa ibaba"</string>
@@ -2544,15 +2544,15 @@
     <string name="accessibility_magnification_cursor_following_continuous_full_screen" msgid="1591218331856433133">"Tuloy-tuloy na igalaw ang screen habang gumagalaw ang mouse kapag gumagamit ng full-screen na pag-magnify"</string>
     <string name="accessibility_magnification_cursor_following_center_full_screen" msgid="3538627346302616503">"Igalaw ang screen habang pinapanatili ang mouse sa gitna ng screen kapag gumagamit ng full-screen na pag-magnify"</string>
     <string name="accessibility_magnification_cursor_following_edge_full_screen" msgid="1917891800108847319">"Igalaw ang screen kapag napunta ang mouse sa mga gilid ng screen kapag gumagamit ng full-screen na pag-magnify"</string>
-    <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"Sundan ang pagta-type"</string>
+    <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"Sundan ang pag-type"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"Sinusundan ng magnifier ang text habang nagta-type ka"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"Sundan ang focus ng keyboard"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_summary" msgid="2379353603675828805">"Sinusundan ng magnifier ang naka-focus na item habang nagna-navigate ka gamit ang iyong keyboard"</string>
     <string name="accessibility_screen_magnification_nav_ime_title" msgid="8804501318161774285">"I-magnify ang keyboard"</string>
-    <string name="accessibility_screen_magnification_nav_ime_summary" msgid="2102651227079047801">"Mag-zoom in para sa emoji at titik"</string>
+    <string name="accessibility_screen_magnification_nav_ime_summary" msgid="2102651227079047801">"Mag-zoom in sa keyboard para makita ang mga emoji at titik kapag gumagamit ng full-screen na pag-magnify"</string>
     <string name="accessibility_screen_magnification_nav_ime_unavailable_summary" msgid="2248787024685382054">"Unavailable kapag bahagi lang ang na-magnify"</string>
     <string name="accessibility_screen_magnification_always_on_title" msgid="3814297443759580936">"Naka-on habang lumilipat ng app"</string>
-    <string name="accessibility_screen_magnification_always_on_summary" msgid="642275893256862796">"Mananatiling naka-on ang magnifier at magzu-zoom out kapag lumipat ka ng app"</string>
+    <string name="accessibility_screen_magnification_always_on_summary" msgid="642275893256862796">"Mananatiling naka-on ang magnifier at magzu-zoom out ito kapag lumipat ka ng app"</string>
     <string name="accessibility_screen_magnification_always_on_unavailable_summary" msgid="3844732482037416038">"Hindi available habang naka-magnify ang isang bahagi lang ng screen"</string>
     <string name="accessibility_screen_magnification_joystick_title" msgid="1803769708582404964">"Joystick"</string>
     <string name="accessibility_screen_magnification_joystick_summary" msgid="4640300148573982720">"I-activate at galawin ang magnifier gamit ang on-screen na joystick. I-tap at i-hold, pagkatapos ay mag-drag sa joystick para kontrolin ang magnifier. I-tap ang i-drag para galawin ang mismong joystick."</string>
@@ -2636,7 +2636,7 @@
     <string name="accessibility_shortcut_edit_dialog_summary_floating_button" msgid="1178960332248007363">"Piliin ang naka-float na button"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software_by_gesture" msgid="4775049370625630546">"Galaw para sa accessibility"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_software" msgid="8315934725362849788">"I-tap ang button ng accessibility <xliff:g id="ACCESSIBILITY_ICON">%s</xliff:g> sa ibaba ng screen. Para magpalipat-lipat sa mga feature, pindutin nang matagal ang button ng accessibility."</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_gesture" msgid="2081123009255579884">"{count,plural, =1{Mag-swipe pataas mula sa ibaba ng iyong screen. Para magpalipat-lipat ng feature, mag-swipe pataas at i-hold ito.}one{Mag-swipe pataas gamit ang # daliri mula sa ibaba ng iyong screen. Para magpalipat-lipat ng feature, mag-swipe pataas gamit ang # daliri at i-hold ito.}other{Mag-swipe pataas gamit ang # na daliri mula sa ibaba ng iyong screen. Para magpalipat-lipat ng feature, mag-swipe pataas gamit ang # na daliri at i-hold ito.}}"</string>
+    <string name="accessibility_shortcut_edit_dialog_summary_gesture" msgid="2081123009255579884">"{count,plural, =1{Mag-swipe pataas mula sa ibaba ng iyong screen. Para magpalipat-lipat ng feature, mag-swipe pataas at i-hold ito}one{Mag-swipe pataas gamit ang # daliri mula sa ibaba ng iyong screen. Para magpalipat-lipat ng feature, mag-swipe pataas gamit ang # daliri at i-hold ito}other{Mag-swipe pataas gamit ang # na daliri mula sa ibaba ng iyong screen. Para magpalipat-lipat ng feature, mag-swipe pataas gamit ang # na daliri at i-hold ito}}"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_software_floating" msgid="4459254227203203324"><annotation id="link">"Higit pang opsyon"</annotation></string>
     <string name="footer_learn_more_content_description" msgid="8843798273152131341">"Matuto pa tungkol sa <xliff:g id="SERVICE">%1$s</xliff:g>"</string>
     <string name="accessibility_shortcut_edit_dialog_title_quick_settings" msgid="140959604014177304">"Mga Mabilisang Setting"</string>
@@ -3690,8 +3690,8 @@
     <string name="remove_guest_on_exit_dialog_message" msgid="8112409834021851883">"Made-delete na ngayon ang mga app at data mula sa session na ito ng bisita, at made-delete ang lahat ng aktibidad ng bisita sa hinaharap sa tuwing aalis ka ng guest mode"</string>
     <string name="remove_guest_on_exit_keywords" msgid="4961310523576166193">"i-delete, bisita, aktibidad, alisin, data, bumibisita, burahin"</string>
     <string name="enable_guest_calling" msgid="4620657197834392094">"Payagan ang bisita na tumawag"</string>
-    <string name="enable_guest_calling_summary" msgid="4748224917641204782">"Ibabahagi sa bisitang user ang history ng tawag"</string>
-    <string name="user_enable_calling_sms" msgid="8546430559552381324">"I-on ang mga pagtawag sa telepono at SMS"</string>
+    <string name="enable_guest_calling_summary" msgid="4748224917641204782">"Ise-share sa bisitang user ang history ng tawag"</string>
+    <string name="user_enable_calling_sms" msgid="8546430559552381324">"I-on ang mga tawag sa telepono at SMS"</string>
     <string name="user_grant_admin" msgid="5942118263054572074">"Gawing admin ang user na ito"</string>
     <string name="user_remove_user" msgid="8468203789739693845">"I-delete ang user"</string>
     <string name="user_enable_calling_and_sms_confirm_title" msgid="4041510268838725520">"I-on ang mga pagtawag sa telepono at SMS?"</string>
@@ -4128,7 +4128,7 @@
     <string name="sound_work_settings" msgid="752627453846309092">"Mga tunog sa profile sa trabaho"</string>
     <string name="work_use_personal_sounds_title" msgid="7729428677919173609">"Gamitin ang tunog sa personal na profile"</string>
     <string name="work_use_personal_sounds_summary" msgid="608061627969077231">"Gamitin ang mga tunog na ginagamit din sa iyong personal na profile"</string>
-    <string name="work_ringtone_title" msgid="4810802758746102589">"Ring tone ng tel. sa trabaho"</string>
+    <string name="work_ringtone_title" msgid="4810802758746102589">"Ringtone ng work phone"</string>
     <string name="work_notification_ringtone_title" msgid="2955312017013255515">"Default na tunog ng notification para sa trabaho"</string>
     <string name="work_alarm_ringtone_title" msgid="3369293796769537392">"Default na tunog ng alarm para sa trabaho"</string>
     <string name="work_sound_same_as_personal" msgid="1836913235401642334">"Pareho sa personal na profile"</string>
@@ -4217,7 +4217,7 @@
     <string name="notification_system_highlight_no_apps_desc" msgid="7359346763448741067">"Walang app na hindi saklaw ng panuntunang ito"</string>
     <string name="live_notifications" msgid="4650406646292963831">"Mga live na notification"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"Mga live na update"</string>
-    <string name="live_notifications_desc" msgid="6857161077319125625">"Ipakita ang mga nagpapatuloy at time-sensitive na notification sa status bar at lock screen"</string>
+    <string name="live_notifications_desc" msgid="6857161077319125625">"Ipakita ang mga kasalukuyan at time-sensitive na notification sa status bar at lock screen"</string>
     <string name="notification_bubbles_title" msgid="5681506665322329301">"Mga Bubble"</string>
     <string name="bubbles_app_toggle_title" msgid="5319021259954576150">"Mga Bubble"</string>
     <string name="bubbles_conversation_toggle_title" msgid="5225039214083311316">"I-bubble ang pag-uusap na ito"</string>
@@ -4309,7 +4309,7 @@
     <string name="allow_interruption" msgid="5237201780159482716">"Payagan ang mga pagkaantala"</string>
     <string name="allow_interruption_summary" msgid="9044131663518112543">"Hayaan ang app na tumunog, mag-vibrate, at/o mag-pop ng mga notification sa screen"</string>
     <string name="notification_priority_title" msgid="5554834239080425229">"Priyoridad"</string>
-    <string name="notification_channel_summary_priority" msgid="7225362351439076913">"Makikita sa itaas ng seksyon ng pag-uusap, lumalabas bilang floating bubble, ipinapakita sa lock screen ang larawan sa profile"</string>
+    <string name="notification_channel_summary_priority" msgid="7225362351439076913">"Makikita sa itaas ng seksyon ng pag-uusap, lumalabas bilang naka-float na bubble, ipinapakita sa lock screen ang larawan sa profile"</string>
     <string name="convo_not_supported_summary" msgid="4285471045268268048">"Hindi sinusuportahan ng <xliff:g id="APP_NAME">%1$s</xliff:g> ang karamihan ng feature ng pag-uusap. Hindi mo puwedeng itakdang priyoridad ang pag-uusap, at hindi lalabas bilang mga floating bubble ang mga pag-uusap."</string>
     <string name="notification_channel_summary_min" msgid="8823399508450176842">"Sa pull-down shade, i-collapse ang mga notification sa isang linya"</string>
     <string name="notification_channel_summary_low" msgid="5549662596677692000">"Walang tunog o pag-vibrate"</string>
@@ -4363,7 +4363,7 @@
     <string name="notification_bundle_title" msgid="6679586974995981433">"Organizer ng notification"</string>
     <string name="notification_bundle_summary" msgid="8924550009829960969">"I-bundle at i-mute ang mga notification na may mas mababang priyoridad"</string>
     <string name="notification_bundle_main_control_title" msgid="6413211155343788835">"Gamitin ang organizer ng notification"</string>
-    <string name="notification_bundle_description" msgid="4202633316211056848">"Pumili ng mga uri ng notification na gusto mong i-mute at i-bundle para mabawasan ang mga abala.\n\nGumagamit ang organizer ng AI sa iyong device, na kung minsan ay posibleng magkamali. Hindi kailanman ipinapadala sa Google ang iyong mga notification."</string>
+    <string name="notification_bundle_description" msgid="4202633316211056848">"Pumili ng mga uri ng notification na gusto mong i-mute at i-bundle para mabawasan ang mga abala.\n\nGumagamit ang organizer ng AI sa iyong device, na kung minsan ay posibleng magkamali. Hindi kailanman ipinapadala sa Google ang mga notification mo."</string>
     <string name="notification_app_level_bundle_title" msgid="2154075763770894707">"Organizer ng notification"</string>
     <string name="notification_app_level_bundle_subtext" msgid="8652218688050450291">"I-bundle at i-mute ang mga notification na may mas mababang priyoridad"</string>
     <string name="notification_bundle_manage_excluded_apps_title" msgid="6825808714530730009">"Pamahalaan ang mga app para sa organizer ng notification"</string>
@@ -4416,7 +4416,7 @@
     <string name="app_notifications_not_send_desc" msgid="5683060986735070528">"Hindi nagpapadala ang app na ito ng mga notification"</string>
     <string name="app_notification_settings" msgid="2848603567344392693">"Mga setting ng app"</string>
     <string name="notification_channels" msgid="8080872820677975820">"Mga kategorya ng notification"</string>
-    <string name="notification_channels_other" msgid="18159805343647908">"Iba Pa"</string>
+    <string name="notification_channels_other" msgid="18159805343647908">"Iba pa"</string>
     <string name="no_channels" msgid="4716199078612071915">"Walang anumang notification para sa app na ito"</string>
     <string name="no_recent_channels" msgid="5068574296267584043">"Ipakita ang mga hindi ginagamit na kategorya"</string>
     <string name="app_settings_link" msgid="6725453466705333311">"Mga karagdagang setting sa app"</string>
@@ -4968,13 +4968,13 @@
     <string name="allow_media_routing_control" msgid="4907036637509360616">"Payagan ang app na magpalit ng media output"</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"Payagan ang app na ito na pumili kung aling nakakonektang device ang magpe-play ng audio o video mula sa iba pang app. Kung papayagan, magagawa ng app na ito na i-access ang listahan ng mga available na device gaya ng mga headphone at speaker at piliin kung aling output device ang gagamitin para mag-stream o mag-cast ng audio o video."</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"Access sa lahat ng file"</string>
-    <string name="manage_assistant_audio_title" msgid="7004031577684565235">"Pamahalaan ang audio ng assistant"</string>
+    <string name="manage_assistant_audio_title" msgid="7004031577684565235">"I-manage ang assistant audio"</string>
     <string name="keywords_manage_assistant_audio" msgid="560527074921417030">"assistant, llm"</string>
     <string name="allow_manage_assistant_audio" msgid="3206584003951861888">"Payagan ang pamamahala sa audio ng assistant"</string>
     <string name="allow_manage_assistant_audio_description" msgid="3090517177803003151">"Payagan ang app na ito na pamahalaan ang audio ng assistant sa device na ito."</string>
-    <string name="manage_contacts_title" msgid="3597149426290234565">"Pamahalaan ang mga contact"</string>
+    <string name="manage_contacts_title" msgid="3597149426290234565">"I-manage ang contacts"</string>
     <string name="keywords_manage_contacts" msgid="646928967965510697">"mga contact, tao, address book"</string>
-    <string name="allow_manage_contacts" msgid="3015575000169009697">"Magbigay ng access para mapamahalaan ang lahat ng contact"</string>
+    <string name="allow_manage_contacts" msgid="3015575000169009697">"Payagan ang access para pamahalaan ang lahat ng contact"</string>
     <string name="allow_manage_contacts_description" msgid="9072918712533691064">"Payagan ang app na ito na basahin, baguhin, at i-delete ang lahat ng contact sa device na ito, kasama ang mga nauugnay na volume ng storage. Puwede ring i-access ng app na ito ang impormasyon tungkol sa iyong mga nakakonektang tao na ibinigay mula sa mga app. Kung ibibigay, puwedeng i-access ng app na ito ang mga contact anumang oras."</string>
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Payagan para mapamahalaan ang lahat ng file"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Payagan ang app na ito na basahin, baguhin, at i-delete ang lahat ng file sa device na ito o sa anumang nakakonektang storage volume. Kung pagbibigyan ito, puwedeng mag-access ng mga file ang app nang hindi mo nalalaman."</string>
@@ -5046,7 +5046,7 @@
     <string name="external_source_ask_every_time" msgid="3903100749829747758">"Tanungin palagi"</string>
     <string name="in_call_restricted_summary" msgid="714598201326562213">"Hindi mababago ang mga setting na ito habang may aktibong tawag."</string>
     <string name="install_apps_from_unknown_sources_warning" msgid="8425189713089905714">"Posibleng mailagay sa panganib ang iyong device at data kapag pinayagan ang source na ito na mag-install ng mga app."</string>
-    <string name="install_apps" msgid="8377745566047304320">"Mag-install ng mga app"</string>
+    <string name="install_apps" msgid="8377745566047304320">"Mag-install ng app"</string>
     <string name="camera_gesture_title" msgid="5559439253128696180">"Dobleng pag-twist para sa camera"</string>
     <string name="camera_gesture_desc" msgid="7557645057320805328">"Buksan ang camera app sa pamamagitan ng pag-twist sa iyong kamay nang dalawang beses"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"Laki ng display"</string>
@@ -5265,7 +5265,7 @@
     <string name="bluetooth_device_disconnected_state_description" msgid="1974828178422951523">"Nakadiskonekta ang <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
     <string name="bluetooth_connected_multiple_devices_summary" msgid="2294954614327771844">"Nakakonekta sa maraming device"</string>
     <string name="demo_mode" msgid="6566167465451386728">"Demo mode ng System UI"</string>
-    <string name="dark_ui_mode" msgid="898146394425795281">"Madilim na tema"</string>
+    <string name="dark_ui_mode" msgid="898146394425795281">"Dark theme"</string>
     <string name="dark_ui_mode_disabled_summary_dark_theme_on" msgid="4554134480159161533">"Pansamantalang naka-disable dahil sa Pantipid ng Baterya"</string>
     <string name="ambient_camera_summary_battery_saver_on" msgid="1787784892047029560">"Pansamantalang na-disable dahil sa Pantipid ng Baterya"</string>
     <string name="ambient_camera_battery_saver_off" msgid="689825730569761613">"I-off ang pangtipid sa baterya"</string>
@@ -5310,7 +5310,7 @@
     <string name="double_twist_for_camera_mode_summary" msgid="592503740044744951"></string>
     <string name="system_navigation_title" msgid="4890381153527184636">"Navigation mode"</string>
     <string name="update_device_category_title" msgid="6588608879793647296">"I-update ang device"</string>
-    <string name="interaction_category_title" msgid="5712424978503035872">"Pakikipag-ugnayan"</string>
+    <string name="interaction_category_title" msgid="5712424978503035872">"Interaction"</string>
     <string name="automation_intelligence_category_title" msgid="1154006517484412196">"Automation at Intelligence"</string>
     <string name="system_management_category_title" msgid="5405726452116686478">"Pamamahala ng system"</string>
     <string name="manage_data_category_title" msgid="1663320047422544008">"Pamahalaan ang data"</string>
@@ -5359,7 +5359,7 @@
     <string name="keywords_button_navigation_settings" msgid="7888812253110553920">"pag-navigate, button ng home"</string>
     <string name="one_handed_title" msgid="2584414010282746195">"One-hand mode"</string>
     <string name="one_handed_mode_enabled" msgid="3396864848786359651">"Gumamit ng one-hand mode"</string>
-    <string name="one_handed_mode_shortcut_title" msgid="1847871530184067369">"Shortcut sa one-hand mode"</string>
+    <string name="one_handed_mode_shortcut_title" msgid="1847871530184067369">"Shortcut ng one-hand mode"</string>
     <string name="keywords_one_handed" msgid="969440592493034101">"reachability"</string>
     <string name="one_handed_mode_swipe_down_category" msgid="110178629274462484">"Mag-swipe pababa para"</string>
     <string name="one_handed_mode_use_shortcut_category" msgid="1414714099339147711">"Gamitin ang shortcut sa"</string>
@@ -6197,7 +6197,7 @@
     <string name="bluetooth_details_audio_device_type_hearing_aid" msgid="6311786545025321187">"Hearing device"</string>
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Kotse"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Iba pa"</string>
-    <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Panoorin"</string>
+    <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Relo"</string>
     <string name="bluetooth_details_audio_device_type_glasses" msgid="316135771673671523">"Glasses"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Pumili ng uri ng device"</string>
     <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"Nakakatulong ang pagpili ng uri ng device na iruta ang audio kapag maraming device ang nakakonekta"</string>
@@ -6310,7 +6310,7 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"Pag-share ng audio"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"I-share ang audio"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"Mga tawag at alarm"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"Hayaang makinig ang mga tao sa iyong media kasama mo. Kailangan ng mga makikinig ng sarili nilang LE Audio headphones."</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"Hayaang makinig ang mga tao sa iyong audio kasama mo. Kailangan ng mga makikinig ng sarili nilang LE Audio headphones."</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"Mga aktibong media device"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"Audio ng tawag"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"I-play lang sa <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>

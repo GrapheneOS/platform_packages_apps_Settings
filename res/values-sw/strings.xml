@@ -726,7 +726,7 @@
     <string name="private_space_setup_sub_header" msgid="550476876393954356">"Utaratibu wake"</string>
     <string name="private_space_separate_account_text" msgid="790319706810190320"><b>"Fungua Akaunti ya Google ya sehemu yako ya faragha"</b>\n"Ukitumia akaunti maalum, inasaidia kuzuia faili, picha na barua pepe zilizosawazishwa zisionekane nje ya sehemu yako ya faragha"</string>
     <string name="private_space_protected_lock_text" msgid="9123250938334372735"><b>"Weka mipangilio ya kufunga"</b>\n"Funga sehemu yako ili ukomeshe watu wengine wasiifungue"</string>
-    <string name="private_space_install_apps_text" msgid="8072027796190028830"><b>"Weka programu"</b>\n"Weka programu ambazo ungependa ziwe za faragha katika sehemu yako ya faragha"</string>
+    <string name="private_space_install_apps_text" msgid="8072027796190028830"><b>"Sakinisha programu"</b>\n"Sakinisha programu ambazo ungependa ziwe za faragha katika sehemu yako ya faragha"</string>
     <string name="private_space_keep_in_mind_text" msgid="7721081172657563800">"Kumbuka"</string>
     <string name="private_space_apps_stopped_text" msgid="4034574118911250169"><b>"Programu huacha kufanya kazi ukifunga sehemu yako ya faragha"</b>\n"Ukifunga sehemu yako ya faragha, programu zilizo katika sehemu hiyo zitaacha kufanya kazi na hazitakutumia arifa"</string>
     <string name="private_space_apps_permission_text" msgid="4416201648436201393">"Sehemu za faragha hazifai kwa programu zinazohitaji kutumika chinichini au kutuma arifa muhimu, kama vile programu za matibabu. Hii ni kwa sababu arifa na shughuli za chinichini hukomeshwa wakati sehemu yako imefungwa.\n\nProgramu zilizo kwenye sehemu yako ya faragha hazitaonekana kwenye kidhibiti cha ruhusa, dashibodi ya faragha na mipangilio mingine wakati sehemu yako ya faragha imefungwa.\n\nSehemu yako ya faragha haiwezi kuhamishiwa kwenye kifaa kipya. Utahitaji kuweka mipangilio ya sehemu nyingine ya faragha iwapo ungependa kuitumia kwenye kifaa kingine.\n\nYeyote anayeunganisha kifaa chako na kompyuta au anayeweka programu hatari kwenye kifaa chako huenda akafikia sehemu yako ya faragha."</string>
@@ -844,10 +844,10 @@
     <string name="unlock_set_unlock_mode_pin" msgid="9028659554829888373">"PIN"</string>
     <string name="unlock_set_unlock_mode_password" msgid="8810609692771987513">"Nenosiri"</string>
     <string name="unlock_disable_frp_warning_title" msgid="3046246176796242924">"Ungependa kuondoa mbinu ya kufunga skrini?"</string>
-    <string name="unlock_disable_warning_content_screen_lock" msgid="8534589430106176774">"Ukiondoa mbinu ya kufunga skrini, huenda ikawa rahisi kwa wengine kufikia data yako.\n\nHuenda programu na vipengele vinavyohitaji uthibitishaji visifanye kazi ipasavyo. Programu na vipengele hivyo vinaweza kujumuisha ulinzi dhidi ya wizi, pochi yako au kipengele cha kulipa kielektroniki."</string>
-    <string name="unlock_disable_warning_content_face" msgid="9029239202673647070">"Ukiondoa mbinu ya kufunga skrini, kipengele cha Kufungua kwa Uso kitazimwa. Huenda ikawa rahisi kwa watu wengine kufikia data yako.\n\nHuenda programu na vipengele vinavyohitaji uthibitishaji, kama vile ulinzi dhidi ya wizi, pochi yako au kipengele cha kulipa kielektroniki, visifanye kazi ipasavyo."</string>
-    <string name="unlock_disable_warning_content_fingerprint" msgid="8342084937771346033">"Ukiondoa mbinu ya kufunga skrini, kipengele cha Kufungua kwa Alama ya Kidole kitazimwa. Huenda ikawa rahisi kwa wengine kufikia data yako.\n\nHuenda programu na vipengele vinavyohitaji uthibitishaji, kama vile ulinzi dhidi ya wizi, pochi yako au kipengele cha kulipa kielektroniki, visifanye kazi ipasavyo."</string>
-    <string name="unlock_disable_warning_content_face_fingerprint" msgid="8654116998283779520">"Ukiondoa mbinu ya kufunga skrini, vipengele vya Kufungua kwa Alama ya Kidole na Kufungua kwa Uso vitazimwa. Huenda ikawa rahisi kwa wengine kufikia data yako.\n\nHuenda programu na vipengele vinavyohitaji uthibitishaji, kama vile ulinzi dhidi ya wizi, pochi yako au kipengele cha kulipa kielektroniki, visifanye kazi ipasavyo."</string>
+    <string name="unlock_disable_warning_content_screen_lock" msgid="8534589430106176774">"Ukiondoa loki ya skrini, huenda ikawa rahisi kwa wengine kufikia data yako.\n\nHuenda programu na vipengele vinavyohitaji uthibitishaji visifanye kazi ipasavyo. Programu na vipengele hivyo vinaweza kujumuisha ulinzi dhidi ya wizi, pochi yako au kipengele cha gusisha kulipa."</string>
+    <string name="unlock_disable_warning_content_face" msgid="9029239202673647070">"Ukiondoa loki ya skrini, kipengele cha Kufungua kwa Sura kitazimwa. Huenda ikawa rahisi kwa watu wengine kufikia data yako.\n\nHuenda programu na vipengele vinavyohitaji uthibitishaji, kama vile ulinzi dhidi ya wizi, pochi yako au kipengele cha gusisha kulipa, visifanye kazi ipasavyo."</string>
+    <string name="unlock_disable_warning_content_fingerprint" msgid="8342084937771346033">"Ukiondoa loki ya skrini, kipengele cha Kufungua kwa Alama ya Kidole kitazimwa. Huenda ikawa rahisi kwa wengine kufikia data yako.\n\nHuenda programu na vipengele vinavyohitaji uthibitishaji, kama vile ulinzi dhidi ya wizi, pochi yako au kipengele cha gusisha kulipa, visifanye kazi ipasavyo."</string>
+    <string name="unlock_disable_warning_content_face_fingerprint" msgid="8654116998283779520">"Ukiondoa loki ya skrini, vipengele vya Kufungua kwa Alama ya Kidole na Kufungua kwa Sura vitazimwa. Huenda ikawa rahisi kwa wengine kufikia data yako.\n\nHuenda programu na vipengele vinavyohitaji uthibitishaji, kama vile ulinzi dhidi ya wizi, pochi yako au kipengele cha gusisha kulipa, visifanye kazi ipasavyo."</string>
     <string name="unlock_disable_frp_warning_title_profile" msgid="1005284289723910461">"Ungependa kuondoa ulinzi wasifu?"</string>
     <string name="unlock_disable_frp_warning_content_unknown" msgid="8903568674104115231">"Vipengele vya ulinzi wa kifaa havitafanya kazi bila kipengele chako cha kufunga skrini."</string>
     <string name="unlock_disable_frp_warning_content_unknown_face" msgid="4559917661432267841">"Vipengele vya ulinzi wa kifaa havitafanya kazi bila mbinu yako ya kufunga skrini.<xliff:g id="EMPTY_LINE">
@@ -961,7 +961,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"Ondoa uhusiano"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"Ungependa kutenganisha programu?"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"Programu ya <xliff:g id="APP_NAME">%1$s</xliff:g> haitaunganisha tena kwenye <xliff:g id="DEVICE_NAME">%2$s</xliff:g> yako"</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"Kuwezesha kusikiliza pamoja, Auracast na hali ya muda mfupi wa kusubiri sauti wakati wa kucheza"</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"Kuwezesha kushiriki audio, Auracast na uchelewaji mdogo wakati wa kucheza gemu"</string>
     <string name="device_details_battery" msgid="5466987755790847884">"Betri"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"Betri, inachaji"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"Weka <xliff:g id="DEVICE_NAME">%1$s</xliff:g> katika hali ya kuunganisha kisha ujaribu kuunganisha tena.\n\nHuhitaji kufanya chochote iwapo kifaa hiki hakipo karibu."</string>
@@ -1889,7 +1889,7 @@
     <string name="location_app_level_permissions" msgid="907206607664629759">"Ruhusa za programu kufikia mahali"</string>
     <string name="location_app_permission_summary_location_off" msgid="2711822936853500335">"Utambuzi wa mahali umezimwa"</string>
     <string name="location_app_permission_summary_location_on" msgid="7552095451731948984">"{count,plural, =1{Programu # kati ya {total} ina idhini ya kufikia data ya mahali}other{Programu # kati ya {total} zina idhini ya kufikia data ya mahali}}"</string>
-    <string name="location_category_recent_location_access" msgid="2558063524482178146">"Ufikiaji wa hivi majuzi"</string>
+    <string name="location_category_recent_location_access" msgid="2558063524482178146">"Ufikiaji wa hivi karibuni"</string>
     <string name="location_recent_location_access_see_all" msgid="4203102419355323325">"Angalia zote"</string>
     <string name="location_recent_location_access_view_details" msgid="5803264082558504544">"Angalia maelezo"</string>
     <string name="location_no_recent_apps" msgid="6814206631456177033">"Hakuna programu iliyotaka kutambua mahali hivi karibuni"</string>
@@ -2037,7 +2037,7 @@
     <string name="lockpattern_settings_enhanced_pin_privacy_summary" msgid="8639588868341114740">"Zima uhuishaji unapoweka PIN"</string>
     <string name="lockpattern_settings_enable_visible_pattern_title_profile" msgid="5138189101808127489">"Fanya mchoro wa skrini uonekane"</string>
     <string name="lockpattern_settings_enable_tactile_feedback_title" msgid="2273374883831956787">"Toa mtetemo ikigongwa"</string>
-    <string name="lockpattern_settings_enable_power_button_instantly_locks" msgid="1638619728773344099">"Funga skrini kwa kitufe cha nishati"</string>
+    <string name="lockpattern_settings_enable_power_button_instantly_locks" msgid="1638619728773344099">"Funga skrini kwa kitufe cha kuwashia"</string>
     <string name="lockpattern_settings_power_button_instantly_locks_summary" msgid="2202430156268094229">"Isipokuwa kinapowekwa bila kufungwa na <xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g>"</string>
     <string name="lockpattern_settings_choose_lock_pattern" msgid="2193588309557281466">"Weka mchoro wa kufungua"</string>
     <string name="lockpattern_settings_change_lock_pattern" msgid="7614155083815661347">"Badilisha umbo la kufungua"</string>
@@ -3631,7 +3631,7 @@
     <string name="user_credential_title" msgid="4686178602575567298">"Maelezo ya kitambulisho"</string>
     <string name="user_credential_removed" msgid="4087675887725394743">"Imeondoa kitambulisho: <xliff:g id="CREDENTIAL_NAME">%s</xliff:g>"</string>
     <string name="user_credential_none_installed" msgid="918620912366836994">"Hakuna kitambulisho cha mtumiaji kilichowekwa"</string>
-    <string name="spellcheckers_settings_title" msgid="2799021700580591443">"Kikagua maendelezo"</string>
+    <string name="spellcheckers_settings_title" msgid="2799021700580591443">"Kikagua tahajia"</string>
     <string name="spellcheckers_settings_for_work_title" msgid="6471603934176062893">"Kikagua tahajia cha kazini"</string>
     <string name="current_backup_pw_prompt" msgid="4962276598546381140">"Andika nenosiri unalotumia kuhifadhi nakala kamili"</string>
     <string name="new_backup_pw_prompt" msgid="4884439230209419503">"Andika nenosiri jipya la kuhifadhi nakala kamili"</string>
@@ -4210,7 +4210,7 @@
     <string name="notification_organizer_summary" msgid="6174732145552193241">"Weka pamoja na uangazie arifa"</string>
     <string name="notification_organizer_summary_long" msgid="8745211402487325502">"Weka pamoja arifa zenye kipaumbele cha chini kisha uangazie arifa za dharura"</string>
     <string name="notification_organizer_switch" msgid="8198162842453452138">"Kutumia kipanga arifa"</string>
-    <string name="notification_bundle_rule_title" msgid="6828378774191603051">"Weka pamoja arifa zenye kipaumbele cha chini"</string>
+    <string name="notification_bundle_rule_title" msgid="6828378774191603051">"Weka arifa zisizo kipaumbele pamoja"</string>
     <string name="notification_rules_title" msgid="1464420620105337294">"Kanuni za arifa"</string>
     <string name="notification_rules_summary" msgid="3565929039278976981">"Weka mapendeleo ya tabia ya arifa"</string>
     <string name="notification_system_highlight_rule_title" msgid="4475011738431178344">"Angazia arifa zinazozingatia muda"</string>
@@ -5045,8 +5045,8 @@
     <string name="external_source_always_allow" msgid="8295755876016144844">"Ruhusu kila wakati"</string>
     <string name="external_source_ask_every_time" msgid="3903100749829747758">"Uliza kila wakati"</string>
     <string name="in_call_restricted_summary" msgid="714598201326562213">"Mipangilio hii haiwezi kubadilishwa wakati simu inaendelea."</string>
-    <string name="install_apps_from_unknown_sources_warning" msgid="8425189713089905714">"Kuruhusu chanzo hiki kiweke programu kwenye kifaa kunaweza kuhatarisha kifaa na data yako."</string>
-    <string name="install_apps" msgid="8377745566047304320">"Weka programu kwenye kifaa"</string>
+    <string name="install_apps_from_unknown_sources_warning" msgid="8425189713089905714">"Kuruhusu chanzo hiki kusakinisha programu kwenye kifaa kunaweza kuhatarisha kifaa na data yako."</string>
+    <string name="install_apps" msgid="8377745566047304320">"Sakinisha programu"</string>
     <string name="camera_gesture_title" msgid="5559439253128696180">"Kunja mkon mara mbili ili ufungue kamera"</string>
     <string name="camera_gesture_desc" msgid="7557645057320805328">"Fungua programu ya kamera kwa kukunja kifundo cha mkono wako mara mbili"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"Ukubwa wa vipengee"</string>
@@ -6307,10 +6307,10 @@
     <string name="sim_category_converted_sim" msgid="8575548015816988908">"Imegeuzwa kuwa eSIM. Ondoa na utupe."</string>
     <string name="sync_across_devices_title" msgid="3447757705383089345">"Sawazisha kwenye vifaa vyote"</string>
     <string name="device_diagnostics_title" msgid="2914523189695727897">"Uchunguzi wa kifaa"</string>
-    <string name="audio_sharing_title" msgid="4144157137502923821">"Kusikiliza sauti pamoja"</string>
+    <string name="audio_sharing_title" msgid="4144157137502923821">"Kushiriki audio"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"Sikiliza sauti pamoja na wengine"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"Simu na kengele"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"Waruhusu watu wasikilize maudhui yako pamoja nawe. Wasikilizaji wanahitaji vipokea sauti vyao binafsi vya kichwani vinavyotumia LE Audio."</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"Waruhusu watu wasikilize maudhui yako pamoja nawe. Wasikilizaji wanahitaji vipokea sauti vyao binafsi vya kichwani vinavyotumia LE Audio."</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"Vifaa vya maudhui vinavyotumika"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"Sauti ya simu"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"Cheza tu kwenye <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>

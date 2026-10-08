@@ -724,7 +724,7 @@
     <string name="private_space_setup_title" msgid="2272968244329821450">"Zasebni prostor"</string>
     <string name="private_space_hide_apps_summary" msgid="4418722947376042418">"Skrijte ali zaklenite zasebne aplikacije v ločenem prostoru. Za dodatno varnost uporabite namenski račun Google."</string>
     <string name="private_space_setup_sub_header" msgid="550476876393954356">"Kako deluje"</string>
-    <string name="private_space_separate_account_text" msgid="790319706810190320"><b>"Ustvarite račun Google za zasebni prostor"</b>\n"Če uporabite namenski račun, to omogoča, da se sinhronizirane datoteke, fotografije in e-poštna sporočila ne prikazujejo zunaj zasebnega prostora."</string>
+    <string name="private_space_separate_account_text" msgid="790319706810190320"><b>"Ustvarite račun Google za svoj prostor"</b>\n"Če uporabite namenski račun, to omogoča, da se sinhronizirane datoteke, fotografije in e-poštna sporočila ne prikazujejo zunaj zasebnega prostora."</string>
     <string name="private_space_protected_lock_text" msgid="9123250938334372735"><b>"Nastavite zaklepanje"</b>\n"Zaklenite svoj prostor, da ga druge osebe ne bodo mogle odpreti."</string>
     <string name="private_space_install_apps_text" msgid="8072027796190028830"><b>"Namestite aplikacije"</b>\n"V zasebnem prostoru namestite aplikacije, za katere želite, da ostanejo zasebne."</string>
     <string name="private_space_keep_in_mind_text" msgid="7721081172657563800">"Upoštevajte"</string>
@@ -1022,8 +1022,8 @@
     <string name="external_display_navbar_mode_auto_summary" msgid="7528125189821901167">"Prikaži na podlagi nastavitev krmarjenja s sledilno ploščico in vgrajenim zaslonom"</string>
     <string name="external_display_pause_topology_hint" msgid="1128908588539457600">"Začasna zaustavitev animacije s krožnim prikazovanjem besedila namigov"</string>
     <string name="external_display_topology_hint" msgid="885396727047321347">"Pridržite in povlecite, da prerazporedite zaslone"</string>
-    <string name="external_display_tap_to_show_arrows" msgid="1480025395601660444">"Izberite za prikaz puščic za pomikanje"</string>
-    <string name="external_display_tap_arrows_to_rearrange" msgid="3517265712470380313">"Izberite puščice, da prerazporedite zaslone"</string>
+    <string name="external_display_tap_to_show_arrows" msgid="1480025395601660444">"Dotaknite se za prikaz puščic za pomikanje"</string>
+    <string name="external_display_tap_arrows_to_rearrange" msgid="3517265712470380313">"Dotaknite se puščic, da prerazporedite zaslone"</string>
     <string name="external_display_mirroring_title" msgid="2688288527687724603">"Zrcaljenje vgrajenega zaslona"</string>
     <string name="external_display_resolution_change_dialog_title" msgid="8834095214420638411">"Želite uporabiti nove nastavitve?"</string>
     <string name="external_display_resolution_change_dialog_description" msgid="813174417182932956">"Če zaslon ne deluje, kot želite, lahko preklopite nazaj na prejšnje nastavitve"</string>
@@ -1949,7 +1949,7 @@
     <string name="settings_safetylegal_activity_loading" msgid="1757860124583063395">"Nalaganje …"</string>
     <string name="lockpassword_choose_your_password_header" msgid="2407205113298094824">"Nastavite geslo"</string>
     <string name="lockpassword_choose_your_profile_password_header" msgid="7038997227611893312">"Nastavitev gesla za službo"</string>
-    <string name="lockpassword_choose_your_pin_header" msgid="7754265746504679473">"Nastavite kodo PIN"</string>
+    <string name="lockpassword_choose_your_pin_header" msgid="7754265746504679473">"Nastavitev kode PIN"</string>
     <string name="lockpassword_choose_your_profile_pin_header" msgid="4581749963670819048">"Nastavitev kode PIN za službo"</string>
     <string name="lockpassword_choose_your_pattern_header" msgid="5674909390779586252">"Nastavite vzorec"</string>
     <string name="lockpassword_choose_your_pattern_description" msgid="6808109256008481046">"Za večjo varnost nastavite vzorec za odklepanje naprave."</string>
@@ -2037,7 +2037,7 @@
     <string name="lockpattern_settings_enhanced_pin_privacy_summary" msgid="8639588868341114740">"Onemogoči animacije med vnašanjem kode PIN."</string>
     <string name="lockpattern_settings_enable_visible_pattern_title_profile" msgid="5138189101808127489">"Vzorec za profil naj bo viden"</string>
     <string name="lockpattern_settings_enable_tactile_feedback_title" msgid="2273374883831956787">"Vibriranje ob dotiku"</string>
-    <string name="lockpattern_settings_enable_power_button_instantly_locks" msgid="1638619728773344099">"Zaklepanje z vklopnim gumbom"</string>
+    <string name="lockpattern_settings_enable_power_button_instantly_locks" msgid="1638619728773344099">"Zaklepanje z gumbom za vklop"</string>
     <string name="lockpattern_settings_power_button_instantly_locks_summary" msgid="2202430156268094229">"Razen ko <xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g> poskrbi, da ostane odklenjen."</string>
     <string name="lockpattern_settings_choose_lock_pattern" msgid="2193588309557281466">"Nastavi vzorec za odklepanje"</string>
     <string name="lockpattern_settings_change_lock_pattern" msgid="7614155083815661347">"Spremeni vzorec za odklepanje"</string>
@@ -2423,7 +2423,7 @@
     <string name="keyboard_layout_picker_category_title" msgid="2312103369489003202">"Postavitve"</string>
     <string name="user_dict_settings_title" msgid="680410651924276991">"Osebni slovar"</string>
     <string name="user_dict_settings_for_work_title" msgid="1245315720684961770">"Osebni slovar za službo"</string>
-    <string name="user_dict_settings_summary" msgid="4939694372338975081">"Dodajte besede, ki naj bodo uporabljene v aplikacijah, kot je Preverjanje črkovanja."</string>
+    <string name="user_dict_settings_summary" msgid="4939694372338975081">"Dodajte besede, ki naj bodo uporabljene v aplikacijah, kot je Preverjanje črkovanja"</string>
     <string name="user_dict_settings_add_menu_title" msgid="8046882347281382968">"Dodaj"</string>
     <string name="user_dict_settings_add_dialog_title" msgid="3485845465134083084">"Dodajte v slovar"</string>
     <string name="user_dict_settings_add_screen_title" msgid="1866408024073475379">"Besedna zveza"</string>
@@ -2627,13 +2627,13 @@
     <string name="accessibility_tutorial_dialog_button" msgid="2031773187678948436">"Razumem"</string>
     <string name="accessibility_tutorial_dialog_link_button" msgid="13364319079385020">"Prilagoditev gumba"</string>
     <string name="accessibility_tutorial_dialog_configure_software_shortcut_type" msgid="8041105223988170653">"Več možnosti"</string>
-    <string name="accessibility_shortcut_title" msgid="8125867833704517463">"Bližnjica do aplikacije »<xliff:g id="SERVICE">%1$s</xliff:g>«"</string>
+    <string name="accessibility_shortcut_title" msgid="8125867833704517463">"Bližnjica za <xliff:g id="SERVICE">%1$s</xliff:g>"</string>
     <string name="accessibility_shortcut_edit_summary_software" msgid="48978719406821294">"gumb za dostopnost"</string>
     <string name="accessibility_shortcut_edit_summary_software_gesture" msgid="7346399253904683940">"poteza za dostopnost"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture" msgid="8078659880723370597">"Vlečenje navzgor z dvema prstoma"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture_talkback" msgid="7422753388389160524">"Vlečenje navzgor s tremi prsti"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software" msgid="6505512764022389951">"Gumb za dostopnost"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_floating_button" msgid="1178960332248007363">"Izberite plavajoči gumb"</string>
+    <string name="accessibility_shortcut_edit_dialog_summary_floating_button" msgid="1178960332248007363">"Izberite plavajoči gumb."</string>
     <string name="accessibility_shortcut_edit_dialog_title_software_by_gesture" msgid="4775049370625630546">"Poteza za dostopnost"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_software" msgid="8315934725362849788">"Dotaknite se gumba za dostopnost <xliff:g id="ACCESSIBILITY_ICON">%s</xliff:g> na dnu zaslona. Če želite preklopiti med funkcijami, pridržite gumb za dostopnost."</string>
     <string name="accessibility_shortcut_edit_dialog_summary_gesture" msgid="2081123009255579884">"{count,plural, =1{S prstom povlecite navzgor z dna zaslona. Če želite preklopiti med funkcijami, povlecite navzgor in pridržite.}one{Z # prstom povlecite navzgor z dna zaslona. Če želite preklopiti med funkcijami, z # prstom povlecite navzgor in pridržite.}two{Z # prstoma povlecite navzgor z dna zaslona. Če želite preklopiti med funkcijami, z # prstoma povlecite navzgor in pridržite.}few{S # prsti povlecite navzgor z dna zaslona. Če želite preklopiti med funkcijami, s # prsti povlecite navzgor in pridržite.}other{S # prsti povlecite navzgor z dna zaslona. Če želite preklopiti med funkcijami, s # prsti povlecite navzgor in pridržite.}}"</string>
@@ -2646,9 +2646,9 @@
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8774906725220342116">"Pritisnite tipko za dostopnost v zgornji vrstici tipkovnice"</string>
     <string name="accessibility_shortcut_top_row_key_keyword" msgid="2548173541461069973">"tipka v zgornji vrstici"</string>
     <string name="accessibility_feature_shortcut_setting_summary_quick_settings" msgid="7006526933552889373">"Hitre nastavitve"</string>
-    <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"Tipki za glasnost"</string>
+    <string name="accessibility_shortcut_edit_dialog_title_hardware" msgid="844089763968552142">"Gumba za glasnost"</string>
     <string name="accessibility_shortcut_hardware_keyword" msgid="2483152542320987022">"tipki za glasnost"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_hardware" msgid="1341248971498381886">"Pritisnite in pridržite oba gumba za glasnost"</string>
+    <string name="accessibility_shortcut_edit_dialog_summary_hardware" msgid="1341248971498381886">"Pritisnite in pridržite oba gumba za glasnost."</string>
     <string name="accessibility_shortcut_edit_screen_title_triple_tap" msgid="3314488747597058942">"Trikratni dotik"</string>
     <string name="accessibility_shortcut_edit_screen_summary_triple_tap" msgid="387169602299548488">"Trikrat se hitro dotaknite zaslona. To bo morda upočasnilo delovanje naprave."</string>
     <string name="accessibility_shortcut_triple_tap_keyword" msgid="5359347130888464334">"trikratni dotik"</string>
@@ -3277,7 +3277,7 @@
     <string name="network_security_item_timeline_summary" msgid="8963654287025742651">"Ogled varnostnih dogodkov pri povezavi z mobilnim omrežjem"</string>
     <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"Več o omrežnih varnostnih dogodkih"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
-    <string name="cellular_security_information_title" msgid="2597573792789527526">"Varnostne informacije operaterja <xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>"</string>
+    <string name="cellular_security_information_title" msgid="2597573792789527526">"Varnostne informacije: <xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>"</string>
     <string name="cellular_security_information_summary" msgid="6431541288141393415">"Podrobnosti o šifriranju in preverjanju celovitosti za trenutno povezavo s kartico SIM. Prikazane so samo povezave, vzpostavljene od zadnjega vnovičnega zagona."</string>
     <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"Šifriranje 2G"</string>
     <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"Šifriranje 3G"</string>
@@ -3631,7 +3631,7 @@
     <string name="user_credential_title" msgid="4686178602575567298">"Podrobnosti poverilnic"</string>
     <string name="user_credential_removed" msgid="4087675887725394743">"Odstranjena poverilnica: <xliff:g id="CREDENTIAL_NAME">%s</xliff:g>"</string>
     <string name="user_credential_none_installed" msgid="918620912366836994">"Ni nameščenih uporabniških poverilnic."</string>
-    <string name="spellcheckers_settings_title" msgid="2799021700580591443">"Črkovalnik"</string>
+    <string name="spellcheckers_settings_title" msgid="2799021700580591443">"Preverjanje črkovanja"</string>
     <string name="spellcheckers_settings_for_work_title" msgid="6471603934176062893">"Črkovalnik za delo"</string>
     <string name="current_backup_pw_prompt" msgid="4962276598546381140">"Sem vnesite trenutno geslo za popolno varnostno kopiranje"</string>
     <string name="new_backup_pw_prompt" msgid="4884439230209419503">"Sem vnesite novo geslo za popolno varnostno kopiranje"</string>
@@ -4039,7 +4039,7 @@
     <string name="zen_mode_settings_title" msgid="682676757791334259">"Ne moti"</string>
     <string name="zen_modes_list_title" msgid="4796033710444068729">"Načini"</string>
     <string name="zen_modes_list_intro" msgid="1879511587535247228">"Zmanjšajte število motenj in z načini za spanje, delo, vožnjo in vse drugo poskrbite, da nič ne bo odvračalo vaše pozornosti."</string>
-    <string name="zen_modes_add_mode" msgid="5926457160307593664">"Ustvarite svoj način"</string>
+    <string name="zen_modes_add_mode" msgid="5926457160307593664">"Ustvari svoj način"</string>
     <string name="zen_mode_settings_summary" msgid="6040862775514495191">"Prejemajte samo obvestila pomembnih oseb in aplikacij."</string>
     <string name="zen_mode_select_schedule" msgid="663163931596092952">"Nastavitev razporeda"</string>
     <string name="zen_mode_select_schedule_title" msgid="4260344424438327309">"Razpored glede na"</string>
@@ -4367,7 +4367,7 @@
     <string name="notification_app_level_bundle_title" msgid="2154075763770894707">"Organizator obvestil"</string>
     <string name="notification_app_level_bundle_subtext" msgid="8652218688050450291">"Združevanje in utišanje manj pomembnih obvestil"</string>
     <string name="notification_bundle_manage_excluded_apps_title" msgid="6825808714530730009">"Upravljanje aplikacij za organizatorja obvestil"</string>
-    <string name="notification_bundle_expansion_category_title" msgid="3539828718885113409">"Razširitev svežnjev"</string>
+    <string name="notification_bundle_expansion_category_title" msgid="3539828718885113409">"Razširitev skupin"</string>
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"Samodejno"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"Vedno razširi"</string>
     <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"Nikoli ne razširi"</string>
@@ -4433,7 +4433,7 @@
     <string name="notification_channel_badge_title" msgid="6505542437385640049">"Pokaži obvestilno piko"</string>
     <string name="app_notification_override_dnd_title" msgid="3769539356442226691">"Preglasi način »Ne moti«"</string>
     <string name="app_notification_override_dnd_summary" msgid="4894641191397562920">"Dovoli prikazovanje teh obvestil tudi, ko je vklopljen način »Ne moti«."</string>
-    <string name="app_notification_visibility_override_title" msgid="7778628150022065920">"Na zaklenjenem zaslonu"</string>
+    <string name="app_notification_visibility_override_title" msgid="7778628150022065920">"Zaklenjen zaslon"</string>
     <string name="app_notifications_dialog_done" msgid="573716608705273004">"Končano"</string>
     <string name="notification_show_lights_title" msgid="5564315979007438583">"Utripajoča lučka"</string>
     <string name="notification_vibrate_title" msgid="1422330728336623351">"Vibriranje"</string>
@@ -5679,7 +5679,7 @@
     <string name="carrier_settings_title" msgid="6959295328730560529">"Nastavitve operaterja"</string>
     <string name="cdma_lte_data_service" msgid="6937443423651347345">"Nastavitev podatkovne storitve"</string>
     <string name="mobile_data_settings_title" msgid="3927524078598009792">"Prenos podatkov v mobilnem omrežju"</string>
-    <string name="mobile_data_settings_summary" msgid="7323978798199919063">"Dostop do prenosa podatkov prek mobilnega omrežja."</string>
+    <string name="mobile_data_settings_summary" msgid="7323978798199919063">"Dostop do prenosa podatkov prek mobilnega omrežja"</string>
     <string name="mobile_data_settings_summary_unavailable" msgid="9176513507571883986">"Ni kartic SIM."</string>
     <string name="calls_preference" msgid="2166481296066890129">"Nastavitev za klice"</string>
     <string name="sms_preference" msgid="7742964962568219351">"Nastavitev za sporočila SMS"</string>
@@ -6189,7 +6189,7 @@
     <string name="reboot_dialog_reboot_now" msgid="235616015988522355">"Znova zaženi"</string>
     <string name="reboot_dialog_reboot_later" msgid="4261717094186904568">"Znova zaženi pozneje"</string>
     <string name="bluetooth_details_spatial_audio_title" msgid="1368071116994002707">"Prostorski zvok"</string>
-    <string name="bluetooth_details_spatial_audio_summary" msgid="5026859623681482668">"Zvok iz združljivih predstavnosti dobi prostornejšo razsežnost."</string>
+    <string name="bluetooth_details_spatial_audio_summary" msgid="5026859623681482668">"Zvok iz združljivih predstavnosti dobi prostornejšo razsežnost"</string>
     <string name="bluetooth_details_head_tracking_title" msgid="5416972521040337799">"Spremljanje premikov glave"</string>
     <string name="bluetooth_details_head_tracking_summary" msgid="3942238746595985395">"Zvok se med premikanjem glave spreminja za naravnejšo izkušnjo."</string>
     <string name="bluetooth_details_audio_device_types_title" msgid="1889644189800180316">"Vrsta naprave za zvok"</string>
@@ -6312,7 +6312,7 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"Deljenje zvoka"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"Deli zvok"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"Klici in alarmi"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"Naj tudi drugi skupaj z vami poslušajo vašo predstavnost. Poslušalci potrebujejo svoje slušalke s funkcijo LE zvoka."</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"Naj tudi drugi skupaj z vami poslušajo vaš zvok. Poslušalci potrebujejo svoje slušalke s funkcijo LE zvok."</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"Aktivne predstavnostne naprave"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"Zvok klica"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"Predvajanje samo v napravi <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>

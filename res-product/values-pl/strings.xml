@@ -191,7 +191,7 @@
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_4" product="tablet" msgid="8772005555323461143">"Ty i Twoje dziecko w dowolnej chwili możecie usunąć obrazy oraz model odcisku palca i wyłączyć odblokowywanie odciskiem palca w Ustawieniach. Obrazy i modele odcisku palca są przechowywane na tablecie, dopóki nie zostaną usunięte."</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_4" product="device" msgid="7254955922685507093">"Ty i Twoje dziecko w dowolnej chwili możecie usunąć obrazy oraz model odcisku palca i wyłączyć odblokowywanie odciskiem palca w Ustawieniach. Obrazy i modele odcisku palca są przechowywane na urządzeniu, dopóki nie zostaną usunięte."</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_4" product="desktop" msgid="7254955922685507093">"Ty i Twoje dziecko w dowolnej chwili możecie usunąć obrazy oraz model odcisku palca i wyłączyć odblokowywanie odciskiem palca w Ustawieniach. Obrazy i modele odcisku palca są przechowywane na urządzeniu, dopóki nie zostaną usunięte."</string>
-    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_5" product="default" msgid="6838578698434849838">"Telefon może zostać odblokowany wbrew Twojej woli, jeśli na przykład inna osoba przyłoży do niego Twój palec"</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_5" product="default" msgid="6838578698434849838">"Telefon może zostać odblokowany wbrew Twojej woli, jeśli na przykład inna osoba przyłoży do niego Twój palec."</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_5" product="tablet" msgid="7796353046744228477">"Tablet może zostać odblokowany wbrew Twojej woli, jeśli na przykład inna osoba przyłoży do niego Twój palec"</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_5" product="device" msgid="5075445491909690772">"Urządzenie może zostać odblokowane wbrew Twojej woli, jeśli na przykład inna osoba przyłoży do niego Twój palec"</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_5" product="desktop" msgid="5075445491909690772">"Urządzenie może zostać odblokowane wbrew Twojej woli, jeśli na przykład inna osoba przyłoży do niego Twój palec"</string>
@@ -696,7 +696,7 @@
     <string name="security_settings_face_settings_use_face_category" product="desktop" msgid="8697471702832224831">"Odblokowuj twarzą do"</string>
     <string name="security_settings_face_settings_preferences_category" product="default" msgid="1702437691901552436">"W przypadku rozpoznawania twarzy"</string>
     <string name="security_settings_face_settings_preferences_category" product="desktop" msgid="8363429360453118065">"W przypadku odblokowywania skanem twarzy"</string>
-    <string name="security_settings_face_settings_require_confirmation_details" product="default" msgid="8094562591947583249">"Wymagaj potwierdzenia przy rozpoznawaniu twarzy w aplikacjach"</string>
+    <string name="security_settings_face_settings_require_confirmation_details" product="default" msgid="8094562591947583249">"Wymagaj potwierdzenia przy rozpoznawaniu twarzy w aplikacjach."</string>
     <string name="security_settings_face_settings_require_confirmation_details" product="desktop" msgid="3454469557534188210">"Wymagaj potwierdzenia przy odblokowywaniu skanem twarzy w aplikacjach"</string>
     <string name="security_settings_face_settings_enroll" product="default" msgid="478045480258037112">"Skonfiguruj rozpoznawanie twarzy"</string>
     <string name="security_settings_face_settings_enroll" product="desktop" msgid="1975696698406819144">"Skonfiguruj odblokowywanie skanem twarzy"</string>
@@ -720,7 +720,7 @@
     <string name="private_space_face_title" product="desktop" msgid="5330390437157810466">"Odblokowywanie skanem twarzy"</string>
     <string name="private_space_face_unlock_title" product="default" msgid="6728077494636366004">"Odblokowywanie przestrzeni prywatnej rozpoznawaniem twarzy"</string>
     <string name="private_space_face_unlock_title" product="desktop" msgid="5927793887938524983">"Odblokowywanie przestrzeni prywatnej skanem twarzy"</string>
-    <string name="private_space_face_enroll_introduction_title" product="default" msgid="2639038889945177295">"Skonfiguruj odblokowywanie przestrzeni prywatnej za pomocą funkcji rozpoznawania twarzy"</string>
+    <string name="private_space_face_enroll_introduction_title" product="default" msgid="2639038889945177295">"Odblokowuj przestrzeń prywatną za pomocą twarzy"</string>
     <string name="private_space_face_enroll_introduction_title" product="desktop" msgid="2178134262452414008">"Skonfiguruj odblokowywanie przestrzeni prywatnej przez rozpoznawanie twarzy"</string>
     <string name="private_space_face_settings_require_confirmation_details" product="default" msgid="53946777371581345">"Zawsze wymagaj potwierdzenia, gdy odblokowujesz urządzenie za pomocą rozpoznawania twarzy"</string>
     <string name="private_space_face_settings_require_confirmation_details" product="desktop" msgid="8714390228758015030">"Zawsze wymagaj potwierdzenia, gdy odblokowujesz urządzenie przez rozpoznawanie twarzy"</string>

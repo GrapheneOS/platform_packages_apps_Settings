@@ -240,7 +240,7 @@
     <string name="desc_app_locale_disclaimer" msgid="5295933110644789052">"Valoda var atšķirties no lietotnē pieejamās valodas. Dažās lietotnēs šis iestatījums var netikt atbalstīts."</string>
     <string name="desc_app_locale_selection_supported" msgid="7363315876602221125">"Izvēlieties valodu katrai lietotnei."</string>
     <string name="desc_app_locale_selection_supported_with_disclaimer" msgid="7622217531143496788">"Izvēlieties valodu katrai lietotnei. Valoda var atšķirties no lietotnē pieejamās valodas. Noteiktās lietotnēs šis iestatījums, iespējams, netiks atbalstīts."</string>
-    <string name="desc_introduction_of_language_picker" msgid="2164004945569753730">"Jūsu ierīcē, lietotnēs un vietnēs tiek izmantota pirmā atbalstītā valoda no vēlamo valodu saraksta."</string>
+    <string name="desc_introduction_of_language_picker" msgid="2164004945569753730">"Jūsu ierīcē, lietotnēs un tīmekļa vietnēs tiek izmantota pirmā vēlamo valodu sarakstā norādītā atbalstītā valoda."</string>
     <string name="desc_notice_of_language_picker" msgid="3449290526457925447">"Lai atlasītu valodu katrai lietotnei, pārejiet uz lietotnes valodas iestatījumiem."</string>
     <string name="desc_locale_helper_footer_general" msgid="6112153921151780303">"Plašāka informācija par lietotņu valodām"</string>
     <string name="title_change_system_region" msgid="9196602029960380112">"Vai mainīt reģionu uz šādu: %s?"</string>
@@ -350,7 +350,7 @@
     <string name="roaming_warning" msgid="7703647889040229013">"Var tikt piemērota maksa par viesabonēšanu."</string>
     <string name="date_time_auto" msgid="1759599045100040686">"Automātisks datums un laiks"</string>
     <string name="date_time_auto_summary" msgid="8294938565417729698">"Iestatīt automātiski, izmantojot tīklu un bezvadu signālus."</string>
-    <string name="zone_auto_title" msgid="3520584257065861479">"Automātiska laika joslu noteikšana"</string>
+    <string name="zone_auto_title" msgid="3520584257065861479">"Automātiska laika joslas noteikšana"</string>
     <string name="zone_auto_title_summary" msgid="6540356783943375071">"Iestatīt automātiski, ņemot vērā mobilos tīklus jūsu tuvumā."</string>
     <string name="auto_zone_requires_location_summary" msgid="2366567167956530124">"Iestatīt automātiski, izmantojot ierīces atrašanās vietu (ja pieejama)"</string>
     <string name="date_time_24hour_auto" msgid="6583078135067804252">"Izmantot lokalizācijas noklusējuma vērtību"</string>
@@ -668,7 +668,7 @@
     <string name="privacy_header" msgid="5526002421324257007">"Konfidencialitāte"</string>
     <string name="work_profile_category_header" msgid="85707750968948517">"Darba profils"</string>
     <string name="private_space_title" msgid="1752064212078238723">"Privātā telpa"</string>
-    <string name="private_space_summary" msgid="1889597096023175712">"Izveidojiet atsevišķu telpu, lai paslēptu lietotnes pat koplietotā ierīcē"</string>
+    <string name="private_space_summary" msgid="1889597096023175712">"Izveidojiet atsevišķu telpu, lai paslēptu lietotnes pat koplietotā ierīcē."</string>
     <string name="private_space_description" msgid="4059594203775816136">"Glabājiet privātās lietotnes atsevišķā telpā, kuru varat paslēpt vai bloķēt."</string>
     <string name="private_space_authentication_precondition" msgid="5819811430104056727">"Lai varētu izveidot privāto telpu, administratoram ir jāatļauj tās izveide, un profilu izveides ierobežojums nedrīkst būt sasniegts."</string>
     <string name="private_space_creation_disabled_by_admin" msgid="4460910375294068836">"Privātās telpas izveidi ir atspējojis administrators"</string>
@@ -722,11 +722,11 @@
     <string name="private_space_cancel_label" msgid="379259667396956886">"Atcelt"</string>
     <string name="private_space_setup_button_label" msgid="2094882154623560585">"Iestatīt"</string>
     <string name="private_space_setup_title" msgid="2272968244329821450">"Privātā telpa"</string>
-    <string name="private_space_hide_apps_summary" msgid="4418722947376042418">"Varat paslēpt vai bloķēt privātās lietotnes atsevišķā vietā. Papildu drošībai varat izmantot atsevišķu Google kontu."</string>
+    <string name="private_space_hide_apps_summary" msgid="4418722947376042418">"Paslēpiet vai bloķējiet privātās lietotnes atsevišķā vietā. Papildu drošībai varat izmantot atsevišķu Google kontu."</string>
     <string name="private_space_setup_sub_header" msgid="550476876393954356">"Darbības principi"</string>
     <string name="private_space_separate_account_text" msgid="790319706810190320"><b>"Google konta izveide jūsu privātajai telpai"</b>\n"Ja izmantojat atsevišķu kontu, tas palīdz gādāt, lai sinhronizētie faili, fotoattēli un e-pasta ziņojumi netiktu rādīti ārpus privātās telpas."</string>
-    <string name="private_space_protected_lock_text" msgid="9123250938334372735"><b>"Bloķēšanas iestatīšana"</b>\n"Varat bloķēt privāto telpu, lai citi nevarētu to atvērt."</string>
-    <string name="private_space_install_apps_text" msgid="8072027796190028830"><b>"Lietotņu instalēšana"</b>\n"Instalējiet lietotnes, ko vēlaties privāti glabāt savā telpā."</string>
+    <string name="private_space_protected_lock_text" msgid="9123250938334372735"><b>"Bloķēšanas iestatīšana"</b>\n"Bloķējiet privāto telpu, lai citi nevarētu to atvērt."</string>
+    <string name="private_space_install_apps_text" msgid="8072027796190028830"><b>"Lietotņu instalēšana"</b>\n"Instalējiet lietotnes, kuras vēlaties privāti glabāt savā telpā."</string>
     <string name="private_space_keep_in_mind_text" msgid="7721081172657563800">"Svarīga informācija"</string>
     <string name="private_space_apps_stopped_text" msgid="4034574118911250169"><b>"Lietotnes pārstāj darboties, kad bloķējat privāto telpu"</b>\n"Kad bloķējat privāto telpu, lietotnes šajā telpā pārstāj darboties un jūs turpmāk nesaņemat šo lietotņu paziņojumus."</string>
     <string name="private_space_apps_permission_text" msgid="4416201648436201393">"Privātās telpas nav piemērotas lietotnēm, kam nepieciešams darboties fonā vai sūtīt kritiskus paziņojumus, piemēram, medicīnas lietotnēm. Iemesls ir tas, ka paziņojumi un darbība fonā tiek apturēta, kad telpa tiek bloķēta.\n\nLietotnes, kas atrodas jūsu privātajā telpā, nebūs redzamas atļauju pārvaldniekā, konfidencialitātes informācijas panelī un citos iestatījumos, kad privātā telpa būs bloķēta.\n\nPrivāto telpu nevar pārvietot uz jaunu ierīci. Ja vēlēsieties izmantot privāto telpu citā ierīcē, jums būs jāiestata jauna telpa.\n\nJebkura persona, kas izveidos savienojumu starp jūsu ierīci un datoru vai instalēs kaitīgas lietotnes jūsu ierīcē, iespējams, varēs piekļūt jūsu privātajai telpai."</string>
@@ -798,7 +798,7 @@
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"Lai autorizētu, pievienojiet pirksta nospiedumu"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"Ekrāna bloķēšana"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"Ekrāna bloķēšanas veids"</string>
-    <string name="lock_settings_picker_update_lock_title" msgid="536853138943415927">"Jauns ekr. bloķēšanas veids"</string>
+    <string name="lock_settings_picker_update_lock_title" msgid="536853138943415927">"Jauns ekrāna bloķēšanas veids"</string>
     <string name="lock_settings_picker_new_profile_lock_title" msgid="2270462215256413800">"Darba lietotņu bloķēšana"</string>
     <string name="lock_settings_picker_update_profile_lock_title" msgid="5929068163516308927">"Bloķēšana darba profilam"</string>
     <string name="lock_settings_picker_biometrics_added_security_message" msgid="1105247657304421299">"Papildu drošībai iestatiet rezerves ekrāna bloķēšanu"</string>
@@ -1022,8 +1022,8 @@
     <string name="external_display_navbar_mode_auto_summary" msgid="7528125189821901167">"Rādīt, pamatojoties uz skārienpaliktņa un iebūvētā displeja navigācijas iestatījumiem"</string>
     <string name="external_display_pause_topology_hint" msgid="1128908588539457600">"Pārtraukt norādes teksta ciklisko animāciju"</string>
     <string name="external_display_topology_hint" msgid="885396727047321347">"Lai pārkārtotu displejus, turiet un velciet tos."</string>
-    <string name="external_display_tap_to_show_arrows" msgid="1480025395601660444">"Pieskarieties, lai tiktu rādītas navigācijas bultiņas"</string>
-    <string name="external_display_tap_arrows_to_rearrange" msgid="3517265712470380313">"Izmantojiet bultiņas, lai pārkārtotu displejus"</string>
+    <string name="external_display_tap_to_show_arrows" msgid="1480025395601660444">"Pieskarieties, lai tiktu rādītas navigācijas bultiņas."</string>
+    <string name="external_display_tap_arrows_to_rearrange" msgid="3517265712470380313">"Izmantojiet bultiņas, lai pārkārtotu displejus."</string>
     <string name="external_display_mirroring_title" msgid="2688288527687724603">"Spoguļot iebūvēto displeju"</string>
     <string name="external_display_resolution_change_dialog_title" msgid="8834095214420638411">"Vai izmantot jaunos iestatījumus?"</string>
     <string name="external_display_resolution_change_dialog_description" msgid="813174417182932956">"Ja displejs nedarbojas, kā vēlaties, varat atjaunot savus iepriekšējos iestatījumus."</string>
@@ -1645,7 +1645,7 @@
     <string name="manufactured_year" msgid="3401517138700926475">"Ražošanas gads"</string>
     <string name="fcc_equipment_id" msgid="6596668314025646129">"Iekārtas ID"</string>
     <string name="baseband_version" msgid="2600182227599835857">"Pamatjoslas versija"</string>
-    <string name="kernel_version" msgid="3513538109381366881">"Kernel versija"</string>
+    <string name="kernel_version" msgid="3513538109381366881">"Kodola versija"</string>
     <string name="build_number" msgid="9009733242117579826">"Būvējuma numurs"</string>
     <string name="module_version" msgid="1787518340082046658">"Google Play sistēmas atjauninājums"</string>
     <string name="battery_info" msgid="7873528123969546728">"Informācija par akumulatoru"</string>
@@ -2000,7 +2000,7 @@
     <string name="lockpassword_confirm_your_password_header_frp" msgid="7932240547542564033">"Verificējiet paroli"</string>
     <string name="lockpassword_remote_validation_header" msgid="4992647285784962073">"Verifikācija"</string>
     <string name="lockpassword_remote_validation_pattern_details" msgid="8348747138206521324">"Lai pārsūtītu Google kontus, iestatījumus u. c., ievadiet otras ierīces kombināciju. Kombinācija tiks šifrēta."</string>
-    <string name="lockpassword_remote_validation_pin_details" msgid="174386531179588449">"Lai pārsūtītu Google kontus, iestatījumus u. c., ievadiet otras ierīces PIN. PIN tiks šifrēts."</string>
+    <string name="lockpassword_remote_validation_pin_details" msgid="174386531179588449">"Ievadiet otras ierīces PIN, lai varētu pārsūtīt Google kontus, iestatījumus u. c. PIN ir šifrēts."</string>
     <string name="lockpassword_remote_validation_password_details" msgid="2015394005797749659">"Lai pārsūtītu Google kontus, iestatījumus u. c., ievadiet otras ierīces paroli. Parole tiks šifrēta."</string>
     <string name="lockpassword_remote_validation_set_pattern_as_screenlock" msgid="8904754912508423524">"Izmantot to pašu kombināciju, lai atbloķētu šo ierīci"</string>
     <string name="lockpassword_remote_validation_set_pin_as_screenlock" msgid="5342076966047671535">"Izmantot to pašu PIN, lai atbloķētu šo ierīci"</string>
@@ -2219,7 +2219,7 @@
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"Iestatījumi"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"Valoda"</string>
     <string name="ime_switcher_button_in_navbar_title" msgid="7621223403921969001">"Rādīt tastatūras pārslēdzēja pogu"</string>
-    <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Atļaut rādīt tastatūras pārslēdzēja pogu navigācijas joslā, kad ir atlasīts ievades lauks"</string>
+    <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Atļaut rādīt tastatūras pārslēdzēja pogu navigācijas joslā, kad ir atlasīts ievades lauks."</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"Tastatūras lietotnes"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"Valodas un lietotņu iestatījumi šīm lietotnēm: <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
     <string name="keywords_keyboard_apps" msgid="6327299584806558596">"ievades metodes, tastatūras lietotnes, tastatūras valodas, tastatūras izkārtojumi"</string>
@@ -2423,7 +2423,7 @@
     <string name="keyboard_layout_picker_category_title" msgid="2312103369489003202">"Izkārtojumi"</string>
     <string name="user_dict_settings_title" msgid="680410651924276991">"Personiskā vārdnīca"</string>
     <string name="user_dict_settings_for_work_title" msgid="1245315720684961770">"Personiskā vārdnīca darbam"</string>
-    <string name="user_dict_settings_summary" msgid="4939694372338975081">"Pievienot vārdus izmantošanai lietotnēs, piemēram, pareizrakstības pārbaudītājā"</string>
+    <string name="user_dict_settings_summary" msgid="4939694372338975081">"Pievienojiet vārdus izmantošanai lietotnēs, piemēram, pareizrakstības pārbaudītājā."</string>
     <string name="user_dict_settings_add_menu_title" msgid="8046882347281382968">"Pievienot"</string>
     <string name="user_dict_settings_add_dialog_title" msgid="3485845465134083084">"Pievienošana vārdnīcai"</string>
     <string name="user_dict_settings_add_screen_title" msgid="1866408024073475379">"Frāze"</string>
@@ -2565,7 +2565,7 @@
     <string name="accessibility_magnification_area_settings_message" msgid="8498648925928109462">"Varat palielināt visu ekrānu vai noteiktu apgabalu vai pāriet starp abām iespējām"</string>
     <string name="accessibility_magnification_area_settings_full_screen_summary" msgid="2728962784113713010">"Pilnekrāna režīms"</string>
     <string name="accessibility_magnification_area_settings_window_screen_summary" msgid="9191632962955877019">"Ekrāna daļa"</string>
-    <string name="accessibility_magnification_area_settings_all_summary" msgid="8107511976748799455">"Pārslēdziet palielinājuma režīmu no visa ekrāna uz ekrāna daļu un otrādi"</string>
+    <string name="accessibility_magnification_area_settings_all_summary" msgid="8107511976748799455">"Pārslēdziet palielinājuma režīmu no visa ekrāna uz ekrāna daļu un otrādi."</string>
     <string name="accessibility_magnification_mode_dialog_title" msgid="9151027667059878578">"Palielinājuma iespēju izvēle"</string>
     <string name="accessibility_magnification_mode_dialog_option_full_screen" msgid="4892487869954032029">"Palielināt visu ekrānu"</string>
     <string name="accessibility_magnification_mode_dialog_option_window" msgid="4492443201099153362">"Palielināt ekrāna daļu"</string>
@@ -2731,7 +2731,7 @@
     <string name="accessibility_setting_item_control_timeout_title" msgid="440329006568158530">"Laiks veikt darbību"</string>
     <string name="accessibility_control_timeout_about_title" msgid="4623566336931917463">"Par laiku veikt darbību"</string>
     <string name="accessibility_control_timeout_footer_learn_more_content_description" msgid="7670936958864741134">"Uzzināt vairāk par laiku veikt darbību"</string>
-    <string name="accessibility_control_timeout_preference_summary" msgid="4037051091059316310">"Ne visas lietotnes atbalsta šo laika preferenci"</string>
+    <string name="accessibility_control_timeout_preference_summary" msgid="4037051091059316310">"Ne visas lietotnes atbalsta šo laika preferenci."</string>
     <string name="accessibility_control_timeout_preference_intro_text" msgid="1398116710556762245">"Izvēlieties, cik ilgi jārāda īslaicīgi ziņojumi, kuros ir iekļauts aicinājums uz darbību"</string>
     <string name="accessibility_long_press_timeout_preference_title" msgid="5237764682976688855">"Aizkave, pieskaroties un turot"</string>
     <string name="accessibility_long_press_timeout_option_short" msgid="8850261347613740070">"Īss"</string>
@@ -2777,7 +2777,7 @@
     <string name="accessibility_autoclick_navigation_message" msgid="4985375526457764240">"Lai ērti pārietu atpakaļ, uz sākuma ekrānu vai pārslēgtu lietotnes, izmantojot automātisko klikšķināšanu, izmantojiet 3 pogu navigāciju, nevis žestu navigāciju"</string>
     <string name="accessibility_autoclick_keep_gesture_navigation" msgid="5403212927837555942">"Saglabāt žestu navigāciju"</string>
     <string name="accessibility_autoclick_navigation_settings" msgid="26376319288642658">"Navigācijas iestatījumi"</string>
-    <string name="accessibility_vibration_settings_title" msgid="936301142478631993">"Vibrācija un vibrācija pieskaroties"</string>
+    <string name="accessibility_vibration_settings_title" msgid="936301142478631993">"Vibrācija un haptiskā tehnoloģija"</string>
     <string name="accessibility_vibration_settings_summary" msgid="3690308537483465527">"Pārvaldiet vibrācijas stiprumu dažādai lietošanai."</string>
     <string name="accessibility_vibration_settings_state_on" msgid="3316037269092584284">"Ieslēgts / Pārvaldīt vibrācijas līmeņus zvaniem, paziņojumiem un signāliem"</string>
     <string name="accessibility_vibration_settings_state_off" msgid="113565506991847845">"Izslēgts / Pārvaldīt vibrācijas līmeņus zvaniem, paziņojumiem un signāliem"</string>
@@ -2852,7 +2852,7 @@
     <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"Skaņas tiks atskaņotas, izmantojot dzirdes aparātus."</string>
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"Skaņas tiks atskaņotas, izmantojot ierīces skaļruni."</string>
     <string name="accessibility_hearing_device_routing_duplicate_both_summary" msgid="2013193345937386772">"Skaņas tiks atskaņotas, izmantojot dzirdes aparātus un ierīces skaļruni."</string>
-    <string name="accessibility_hearing_device_shortcut_title" msgid="7645100199603031360">"Dzirdes aparāta saīsne"</string>
+    <string name="accessibility_hearing_device_shortcut_title" msgid="7645100199603031360">"Dzirdes aparāts: saīsne"</string>
     <string name="accessibility_hac_mode_title" msgid="2037950424429555652">"Saderība ar dzirdes aparātiem"</string>
     <string name="accessibility_hac_mode_summary" msgid="5198760061256669067">"Uzlabo saderību ar indukcijas spolēm un samazina nevēlamo trokšņu skaļumu"</string>
     <string name="hac_disclaimer_message" msgid="5279579026956312543"></string>
@@ -4038,7 +4038,7 @@
     <string name="zen_mode_settings_schedules_summary" msgid="2047688589286811617">"{count,plural, =0{Nav}=1{Iestatīts viens grafiks}zero{Iestatīti # grafiki}one{Iestatīts # grafiks}other{Iestatīti # grafiki}}"</string>
     <string name="zen_mode_settings_title" msgid="682676757791334259">"Netraucēt"</string>
     <string name="zen_modes_list_title" msgid="4796033710444068729">"Režīmi"</string>
-    <string name="zen_modes_list_intro" msgid="1879511587535247228">"Samaziniet traucēkļus un pārņemiet kontroli pār savu uzmanību, izmantojot režīmus miegam, darbam, automašīnas vadīšanai un visam pārējam."</string>
+    <string name="zen_modes_list_intro" msgid="1879511587535247228">"Samaziniet traucēkļus un parūpējieties, lai nekas nenovērš jūsu uzmanību, izmantojot režīmus miegam, darbam, automašīnas vadīšanai un visam pārējam."</string>
     <string name="zen_modes_add_mode" msgid="5926457160307593664">"Izveidot savu režīmu"</string>
     <string name="zen_mode_settings_summary" msgid="6040862775514495191">"Saņemiet paziņojumus tikai no svarīgām personām un lietotnēm."</string>
     <string name="zen_mode_select_schedule" msgid="663163931596092952">"Iestatīt grafiku"</string>
@@ -4129,7 +4129,7 @@
     <string name="work_use_personal_sounds_title" msgid="7729428677919173609">"Personiskā profila skaņas"</string>
     <string name="work_use_personal_sounds_summary" msgid="608061627969077231">"Izmantot tās pašas skaņas, kas tiek lietotas personīgajā profilā"</string>
     <string name="work_ringtone_title" msgid="4810802758746102589">"Darba tālruņa zvana signāls"</string>
-    <string name="work_notification_ringtone_title" msgid="2955312017013255515">"Noklusējuma darba paziņojuma skaņa"</string>
+    <string name="work_notification_ringtone_title" msgid="2955312017013255515">"Darba paziņojuma noklusējuma skaņa"</string>
     <string name="work_alarm_ringtone_title" msgid="3369293796769537392">"Darba modinātāja signāla noklusējuma skaņa"</string>
     <string name="work_sound_same_as_personal" msgid="1836913235401642334">"Tādas pašas skaņas kā personiskajā profilā"</string>
     <string name="work_sync_dialog_title" msgid="7810248132303515469">"Vai lietot personīgā profila skaņas?"</string>
@@ -4189,7 +4189,7 @@
     <string name="mute_icon_title_status_bar" msgid="3473214880947118067">"Izslēgt skaņu"</string>
     <string name="mute_icon_summary_status_bar" msgid="2076728506031865078">"Rādīt, kad ierīcē ir izslēgta skaņa"</string>
     <string name="vibrate_icon_title_status_bar" msgid="2705698561165945205">"Vibrācija"</string>
-    <string name="vibrate_icon_summary_status_bar" msgid="4677246160848986381">"Rādīt, kad ierīce ir iestatīta vibrācijas režīmā"</string>
+    <string name="vibrate_icon_summary_status_bar" msgid="4677246160848986381">"Rādīt, kad ierīcē ir iestatīts vibrācijas režīms"</string>
     <string name="notification_summarization_title" msgid="1516039882005781529">"Paziņojumu apkopojumi"</string>
     <string name="notification_summarization_summary" msgid="1963425736716175590">"Saņemiet īsus kopsavilkumus par garākiem ziņojumiem."</string>
     <string name="notification_summarization_main_control_title" msgid="3341727937605794607">"Izmantot paziņojumu apkopojumus"</string>
@@ -4210,14 +4210,14 @@
     <string name="notification_organizer_summary" msgid="6174732145552193241">"Grupējiet un izceliet paziņojumus."</string>
     <string name="notification_organizer_summary_long" msgid="8745211402487325502">"Grupējiet zemākas prioritātes paziņojumus un izceliet steidzamus paziņojumus."</string>
     <string name="notification_organizer_switch" msgid="8198162842453452138">"Izmantot paziņojumu kārtotāju"</string>
-    <string name="notification_bundle_rule_title" msgid="6828378774191603051">"Zemākas prioritātes paziņojumu grupēšana"</string>
+    <string name="notification_bundle_rule_title" msgid="6828378774191603051">"Grupēt zemākas prioritātes paziņojumus"</string>
     <string name="notification_rules_title" msgid="1464420620105337294">"Paziņojumu kārtulas"</string>
     <string name="notification_rules_summary" msgid="3565929039278976981">"Pielāgojiet paziņojumu darbību."</string>
     <string name="notification_system_highlight_rule_title" msgid="4475011738431178344">"Konkrētā laikā rādāmu paziņojumu izcelšana"</string>
     <string name="notification_system_highlight_no_apps_desc" msgid="7359346763448741067">"Nevienai lietotnei netiek piemērots šīs kārtulas izņēmums."</string>
     <string name="live_notifications" msgid="4650406646292963831">"Paziņojumi reāllaikā"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"Reāllaika atjauninājumi"</string>
-    <string name="live_notifications_desc" msgid="6857161077319125625">"Rādīt aktīvus, laika ziņā svarīgus paziņojumus statusa joslā un bloķēšanas ekrānā"</string>
+    <string name="live_notifications_desc" msgid="6857161077319125625">"Rādīt aktīvus, konkrētā laikā rādāmus paziņojumus statusa joslā un bloķēšanas ekrānā"</string>
     <string name="notification_bubbles_title" msgid="5681506665322329301">"Burbuļi"</string>
     <string name="bubbles_app_toggle_title" msgid="5319021259954576150">"Burbuļi"</string>
     <string name="bubbles_conversation_toggle_title" msgid="5225039214083311316">"Sarunas rādīšana burbulī"</string>
@@ -4226,7 +4226,7 @@
     <string name="bubbles_feature_disabled_dialog_text" msgid="5275666953364031055">"Ieslēdzot burbuļus šai lietotnei, tiks ieslēgti arī burbuļi jūsu ierīcei.\n\nTas ietekmēs citas lietotnes vai sarunas, kas var tikt attēlotas burbuļos."</string>
     <string name="bubbles_feature_disabled_button_approve" msgid="2042628067101419871">"Ieslēgt"</string>
     <string name="bubbles_feature_disabled_button_cancel" msgid="8963409459448350600">"Atcelt"</string>
-    <string name="notifications_bubble_setting_on_summary" msgid="4641572377430901196">"Ieslēgt / sarunas var tikt rādītas kā peldošas ikonas"</string>
+    <string name="notifications_bubble_setting_on_summary" msgid="4641572377430901196">"Ieslēgts / Sarunas var tikt rādītas kā peldošas ikonas"</string>
     <string name="notifications_bubble_setting_title" msgid="8287649393774855268">"Atļaut lietotnēm rādīt burbuļus"</string>
     <string name="notifications_bubble_setting_description" msgid="7336770088735025981">"Dažas sarunas tiks rādītas kā peldošas ikonas virs citām lietotnēm"</string>
     <string name="bubble_app_setting_all" msgid="312524752846978277">"Visas sarunas var rādīt burbuļos"</string>
@@ -4309,7 +4309,7 @@
     <string name="allow_interruption" msgid="5237201780159482716">"Atļaut pārtraukšanu"</string>
     <string name="allow_interruption_summary" msgid="9044131663518112543">"Ļaut lietotnei atskaņot signālu, aktivizēt vibrozvanu un/vai parādīt paziņojumus ekrānā"</string>
     <string name="notification_priority_title" msgid="5554834239080425229">"Prioritārs"</string>
-    <string name="notification_channel_summary_priority" msgid="7225362351439076913">"Parādās sarunu sadaļas augšdaļā un kā peldošs burbulis, kā arī bloķēšanas ekrānā tiek rādīts profila attēls"</string>
+    <string name="notification_channel_summary_priority" msgid="7225362351439076913">"Parādās sarunu sadaļas augšdaļā, tiek rādīts kā peldošs burbulis, bloķēšanas ekrānā tiek rādīts profila attēls."</string>
     <string name="convo_not_supported_summary" msgid="4285471045268268048">"Lietotnē <xliff:g id="APP_NAME">%1$s</xliff:g> netiek atbalstīta lielākā daļa sarunu funkciju. Jūs nevarat iestatīt sarunu kā prioritāru, kā arī sarunas netiks rādītas kā peldoši burbuļi."</string>
     <string name="notification_channel_summary_min" msgid="8823399508450176842">"Nolaižamajā panelī sakļaut paziņojumus vienā rindiņā"</string>
     <string name="notification_channel_summary_low" msgid="5549662596677692000">"Nav skaņas signāla vai vibrācijas"</string>
@@ -4328,7 +4328,7 @@
     <string name="no_notification_assistant" msgid="2533323397091834096">"Nav"</string>
     <string name="no_notification_listeners" msgid="2839354157349636000">"Nevienā instalētajā lietotnē nav pieprasīta piekļuve paziņojumiem."</string>
     <string name="notification_access_detail_switch" msgid="46386786409608330">"Atļaut piekļuvi paziņojumiem"</string>
-    <string name="notification_assistant_security_warning_summary" msgid="4846559755787348129">"Android adaptīvie paziņojumi ir aizstāti ar funkciju “Uzlabotie paziņojumi” operētājsistēmā Android 12. Šī funkcija parāda ieteiktās darbības un atbildes, kā arī kārto jūsu paziņojumus. \n\nFunkcija “Uzlabotie paziņojumi” var piekļūt paziņojumu saturam, tostarp personas informācijai, piemēram, kontaktpersonu vārdiem un ziņojumiem. Šī funkcija var arī noraidīt paziņojumus vai atbildēt uz tiem, piemēram, atbildēt uz tālruņa zvaniem vai pārvaldīt funkciju “Netraucēt”."</string>
+    <string name="notification_assistant_security_warning_summary" msgid="4846559755787348129">"Android adaptīvie paziņojumi operētājsistēmā Android 12 ir aizstāti ar funkciju “Uzlabotie paziņojumi”. Šī funkcija parāda ieteiktās darbības un atbildes, kā arī kārto jūsu paziņojumus. \n\nFunkcija “Uzlabotie paziņojumi” var piekļūt paziņojumu saturam, tostarp personas informācijai, piemēram, kontaktpersonu vārdiem un ziņojumiem. Šī funkcija var arī noraidīt paziņojumus vai atbildēt uz tiem, piemēram, atbildēt uz tālruņa zvaniem vai pārvaldīt funkciju “Netraucēt”."</string>
     <string name="notification_listener_security_warning_title" msgid="5791700876622858363">"Vai atļaut pakalpojumam <xliff:g id="SERVICE">%1$s</xliff:g> piekļūt paziņojumiem?"</string>
     <string name="nls_warning_prompt" msgid="1486887096703743841">"Lietotne <xliff:g id="NOTIFICATION_LISTENER_NAME">%1$s</xliff:g> varēs paveikt tālāk norādītās darbības."</string>
     <string name="nls_feature_read_title" msgid="7629713268744220437">"Paziņojumu lasīšana"</string>
@@ -4367,7 +4367,7 @@
     <string name="notification_app_level_bundle_title" msgid="2154075763770894707">"Paziņojumu kārtotājs"</string>
     <string name="notification_app_level_bundle_subtext" msgid="8652218688050450291">"Varat grupēt zemākas prioritātes paziņojumus un izslēgt tiem skaņu"</string>
     <string name="notification_bundle_manage_excluded_apps_title" msgid="6825808714530730009">"Lietotņu pārvaldība paziņojumu kārtotājam"</string>
-    <string name="notification_bundle_expansion_category_title" msgid="3539828718885113409">"Izvērst komplektu"</string>
+    <string name="notification_bundle_expansion_category_title" msgid="3539828718885113409">"Komplekta izvēršana"</string>
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"Automātiski"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"Vienmēr izvērst"</string>
     <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"Nekad neizvērst"</string>
@@ -4437,7 +4437,7 @@
     <string name="app_notifications_dialog_done" msgid="573716608705273004">"Gatavs"</string>
     <string name="notification_show_lights_title" msgid="5564315979007438583">"Mirgojošs gaismas signāls"</string>
     <string name="notification_vibrate_title" msgid="1422330728336623351">"Vibrācija"</string>
-    <string name="notification_channel_sound_title" msgid="9018031231387273476">"Skaņas signāls"</string>
+    <string name="notification_channel_sound_title" msgid="9018031231387273476">"Skaņa"</string>
     <string name="notification_conversation_important" msgid="4365437037763608045">"Prioritārs"</string>
     <string name="zen_mode_rule_name" msgid="7303080427006917702">"Grafika nosaukums"</string>
     <string name="zen_mode_rule_name_hint" msgid="7029432803855827697">"Ievadīt grafika nosaukumu"</string>
@@ -4598,7 +4598,7 @@
     <string name="zen_mode_blurb_immersive" msgid="5884004861848687869">"Bloķējiet traucējumus no ierīces, lai varētu koncentrēties."</string>
     <string name="zen_mode_blurb_theater" msgid="2999237960059524225">"Novērsiet visus traucēkļus, lai radītu klusu vidi."</string>
     <string name="zen_mode_blurb_managed" msgid="5473921634985032149">"Personalizējiet ierīces lietošanas iespējas un iestatījumus dažādiem lietotājiem."</string>
-    <string name="zen_mode_blurb_transit" msgid="2386017200578600792">"Izbaudiet braucienu sabiedriskajā transportā, izmantojot automātiskas funkcijas, piemēram, skaļuma regulēšanu, Bluetooth savienojumu un citas ērtības."</string>
+    <string name="zen_mode_blurb_transit" msgid="2386017200578600792">"Izbaudiet braucienu sabiedriskajā transportā, izmantojot automātiskas funkcijas, piemēram, skaļuma pielāgošanu, Bluetooth savienojumu un citas ērtības."</string>
     <string name="zen_mode_blurb_generic" msgid="3041601339807075625">"Samaziniet traucēkļus, atļaujot paziņojumus tikai no svarīgām kontaktpersonām un lietotnēm."</string>
     <string name="zen_mode_inspiration_schedule_time" msgid="5596540503159096153">"Iestatiet režīmu, kas ņem vērā parasto grafiku"</string>
     <string name="zen_mode_inspiration_schedule_calendar" msgid="3678727180860212700">"Pielāgojiet ierīces darbību atbilstoši dienā plānotajiem pasākumiem"</string>
@@ -4968,11 +4968,11 @@
     <string name="allow_media_routing_control" msgid="4907036637509360616">"Atļaut lietotnei pārslēgt multivides ievadi"</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"Atļaujiet šai lietotnei izvēlēties, kura pievienotā ierīce atskaņo audio vai video no citām lietotnēm. Ja atļausiet, šī lietotne varēs piekļūt sarakstam ar pieejamajām ierīcēm, piemēram, austiņām un skaļruņiem, un izvēlēties, kura izvades ierīce tiks izmantota audio vai video straumēšanai vai apraidīšanai."</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"Piekļuve visiem failiem"</string>
-    <string name="manage_assistant_audio_title" msgid="7004031577684565235">"Pārvaldīt asistenta audio"</string>
+    <string name="manage_assistant_audio_title" msgid="7004031577684565235">"Asistenta audio pārvaldība"</string>
     <string name="keywords_manage_assistant_audio" msgid="560527074921417030">"asistents, lvm"</string>
     <string name="allow_manage_assistant_audio" msgid="3206584003951861888">"Atļaut pārvaldīt asistenta audio"</string>
     <string name="allow_manage_assistant_audio_description" msgid="3090517177803003151">"Atļaujiet šai lietotnei pārvaldīt asistenta audio šajā ierīcē."</string>
-    <string name="manage_contacts_title" msgid="3597149426290234565">"Pārvaldīt kontaktpersonas"</string>
+    <string name="manage_contacts_title" msgid="3597149426290234565">"Kontaktpersonu pārvaldība"</string>
     <string name="keywords_manage_contacts" msgid="646928967965510697">"kontaktpersonas, cilvēki, adrešu grāmata"</string>
     <string name="allow_manage_contacts" msgid="3015575000169009697">"Atļaut piekļuvi visu kontaktpersonu pārvaldībai"</string>
     <string name="allow_manage_contacts_description" msgid="9072918712533691064">"Atļaujiet šai lietotnei lasīt, pārveidot un dzēst visas kontaktpersonas šajā ierīcē vai pievienotajās atmiņas ierīcēs. Šī lietotne var arī piekļūt informācijai par jūsu saistītajām personām, kas ir iegūta no lietotnēm. Ja atļauja tiks piešķirta, šī lietotne jebkurā laikā varēs piekļūt kontaktpersonām."</string>
@@ -5019,7 +5019,7 @@
     <string name="full_screen_intent_title" msgid="5888548315628268674">"Pilnekrāna paziņojumi"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"Atļaut pilnekrāna paziņojumus no šīs lietotnes"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"Atļaujiet šai lietotnei rādīt paziņojumus pilnekrāna režīmā, kad ierīce ir bloķēta. Lietotnes var šādi izcelt signālus, ienākošos zvanus vai citus svarīgus paziņojumus."</string>
-    <string name="write_system_preferences_page_title" msgid="4775435310385611055">"Rakstīt sistēmas preferences"</string>
+    <string name="write_system_preferences_page_title" msgid="4775435310385611055">"Sistēmas preferenču rakstīšana"</string>
     <string name="write_system_preferences_switch_title" msgid="213522354119233085">"Atļaujiet šai lietotnei pārveidot sistēmas preferences jūsu vārdā"</string>
     <string name="write_system_preferences_footer_description" msgid="8645052087619752514">"Izmantojot šo atļauju, lietotnes var pārveidot sistēmas pamata preferences."</string>
     <string name="media_management_apps_title" msgid="8222942355578724582">"Multivides satura pārvaldības lietotnes"</string>
@@ -5085,7 +5085,7 @@
     <string name="disabled_by_advanced_protection_title" msgid="9051476417559262469">"Papildu aizsardzības piemērots ierobežojums"</string>
     <string name="disabled_by_advanced_protection_setting_is_on_message" msgid="4242986779932956593">"Drošības apsvērumu dēļ, izmantojot papildu aizsardzību, šim iestatījumam ir jābūt ieslēgtam"</string>
     <string name="disabled_by_advanced_protection_setting_is_off_message" msgid="7777487013672230696">"Drošības apsvērumu dēļ, izmantojot papildu aizsardzību, šim iestatījumam ir jābūt izslēgtam"</string>
-    <string name="disabled_by_advanced_protection_action_message" msgid="7164789633582857150">"Drošības apsvērumu dēļ papildu aizsardzība neļauj veikt šo darbību"</string>
+    <string name="disabled_by_advanced_protection_action_message" msgid="7164789633582857150">"Drošības apsvērumu dēļ papildu aizsardzība neļauj veikt šo darbību."</string>
     <string name="disabled_by_advanced_protection_help_button_title" msgid="6539346613660731777">"Iestatījumi"</string>
     <string name="wifi_autojoin_disabled_title" msgid="2367026291219253993">"Automātiska savienojuma izveide nav ieteicama"</string>
     <string name="wifi_autojoin_disabled_body" msgid="4209632501961503789">"Lai aizsargātu jūsu ierīci, iestatījums “Papildu aizsardzība” iesaka neveidot automātisku savienojumu ar šādiem nedrošiem tīkliem."</string>
@@ -5325,7 +5325,7 @@
     <string name="shade_panels_combined_summary" msgid="5884627562590432068">"Velciet lejup no ekrāna augšdaļas, lai piekļūtu klasiskajam panelim, kurā ir apvienoti paziņojumi un ātri iestatījumi."</string>
     <string name="shade_panels_foldables_footer_message" msgid="3974376428811063936">"Apvienotais (klasiskais) skats ir pieejams tikai salokāmas ierīces ārējā ekrānā."</string>
     <string name="emergency_settings_preference_title" msgid="6183455153241187148">"Drošība un ārkārtas situācijas"</string>
-    <string name="emergency_dashboard_summary" msgid="401033951074039302">"Ārkārtas zvans, medicīniskā informācija, brīdinājumi"</string>
+    <string name="emergency_dashboard_summary" msgid="401033951074039302">"Ārkārtas zvans, medicīniskie dati, brīdinājumi"</string>
     <string name="edge_to_edge_navigation_title" msgid="714427081306043819">"Žestu navigācija"</string>
     <string name="edge_to_edge_navigation_summary" msgid="818109176611921504">"Lai pārietu uz sākuma ekrānu, velciet augšup no ekrāna apakšdaļas. Lai pārslēgtu lietotnes, velciet augšup no ekrāna apakšdaļas, turiet un pēc tam atlaidiet. Lai pārietu atpakaļ, velciet no ekrāna kreisās vai labās malas."</string>
     <string name="legacy_navigation_title" msgid="7877402855994423727">"3 pogu navigācija"</string>
@@ -5359,7 +5359,7 @@
     <string name="keywords_button_navigation_settings" msgid="7888812253110553920">"navigācija, poga Sākums"</string>
     <string name="one_handed_title" msgid="2584414010282746195">"Vienas rokas režīms"</string>
     <string name="one_handed_mode_enabled" msgid="3396864848786359651">"Izmantot vienas rokas režīmu"</string>
-    <string name="one_handed_mode_shortcut_title" msgid="1847871530184067369">"Saīsne uz vienas rokas režīmu"</string>
+    <string name="one_handed_mode_shortcut_title" msgid="1847871530184067369">"Vienas rokas režīms: saīsne"</string>
     <string name="keywords_one_handed" msgid="969440592493034101">"sasniedzamība"</string>
     <string name="one_handed_mode_swipe_down_category" msgid="110178629274462484">"Velciet lejup:"</string>
     <string name="one_handed_mode_use_shortcut_category" msgid="1414714099339147711">"Saīsnei piešķiramā darbība:"</string>
@@ -5390,7 +5390,7 @@
     <string name="oem_lock_info_message" msgid="8843145669619429197">"Lūdzu, restartējiet ierīci, lai iespējotu ierīces aizsardzības funkciju."</string>
     <string name="automatic_storage_manager_freed_bytes" msgid="706230592123831676">"Kopā pieejams: <xliff:g id="SIZE">%1$s</xliff:g>\n\nPēdējoreiz izmantots: <xliff:g id="DATE">%2$s</xliff:g>"</string>
     <string name="web_action_enable_title" msgid="6654581786741216382">"Tūlītējās lietotnes"</string>
-    <string name="web_action_enable_summary" msgid="2658930257777545990">"Atveriet saites lietotnēs, pat ja tās nav instalētas."</string>
+    <string name="web_action_enable_summary" msgid="2658930257777545990">"Atvērt saites lietotnēs, pat ja tās nav instalētas"</string>
     <string name="web_action_section_title" msgid="994717569424234098">"Tūlītējās lietotnes"</string>
     <string name="instant_apps_settings" msgid="4280942494969957858">"Tūlītējo lietotņu preferences"</string>
     <string name="domain_url_section_title" msgid="9028890472923474958">"Instalētās lietotnes"</string>
@@ -5523,7 +5523,7 @@
     <string name="account_dashboard_title_with_passkeys" msgid="648242372086733541">"Paroles, piekļuves atslēgas un konti"</string>
     <string name="dashboard_title_passwords_passkeys" msgid="1811104856434785799">"Paroles un piekļuves atslēgas"</string>
     <string name="accounts_and_backup_title" msgid="2841026269835953207">"Konti un dublēšana"</string>
-    <string name="accounts_and_backup_summary" msgid="4126659439608747174">"Varat dublēt datus vai kopēt datus no citas ierīces"</string>
+    <string name="accounts_and_backup_summary" msgid="4126659439608747174">"Datu dublēšana vai datu kopēšana no citas ierīces"</string>
     <string name="accounts_and_backup_manage_accounts_title" msgid="1034959782380418930">"Kontu pārvaldība"</string>
     <string name="accounts_and_backup_backup_category_title" msgid="807568201052547222">"Datu dublēšana vai kopēšana"</string>
     <string name="credman_confirmation_message_new_ui" msgid="6126274509951156460">"&lt;b&gt;Vai tiešām izslēgt visus pakalpojumus?&lt;/b&gt; &lt;br/&gt; &lt;br/&gt; Paroles, piekļuves atslēgas un cita saglabātā informācija nebūs pieejama automātiskai aizpildei, kad pierakstīsieties."</string>
@@ -6221,7 +6221,7 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Pēdējā # mēneša laikā instalētās lietotnes}zero{Pēdējo # mēnešu laikā instalētās lietotnes}one{Pēdējā # mēneša laikā instalētās lietotnes}other{Pēdējo # mēnešu laikā instalētās lietotnes}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Pirms vairāk nekā # mēneša instalētās lietotnes}zero{Pirms vairāk nekā # mēnešiem instalētās lietotnes}one{Pirms vairāk nekā # mēneša instalētās lietotnes}other{Pirms vairāk nekā # mēnešiem instalētās lietotnes}}"</string>
     <string name="ai_assist_category" msgid="3045843855759015186">"Proaktīva palīdzība"</string>
-    <string name="personal_context_title" msgid="3572588451312430079">"Izmantot lietotnes saturu ieteikumiem"</string>
+    <string name="personal_context_title" msgid="3572588451312430079">"Lietotnes satura izmantošana ieteikumiem"</string>
     <string name="personal_context_switch_summary" msgid="1767089121898477343">"Atļaujiet šai lietotnei kopīgot ekrāna saturu un paziņojumus ar funkciju “Proaktīva palīdzība”, lai saņemtu ieteikumus"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Malu attiecība"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Ja šīs lietotnes noformējums neatbilst jūsu ierīces (<xliff:g id="DEVICE_NAME">%1$s</xliff:g>) izmēriem, lietotnes skatīšanai izmēģiniet jaunu malu attiecību."</string>
@@ -6311,7 +6311,7 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"Audio kopīgošana"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"Kopīgot audio"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"Zvani un signāli"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"Ļaujiet citiem klausīties jūsu multivides saturu kopā ar jums. Klausītājiem vajadzēs savas LE Audio austiņas."</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"Ļaujiet citiem klausīties jūsu audio kopā ar jums. Klausītājiem vajadzēs savas LE Audio austiņas."</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"Aktīvās multivides ierīces"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"Zvanu audio"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"Tiks atskaņots tikai šajā ierīcē: <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
@@ -6415,7 +6415,7 @@
     <string name="audio_streams_qr_code_page_description" msgid="1317961663706630428">"Lai klausītos straumi <xliff:g id="STREAM_NAME">%1$s</xliff:g>, citi lietotāji savās Android ierīcēs var izveidot savienojumu ar saderīgām austiņām. Pēc tam viņi var skenēt šo kvadrātkodu."</string>
     <string name="audio_streams_preference_subtitle" msgid="4098552511880220046">"Klausieties Auracast apraidi"</string>
     <string name="audio_streams_preference_subtitle_audio_sharing_on" msgid="2382924714414148028">"Izslēdziet audio kopīgošanu, lai atrastu audio straumes"</string>
-    <string name="audio_streams_main_page_title" msgid="1838380471076527639">"Atrodiet audio straumi"</string>
+    <string name="audio_streams_main_page_title" msgid="1838380471076527639">"Audio straumes meklēšana"</string>
     <string name="audio_streams_main_page_subtitle" msgid="3251995732921981539">"Klausieties ierīci, kas kopīgo audio, vai tuvumā esošu Auracast apraidi"</string>
     <string name="audio_streams_main_page_device_title" msgid="2635744035523908253">"Jūsu audio ierīce"</string>
     <string name="audio_streams_main_page_no_device_summary" msgid="2936000845397406389">"Izveidojiet savienojumu ar saderīgām austiņām"</string>
@@ -6442,7 +6442,7 @@
     <string name="contacts_storage_first_time_add_account_message" msgid="5161093169928132323">"Lai sāktu darbu, pievienojiet kontu."</string>
     <string name="contacts_storage_account_category_title" msgid="6427149157377815586">"Kur saglabāt kontaktpersonas"</string>
     <string name="search_gesture_feature_title" msgid="7037117019612710960">"Apvilkt un meklēt"</string>
-    <string name="search_gesture_feature_summary" msgid="1793056495030564014">"Pieskarieties un turiet pogu “Sākums” vai navigācijas turi, lai meklētu, izmantojot ekrāna saturu."</string>
+    <string name="search_gesture_feature_summary" msgid="1793056495030564014">"Pieskarieties pogai Sākums vai navigācijas turim un turiet to, lai veiktu meklēšanu, izmantojot ekrānā redzamo saturu."</string>
     <string name="search_gesture_feature_summary_desktop" msgid="6425486443697126983">"Turiet darbību pogu uzdevumu joslā vai nospiediet darbību taustiņu + A, lai veiktu meklēšanu, izmantojot ekrānā redzamo saturu"</string>
     <string name="device_detail_icon_content_description" msgid="6699151424374841937">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>. Konfigurējiet ierīces informāciju."</string>
     <string name="supervision_settings_title" msgid="8507163323870367711">"Vecāku kontrole"</string>
@@ -6790,8 +6790,8 @@
     <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"Audio straume ir apturēta"</string>
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"Audio straume ir beigusies"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"Proaktīva palīdzība"</string>
-    <string name="personal_context_dashboard_summary" msgid="8688449343344761879">"Personalizēti ieteikumi pareizajā laikā"</string>
-    <string name="personal_context_settings_summary" msgid="9191666604626251274">"Varat izmantot iestatījumu “Proaktīva palīdzība”, lai saņemtu personalizētus ieteikumus īstajā laikā. Proaktīva palīdzība var piekļūt tālāk norādītajai informācijai."</string>
+    <string name="personal_context_dashboard_summary" msgid="8688449343344761879">"Personalizēti ieteikumi īstajā brīdī"</string>
+    <string name="personal_context_settings_summary" msgid="9191666604626251274">"Varat izmantot funkciju “Proaktīva palīdzība”, lai īstajā brīdī saņemtu personalizētus ieteikumus. Funkcija “Proaktīva palīdzība” var piekļūt tālāk norādītajai informācijai."</string>
     <string name="personal_context_intro_screen_content" msgid="7598453372161761748">"Ekrānā redzamais saturs"</string>
     <string name="personal_context_intro_notifications" msgid="927803858600066410">"Paziņojumi"</string>
     <string name="personal_context_intro_location" msgid="3129592373001452293">"Atrašanās vieta"</string>
@@ -6799,13 +6799,13 @@
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"Izmantot funkciju Proaktīva palīdzība"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"Ierīcei ir jāatbalsta funkcija “Proaktīva palīdzība”"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"Funkcija “Proaktīva palīdzība” nav pieejama šajā ierīcē"</string>
-    <string name="personal_context_app_inclusion_title" msgid="3322663249668785785">"Izmantot lietotnes saturu ieteikumiem"</string>
+    <string name="personal_context_app_inclusion_title" msgid="3322663249668785785">"Lietotnes satura izmantošana ieteikumiem"</string>
     <string name="personal_context_app_inclusion_summary" msgid="2751333015847548864">"Izvēlieties, kuras lietotnes var kopīgot ekrāna saturu un paziņojumus ar funkciju “Proaktīva palīdzība”, lai sniegtu ieteikumus."</string>
     <string name="personal_context_assistant_apps_category_title" msgid="4094106549653602173">"Asistenta lietotnes"</string>
     <string name="personal_context_default_assistant_title" msgid="910114882543691078">"Noklusējuma digitālais asistents"</string>
-    <string name="personal_context_default_assistant_summary" msgid="5601414948287255906">"Mainiet noklusējuma digitālo asistentu"</string>
+    <string name="personal_context_default_assistant_summary" msgid="5601414948287255906">"Mainiet noklusējuma digitālo asistentu."</string>
     <string name="personal_context_apps_category_title" msgid="1636842622935365016">"Ieteikumiem izmantotā informācija"</string>
-    <string name="personal_context_settings_footer_off" msgid="1308505122026732586">"Kad funkcija “Proaktīva palīdzība” ir izslēgta, tā nevar izmantot jūsu datus ieteikumu sniegšanai"</string>
+    <string name="personal_context_settings_footer_off" msgid="1308505122026732586">"Kad funkcija “Proaktīva palīdzība” ir izslēgta, tā nevar izmantot jūsu datus ieteikumu sniegšanai."</string>
     <string name="ras_store_details_title" msgid="6596931503438352871">"Informācija par veikalu"</string>
     <string name="ras_store_details_summary" msgid="4454827046530351388">"Veikala noteikumi, politikas un atbalsts"</string>
     <string name="ras_store_description_text" msgid="2322267269546801065">"Šis lietotņu veikals ir reģistrēts Android platformā, un tas var instalēt un pārvaldīt lietotnes jūsu ierīcē. Visas lietotņu atsauksmes, lejupielādes un atjauninājumus pārvalda izstrādātājs."</string>

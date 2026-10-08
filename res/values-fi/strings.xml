@@ -1023,7 +1023,7 @@
     <string name="external_display_pause_topology_hint" msgid="1128908588539457600">"Keskeytä vihjetekstin toistuva animaatio"</string>
     <string name="external_display_topology_hint" msgid="885396727047321347">"Järjestele näyttöjä painamalla pitkään ja vetämällä"</string>
     <string name="external_display_tap_to_show_arrows" msgid="1480025395601660444">"Valitse, jos haluat nähdä navigointinuolet"</string>
-    <string name="external_display_tap_arrows_to_rearrange" msgid="3517265712470380313">"Järjestä näyttöjä uudelleen valitsemalla nuolet"</string>
+    <string name="external_display_tap_arrows_to_rearrange" msgid="3517265712470380313">"Muuta näyttöjen järjestystä nuolista"</string>
     <string name="external_display_mirroring_title" msgid="2688288527687724603">"Peilaa sisäänrakennettu näyttö"</string>
     <string name="external_display_resolution_change_dialog_title" msgid="8834095214420638411">"Käytetäänkö uusia asetuksia?"</string>
     <string name="external_display_resolution_change_dialog_description" msgid="813174417182932956">"Jos näyttö ei toimi haluamallasi tavalla, voit palauttaa aiemmat asetukset"</string>
@@ -1465,7 +1465,7 @@
     <string name="night_display_not_currently_on" msgid="6600205753103093827">"Yövalo ei päällä"</string>
     <string name="twilight_mode_location_off_dialog_message" msgid="4559150893687124801">"Laitteen sijainti vaaditaan auringon lasku- ja nousuaikojen määrittämiseen."</string>
     <string name="twilight_mode_launch_location" msgid="7799112373591153956">"Sijaintiasetukset"</string>
-    <string name="twilight_mode_pending_location" msgid="6829434234071614405">"Sijaintipalvelut ovat käynnissä. Aikataulu aktivoituu, kun sijainti on määritetty."</string>
+    <string name="twilight_mode_pending_location" msgid="6829434234071614405">"Sijaintipalvelut ovat käytössä. Aikataulu aktivoituu, kun sijainti on määritetty."</string>
     <string name="dark_ui_activation_on_manual" msgid="1541006734577325234">"Laita päälle"</string>
     <string name="dark_ui_activation_off_manual" msgid="2395333709291250065">"Laita pois päältä"</string>
     <string name="dark_ui_activation_on_auto" msgid="4824339634784765049">"Päällä auringonnousuun asti"</string>
@@ -2627,7 +2627,7 @@
     <string name="accessibility_tutorial_dialog_button" msgid="2031773187678948436">"OK"</string>
     <string name="accessibility_tutorial_dialog_link_button" msgid="13364319079385020">"Muokkaa painiketta"</string>
     <string name="accessibility_tutorial_dialog_configure_software_shortcut_type" msgid="8041105223988170653">"Lisäasetukset"</string>
-    <string name="accessibility_shortcut_title" msgid="8125867833704517463">"<xliff:g id="SERVICE">%1$s</xliff:g> -pikakuvake"</string>
+    <string name="accessibility_shortcut_title" msgid="8125867833704517463">"Pikanäppäin / <xliff:g id="SERVICE">%1$s</xliff:g>"</string>
     <string name="accessibility_shortcut_edit_summary_software" msgid="48978719406821294">"saavutettavuuspainike"</string>
     <string name="accessibility_shortcut_edit_summary_software_gesture" msgid="7346399253904683940">"saavutettavuusele"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture" msgid="8078659880723370597">"Pyyhkäise kahdella sormella ylöspäin"</string>
@@ -3584,7 +3584,7 @@
     <string name="vpn_replace_always_on_vpn_enable_message" msgid="9154843462740876652">"Nykyinen VPN korvataan, etkä voi muodostaa internetyhteyttä ennen kuin VPN-yhteys on muodostettu."</string>
     <string name="vpn_replace_always_on_vpn_disable_message" msgid="4299175336198481106">"Olet jo yhteydessä aina käytössä olevaan VPN-verkkoon. Jos muodostat yhteyden uuteen VPN:ään, nykyinen verkkosi korvataan ja aina käytössä ‑tila poistetaan käytöstä."</string>
     <string name="vpn_replace_vpn_message" msgid="1094297700371463386">"Olet jo yhteydessä VPN-verkkoon. Jos muodostat yhteyden uuteen VPN:ään, nykyinen verkkosi korvataan."</string>
-    <string name="vpn_turn_on" msgid="3568307071295211187">"Ota käyttöön"</string>
+    <string name="vpn_turn_on" msgid="3568307071295211187">"Laita päälle"</string>
     <string name="vpn_cant_connect_title" msgid="5670787575925519386">"Yhteyttä verkkoon <xliff:g id="VPN_NAME">%1$s</xliff:g> ei voi muodostaa"</string>
     <string name="vpn_cant_connect_message" msgid="2139148820719163694">"Sovellus ei tue aina käytössä olevaa VPN-yhteyttä."</string>
     <string name="vpn_title" msgid="3068868814145870274">"VPN"</string>
@@ -4038,7 +4038,7 @@
     <string name="zen_mode_settings_schedules_summary" msgid="2047688589286811617">"{count,plural, =0{Ei yhtään}=1{1 aikataulu luotu}other{# aikataulua luotu}}"</string>
     <string name="zen_mode_settings_title" msgid="682676757791334259">"Älä häiritse"</string>
     <string name="zen_modes_list_title" msgid="4796033710444068729">"Tilat"</string>
-    <string name="zen_modes_list_intro" msgid="1879511587535247228">"Minimoi häiriötekijät ja paranna keskittymistäsi esimerkiksi uni-, työskentely- ja ajamistiloilla"</string>
+    <string name="zen_modes_list_intro" msgid="1879511587535247228">"Minimoi häiriötekijät ja paranna keskittymistä esimerkiksi uni-, työskentely- ja ajamistiloilla"</string>
     <string name="zen_modes_add_mode" msgid="5926457160307593664">"Luo oma tila"</string>
     <string name="zen_mode_settings_summary" msgid="6040862775514495191">"Salli ilmoitukset vain tärkeiltä ihmisiltä ja sovelluksilta"</string>
     <string name="zen_mode_select_schedule" msgid="663163931596092952">"Luo aikataulu"</string>
@@ -4055,7 +4055,7 @@
     <string name="zen_mode_new_option_custom" msgid="1060993879440003341">"Oma"</string>
     <string name="zen_mode_action_activate" msgid="4832626715234966484">"Laita päälle nyt"</string>
     <string name="zen_mode_action_deactivate" msgid="5922468877447186921">"Laita pois päältä"</string>
-    <string name="zen_mode_enable_switch" msgid="5294656516190730364">"Salli <xliff:g id="MODE">%1$s</xliff:g>-tila"</string>
+    <string name="zen_mode_enable_switch" msgid="5294656516190730364">"Salli <xliff:g id="MODE">%1$s</xliff:g>"</string>
     <string name="zen_mode_not_found_text" msgid="692090778655810329">"Tilaa ei löytynyt"</string>
     <string name="zen_mode_slice_subtitle" msgid="6849372107272604160">"Keskeytysten rajoittaminen"</string>
     <string name="zen_mode_setup_page_summary" msgid="7568908001205193154">"Estä keskeytykset ja häiriöt"</string>
@@ -4367,7 +4367,7 @@
     <string name="notification_app_level_bundle_title" msgid="2154075763770894707">"Ilmoitusten järjestäjä"</string>
     <string name="notification_app_level_bundle_subtext" msgid="8652218688050450291">"Niputa ja hiljennä vähemmän tärkeät ilmoitukset"</string>
     <string name="notification_bundle_manage_excluded_apps_title" msgid="6825808714530730009">"Hallinnoi ilmoitusten järjestäjän sovelluksia"</string>
-    <string name="notification_bundle_expansion_category_title" msgid="3539828718885113409">"Paketin laajennus"</string>
+    <string name="notification_bundle_expansion_category_title" msgid="3539828718885113409">"Niputettujen ilmoitusten laajennus"</string>
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"Automaattinen"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"Laajenna aina"</string>
     <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"Älä koskaan laajenna"</string>
@@ -4598,7 +4598,7 @@
     <string name="zen_mode_blurb_immersive" msgid="5884004861848687869">"Estä häiriöt laitteelta, jotta voit keskittyä paremmin"</string>
     <string name="zen_mode_blurb_theater" msgid="2999237960059524225">"Eliminoi kaikki häiriöt, jotta voit nauttia hiljaisuudesta"</string>
     <string name="zen_mode_blurb_managed" msgid="5473921634985032149">"Personoi laitteen käyttökokemuksia ja asetuksia eri käyttäjille"</string>
-    <string name="zen_mode_blurb_transit" msgid="2386017200578600792">"Nauti kyydistä julkisella liikenteellä automaattisten ominaisuuksien, kuten äänenvoimakkuuden säädön ja Bluetoothin, avulla"</string>
+    <string name="zen_mode_blurb_transit" msgid="2386017200578600792">"Nauti kyydistä joukkoliikenteessä automaattisten ominaisuuksien, kuten äänenvoimakkuuden säädön ja Bluetoothin, avulla"</string>
     <string name="zen_mode_blurb_generic" msgid="3041601339807075625">"Minimoi häiriöt sallimalla ilmoitukset vain tärkeiltä ihmisiltä ja sovelluksilta"</string>
     <string name="zen_mode_inspiration_schedule_time" msgid="5596540503159096153">"Valitse tila, joka noudattaa säännöllistä aikataulua"</string>
     <string name="zen_mode_inspiration_schedule_calendar" msgid="3678727180860212700">"Pidä päivän tapahtumat synkronoituna laitteella"</string>
@@ -6310,7 +6310,7 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"Audion jakaminen"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"Jaa audio"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"Puhelut ja hälytykset"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"Anna muiden kuunnella mediaa kanssasi. Kuuntelijat tarvitsevat omat LE Audio ‑kuulokkeet."</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"Anna muiden kuunnella audiota kanssasi. Kuuntelijat tarvitsevat omat LE Audio ‑kuulokkeet."</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"Aktiiviset medialaitteet"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"Puhelun audio"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"Toista vain tällä laitteella: <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>

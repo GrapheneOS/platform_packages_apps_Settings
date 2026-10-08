@@ -2311,7 +2311,7 @@
     <string name="trackpad_settings" msgid="2071131324087677005">"Panel táctil"</string>
     <string name="trackpad_mouse_settings" msgid="136226693583218429">"Panel táctil y ratón"</string>
     <string name="mouse_settings" msgid="7301671756721327122">"Ratón"</string>
-    <string name="mouse_settings_summary" msgid="2593803007491750229">"Velocidad cursor, personalización de botones"</string>
+    <string name="mouse_settings_summary" msgid="2593803007491750229">"Velocidad del cursor, personalización de botones"</string>
     <string name="trackpad_settings_summary" msgid="2984582991609553396">"Velocidad del cursor, gestos"</string>
     <string name="trackpad_tap_to_click" msgid="1938230946542070746">"Tocar para hacer clic"</string>
     <string name="trackpad_tap_dragging_title" msgid="4198317837427535015">"Tocar y arrastrar para mover elementos"</string>
@@ -2534,7 +2534,7 @@
     <string name="accessibility_captioning_about_title" msgid="3542171637334191563">"Acerca de las preferencias de subtítulos"</string>
     <string name="accessibility_captioning_footer_learn_more_content_description" msgid="5730040700677017706">"Más información sobre las preferencias de subtítulos"</string>
     <string name="accessibility_screen_magnification_title" msgid="1211169976144629087">"Ampliación"</string>
-    <string name="accessibility_screen_magnification_shortcut_title" msgid="2387963646377987780">"Acceso directo a ampliación"</string>
+    <string name="accessibility_screen_magnification_shortcut_title" msgid="2387963646377987780">"Acceso directo a Ampliación"</string>
     <string name="accessibility_magnification_cursor_following_title" msgid="29531257984012743">"Seguimiento del cursor"</string>
     <string name="accessibility_magnification_cursor_following_header" msgid="7283095798622223509">"Elige cómo sigue el cursor la función de ampliación."</string>
     <string name="accessibility_magnification_cursor_following_unavailable_summary" msgid="1683880243856242269">"No disponible cuando se amplía solo parte de la pantalla"</string>
@@ -2703,7 +2703,7 @@
     <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"Ampliada"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"Tema oscuro ampliado"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_title_in_search" msgid="8550943565595277196">"Aplicaciones individuales"</string>
-    <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"Aplicar automáticamente el tema oscuro a la mayoría de las aplicaciones que no lo admiten para mejorar la accesibilidad"</string>
+    <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"Aplica automáticamente el tema oscuro a la mayoría de las aplicaciones que no lo admiten para mejorar la accesibilidad"</string>
     <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"Usa la opción Estándar si tienes problemas con la opción Ampliada."</string>
     <string name="keywords_expanded_dark_theme" msgid="8419778660848232172">"forzar inversión, inversión de colores, contraste, inversión inteligente"</string>
     <string name="keywords_expanded_dark_theme_exceptions" msgid="8254362368701860666">"forzar inversión, inversión de colores, contraste, inversión inteligente, por aplicación, excepciones, aplicaciones individuales, modo oscuro para aplicaciones"</string>
@@ -2739,7 +2739,7 @@
     <string name="accessibility_long_press_timeout_option_long" msgid="5174318185201698155">"Larga"</string>
     <string name="accessibility_display_inversion_preference_title" msgid="5476133104746207952">"Inversión de colores"</string>
     <string name="accessibility_display_inversion_switch_title" msgid="7458595722552743503">"Usar inversión de colores"</string>
-    <string name="accessibility_display_inversion_shortcut_title" msgid="6889624526691513462">"Acceso directo a inversión de colores"</string>
+    <string name="accessibility_display_inversion_shortcut_title" msgid="6889624526691513462">"Acceso directo a Inversión de colores"</string>
     <string name="accessibility_display_inversion_preference_intro_text" msgid="1159663288481145318">"Inversión de colores hace que las pantallas claras se vuelvan oscuras y que las pantallas oscuras se vuelvan claras."</string>
     <string name="accessibility_display_inversion_preference_subtitle" msgid="8748527808247125417">"&lt;b&gt;Ten en cuenta lo siguiente:&lt;/b&gt;&lt;br/&gt; &lt;ol&gt; &lt;li&gt; Los colores cambiarán en el contenido multimedia y las imágenes.&lt;/li&gt; &lt;li&gt; La inversión de colores funciona en todas las aplicaciones.&lt;/li&gt; &lt;li&gt; Si lo que quieres es que se muestre un fondo oscuro, prueba mejor a usar el tema oscuro.&lt;/li&gt; &lt;/ol&gt;"</string>
     <string name="accessibility_action_label_panel_slice" msgid="1313725957071602932">"acceder a Ajustes"</string>
@@ -3274,7 +3274,7 @@
     <string name="cellular_security_2G_network_generation_summary" msgid="4041699962072749477">"La protección de redes 2G evita las redes 2G, que son menos seguras. Esto puede limitar la conectividad en algunos lugares. Siempre se permite el 2G para las llamadas de emergencia, pero es posible que las llamadas no se conecten si estás en roaming internacional."</string>
     <string name="cellular_security_2G_network_generation_title" msgid="706766676947606951">"Protección de redes 2G"</string>
     <string name="cellular_security_information_item_summary" msgid="8413962576606891572">"SIM %1$s"</string>
-    <string name="network_security_item_timeline_summary" msgid="8963654287025742651">"Consulta los eventos de seguridad de tu conexión de red móvil"</string>
+    <string name="network_security_item_timeline_summary" msgid="8963654287025742651">"Consulta los eventos de seguridad de tu conexión de red móvil."</string>
     <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"Información sobre los eventos de seguridad de redes"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
     <string name="cellular_security_information_title" msgid="2597573792789527526">"Información de seguridad de <xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>"</string>
@@ -6310,7 +6310,7 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"Compartir audio"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"Compartir audio"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"Llamadas y alarmas"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"Permite que otros usuarios escuchen tu contenido multimedia contigo. Tendrán que tener sus propios auriculares compatibles con LE Audio."</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"Comparte lo que escuchas con otras personas. Tendrán que tener sus propios auriculares compatibles con LE Audio."</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"Dispositivos multimedia activos"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"Audio de la llamada"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"Reproducir solo en <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>

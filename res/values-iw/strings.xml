@@ -366,7 +366,7 @@
     <string name="time_format_12_hour" msgid="4212243396629600426">"פורמט 12 שעות"</string>
     <string name="time_format_24_hour" msgid="8284408904130498347">"פורמט 24 שעות"</string>
     <string name="date_time_set_timezone_title" msgid="790404320569600222">"אזור זמן"</string>
-    <string name="home_time_zone_title" msgid="3824736095532816255">"אזור הזמן המקומי"</string>
+    <string name="home_time_zone_title" msgid="3824736095532816255">"אזור הזמן בבית"</string>
     <string name="home_time_zone_select_title" msgid="9158012099148340770">"בחירת אזור זמן"</string>
     <string name="home_time_zone_summary" msgid="1494773352044636274">"אם עברת למקום אחר, אפשר להגדיר אזור זמן מקומי"</string>
     <string name="use_home_time_zone_title" msgid="8026361707497256390">"לפי אזור הזמן המקומי"</string>
@@ -400,7 +400,7 @@
     <string name="location_settings_title" msgid="8375074508036087178">"מיקום"</string>
     <string name="location_settings_primary_switch_title" msgid="8849081766644685127">"שימוש במיקום"</string>
     <string name="location_settings_summary_location_off" msgid="4797932754681162262">"מושבת"</string>
-    <string name="location_settings_summary_location_on" msgid="4273299717586679786">"{count,plural, =1{ההגדרה פועלת / לאפליקציה אחת (#) יש גישה למיקום}one{ההגדרה פועלת / ל-# אפליקציות יש גישה למיקום}two{ההגדרה פועלת / ל-# אפליקציות יש גישה למיקום}other{ההגדרה פועלת / ל-# אפליקציות יש גישה למיקום}}"</string>
+    <string name="location_settings_summary_location_on" msgid="4273299717586679786">"{count,plural, =1{פועל / לאפליקציה אחת (#) יש גישה למיקום}one{פועל / ל-# אפליקציות יש גישה למיקום}two{פועל / ל-# אפליקציות יש גישה למיקום}other{פועל / ל-# אפליקציות יש גישה למיקום}}"</string>
     <string name="location_settings_loading_app_permission_stats" msgid="6054103701535557342">"בטעינה…"</string>
     <string name="location_settings_footer_general" msgid="3447585552176173502">"אפליקציות עם ההרשאה \"מכשירים קרובים\" יכולות להעריך את המיקום היחסי של המכשירים המחוברים."</string>
     <string name="location_settings_footer_location_off_with_telephony" msgid="5600725945541382556">"לאפליקציות ולשירותים אין גישה למיקום, אבל שיחה או הודעה למספר חירום עשויות לשלוח את פרטי המיקום של המכשיר לכוחות ההצלה."</string>
@@ -4038,7 +4038,7 @@
     <string name="zen_mode_settings_schedules_summary" msgid="2047688589286811617">"{count,plural, =0{אין}=1{הוגדר לוח זמנים אחד}one{הוגדרו # לוחות זמנים}two{הוגדרו # לוחות זמנים}other{הוגדרו # לוחות זמנים}}"</string>
     <string name="zen_mode_settings_title" msgid="682676757791334259">"נא לא להפריע"</string>
     <string name="zen_modes_list_title" msgid="4796033710444068729">"מצבים"</string>
-    <string name="zen_modes_list_intro" msgid="1879511587535247228">"התכונה הזו עוזרת לך לצמצם הסחות דעת בעזרת מצבים לשינה, עבודה, נהיגה ועוד"</string>
+    <string name="zen_modes_list_intro" msgid="1879511587535247228">"התכונה הזו עוזרת לך לצמצם הסחות דעת בעזרת מצבים שמותאמים לשינה, לעבודה, לנהיגה ועוד"</string>
     <string name="zen_modes_add_mode" msgid="5926457160307593664">"יצירת מצב"</string>
     <string name="zen_mode_settings_summary" msgid="6040862775514495191">"קבלת התראות רק מאפליקציות ומאנשים חשובים"</string>
     <string name="zen_mode_select_schedule" msgid="663163931596092952">"הגדרת לוח זמנים"</string>
@@ -4975,7 +4975,7 @@
     <string name="manage_contacts_title" msgid="3597149426290234565">"ניהול אנשי הקשר"</string>
     <string name="keywords_manage_contacts" msgid="646928967965510697">"אנשי קשר, אנשים, פנקס כתובות"</string>
     <string name="allow_manage_contacts" msgid="3015575000169009697">"מתן גישה לניהול כל אנשי הקשר"</string>
-    <string name="allow_manage_contacts_description" msgid="9072918712533691064">"לאפליקציה הזו תהיה הרשאה לקרוא, לשנות ולמחוק את כל אנשי הקשר במכשיר הזה, כולל בנפחי אחסון מחוברים. האפליקציה הזו יכולה גם לגשת למידע על האנשים המקושרים שלך, שסופק מאפליקציות. אם תינתן הרשאה, האפליקציה הזו תוכל לגשת לאנשי הקשר בכל שלב."</string>
+    <string name="allow_manage_contacts_description" msgid="9072918712533691064">"לאפליקציה הזו תהיה הרשאה לקרוא, לשנות ולמחוק את כל אנשי הקשר במכשיר הזה, כולל בנפחי אחסון מחוברים. האפליקציה הזו יכולה גם לגשת למידע על האנשים המקושרים שלך, שסופק מאפליקציות. אם תינתן הרשאה, האפליקציה הזו ,תמיד תוכל לגשת לאנשי הקשר."</string>
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"הרשאת גישה לניהול כל הקבצים"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"לאפליקציה הזו תהיה הרשאה לקרוא, לשנות ולמחוק את כל הקבצים במכשיר הזה או בכל אחסון שמחובר אליו. אם ההרשאה ניתנת, האפליקציה תורשה לגשת לקבצים מבלי ליידע אותך במפורש."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"יכולת גישה לכל הקבצים"</string>
@@ -6311,7 +6311,7 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"שיתוף אודיו"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"שיתוף האודיו"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"שיחות והתראות"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"‏ההגדרה הזו מאפשרת לאנשים להאזין למדיה ביחד איתך. הם צריכים אוזניות LE Audio משלהם."</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"‏ההגדרה הזו מאפשרת לאנשים להאזין לאודיו ביחד איתך. מאזינים צריכים אוזניות LE Audio משלהם."</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"התקני המדיה הפעילים"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"אודיו של שיחות"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"יושמע רק ב-<xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
@@ -6415,7 +6415,7 @@
     <string name="audio_streams_qr_code_page_description" msgid="1317961663706630428">"‏אנשים אחרים יכולים לחבר אוזניות תואמות למכשיר ה-Android שלהם כדי להאזין ל-<xliff:g id="STREAM_NAME">%1$s</xliff:g>. לאחר מכן הם יכולים לסרוק את קוד ה-QR הזה."</string>
     <string name="audio_streams_preference_subtitle" msgid="4098552511880220046">"‏האזנה לשידורי Auracast"</string>
     <string name="audio_streams_preference_subtitle_audio_sharing_on" msgid="2382924714414148028">"כדי למצוא שידורי אודיו, צריך להשבית את שיתוף האודיו"</string>
-    <string name="audio_streams_main_page_title" msgid="1838380471076527639">"איך למצוא שידור אודיו"</string>
+    <string name="audio_streams_main_page_title" msgid="1838380471076527639">"חיפוש שידור אודיו"</string>
     <string name="audio_streams_main_page_subtitle" msgid="3251995732921981539">"‏רוצה להאזין למכשיר שמשתף אודיו או לשידור Auracast באזור?"</string>
     <string name="audio_streams_main_page_device_title" msgid="2635744035523908253">"מכשיר האודיו שלך"</string>
     <string name="audio_streams_main_page_no_device_summary" msgid="2936000845397406389">"חיבור אוזניות תואמות"</string>

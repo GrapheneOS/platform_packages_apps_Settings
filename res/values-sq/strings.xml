@@ -361,7 +361,7 @@
     <string name="time_more_settings_category_title" msgid="8304427350974443921">"Cilësime të tjera"</string>
     <string name="time_format_subtitle" msgid="7291642514630113614">"Aplikacionet do të përdorin formatin tënd të orës bazuar në këtë cilësim"</string>
     <string name="time_format_options_category_title" msgid="8323377746209428543">"Zgjidh një format ore"</string>
-    <string name="time_format_automatic" msgid="8627801531369181488">"Automatike"</string>
+    <string name="time_format_automatic" msgid="8627801531369181488">"Automatik"</string>
     <string name="time_format_automatic_summary" msgid="4373100143829400876">"Aplikacionet përdorin formatin 12-orësh / 24-orësh bazuar në gjuhën e aplikacionit"</string>
     <string name="time_format_12_hour" msgid="4212243396629600426">"Formati 12-orësh"</string>
     <string name="time_format_24_hour" msgid="8284408904130498347">"Formati 24-orësh"</string>
@@ -416,7 +416,7 @@
     <string name="security_status_title" msgid="6958004275337618656">"Statusi i sigurisë"</string>
     <string name="security_dashboard_summary" msgid="7571035662779425918">"Kyçja e ekranit, \"Gjej pajisjen time\", siguria e aplikacioneve"</string>
     <string name="safety_center_title" msgid="7732397372178774777">"Siguria dhe privatësia"</string>
-    <string name="safety_center_summary" msgid="3554867379951053869">"Siguria e aplikacionit, kyçja e pajisjes, lejet"</string>
+    <string name="safety_center_summary" msgid="3554867379951053869">"Siguria e aplikacioneve, kyçja e pajisjes, lejet"</string>
     <string name="security_settings_face_preference_summary" msgid="6675126437396914838">"Fytyra u shtua"</string>
     <string name="security_settings_face_preference_summary_none" msgid="523320857738436024">"Nevojitet konfigurimi"</string>
     <string name="security_settings_face_preference_summary_none_new" msgid="1963253146734002815">"Shto fytyrë"</string>
@@ -724,7 +724,7 @@
     <string name="private_space_setup_title" msgid="2272968244329821450">"Hapësira private"</string>
     <string name="private_space_hide_apps_summary" msgid="4418722947376042418">"Fshih ose kyç aplikacionet private në një hapësirë të veçantë. Përdor një \"Llogari të posaçme të Google\" për më shumë siguri."</string>
     <string name="private_space_setup_sub_header" msgid="550476876393954356">"Si funksionon"</string>
-    <string name="private_space_separate_account_text" msgid="790319706810190320"><b>"Krijo një \"Llogari të Google\" për hapësirën tënde"</b>\n"Nëse përdor një llogari të posaçme, kjo të ndihmon të ndalosh që skedarët, fotografitë dhe email-et e sinkronizuara të mos shfaqen jashtë hapësirës sate"</string>
+    <string name="private_space_separate_account_text" msgid="790319706810190320"><b>"Krijo një \"Llogari të Google\" për hapësirën tënde"</b>\n"Nëse përdor një llogari të posaçme, kjo të ndihmon të ndalosh shfaqjen e skedarëve, fotografive dhe email-eve të sinkronizuara jashtë hapësirës sate"</string>
     <string name="private_space_protected_lock_text" msgid="9123250938334372735"><b>"Cakto një kyçje"</b>\n"Kyçe hapësirën tënde për t\'i ndaluar të tjerët që të mos e hapin atë"</string>
     <string name="private_space_install_apps_text" msgid="8072027796190028830"><b>"Instalo aplikacionet"</b>\n"Instalo aplikacionet që dëshiron t\'i mbash private në hapësirën tënde"</string>
     <string name="private_space_keep_in_mind_text" msgid="7721081172657563800">"Ki parasysh"</string>
@@ -1555,11 +1555,11 @@
     <string name="sim_protection_settings_title" msgid="4179808915618064531">"Mbrojtja e kartës SIM"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"Kyçja e kartës SIM"</string>
     <string name="sim_protection_title" msgid="5847083181754796539">"Mbrojtja e kartës SIM"</string>
-    <string name="sim_protection_page_header" msgid="8131451583870627303">"Mund ta mbrosh kartën SIM duke kërkuar një kod PIN për ta shkyçur atë kur hiqet nga kjo pajisje"</string>
+    <string name="sim_protection_page_header" msgid="8131451583870627303">"Mund ta mbrosh kartën SIM duke kërkuar një kod PIN për ta shkyçur atë kur të hiqet nga kjo pajisje"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"Karta eSIM nuk mund të hiqet nga kjo pajisje"</string>
     <string name="sim_protection_page_footer" msgid="5525323469714592526">"Kur e mbron kartën SIM me një kod PIN, ajo do të kyçet kur ta rinisësh, ta rivendosësh në gjendje fabrike ose ta heqësh kartën SIM. Si parazgjedhje, pajisja jote do ta shkyçë automatikisht kartën SIM kur të shkyçësh pajisjen.\n\nGjithashtu, mund të zgjedhësh që ta shkyçësh manualisht kartën SIM duke futur një kod PIN. Mbrojtja manuale ofrohet gjithashtu për kartat eSIM.\n\nTelefonata e urgjencës ofrohet edhe nëse karta SIM është e kyçur."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"Kyç kartën SIM"</string>
-    <string name="sim_pin_change" msgid="5978881209990507379">"Ndrysho PIN-in e kartës SIM"</string>
+    <string name="sim_pin_change" msgid="5978881209990507379">"Ndrysho kodin PIN të kartës SIM"</string>
     <string name="sim_pin_change_summary" msgid="4624598440261610277">"Cakto një kod të ri PIN për kartën SIM"</string>
     <string name="sim_enter_pin" msgid="8235202785516053253">"PIN-i i kartës SIM"</string>
     <string name="sim_enable_sim_lock" msgid="6486354334679225748">"Kyç kartën SIM"</string>
@@ -1621,7 +1621,7 @@
     <string name="enter_sim_pin_to_continue_attempts_left" msgid="357697486792433603">"{count,plural, =1{Fut kodin PIN të kartës SIM për të vazhduar (# përpjekje e mbetur).}other{Fut kodin PIN të kartës SIM për të vazhduar (# përpjekje të mbetura).}}"</string>
     <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"Fut kodin e ri PIN të kartës SIM"</string>
     <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"Fut përsëri kodin e ri PIN të kartës SIM"</string>
-    <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"Fut kodin aktual PIN të kartës SIM"</string>
+    <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"Fut kodin aktual PIN të SIM-it"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Foleja e parë e kartës SIM"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Foleja e dytë e kartës SIM"</string>
     <string name="sim_pin_reset_to_original_success" msgid="8846298655251634781">"Kodi PIN i kartës SIM u rivendos në kodin e mëparshëm PIN"</string>
@@ -1639,7 +1639,7 @@
     <string name="system_update_settings_list_item_title" msgid="3398346836439366350">"Përditësimet e sistemit"</string>
     <string name="system_update_settings_list_item_summary" msgid="6703752298349642101"></string>
     <string name="firmware_version" msgid="1606901586501447275">"Versioni i Android"</string>
-    <string name="security_patch" msgid="4071756145347865382">"Përditësim sigurie për Android"</string>
+    <string name="security_patch" msgid="4071756145347865382">"Përditësimi i sigurisë i Android:"</string>
     <string name="model_info" msgid="8997566254717810904">"Modeli"</string>
     <string name="hardware_revision" msgid="3454709180861965025">"Versioni i harduerit"</string>
     <string name="manufactured_year" msgid="3401517138700926475">"Viti i prodhimit"</string>
@@ -1917,7 +1917,7 @@
     <string name="location_time_zone_detection_not_applicable" msgid="6757964612836952714">"Zbulimi i brezit orar të vendndodhjes është çaktivizuar"</string>
     <string name="location_time_zone_detection_not_supported" msgid="3251181656388306501">"Zbulimi i brezit orar të vendndodhjes nuk mbështetet"</string>
     <string name="location_time_zone_detection_not_allowed" msgid="8264525161514617051">"Nuk lejohen ndryshimet në zbulimin e brezit orar të vendndodhjes"</string>
-    <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"Nëse ofrohet vendndodhja e pajisjes sate, ajo mund të përdoret për të caktuar brezin tënd orar."</string>
+    <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"Nëse ofrohet vendndodhja e pajisjes sate, ajo mund të përdoret për të caktuar brezin tënd orar"</string>
     <string name="time_notifications_title" msgid="8654754577463543558">"Njoftimet"</string>
     <string name="time_zone_notifications_category_title" msgid="673306221965428960">"Të përgjithshme"</string>
     <string name="time_notifications_summary" msgid="5669901692108499323">"Merr njoftime kur ora jote ndryshon automatikisht"</string>
@@ -2423,7 +2423,7 @@
     <string name="keyboard_layout_picker_category_title" msgid="2312103369489003202">"Strukturat"</string>
     <string name="user_dict_settings_title" msgid="680410651924276991">"Fjalori personal"</string>
     <string name="user_dict_settings_for_work_title" msgid="1245315720684961770">"Fjalori personal për punë"</string>
-    <string name="user_dict_settings_summary" msgid="4939694372338975081">"Shto fjalë për t\'u përdorur në aplikacione si \"Drejtshkrimori\""</string>
+    <string name="user_dict_settings_summary" msgid="4939694372338975081">"Shto fjalë për t\'u përdorur në aplikacione të tilla si \"Kontrolluesi drejtshkrimor\""</string>
     <string name="user_dict_settings_add_menu_title" msgid="8046882347281382968">"Shto"</string>
     <string name="user_dict_settings_add_dialog_title" msgid="3485845465134083084">"Shto në fjalor"</string>
     <string name="user_dict_settings_add_screen_title" msgid="1866408024073475379">"Fraza"</string>
@@ -2442,7 +2442,7 @@
     <string name="user_dict_settings_all_languages" msgid="8563387437755363526">"Për të gjitha gjuhët"</string>
     <string name="user_dict_settings_more_languages" msgid="5378870726809672319">"Gjuhë të tjera…"</string>
     <string name="testing" msgid="6294172343766732037">"Testimi"</string>
-    <string name="keyboard_settings_summary" msgid="5513613701144979051">"Aplikacionet e tastierës, veglat"</string>
+    <string name="keyboard_settings_summary" msgid="5513613701144979051">"Aplikacionet, veglat e tastierës"</string>
     <string name="keyboard_settings_with_physical_keyboard_summary" msgid="449934856451727476">"Aplikacionet e tastierës, tastierat fizike, veglat"</string>
     <string name="physical_keyboards_list_title" msgid="2062417895303139252">"Tastierat fizike"</string>
     <string name="enabled_locales_keyboard_layout" msgid="3939886151098958639">"Struktura"</string>
@@ -2551,7 +2551,7 @@
     <string name="accessibility_screen_magnification_nav_ime_title" msgid="8804501318161774285">"Zmadho tastierën"</string>
     <string name="accessibility_screen_magnification_nav_ime_summary" msgid="2102651227079047801">"Zmadho tastierën për të parë emoji-t dhe shkronjat kur përdor zmadhimin në ekran të plotë"</string>
     <string name="accessibility_screen_magnification_nav_ime_unavailable_summary" msgid="2248787024685382054">"Nuk ofrohet kur zmadhohet vetëm një pjesë e ekranit"</string>
-    <string name="accessibility_screen_magnification_always_on_title" msgid="3814297443759580936">"Mbaje aktive ndërkohë që ndërron aplikacionet"</string>
+    <string name="accessibility_screen_magnification_always_on_title" msgid="3814297443759580936">"Mbaje aktiv ndërkohë që ndërron aplikacionet"</string>
     <string name="accessibility_screen_magnification_always_on_summary" msgid="642275893256862796">"Zmadhuesi qëndron aktiv dhe zvogëlohet kur ndërron aplikacionet"</string>
     <string name="accessibility_screen_magnification_always_on_unavailable_summary" msgid="3844732482037416038">"Nuk ofrohet kur zmadhohet vetëm një pjesë e ekranit"</string>
     <string name="accessibility_screen_magnification_joystick_title" msgid="1803769708582404964">"Leva e kontrollit"</string>
@@ -2601,7 +2601,7 @@
     <string name="accessibility_screen_magnification_short_summary" msgid="2207048420669939150">"Trokit 3 herë për ta zmadhuar"</string>
     <string name="accessibility_screen_magnification_navbar_short_summary" msgid="4885018322430052037">"Trokit te një buton për të zmadhuar"</string>
     <string name="accessibility_screen_magnification_intro_text" msgid="3856180549393526339">"Zmadho me shpejtësi në ekran për ta bërë përmbajtjen më të madhe"</string>
-    <string name="accessibility_screen_magnification_summary" msgid="8267672508057326959">"&lt;b&gt;Për të zmadhuar:&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Përdor shkurtoren për të filluar zmadhimin&lt;br/&gt; {1,number,integer}. Trokit në ekran&lt;br/&gt; {2,number,integer}. Zvarrit 2 gishta për të lëvizur nëpër ekran&lt;br/&gt; {3,number,integer}. Bashko 2 gishta për të rregulluar zmadhimin&lt;br/&gt; {4,number,integer}. Përdor shkurtoren për të ndaluar zmadhimin&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Për ta zmadhuar përkohësisht:&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Sigurohu që lloji i zmadhimit të jetë caktuar në ekran të plotë&lt;br/&gt; {1,number,integer}. Përdor shkurtoren për të filluar zmadhimin&lt;br/&gt; {2,number,integer}. Prek dhe mbaj shtypur diku në ekran&lt;br/&gt; {3,number,integer}. Zvarrit gishtin për të lëvizur nëpër ekran&lt;br/&gt; {4,number,integer}. Ngrije gishtin për të ndaluar zmadhimin"</string>
+    <string name="accessibility_screen_magnification_summary" msgid="8267672508057326959">"&lt;b&gt;Për të zmadhuar:&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Përdor shkurtoren për të filluar zmadhimin&lt;br/&gt; {1,number,integer}. Trokit në ekran&lt;br/&gt; {2,number,integer}. Zvarrit 2 gishta për të lëvizur nëpër ekran&lt;br/&gt; {3,number,integer}. Kap me 2 gishta për të rregulluar zmadhimin&lt;br/&gt; {4,number,integer}. Përdor shkurtoren për të ndaluar zmadhimin&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Për ta zmadhuar përkohësisht:&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Sigurohu që lloji i zmadhimit të jetë caktuar në ekran të plotë&lt;br/&gt; {1,number,integer}. Përdor shkurtoren për të filluar zmadhimin&lt;br/&gt; {2,number,integer}. Prek dhe mbaj shtypur diku në ekran&lt;br/&gt; {3,number,integer}. Zvarrit gishtin për të lëvizur nëpër ekran&lt;br/&gt; {4,number,integer}. Ngrije gishtin për të ndaluar zmadhimin"</string>
     <string name="accessibility_screen_magnification_keyboard_summary" msgid="5376202602229533488">"&lt;b&gt;Për të zmadhuar:&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Përdor shkurtoren ose shtyp &lt;xliff:g id=meta&gt;%1$s&lt;/xliff:g&gt; + &lt;xliff:g id=alt&gt;%2$s&lt;/xliff:g&gt; + M për të filluar zmadhimin&lt;br/&gt; {1,number,integer}. Shtyp &lt;xliff:g id=meta&gt;%1$s&lt;/xliff:g&gt; + &lt;xliff:g id=alt&gt;%2$s&lt;/xliff:g&gt; + tastet e shigjetave për të lëvizur nëpër ekran&lt;br/&gt; {2,number,integer}. Shtyp &lt;xliff:g id=meta&gt;%1$s&lt;/xliff:g&gt; + &lt;xliff:g id=alt&gt;%2$s&lt;/xliff:g&gt; dhe \"+\" ose \"-\" për të rregulluar zmadhimin&lt;br/&gt; {3,number,integer}. Përdor shkurtoren ose &lt;xliff:g id=meta&gt;%1$s&lt;/xliff:g&gt; + &lt;xliff:g id=alt&gt;%2$s&lt;/xliff:g&gt; + M për të ndaluar zmadhimin"</string>
     <string name="accessibility_screen_magnification_keyboard_touch_summary" msgid="7623681880843239997">"&lt;b&gt;Tastiera&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Përdor shkurtoren ose shtyp &lt;xliff:g id=meta&gt;%1$s&lt;/xliff:g&gt; + &lt;xliff:g id=alt&gt;%2$s&lt;/xliff:g&gt; + M për të filluar zmadhimin&lt;br/&gt; {1,number,integer}. Shtyp &lt;xliff:g id=meta&gt;%1$s&lt;/xliff:g&gt; + &lt;xliff:g id=alt&gt;%2$s&lt;/xliff:g&gt; + tastet e shigjetave për të lëvizur nëpër ekran&lt;br/&gt; {2,number,integer}. Shtyp &lt;xliff:g id=meta&gt;%1$s&lt;/xliff:g&gt; + &lt;xliff:g id=alt&gt;%2$s&lt;/xliff:g&gt; dhe \"+\" ose \"-\" për të rregulluar zmadhimin&lt;br/&gt; {3,number,integer}. Përdor shkurtoren ose &lt;xliff:g id=meta&gt;%1$s&lt;/xliff:g&gt; + &lt;xliff:g id=alt&gt;%2$s&lt;/xliff:g&gt; + M për të ndaluar zmadhimin&lt;br/&gt;&lt;br/&gt; &lt;b&gt;Ekrani me prekje&lt;/b&gt;&lt;br/&gt; Për të zmadhuar:&lt;br/&gt; {0,number,integer}. Përdor shkurtoren për të filluar zmadhimin&lt;br/&gt; {1,number,integer}. Trokit në ekran&lt;br/&gt; {2,number,integer}. Zvarrit 2 gishta për të lëvizur nëpër ekran&lt;br/&gt; {3,number,integer}. Kap me 2 gishta për të rregulluar zmadhimin&lt;br/&gt; {4,number,integer}. Përdor shkurtoren për të ndaluar zmadhimin&lt;br/&gt;&lt;br/&gt; Për të zmadhuar përkohësisht:&lt;br/&gt; {0,number,integer}. Sigurohu që lloji i zmadhimit të jetë caktuar në ekran të plotë&lt;br/&gt; {1,number,integer}. Përdor shkurtoren për të filluar zmadhimin&lt;br/&gt; {2,number,integer}. Prek dhe mbaj të shtypur diku në ekran&lt;br/&gt; {3,number,integer}. Zvarrit gishtin për të lëvizur nëpër ekran&lt;br/&gt; {4,number,integer}. Ngrije gishtin për të ndaluar zmadhimin"</string>
     <string name="accessibility_screen_magnification_summary_one_finger_panning_off" msgid="1779959623535122324">"&lt;b&gt;Për të zmadhuar:&lt;/b&gt;&lt;br/&gt; {0,number,integer}. Përdor shkurtoren për të filluar zmadhimin&lt;br/&gt; {1,number,integer}. Trokit në ekran&lt;br/&gt; {2,number,integer}. Zvarrit 2 gishta për të lëvizur nëpër ekran&lt;br/&gt; {3,number,integer}. Bashko 2 gishta për të rregulluar zmadhimin&lt;br/&gt; {4,number,integer}. Përdor shkurtoren për të ndaluar zmadhimin&lt;br/&gt;&lt;br/&gt; Mund ta zmadhosh gjithashtu përkohësisht dhe më shumë."</string>
@@ -3068,7 +3068,7 @@
     <string name="battery_tip_smart_battery_summary" msgid="3592965553502362965">"Aktivizo \"Menaxherin e baterisë\""</string>
     <string name="battery_tip_early_heads_up_title" msgid="4411387863476629452">"Aktivizo \"Kursyesin e baterisë\""</string>
     <string name="battery_tip_early_heads_up_summary" msgid="578523794827443977">"Bateria mund të mbarojë më herët se zakonisht"</string>
-    <string name="battery_tip_early_heads_up_done_title" msgid="7705597228709143337">"\"Kursyesi i baterisë\", aktiv"</string>
+    <string name="battery_tip_early_heads_up_done_title" msgid="7705597228709143337">"\"Kursyesi i baterisë\" aktiv"</string>
     <string name="battery_saver_link_a11y" msgid="6613079613524512257">"Mëso më shumë rreth \"Kursyesit të baterisë\""</string>
     <string name="battery_tip_early_heads_up_done_summary" msgid="7858923105760361208">"Disa veçori mund të jenë të kufizuara"</string>
     <string name="battery_tip_high_usage_title" msgid="9110720762506146697">"Përdorim më i lartë i baterisë"</string>
@@ -4154,7 +4154,7 @@
     <string name="asst_importance_reset_summary" msgid="684794589254282667">"Rivendos cilësimet e rëndësisë që janë ndryshuar nga përdoruesi dhe lejo që asistenti i njoftimeve të caktojë përparësinë"</string>
     <string name="asst_capabilities_actions_replies_title" msgid="4392470465646394289">"Veprimet dhe përgjigjet e sugjeruara"</string>
     <string name="asst_capabilities_actions_replies_summary" msgid="416234323365645871">"Shfaq automatikisht veprimet dhe përgjigjet e sugjeruara"</string>
-    <string name="notification_history_summary" msgid="5434741516307706892">"Shfaq njoftimet e fundit dhe ato të shtyra"</string>
+    <string name="notification_history_summary" msgid="5434741516307706892">"Shfaq njoftimet e fundit dhe njoftimet e shtyra"</string>
     <string name="notification_history" msgid="8663811361243456201">"Historiku i njoftimeve"</string>
     <string name="notification_history_toggle" msgid="9093762294928569030">"Përdor historikun e njoftimeve"</string>
     <string name="notification_history_off_title_extended" msgid="853807652537281601">"Historiku i njoftimeve është çaktivizuar"</string>
@@ -4316,7 +4316,7 @@
     <string name="notification_conversation_summary_low" msgid="6352818857388412326">"Asnjë tingull ose dridhje dhe shfaqet më poshtë në seksionin e bisedave"</string>
     <string name="notification_channel_summary_default" msgid="1168420867670390611">"Mund të bjerë zilja ose të dridhet në bazë të cilësimeve të pajisjes"</string>
     <string name="notification_switch_label" msgid="8029371325967501557">"Të gjitha njoftimet e \"<xliff:g id="APP_NAME">%1$s</xliff:g>\""</string>
-    <string name="notification_app_switch_label" msgid="4422902423925084193">"Të gjitha njoftimet nga \"<xliff:g id="APP_NAME">%1$s</xliff:g>\""</string>
+    <string name="notification_app_switch_label" msgid="4422902423925084193">"Të gjitha njoftimet e \"<xliff:g id="APP_NAME">%1$s</xliff:g>\""</string>
     <string name="notifications_sent_daily" msgid="10274479224185437">"{count,plural, =1{Rreth # njoftim në ditë}other{Rreth # njoftime në ditë}}"</string>
     <string name="notifications_sent_weekly" msgid="7895656213187555346">"{count,plural, =1{Rreth # njoftim në javë}other{Rreth # njoftime në javë}}"</string>
     <string name="notifications_sent_never" msgid="9081278709126812062">"Asnjëherë"</string>
@@ -4368,8 +4368,8 @@
     <string name="notification_app_level_bundle_subtext" msgid="8652218688050450291">"Grupo dhe vendos në heshtje njoftimet me përparësi të ulët"</string>
     <string name="notification_bundle_manage_excluded_apps_title" msgid="6825808714530730009">"Menaxho aplikacionet për organizuesin e njoftimeve"</string>
     <string name="notification_bundle_expansion_category_title" msgid="3539828718885113409">"Zgjerimi i paketave"</string>
-    <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"Automatike"</string>
-    <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"Gjithmonë të zgjeruara"</string>
+    <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"Automatik"</string>
+    <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"Zgjeroji gjithmonë"</string>
     <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"Mos i zgjero asnjëherë"</string>
     <string name="notification_system_highlight_manage_excluded_apps_title" msgid="2889360209302213377">"Menaxho aplikacionet për të theksuarat"</string>
     <string name="notification_adjustment_work_switch_title" msgid="5858034709870660002">"Zbato për aplikacionet e profilit të punës"</string>
@@ -4419,7 +4419,7 @@
     <string name="notification_channels_other" msgid="18159805343647908">"Të tjera"</string>
     <string name="no_channels" msgid="4716199078612071915">"Ky aplikacion nuk ka postuar asnjë njoftim"</string>
     <string name="no_recent_channels" msgid="5068574296267584043">"Shfaq kategoritë e papërdorura"</string>
-    <string name="app_settings_link" msgid="6725453466705333311">"Cilësime shtesë në aplikacion"</string>
+    <string name="app_settings_link" msgid="6725453466705333311">"Cilësimet shtesë në aplikacion"</string>
     <string name="show_unused_channels" msgid="4956292847964439078">"Shfaq kategoritë e papërdorura"</string>
     <string name="hide_unused_channels" msgid="2019739275175707170">"Fshih kategoritë e papërdorura"</string>
     <string name="deleted_channels" msgid="8489800381509312964">"{count,plural, =1{# kategori e fshirë}other{# kategori të fshira}}"</string>
@@ -5057,7 +5057,7 @@
     <string name="disconnected" msgid="3469373726996129247">"Nuk është i lidhur"</string>
     <string name="keyboard_disconnected" msgid="796053864561894531">"Nuk është e lidhur"</string>
     <string name="apps_summary" msgid="4007416751775414252">"<xliff:g id="COUNT">%1$d</xliff:g> aplikacione të instaluara"</string>
-    <string name="storage_toplevel_summary" msgid="6708203706751754934">"<xliff:g id="PERCENTAGE">%1$s</xliff:g> hapësirë e përdorur - <xliff:g id="FREE_SPACE">%2$s</xliff:g> të lira"</string>
+    <string name="storage_toplevel_summary" msgid="6708203706751754934">"<xliff:g id="PERCENTAGE">%1$s</xliff:g> hapësirë e përdorur - <xliff:g id="FREE_SPACE">%2$s</xliff:g> hapësirë e lirë"</string>
     <string name="display_dashboard_summary" msgid="1599453894989339454">"Tema e errët, madhësia e fontit, ndriçimi"</string>
     <string name="memory_summary" msgid="8221954450951651735">"Mesatarisht <xliff:g id="USED_MEMORY">%1$s</xliff:g> nga <xliff:g id="TOTAL_MEMORY">%2$s</xliff:g> memorie të përdorura"</string>
     <string name="users_summary" msgid="8473589474976307510">"Identifikuar si <xliff:g id="USER_NAME">%1$s</xliff:g>"</string>
@@ -5892,7 +5892,7 @@
     <string name="contextual_card_dismiss_remove" msgid="8636557343011606722">"Hiq"</string>
     <string name="contextual_card_dismiss_keep" msgid="440516181066490747">"Mbaj"</string>
     <string name="contextual_card_dismiss_confirm_message" msgid="6434344989238055188">"Të hiqet ky sugjerim?"</string>
-    <string name="low_storage_summary" msgid="1979492757417779718">"Hapësira ruajtëse është e ulët. <xliff:g id="PERCENTAGE">%1$s</xliff:g> të përdorura - <xliff:g id="FREE_SPACE">%2$s</xliff:g> të lira"</string>
+    <string name="low_storage_summary" msgid="1979492757417779718">"Hapësira ruajtëse është e ulët. <xliff:g id="PERCENTAGE">%1$s</xliff:g> hapësirë e përdorur - <xliff:g id="FREE_SPACE">%2$s</xliff:g> hapësirë e lirë"</string>
     <string name="contextual_card_feedback_send" msgid="7409408664417908922">"Dërgo komente"</string>
     <string name="contextual_card_feedback_confirm_message" msgid="3186334562157665381">"Dëshiron të na japësh komentet e tua për këtë sugjerim?"</string>
     <string name="copyable_slice_toast" msgid="1008251852798990606">"<xliff:g id="COPY_CONTENT">%1$s</xliff:g> u kopjua në kujtesën e fragmenteve."</string>
@@ -6310,7 +6310,7 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"Ndarja e audios"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"Ndaj audion"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"Telefonatat dhe alarmet"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"Lejo që të tjerët të dëgjojnë mediat e tua bashkë me ty. Dëgjuesit duhet të kenë kufjet e tyre me LE Audio."</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"Lejo që të tjerët të dëgjojnë audion tënde bashkë me ty. Dëgjuesit duhet të kenë kufjet e tyre me LE Audio."</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"Pajisjet aktive të medias"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"Audioja e telefonatës"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"Luaj vetëm në <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
@@ -6441,7 +6441,7 @@
     <string name="contacts_storage_first_time_add_account_message" msgid="5161093169928132323">"Shto një llogari për të filluar"</string>
     <string name="contacts_storage_account_category_title" msgid="6427149157377815586">"Ku të ruhen kontaktet"</string>
     <string name="search_gesture_feature_title" msgid="7037117019612710960">"Qarko për të kërkuar"</string>
-    <string name="search_gesture_feature_summary" msgid="1793056495030564014">"Prek dhe mbaj shtypur butonin \"Kreu\" ose emërtimin e navigimit për të kërkuar duke përdorur përmbajtjen në ekranin tënd."</string>
+    <string name="search_gesture_feature_summary" msgid="1793056495030564014">"Prek dhe mbaj shtypur butonin \"Kreu\" ose shiritin e navigimit për të kërkuar duke përdorur përmbajtjen në ekranin tënd."</string>
     <string name="search_gesture_feature_summary_desktop" msgid="6425486443697126983">"Mbaj shtypur butonin e veprimit në \"Shiritin e detyrave\" ose shtyp tastin e veprimit + A për të kërkuar duke përdorur përmbajtjet në ekranin tënd"</string>
     <string name="device_detail_icon_content_description" msgid="6699151424374841937">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>. Konfiguro detajet e pajisjes."</string>
     <string name="supervision_settings_title" msgid="8507163323870367711">"Kontrollet prindërore"</string>
@@ -6659,7 +6659,7 @@
     <string name="unprovisioned_device_warning" msgid="1275456484320369400">"Pajisja jote nuk është regjistruar për veçorinë \"SOS satelitor\". Sigurohu që të jesh i lidhur me internetin që pajisja jote të përfundojë automatikisht regjistrimin"</string>
     <string name="enable_webapp_minter_title" msgid="1814043991443158736">"Aktivizo shërbimin e instaluesit të aplikacioneve të uebit"</string>
     <string name="enable_webapp_minter_summary" msgid="333269694933213570">"Aktivizo këtë shërbim për të instaluar uebsajte drejtpërdrejt në ekranin bazë për t\'i përdorur ato si aplikacione të zakonshme."</string>
-    <string name="access_hid_title" msgid="3937436196813998587">"Qasja te pajisja për ndërveprim me përdoruesin"</string>
+    <string name="access_hid_title" msgid="3937436196813998587">"Qasja te pajisja e ndërfaqes njerëzore"</string>
     <string name="permit_access_hid" msgid="870824396872060949">"Lejo që aplikacioni të zbulojë pajisjet për ndërveprim me përdoruesin (HID)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Nëse lejon qasjen, aplikacionet keqdashëse mund t\'i riprogramojnë pajisjet HID për të komprometuar sistemin tënd. Për shembull, aplikacionet mund të simulojnë veprimet e tastierës ose të miut për të kontrolluar sistemin tënd kur ai nuk është i hapur. Sigurohu që u beson aplikacioneve kur lejon qasjen."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, njerëzore, qasje, pajisje"</string>

@@ -366,9 +366,9 @@
     <string name="time_format_12_hour" msgid="4212243396629600426">"Format 12 heures"</string>
     <string name="time_format_24_hour" msgid="8284408904130498347">"Format 24 heures"</string>
     <string name="date_time_set_timezone_title" msgid="790404320569600222">"Fuseau horaire"</string>
-    <string name="home_time_zone_title" msgid="3824736095532816255">"Mon fuseau horaire"</string>
+    <string name="home_time_zone_title" msgid="3824736095532816255">"Fuseau horaire de résidence"</string>
     <string name="home_time_zone_select_title" msgid="9158012099148340770">"Sélectionner un fuseau horaire"</string>
-    <string name="home_time_zone_summary" msgid="1494773352044636274">"Définir un fuseau horaire local lorsque vous voyagez"</string>
+    <string name="home_time_zone_summary" msgid="1494773352044636274">"Définir votre fuseau horaire de résidence si vous voyagez"</string>
     <string name="use_home_time_zone_title" msgid="8026361707497256390">"Utiliser mon fuseau horaire"</string>
     <string name="suggestions_category_title" msgid="669819615912272575">"Suggestions"</string>
     <string name="date_time_set_timezone" msgid="2915125337941495746">"Définir le fuseau horaire"</string>
@@ -392,8 +392,8 @@
     <string name="keywords_time_feedback" msgid="929965356597294030">"commentaires, bug, heure, zone, fuseau horaire"</string>
     <string name="lock_after_timeout" msgid="8682769000437403444">"Verrouiller après la mise en veille"</string>
     <string name="lock_after_timeout_summary" msgid="4869265514658147304">"<xliff:g id="TIMEOUT_STRING">%1$s</xliff:g> après la mise en veille"</string>
-    <string name="lock_immediately_summary_with_exception" msgid="40819611828339044">"Immédiatement après la mise en veille, sauf lorsque l\'appareil est maintenu en activité par <xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g>"</string>
-    <string name="lock_after_timeout_summary_with_exception" msgid="3441806647509073124">"<xliff:g id="TIMEOUT_STRING">%1$s</xliff:g> après la mise en veille, sauf lorsque l\'appareil est maintenu en activité par <xliff:g id="TRUST_AGENT_NAME">%2$s</xliff:g>"</string>
+    <string name="lock_immediately_summary_with_exception" msgid="40819611828339044">"Immédiatement après la mise en veille, sauf lorsque l\'écran est maintenu déverrouillé par <xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g>"</string>
+    <string name="lock_after_timeout_summary_with_exception" msgid="3441806647509073124">"<xliff:g id="TIMEOUT_STRING">%1$s</xliff:g> après la mise en veille, sauf lorsque l\'écran est maintenu déverrouillé par <xliff:g id="TRUST_AGENT_NAME">%2$s</xliff:g>"</string>
     <string name="owner_info_settings_title" msgid="3555626140700093017">"Texte sur écran de verrouillage"</string>
     <string name="owner_info_settings_summary" msgid="347238313388083297">"Aucun"</string>
     <string name="owner_info_settings_edit_text_hint" msgid="841926875876050274">"Exemple : Android de Jean"</string>
@@ -725,7 +725,7 @@
     <string name="private_space_hide_apps_summary" msgid="4418722947376042418">"Masquez ou verrouillez vos applis privées en les regroupant dans un espace séparé. Pour plus de sécurité, utilisez un compte Google dédié."</string>
     <string name="private_space_setup_sub_header" msgid="550476876393954356">"Comment ça marche ?"</string>
     <string name="private_space_separate_account_text" msgid="790319706810190320"><b>"Créez un compte Google pour votre espace"</b>\n"En utilisant un compte dédié, vous empêchez les fichiers, photos et e-mails synchronisés d\'apparaître en dehors de votre espace"</string>
-    <string name="private_space_protected_lock_text" msgid="9123250938334372735"><b>"Activez le verrouillage"</b>\n"Verrouillez votre espace afin que personne ne puisse y accéder."</string>
+    <string name="private_space_protected_lock_text" msgid="9123250938334372735"><b>"Activez le verrouillage"</b>\n"Verrouillez votre espace afin que personne ne puisse y accéder"</string>
     <string name="private_space_install_apps_text" msgid="8072027796190028830"><b>"Installez les applis"</b>\n"Installez les applis que vous souhaitez garder privées dans votre espace"</string>
     <string name="private_space_keep_in_mind_text" msgid="7721081172657563800">"À noter"</string>
     <string name="private_space_apps_stopped_text" msgid="4034574118911250169"><b>"Les applis s\'arrêtent lorsque vous verrouillez votre espace"</b>\n"Lorsque vous verrouillez votre espace, les applis qui s\'y trouvent s\'arrêtent et vous ne recevez plus de notifications de leur part"</string>
@@ -1646,7 +1646,7 @@
     <string name="fcc_equipment_id" msgid="6596668314025646129">"ID de l\'équipement"</string>
     <string name="baseband_version" msgid="2600182227599835857">"Version de bande de base"</string>
     <string name="kernel_version" msgid="3513538109381366881">"Version de noyau"</string>
-    <string name="build_number" msgid="9009733242117579826">"Numéro de build"</string>
+    <string name="build_number" msgid="9009733242117579826">"Numéro de version"</string>
     <string name="module_version" msgid="1787518340082046658">"Mise à jour du système Google Play"</string>
     <string name="battery_info" msgid="7873528123969546728">"Informations sur la batterie"</string>
     <string name="device_info_not_available" msgid="4804474466616712326">"Non disponible"</string>
@@ -1920,7 +1920,7 @@
     <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"Si la position de votre appareil est disponible, celle-ci peut être utilisée pour définir votre fuseau horaire"</string>
     <string name="time_notifications_title" msgid="8654754577463543558">"Notifications"</string>
     <string name="time_zone_notifications_category_title" msgid="673306221965428960">"Général"</string>
-    <string name="time_notifications_summary" msgid="5669901692108499323">"Recevez une notification lorsque votre heure change automatiquement"</string>
+    <string name="time_notifications_summary" msgid="5669901692108499323">"Recevoir une notification lorsque l\'heure change automatiquement"</string>
     <string name="time_zone_change_notifications_toggle_title" msgid="1043535997768918630">"Changement de fuseau horaire"</string>
     <string name="time_zone_change_notifications_toggle_summary" msgid="3262043415408639456">"Recevoir une notification lorsque votre fuseau horaire est mis à jour automatiquement"</string>
     <string name="keywords_time_notification_category" msgid="2835103450233237372">"notification, heure, zone, fuseau horaire"</string>
@@ -2003,7 +2003,7 @@
     <string name="lockpassword_remote_validation_pin_details" msgid="174386531179588449">"Saisissez le code de votre autre appareil pour transférer les comptes Google, paramètres, etc. Votre code est chiffré."</string>
     <string name="lockpassword_remote_validation_password_details" msgid="2015394005797749659">"Saisissez le mot de passe de votre autre appareil pour transférer les comptes Google, paramètres, etc. Votre mot de passe est chiffré."</string>
     <string name="lockpassword_remote_validation_set_pattern_as_screenlock" msgid="8904754912508423524">"Utilisez le même schéma pour déverrouiller cet appareil"</string>
-    <string name="lockpassword_remote_validation_set_pin_as_screenlock" msgid="5342076966047671535">"Utilisez le même code pour déverrouiller cet appareil"</string>
+    <string name="lockpassword_remote_validation_set_pin_as_screenlock" msgid="5342076966047671535">"Utiliser le même code pour déverrouiller cet appareil"</string>
     <string name="lockpassword_remote_validation_set_password_as_screenlock" msgid="3576706480264804892">"Utiliser le même mot de passe pour déverrouiller cet appareil"</string>
     <string name="lockpassword_confirm_repair_mode_pattern_header" msgid="6669435143987988314">"Valider le schéma"</string>
     <string name="lockpassword_confirm_repair_mode_pin_header" msgid="2585263648322879131">"Valider le code"</string>
@@ -2472,7 +2472,7 @@
     <string name="accessibility_color_and_motion_title" msgid="1085072332445818494">"Couleur et mouvement"</string>
     <string name="accessibility_color_and_motion_subtext" msgid="1150281881647191503">"Thème sombre, correction des couleurs, suppression des animations"</string>
     <string name="accessibility_pointer_and_touchpad_title" msgid="5703454643194245909">"Accessibilité curseur et pavé tactile"</string>
-    <string name="accessibility_pointer_and_touchpad_summary" msgid="8588221231953604340">"Taille, couleur, type"</string>
+    <string name="accessibility_pointer_and_touchpad_summary" msgid="8588221231953604340">"Taille, couleur et type"</string>
     <string name="accessibility_pointer_color_customization_title" msgid="2841888132681075999">"Couleur du curseur"</string>
     <string name="accessibility_pointer_title" msgid="7427650233669997010">"Curseur"</string>
     <string name="accessibility_touchpad_title" msgid="5798458334122685642">"Pavé tactile"</string>
@@ -2640,7 +2640,7 @@
     <string name="accessibility_shortcut_edit_dialog_summary_software_floating" msgid="4459254227203203324"><annotation id="link">"Plus d\'options"</annotation></string>
     <string name="footer_learn_more_content_description" msgid="8843798273152131341">"En savoir plus sur <xliff:g id="SERVICE">%1$s</xliff:g>"</string>
     <string name="accessibility_shortcut_edit_dialog_title_quick_settings" msgid="140959604014177304">"Réglages rapides"</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_quick_settings" msgid="739883998754165940">"{count,plural, =1{Balayez votre écran depuis le bord supérieur vers le bas}one{Balayez votre écran depuis le bord supérieur vers le bas avec # doigt}other{Balayez votre écran depuis le bord supérieur vers le bas avec # doigts}}"</string>
+    <string name="accessibility_shortcut_edit_dialog_summary_quick_settings" msgid="739883998754165940">"{count,plural, =1{Balayez votre écran depuis le bord supérieur vers le bas.}one{Balayez votre écran depuis le bord supérieur vers le bas avec # doigt.}other{Balayez votre écran depuis le bord supérieur vers le bas avec # doigts.}}"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_quick_settings_suw" msgid="4216628328191609785">"{count,plural, =1{Balayez votre écran de haut en bas. Ce raccourci sera disponible une fois que vous aurez fini de configurer votre appareil.}one{Balayez votre écran de haut en bas avec # doigt. Ce raccourci sera disponible une fois que vous aurez fini de configurer votre appareil.}other{Balayez votre écran de haut en bas avec # doigts. Ce raccourci sera disponible une fois que vous aurez fini de configurer votre appareil.}}"</string>
     <string name="accessibility_shortcut_edit_dialog_title_top_row_key" msgid="9022115060607425597">"Touche de la rangée supérieure"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_top_row_key" msgid="8774906725220342116">"Appuyer sur la touche d\'accessibilité dans la rangée supérieure du clavier"</string>
@@ -2700,7 +2700,7 @@
     <string name="accessibility_standard_dark_theme_title" msgid="7755139172613415921">"Standard"</string>
     <string name="accessibility_standard_dark_theme_title_in_search" msgid="3200639364802344024">"Thème sombre standard"</string>
     <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"Active le thème sombre pour votre appareil et les applis compatibles"</string>
-    <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"Étendu"</string>
+    <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"Étendue"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"Thème sombre étendu"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_title_in_search" msgid="8550943565595277196">"Applis individuelles"</string>
     <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"Applique automatiquement le thème sombre à la plupart des applis qui ne le proposent pas, afin d\'améliorer l\'accessibilité"</string>
@@ -3293,7 +3293,7 @@
     <string name="data_transfer_encryption_title" msgid="2336551072624947713">"Transfert de données (AS)"</string>
     <string name="cellular_encryption_verification_summary" msgid="4916390237933984470">"Chiffrement : <xliff:g id="CELLULAR_ENCRYPTION_ALGORITHM_TYPE">%1$s</xliff:g>\nValidation : <xliff:g id="CELLULAR_DATA_VERIFICATION_TYPE">%2$s</xliff:g>"</string>
     <string name="encryption_algorithm_not_available" msgid="3925880660694926592">"N/A"</string>
-    <string name="cellular_security_timeline_title" msgid="2151423696647708074">"Chronologie de la sécurité réseau"</string>
+    <string name="cellular_security_timeline_title" msgid="2151423696647708074">"Historique de la sécurité réseau"</string>
     <string name="cellular_security_timeline_summary" msgid="4181188038797852223">"Événements liés à la sécurité détectés sur vos connexions réseau mobiles."</string>
     <string name="cellular_security_timeline_all_sim" msgid="3208831940486556978">"Toutes les SIM"</string>
     <string name="cellular_identifier_suspicious_imsi_recording" msgid="3078453416398114741">"Enregistrement d\'IMSI suspect"</string>
@@ -4167,8 +4167,8 @@
     <string name="notification_badging_title" msgid="5469616894819568917">"Pastille de notification sur l\'icône de l\'appli"</string>
     <string name="notification_bundles" msgid="496852738958148317">"Organisateur de notifications"</string>
     <string name="notification_bundle_promotions_summary" msgid="3196830882575438887">"Ventes, nouvelles fonctionnalités, etc."</string>
-    <string name="notification_bundle_news_summary" msgid="2524877244105778120">"Actualités, éditoriaux, etc."</string>
-    <string name="notification_bundle_social_summary" msgid="1880042768055317701">"Mentions \"J\'aime\", publications, etc."</string>
+    <string name="notification_bundle_news_summary" msgid="2524877244105778120">"Infos à la une, éditoriaux, etc."</string>
+    <string name="notification_bundle_social_summary" msgid="1880042768055317701">"\"J\'aime\", posts, etc."</string>
     <string name="notification_bundle_recs_summary" msgid="9200357300848343691">"Newsletters, recommandations multimédias, etc."</string>
     <string name="notification_bundle_no_apps_desc" msgid="6357770877341582580">"Toutes les applis utilisent actuellement l\'organisateur de notifications"</string>
     <string name="notification_ai_features_title" msgid="2241618579100257538">"Gérer avec l\'IA"</string>
@@ -4367,10 +4367,10 @@
     <string name="notification_app_level_bundle_title" msgid="2154075763770894707">"Organisateur de notifications"</string>
     <string name="notification_app_level_bundle_subtext" msgid="8652218688050450291">"Couper le son des notifications à faible priorité et les regrouper"</string>
     <string name="notification_bundle_manage_excluded_apps_title" msgid="6825808714530730009">"Gérer les applis pour l\'organisateur de notifications"</string>
-    <string name="notification_bundle_expansion_category_title" msgid="3539828718885113409">"Extension du bundle"</string>
+    <string name="notification_bundle_expansion_category_title" msgid="3539828718885113409">"Extension des groupes"</string>
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"Automatique"</string>
-    <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"Toujours développer"</string>
-    <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"Ne jamais développer"</string>
+    <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"Toujours étendre"</string>
+    <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"Ne jamais étendre"</string>
     <string name="notification_system_highlight_manage_excluded_apps_title" msgid="2889360209302213377">"Gérer les applis à mettre en avant"</string>
     <string name="notification_adjustment_work_switch_title" msgid="5858034709870660002">"Appliquer aux applis du profil professionnel"</string>
     <string name="vr_listeners_title" msgid="4960357292472540964">"Services d\'assistance RV"</string>
@@ -4414,7 +4414,7 @@
     <string name="channel_notifications_off_desc" msgid="6202042207121633488">"À votre demande, Android bloque l\'affichage de cette catégorie de notifications sur cet appareil"</string>
     <string name="channel_group_notifications_off_desc" msgid="9096417708500595424">"À votre demande, Android bloque l\'affichage de ce groupe de notifications sur cet appareil"</string>
     <string name="app_notifications_not_send_desc" msgid="5683060986735070528">"Cette appli n\'envoie pas de notifications"</string>
-    <string name="app_notification_settings" msgid="2848603567344392693">"Paramètres des applis"</string>
+    <string name="app_notification_settings" msgid="2848603567344392693">"Paramètres de l\'appli"</string>
     <string name="notification_channels" msgid="8080872820677975820">"Catégories de notification"</string>
     <string name="notification_channels_other" msgid="18159805343647908">"Autres"</string>
     <string name="no_channels" msgid="4716199078612071915">"Cette application n\'a publié aucune notification"</string>
@@ -4598,7 +4598,7 @@
     <string name="zen_mode_blurb_immersive" msgid="5884004861848687869">"Bloquez les distractions ou les interruptions sur votre appareil pour vous concentrer"</string>
     <string name="zen_mode_blurb_theater" msgid="2999237960059524225">"Éliminez toutes les sources de distraction pour un environnement calme"</string>
     <string name="zen_mode_blurb_managed" msgid="5473921634985032149">"Personnalisez les expériences et les paramètres de l\'appareil pour différents utilisateurs"</string>
-    <string name="zen_mode_blurb_transit" msgid="2386017200578600792">"Profitez de votre trajet en transports en commun grâce à des fonctionnalités automatiques comme le réglage du volume, le Bluetooth et plus encore"</string>
+    <string name="zen_mode_blurb_transit" msgid="2386017200578600792">"Profitez de votre trajet en transports en commun grâce à des fonctionnalités automatiques comme le réglage du volume, l\'activation du Bluetooth et plus encore"</string>
     <string name="zen_mode_blurb_generic" msgid="3041601339807075625">"Limitez les interruptions en autorisant uniquement les applis et personnes importantes à vous déranger"</string>
     <string name="zen_mode_inspiration_schedule_time" msgid="5596540503159096153">"Définissez un mode qui suit un horaire régulier"</string>
     <string name="zen_mode_inspiration_schedule_calendar" msgid="3678727180860212700">"Synchronisez votre appareil avec vos événements de la journée"</string>
@@ -4848,7 +4848,7 @@
     <string name="default_browser_title" msgid="8342074390782390458">"Appli de navigateur"</string>
     <string name="default_phone_title" msgid="7616730756650803827">"Appli de téléphone"</string>
     <string name="system_app" msgid="1863291702508355041">"(Système)"</string>
-    <string name="apps_storage" msgid="643866814746927111">"Volume par appli"</string>
+    <string name="apps_storage" msgid="643866814746927111">"Stockage par appli"</string>
     <string name="usage_access" msgid="640680494210288246">"Données d\'utilisation d\'applis"</string>
     <string name="permit_usage_access" msgid="1590518257313260262">"Autoriser l\'accès aux données d\'utilisation des applications"</string>
     <string name="time_spent_in_app_pref_title" msgid="25327097913383330">"Temps d\'écran"</string>
@@ -4971,11 +4971,11 @@
     <string name="manage_assistant_audio_title" msgid="7004031577684565235">"Gérer l\'audio de l\'assistant"</string>
     <string name="keywords_manage_assistant_audio" msgid="560527074921417030">"assistant, llm"</string>
     <string name="allow_manage_assistant_audio" msgid="3206584003951861888">"Autoriser gestion de l\'audio de l\'assistant"</string>
-    <string name="allow_manage_assistant_audio_description" msgid="3090517177803003151">"Autoriser cette appli à gérer l\'audio de l\'assistant sur cet appareil."</string>
+    <string name="allow_manage_assistant_audio_description" msgid="3090517177803003151">"Autorisez cette appli à gérer l\'audio de l\'assistant sur cet appareil."</string>
     <string name="manage_contacts_title" msgid="3597149426290234565">"Gérer les contacts"</string>
     <string name="keywords_manage_contacts" msgid="646928967965510697">"contacts, personnes, carnet d\'adresses"</string>
     <string name="allow_manage_contacts" msgid="3015575000169009697">"Autoriser l\'accès pour gérer tous les contacts"</string>
-    <string name="allow_manage_contacts_description" msgid="9072918712533691064">"Autorisez cette appli à lire, modifier et supprimer tous les contacts sur cet appareil, y compris sur les volumes de stockage connectés. Cette appli peut aussi accéder aux informations sur vos contacts fournies par d\'autres applis. Si vous l\'y autorisez, cette appli pourra accéder à vos contacts à tout moment."</string>
+    <string name="allow_manage_contacts_description" msgid="9072918712533691064">"Autorisez cette appli à lire, modifier et supprimer tous les contacts sur cet appareil, y compris sur les volumes de stockage connectés. Elle peut aussi accéder aux informations sur vos contacts fournies par d\'autres applis. Si vous l\'y autorisez, elle pourra accéder à vos contacts à tout moment."</string>
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Autoriser l\'accès pour gérer tous les fichiers"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Autoriser cette appli à lire, modifier et supprimer tous les fichiers sur cet appareil ou sur n\'importe quel volume de stockage connecté. Si cette option est activée, l\'appli pourra accéder à des fichiers à votre insu."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Peut peut accéder à tous les fichiers"</string>
@@ -6192,7 +6192,7 @@
     <string name="bluetooth_details_head_tracking_summary" msgid="3942238746595985395">"Le son change quand vous bougez la tête pour un son plus naturel"</string>
     <string name="bluetooth_details_audio_device_types_title" msgid="1889644189800180316">"Type d\'appareil audio"</string>
     <string name="bluetooth_details_audio_device_type_unknown" msgid="5299284975435974206">"Non défini"</string>
-    <string name="bluetooth_details_audio_device_type_speaker" msgid="3706227767994792124">"Haut-parleur"</string>
+    <string name="bluetooth_details_audio_device_type_speaker" msgid="3706227767994792124">"Enceinte"</string>
     <string name="bluetooth_details_audio_device_type_headphones" msgid="7644588291215033798">"Casque"</string>
     <string name="bluetooth_details_audio_device_type_hearing_aid" msgid="6311786545025321187">"Appareil auditif"</string>
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Voiture"</string>
@@ -6220,7 +6220,7 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Applis installées depuis # mois}one{Applis installées depuis # mois}other{Applis installées depuis # mois}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Applis installées il y a plus de # mois}one{Applis installées il y a plus de # mois}other{Applis installées il y a plus de # mois}}"</string>
     <string name="ai_assist_category" msgid="3045843855759015186">"Assistance proactive"</string>
-    <string name="personal_context_title" msgid="3572588451312430079">"Utiliser le contenu de l\'appli pour les suggestions"</string>
+    <string name="personal_context_title" msgid="3572588451312430079">"Utiliser le contenu des applis pour les suggestions"</string>
     <string name="personal_context_switch_summary" msgid="1767089121898477343">"Autoriser cette appli à partager le contenu de l\'écran et les notifications avec l\'assistance proactive pour obtenir des suggestions"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Format"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Essayer un nouveau format dans lequel afficher cette application si elle n\'a pas été conçue pour s\'adapter à votre <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
@@ -6310,7 +6310,7 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"Partage audio"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"Partager le flux audio"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"Appels et alarmes"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"Partagez ce que vous écoutez avec d\'autres personnes pour qu\'elles puissent suivre en même temps que vous sur leur propre appareil LE Audio (casque ou écouteurs)."</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"Permettez à d\'autres personnes d\'écouter votre contenu audio en même temps que vous. Chaque personne a besoin de son propre casque LE Audio."</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"Périphériques multimédias actifs"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"Son des appels"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"Lire uniquement sur : <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
@@ -6790,7 +6790,7 @@
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"Flux audio terminé"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"Assistance proactive"</string>
     <string name="personal_context_dashboard_summary" msgid="8688449343344761879">"Suggestions personnalisées au bon moment"</string>
-    <string name="personal_context_settings_summary" msgid="9191666604626251274">"Vous pouvez utiliser l\'assistance proactive pour obtenir des suggestions personnalisées au bon moment. L\'assistance proactive peut par exemple accéder aux informations suivantes :"</string>
+    <string name="personal_context_settings_summary" msgid="9191666604626251274">"Vous pouvez utiliser l\'assistance proactive pour obtenir des suggestions personnalisées au bon moment. Par exemple, l\'assistance proactive peut accéder aux informations suivantes :"</string>
     <string name="personal_context_intro_screen_content" msgid="7598453372161761748">"Ce qui est à l\'écran"</string>
     <string name="personal_context_intro_notifications" msgid="927803858600066410">"Notifications"</string>
     <string name="personal_context_intro_location" msgid="3129592373001452293">"Position"</string>
@@ -6798,7 +6798,7 @@
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"Utiliser l\'assistance proactive"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"L\'appareil doit prendre en charge l\'assistance proactive"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"L\'assistance proactive n\'est pas disponible sur cet appareil"</string>
-    <string name="personal_context_app_inclusion_title" msgid="3322663249668785785">"Utiliser le contenu de l\'appli pour les suggestions"</string>
+    <string name="personal_context_app_inclusion_title" msgid="3322663249668785785">"Utiliser le contenu des applis pour les suggestions"</string>
     <string name="personal_context_app_inclusion_summary" msgid="2751333015847548864">"Choisissez les applis qui peuvent partager le contenu de l\'écran et les notifications avec l\'assistance proactive pour proposer des suggestions"</string>
     <string name="personal_context_assistant_apps_category_title" msgid="4094106549653602173">"Applis d\'assistant"</string>
     <string name="personal_context_default_assistant_title" msgid="910114882543691078">"Assistant numérique par défaut"</string>

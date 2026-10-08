@@ -6310,7 +6310,7 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"Perkongsian audio"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"Kongsi audio"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"Panggilan dan penggera"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"Benarkan orang mendengar media anda bersama-sama anda. Pendengar memerlukan fon kepala LE Audio mereka sendiri."</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"Benarkan orang mendengar audio anda bersama-sama anda. Pendengar memerlukan fon kepala LE Audio mereka sendiri."</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"Peranti media aktif"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"Audio panggilan"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"Dimainkan pada <xliff:g id="DEVICE_NAME">%1$s</xliff:g> sahaja"</string>

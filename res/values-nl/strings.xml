@@ -1022,8 +1022,8 @@
     <string name="external_display_navbar_mode_auto_summary" msgid="7528125189821901167">"Tonen op basis van de navigatie-instellingen voor de trackpad en het ingebouwde scherm"</string>
     <string name="external_display_pause_topology_hint" msgid="1128908588539457600">"Animatie voor hinttekst onderbreken"</string>
     <string name="external_display_topology_hint" msgid="885396727047321347">"Houd vast en sleep om schermen opnieuw te ordenen."</string>
-    <string name="external_display_tap_to_show_arrows" msgid="1480025395601660444">"Selecteer om navigatiepijlen te tonen"</string>
-    <string name="external_display_tap_arrows_to_rearrange" msgid="3517265712470380313">"Selecteer de pijlen om schermen opnieuw te ordenen"</string>
+    <string name="external_display_tap_to_show_arrows" msgid="1480025395601660444">"Selecteer een scherm om navigatiepijlen te tonen"</string>
+    <string name="external_display_tap_arrows_to_rearrange" msgid="3517265712470380313">"Selecteer de pijlen om de schermen opnieuw te ordenen"</string>
     <string name="external_display_mirroring_title" msgid="2688288527687724603">"Ingebouwd scherm mirroren"</string>
     <string name="external_display_resolution_change_dialog_title" msgid="8834095214420638411">"Nieuwe instellingen gebruiken?"</string>
     <string name="external_display_resolution_change_dialog_description" msgid="813174417182932956">"Als je scherm niet werkt zoals je wilt, kun je teruggaan naar je vorige instellingen"</string>
@@ -2551,7 +2551,7 @@
     <string name="accessibility_screen_magnification_nav_ime_title" msgid="8804501318161774285">"Toetsenbord vergroten"</string>
     <string name="accessibility_screen_magnification_nav_ime_summary" msgid="2102651227079047801">"Zoom in op het toetsenbord om emoji\'s en letters te zien als je vergroting op volledig scherm gebruikt"</string>
     <string name="accessibility_screen_magnification_nav_ime_unavailable_summary" msgid="2248787024685382054">"Niet beschikbaar als alleen een deel van het scherm wordt vergroot"</string>
-    <string name="accessibility_screen_magnification_always_on_title" msgid="3814297443759580936">"Aan laten bij wisselen van apps"</string>
+    <string name="accessibility_screen_magnification_always_on_title" msgid="3814297443759580936">"Aanlaten bij wisselen van apps"</string>
     <string name="accessibility_screen_magnification_always_on_summary" msgid="642275893256862796">"Het vergrootglas blijft aan en zoomt uit als je van app wisselt"</string>
     <string name="accessibility_screen_magnification_always_on_unavailable_summary" msgid="3844732482037416038">"Niet beschikbaar als alleen een deel van het scherm wordt vergroot"</string>
     <string name="accessibility_screen_magnification_joystick_title" msgid="1803769708582404964">"Joystick"</string>
@@ -2699,7 +2699,7 @@
     <string name="dark_theme_timing_category" msgid="8115211396437085819">"Timing"</string>
     <string name="accessibility_standard_dark_theme_title" msgid="7755139172613415921">"Standaard"</string>
     <string name="accessibility_standard_dark_theme_title_in_search" msgid="3200639364802344024">"Standaard donker thema"</string>
-    <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"Zet het donkere thema aan voor je apparaat en apps die het donkere thema ondersteunen"</string>
+    <string name="accessibility_standard_dark_theme_summary" msgid="5266722109397649822">"Zet het donkere thema aan voor je apparaat en apps die dit ondersteunen"</string>
     <string name="accessibility_expanded_dark_theme_title" msgid="9221540446783335817">"Uitgebreid"</string>
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"Uitgebreid donker thema"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_title_in_search" msgid="8550943565595277196">"Afzonderlijke apps"</string>
@@ -2730,7 +2730,7 @@
     <string name="accessibility_timeout_2mins" msgid="7901692984522708679">"2 minuten"</string>
     <string name="accessibility_setting_item_control_timeout_title" msgid="440329006568158530">"Tijd om actie uit te voeren"</string>
     <string name="accessibility_control_timeout_about_title" msgid="4623566336931917463">"Over Tijd om actie uit te voeren"</string>
-    <string name="accessibility_control_timeout_footer_learn_more_content_description" msgid="7670936958864741134">"Meer informatie over Tijd om actie uit te voeren"</string>
+    <string name="accessibility_control_timeout_footer_learn_more_content_description" msgid="7670936958864741134">"Meer informatie over de tijd om actie uit te voeren"</string>
     <string name="accessibility_control_timeout_preference_summary" msgid="4037051091059316310">"De ingestelde duur wordt niet door alle apps ondersteund"</string>
     <string name="accessibility_control_timeout_preference_intro_text" msgid="1398116710556762245">"Hoelang wil je tijdelijke berichten tonen waarin je wordt gevraagd iets te doen?"</string>
     <string name="accessibility_long_press_timeout_preference_title" msgid="5237764682976688855">"Vertraging voor ingedrukt houden"</string>
@@ -4039,7 +4039,7 @@
     <string name="zen_mode_settings_title" msgid="682676757791334259">"Niet storen"</string>
     <string name="zen_modes_list_title" msgid="4796033710444068729">"Modi"</string>
     <string name="zen_modes_list_intro" msgid="1879511587535247228">"Zorg voor zo min mogelijk afleiding en houd overal goed je aandacht bij met modi voor slapen, werken, autorijden en nog veel meer"</string>
-    <string name="zen_modes_add_mode" msgid="5926457160307593664">"Je eigen modus maken"</string>
+    <string name="zen_modes_add_mode" msgid="5926457160307593664">"Eigen modus maken"</string>
     <string name="zen_mode_settings_summary" msgid="6040862775514495191">"Krijg alleen meldingen van belangrijke mensen en apps"</string>
     <string name="zen_mode_select_schedule" msgid="663163931596092952">"Schema instellen"</string>
     <string name="zen_mode_select_schedule_title" msgid="4260344424438327309">"Schema gebaseerd op"</string>
@@ -4118,18 +4118,18 @@
     <string name="zen_mode_enable_dialog_turn_on" msgid="1971034397501675078">"Aanzetten"</string>
     <string name="zen_mode_settings_dnd_custom_settings_footer" msgid="6566115866660865385">"Niet storen staat aan voor <xliff:g id="RULE_NAMES">%s</xliff:g> met aangepaste instellingen."</string>
     <string name="zen_mode_duration_summary_always_prompt" msgid="7658172853423383037">"Altijd vragen"</string>
-    <string name="zen_mode_duration_summary_forever" msgid="5551992961329998606">"Totdat je uitzet"</string>
+    <string name="zen_mode_duration_summary_forever" msgid="5551992961329998606">"Totdat je het uitzet"</string>
     <string name="zen_mode_duration_summary_time_hours" msgid="2602655749780428308">"{count,plural, =1{1 uur}other{# uur}}"</string>
     <string name="zen_mode_duration_summary_time_minutes" msgid="5755536844016835693">"{count,plural, =1{1 minuut}other{# minuten}}"</string>
     <string name="zen_category_people" msgid="8252926021894933047">"Personen"</string>
     <string name="zen_category_apps" msgid="1167374545618451925">"Apps"</string>
     <string name="zen_category_exceptions" msgid="1316097981052752811">"Wekkers en andere onderbrekingen"</string>
-    <string name="zen_category_duration" msgid="7515850842082631460">"Duur voor Snelle instellingen"</string>
+    <string name="zen_category_duration" msgid="7515850842082631460">"Duur via Snelle instellingen"</string>
     <string name="sound_work_settings" msgid="752627453846309092">"Geluiden voor werkprofiel"</string>
     <string name="work_use_personal_sounds_title" msgid="7729428677919173609">"Geluid persoonlijk profiel gebruiken"</string>
     <string name="work_use_personal_sounds_summary" msgid="608061627969077231">"Gebruik dezelfde geluiden als voor je persoonlijke profiel"</string>
     <string name="work_ringtone_title" msgid="4810802758746102589">"Ringtone voor werktelefoon"</string>
-    <string name="work_notification_ringtone_title" msgid="2955312017013255515">"Standaardmeldingsgeluid voor werk"</string>
+    <string name="work_notification_ringtone_title" msgid="2955312017013255515">"Standaard meldingsgeluid voor werk"</string>
     <string name="work_alarm_ringtone_title" msgid="3369293796769537392">"Standaard wekkergeluid werkdagen"</string>
     <string name="work_sound_same_as_personal" msgid="1836913235401642334">"Hetzelfde als persoonlijk profiel"</string>
     <string name="work_sync_dialog_title" msgid="7810248132303515469">"Geluiden van persoonlijk profiel gebruiken?"</string>
@@ -4217,7 +4217,7 @@
     <string name="notification_system_highlight_no_apps_desc" msgid="7359346763448741067">"Er zijn geen apps vrijgesteld van deze regel"</string>
     <string name="live_notifications" msgid="4650406646292963831">"Live meldingen"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"Live updates"</string>
-    <string name="live_notifications_desc" msgid="6857161077319125625">"Doorlopende, tijdgevoelige meldingen tonen in de statusbalk en op het vergrendelscherm"</string>
+    <string name="live_notifications_desc" msgid="6857161077319125625">"Toon lopende, tijdgevoelige meldingen in de statusbalk en op het vergrendelscherm"</string>
     <string name="notification_bubbles_title" msgid="5681506665322329301">"Bubbels"</string>
     <string name="bubbles_app_toggle_title" msgid="5319021259954576150">"Bubbels"</string>
     <string name="bubbles_conversation_toggle_title" msgid="5225039214083311316">"Dit gesprek als bubbel tonen"</string>
@@ -4309,7 +4309,7 @@
     <string name="allow_interruption" msgid="5237201780159482716">"Onderbrekingen toestaan"</string>
     <string name="allow_interruption_summary" msgid="9044131663518112543">"Laat de app geluid maken of trillen en/of toon meldingen op het scherm"</string>
     <string name="notification_priority_title" msgid="5554834239080425229">"Prioriteit"</string>
-    <string name="notification_channel_summary_priority" msgid="7225362351439076913">"Verschijnt als zwevende bubbel bovenaan het gespreksgedeelte en toont profielfoto op vergrendelscherm"</string>
+    <string name="notification_channel_summary_priority" msgid="7225362351439076913">"Wordt bovenaan het gespreksgedeelte weergegeven, verschijnt als zwevende bubbel en toont de profielfoto op het vergrendelscherm"</string>
     <string name="convo_not_supported_summary" msgid="4285471045268268048">"<xliff:g id="APP_NAME">%1$s</xliff:g> ondersteunt de meeste gespreksfuncties niet. Je kunt niet instellen dat een gesprek prioriteit heeft en gesprekken worden niet getoond als zwevende bubbels."</string>
     <string name="notification_channel_summary_min" msgid="8823399508450176842">"Vouw meldingen in het pull-downvenster samen tot één regel"</string>
     <string name="notification_channel_summary_low" msgid="5549662596677692000">"Geen geluid of trilling"</string>
@@ -4416,7 +4416,7 @@
     <string name="app_notifications_not_send_desc" msgid="5683060986735070528">"Deze app stuurt geen meldingen"</string>
     <string name="app_notification_settings" msgid="2848603567344392693">"App-instellingen"</string>
     <string name="notification_channels" msgid="8080872820677975820">"Meldingscategorieën"</string>
-    <string name="notification_channels_other" msgid="18159805343647908">"Anders"</string>
+    <string name="notification_channels_other" msgid="18159805343647908">"Overige"</string>
     <string name="no_channels" msgid="4716199078612071915">"Deze app heeft geen meldingen geplaatst"</string>
     <string name="no_recent_channels" msgid="5068574296267584043">"Niet-gebruikte categorieën tonen"</string>
     <string name="app_settings_link" msgid="6725453466705333311">"Extra instellingen in de app"</string>
@@ -4572,7 +4572,7 @@
     <string name="zen_mode_summary_alarms_only_by_hour" msgid="7400910210950788163">"{count,plural, =1{Wijzigen in alleen alarmen gedurende 1 uur tot {time}}other{Wijzigen in alleen alarmen gedurende # uur tot {time}}}"</string>
     <string name="zen_mode_summary_alarms_only_by_time" msgid="8140619669703968810">"Wijzigen in \'Alleen wekkers\' tot <xliff:g id="FORMATTEDTIME">%1$s</xliff:g>"</string>
     <string name="zen_mode_summary_always" msgid="722093064250082317">"Wijzigen in \'Altijd onderbreken\'"</string>
-    <string name="zen_mode_rename_title" msgid="8146882272966214558">"Bewerkingsmodus"</string>
+    <string name="zen_mode_rename_title" msgid="8146882272966214558">"Modus bewerken"</string>
     <string name="zen_mode_new_custom_title" msgid="7513785385574267851">"Modus maken"</string>
     <string name="zen_mode_new_custom_default_name" msgid="2778307946775085105">"Aangepaste modus"</string>
     <string name="zen_mode_edit_name_hint" msgid="4584652062167540536">"Naam van modus"</string>
@@ -4752,7 +4752,7 @@
     <string name="permissions_usage_summary" msgid="6784310472062516454">"Toon welke apps onlangs rechten hebben gebruikt"</string>
     <string name="unused_apps" msgid="4566272194756830656">"Niet-gebruikte apps"</string>
     <string name="unused_apps_summary" msgid="4236371818881973021">"{count,plural, =1{# niet-gebruikte app}other{# niet-gebruikte apps}}"</string>
-    <string name="unused_apps_category" msgid="8954930958175500851">"Niet-gebruikte app-instellingen"</string>
+    <string name="unused_apps_category" msgid="8954930958175500851">"Instellingen voor niet-gebruikte apps"</string>
     <string name="unused_apps_switch" msgid="7595419855882245772">"Onderbreken indien niet gebruikt"</string>
     <string name="unused_apps_switch_summary" msgid="2171098908014596802">"Verwijder rechten en tijdelijke bestanden, en stop meldingen"</string>
     <string name="unused_apps_switch_v2" msgid="7464060328451454469">"App beheren indien ongebruikt"</string>
@@ -5814,8 +5814,8 @@
     <string name="primary_sim_title" msgid="2508161011657571566">"Je primaire simkaarten"</string>
     <string name="primary_sim_calls_title" msgid="4961189133582615685">"Gesprekken"</string>
     <string name="primary_sim_texts_title" msgid="1287584042733097749">"Tekstberichten"</string>
-    <string name="primary_sim_automatic_data_title" msgid="1265528923229642480">"Automatische dataschakeling"</string>
-    <string name="primary_sim_automatic_data_msg" msgid="1612203837010785203">"Gebruik data van om het even welke simkaart, afhankelijk van dekking en beschikbaarheid"</string>
+    <string name="primary_sim_automatic_data_title" msgid="1265528923229642480">"Automatisch data wisselen"</string>
+    <string name="primary_sim_automatic_data_msg" msgid="1612203837010785203">"Gebruik data van beide simkaarten, afhankelijk van de dekking en beschikbaarheid"</string>
     <string name="sim_action_restart_dialog_title" msgid="3507413479633430120">"Start opnieuw op om 2 sims te gebruiken"</string>
     <string name="sim_action_restart_dialog_msg" msgid="4737611046767629774">"Als je 2 sims tegelijk wilt gebruiken, start je je apparaat opnieuw op en zet je beide sims aan"</string>
     <string name="sim_action_restart_dialog_cancel" msgid="665560106686565624">"Alleen <xliff:g id="CARRIER_NAME">%1$s</xliff:g> gebruiken"</string>
@@ -6310,12 +6310,12 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"Audio delen"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"Audio delen"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"Gesprekken en alarmen"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"Laat anderen samen met jou naar je media luisteren. Ze hebben dan een eigen koptelefoon met LE Audio nodig."</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"Luister samen met anderen naar je audio. Iedereen heeft een eigen koptelefoon met LE Audio nodig."</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"Actieve media-apparaten"</string>
-    <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"Audio van gesprek"</string>
-    <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"Speel alleen af op <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
-    <string name="audio_sharing_test_sound_title" msgid="6438868185641027763">"Een testgeluid afspelen"</string>
-    <string name="audio_sharing_test_sound_description" msgid="4072462502371937399">"Iedereen die luistert, zou het moeten horen"</string>
+    <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"Gespreksaudio"</string>
+    <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"Alleen via <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
+    <string name="audio_sharing_test_sound_title" msgid="6438868185641027763">"Testgeluid afspelen"</string>
+    <string name="audio_sharing_test_sound_description" msgid="4072462502371937399">"Iedereen die meeluistert moet dit kunnen horen"</string>
     <string name="audio_sharing_stream_settings_title" msgid="1374391898689242036">"Instellingen voor audiostream"</string>
     <string name="audio_sharing_stream_name_title" msgid="8156859441897180940">"Naam"</string>
     <string name="audio_sharing_stream_password_title" msgid="7026649168165764602">"Wachtwoord"</string>

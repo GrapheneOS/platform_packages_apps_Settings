@@ -36,7 +36,7 @@
     <string name="radioInfo_roaming_in" msgid="8892550453644088692">"ರೋಮಿಂಗ್"</string>
     <string name="radioInfo_roaming_not" msgid="3137594549464975054">"ರೋಮಿಂಗ್‌ನಲ್ಲಿ ಇಲ್ಲ"</string>
     <string name="radioInfo_data_disconnected" msgid="362604130117666924">"ಸಂಪರ್ಕ ಕಡಿತಗೊಳಿಸಲಾಗಿದೆ"</string>
-    <string name="radioInfo_data_connecting" msgid="7280819598028917888">"ಸಂಪರ್ಕಿಸಲಾಗುತ್ತಿದೆ"</string>
+    <string name="radioInfo_data_connecting" msgid="7280819598028917888">"ಕನೆಕ್ಟ್ ಮಾಡಲಾಗುತ್ತಿದೆ"</string>
     <string name="radioInfo_data_connected" msgid="8816467971633020141">"ಸಂಪರ್ಕಗೊಂಡಿದೆ"</string>
     <string name="radioInfo_data_suspended" msgid="2001254415431299603">"ತಡೆಹಿಡಿಯಲಾಗಿದೆ"</string>
     <string name="radioInfo_unknown" msgid="2892562356748600367">"ಅಪರಿಚಿತ"</string>
@@ -722,7 +722,7 @@
     <string name="private_space_cancel_label" msgid="379259667396956886">"ರದ್ದುಗೊಳಿಸಿ"</string>
     <string name="private_space_setup_button_label" msgid="2094882154623560585">"ಸೆಟಪ್ ಮಾಡಿ"</string>
     <string name="private_space_setup_title" msgid="2272968244329821450">"ಪ್ರೈವೆಟ್ ಸ್ಪೇಸ್"</string>
-    <string name="private_space_hide_apps_summary" msgid="4418722947376042418">"ಪ್ರೈವೆಟ್ ಆ್ಯಪ್‌ಗಳನ್ನು ಪ್ರತ್ಯೇಕ ಸ್ಪೇಸ್‌ನಲ್ಲಿ ಮರೆಮಾಡಿ ಅಥವಾ ಲಾಕ್ ಮಾಡಿ. ಹೆಚ್ಚುವರಿ ಭದ್ರತೆಗಾಗಿ ಸಮರ್ಪಿತ Google ಖಾತೆಯನ್ನು ಬಳಸಿ."</string>
+    <string name="private_space_hide_apps_summary" msgid="4418722947376042418">"ಪ್ರೈವೆಟ್ ಆ್ಯಪ್‌ಗಳನ್ನು ಪ್ರತ್ಯೇಕ ಸ್ಪೇಸ್‌ನಲ್ಲಿ ಮರೆಮಾಡಿ ಅಥವಾ ಲಾಕ್ ಮಾಡಿ. ಹೆಚ್ಚುವರಿ ಭದ್ರತೆಗಾಗಿ ಮೀಸಲಿರಿಸಿದ Google ಖಾತೆಯನ್ನು ಬಳಸಿ."</string>
     <string name="private_space_setup_sub_header" msgid="550476876393954356">"ಅದು ಹೇಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ"</string>
     <string name="private_space_separate_account_text" msgid="790319706810190320"><b>"ನಿಮ್ಮ ಸ್ಪೇಸ್‌ಗಾಗಿ Google ಖಾತೆಯನ್ನು ರಚಿಸಿ"</b>\n"ನೀವು ಮೀಸಲಿರುವ ಖಾತೆಯನ್ನು ಬಳಸಿದರೆ, ಸಿಂಕ್ ಮಾಡಿದ ಫೈಲ್‌ಗಳು, ಫೋಟೋಗಳು ಮತ್ತು ಇಮೇಲ್‌ಗಳು ನಿಮ್ಮ ಸ್ಪೇಸ್‌ನ ಹೊರಗೆ ಕಾಣಿಸಿಕೊಳ್ಳುವುದನ್ನು ನಿಲ್ಲಿಸುವುದಕ್ಕೆ ಸಹಾಯ ಮಾಡುತ್ತದೆ"</string>
     <string name="private_space_protected_lock_text" msgid="9123250938334372735"><b>"ಲಾಕ್ ಅನ್ನು ಸೆಟ್ ಮಾಡಿ"</b>\n"ಇತರ ಜನರು ನಿಮ್ಮ ಸ್ಪೇಸ್ ತೆರೆಯುವುದನ್ನು ತಡೆಯಲು ಅದನ್ನು ಲಾಕ್ ಮಾಡಿ"</string>
@@ -1044,7 +1044,7 @@
     <string name="wifi_display_enable_menu_item" msgid="7391841780777318134">"ವೈರ್‌ಲೆಸ್ ಪ್ರದರ್ಶನ ಸಕ್ರಿಯಗೊಳಿಸಿ"</string>
     <string name="wifi_display_no_devices_found" msgid="7904877793677102805">"ಸಮೀಪದಲ್ಲಿ ಯಾವುದೇ ಸಾಧನಗಳು ಸಿಕ್ಕಿಲ್ಲ."</string>
     <string name="wifi_display_status_connecting" msgid="530880182560077334">"ಕನೆಕ್ಟ್ ಮಾಡಲಾಗುತ್ತಿದೆ"</string>
-    <string name="wifi_display_status_connected" msgid="2189925211258519539">"ಸಂಪರ್ಕಿತಗೊಂಡಿದೆ"</string>
+    <string name="wifi_display_status_connected" msgid="2189925211258519539">"ಕನೆಕ್ಟ್ ಆಗಿದೆ"</string>
     <string name="wifi_display_status_in_use" msgid="5904009697167947449">"ಬಳಕೆಯಲ್ಲಿದೆ"</string>
     <string name="wifi_display_status_not_available" msgid="8463750208946968594">"ಲಭ್ಯವಿಲ್ಲ"</string>
     <string name="wifi_display_options_title" msgid="7584326966240865043">"ವೈರ್‌ಲೆಸ್ ಡಿಸ್‌ಪ್ಲೇ ಆಯ್ಕೆಗಳು"</string>
@@ -1076,7 +1076,7 @@
     <string name="android_beam_off_summary" msgid="5693961375631325042">"ಆಫ್"</string>
     <string name="nfc_disabled_summary" msgid="8737797364522502351">"NFC ಅನ್ನು ಆಫ್ ಮಾಡಿರುವ ಕಾರಣ ಲಭ್ಯವಿಲ್ಲ"</string>
     <string name="android_beam_explained" msgid="5684416131846701256">"ಈ ವೈಶಿಷ್ಟ್ಯವು ಆನ್‌ ಆಗಿರುವಾಗ, ಸಾಧನಗಳನ್ನು ಒಂದಕ್ಕೊಂದು ಹತ್ತಿರ ತರುವ ಮೂಲಕ ಮತ್ತೊಂದು NFC-ಸಾಮರ್ಥ್ಯದ ಸಾಧನಕ್ಕೆ ಆ್ಯಪ್ ವಿಷಯವನ್ನು ಬೀಮ್ ಮಾಡಬಹುದು. ಉದಾಹರಣೆಗೆ, ವೆಬ್‌ ಪುಟಗಳು, YouTube ವೀಡಿಯೊಗಳು, ಜನರ ಸಂಪರ್ಕಗಳು ಮತ್ತು ಇನ್ನೂ ಹಲವನ್ನು ನೀವು ಬೀಮ್ ಮಾಡಬಹುದು.\n\n ಸಾಧನಗಳನ್ನು ಹತ್ತಿರ ತನ್ನಿ ಸಾಕು (ಹಿಮ್ಮುಖವಾಗಿ), ನಂತರ ನಿಮ್ಮ ಪರದೆಯನ್ನು ಟ್ಯಾಪ್ ಮಾಡಿ. ಯಾವುದನ್ನು ಬೀಮ್ ಮಾಡಬೇಕು ಎಂಬುದನ್ನು ಆ್ಯಪ್ ನಿರ್ಧರಿಸುತ್ತದೆ."</string>
-    <string name="wifi_settings" msgid="8313301946393559700">"Wi‑Fi"</string>
+    <string name="wifi_settings" msgid="8313301946393559700">"ವೈ‑ಫೈ"</string>
     <string name="wifi_settings_primary_switch_title" msgid="628360786662947258">"ವೈ-ಫೈ ಬಳಸಿ"</string>
     <string name="wifi_networks_category" msgid="8011323954745036753">"ನೆಟ್‌ವರ್ಕ್‌ಗಳು"</string>
     <string name="wifi_settings_category" msgid="3523464780563778321">"Wi‑Fi ಸೆಟ್ಟಿಂಗ್‌ಗಳು"</string>
@@ -2636,7 +2636,7 @@
     <string name="accessibility_shortcut_edit_dialog_summary_floating_button" msgid="1178960332248007363">"ಫ್ಲೋಟಿಂಗ್ ಬಟನ್ ಅನ್ನು ಆಯ್ಕೆಮಾಡಿ"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software_by_gesture" msgid="4775049370625630546">"ಆ್ಯಕ್ಸೆಸಿಬಿಲಿಟಿ ಜೆಸ್ಚರ್"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_software" msgid="8315934725362849788">"ನಿಮ್ಮ ಸ್ಕ್ರೀನ್‌ನ ಕೆಳಭಾಗದಲ್ಲಿರುವ <xliff:g id="ACCESSIBILITY_ICON">%s</xliff:g> ಆ್ಯಕ್ಸೆಸಿಬಿಲಿಟಿ ಬಟನ್ ಅನ್ನು ಟ್ಯಾಪ್ ಮಾಡಿ. ಫೀಚರ್‌ಗಳ ನಡುವೆ ಬದಲಿಸಲು, ಆ್ಯಕ್ಸೆಸಿಬಿಲಿಟಿ ಬಟನ್ ಅನ್ನು ಸ್ಪರ್ಶಿಸಿ ಮತ್ತು ಹೋಲ್ಡ್‌ ಮಾಡಿ."</string>
-    <string name="accessibility_shortcut_edit_dialog_summary_gesture" msgid="2081123009255579884">"{count,plural, =1{ನಿಮ್ಮ ಸ್ಕ್ರೀನ್‌ನ ಕೆಳಗಿನಿಂದ ಮೇಲಕ್ಕೆ ಸ್ವೈಪ್ ಮಾಡಿ. ಫೀಚರ್‌ಗಳ ನಡುವೆ ಬದಲಿಸಲು, ಮೇಲಕ್ಕೆ ಸ್ವೈಪ್ ಮಾಡಿ ಮತ್ತು ಹೋಲ್ಡ್ ಮಾಡಿ.}one{ನಿಮ್ಮ ಸ್ಕ್ರೀನ್‌ನ ಕೆಳಗಿನಿಂದ # ಬೆರಳುಗಳಿಂದ ಮೇಲಕ್ಕೆ ಸ್ವೈಪ್ ಮಾಡಿ. ಫೀಚರ್‌ಗಳ ನಡುವೆ ಬದಲಿಸಲು, # ಬೆರಳುಗಳನ್ನು ಬಳಸಿ ಮೇಲಕ್ಕೆ ಸ್ವೈಪ್ ಮಾಡಿ ಮತ್ತು ಹೋಲ್ಡ್ ಮಾಡಿ.}other{ನಿಮ್ಮ ಸ್ಕ್ರೀನ್‌ನ ಕೆಳಗಿನಿಂದ # ಬೆರಳುಗಳಿಂದ ಮೇಲಕ್ಕೆ ಸ್ವೈಪ್ ಮಾಡಿ. ಫೀಚರ್‌ಗಳ ನಡುವೆ ಬದಲಿಸಲು, # ಬೆರಳುಗಳನ್ನು ಬಳಸಿ ಮೇಲಕ್ಕೆ ಸ್ವೈಪ್ ಮಾಡಿ ಮತ್ತು ಹೋಲ್ಡ್ ಮಾಡಿ.}}"</string>
+    <string name="accessibility_shortcut_edit_dialog_summary_gesture" msgid="2081123009255579884">"{count,plural, =1{ನಿಮ್ಮ ಸ್ಕ್ರೀನ್‌ನ ಕೆಳಗಿನಿಂದ ಮೇಲಕ್ಕೆ ಸ್ವೈಪ್ ಮಾಡಿ. ಫೀಚರ್‌ಗಳ ನಡುವೆ ಬದಲಿಸಲು, ಮೇಲಕ್ಕೆ ಸ್ವೈಪ್ ಮಾಡಿ ಮತ್ತು ಹಿಡಿದಿಟ್ಟುಕೊಳ್ಳಿ.}one{ನಿಮ್ಮ ಸ್ಕ್ರೀನ್‌ನ ಕೆಳಗಿನಿಂದ # ಬೆರಳುಗಳಿಂದ ಮೇಲಕ್ಕೆ ಸ್ವೈಪ್ ಮಾಡಿ. ಫೀಚರ್‌ಗಳ ನಡುವೆ ಬದಲಿಸಲು, # ಬೆರಳುಗಳನ್ನು ಬಳಸಿ ಮೇಲಕ್ಕೆ ಸ್ವೈಪ್ ಮಾಡಿ ಮತ್ತು ಹಿಡಿದಿಟ್ಟುಕೊಳ್ಳಿ.}other{ನಿಮ್ಮ ಸ್ಕ್ರೀನ್‌ನ ಕೆಳಗಿನಿಂದ # ಬೆರಳುಗಳಿಂದ ಮೇಲಕ್ಕೆ ಸ್ವೈಪ್ ಮಾಡಿ. ಫೀಚರ್‌ಗಳ ನಡುವೆ ಬದಲಿಸಲು, # ಬೆರಳುಗಳನ್ನು ಬಳಸಿ ಮೇಲಕ್ಕೆ ಸ್ವೈಪ್ ಮಾಡಿ ಮತ್ತು ಹಿಡಿದಿಟ್ಟುಕೊಳ್ಳಿ.}}"</string>
     <string name="accessibility_shortcut_edit_dialog_summary_software_floating" msgid="4459254227203203324"><annotation id="link">"ಇನ್ನಷ್ಟು ಆಯ್ಕೆಗಳು"</annotation></string>
     <string name="footer_learn_more_content_description" msgid="8843798273152131341">"<xliff:g id="SERVICE">%1$s</xliff:g> ಕುರಿತು ಇನ್ನಷ್ಟು ತಿಳಿಯಿರಿ"</string>
     <string name="accessibility_shortcut_edit_dialog_title_quick_settings" msgid="140959604014177304">"ತ್ವರಿತ ಸೆಟ್ಟಿಂಗ್‍ಗಳು"</string>
@@ -6310,7 +6310,7 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"ಆಡಿಯೋ ಹಂಚಿಕೊಳ್ಳುವಿಕೆ"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"ಆಡಿಯೋ ಹಂಚಿಕೊಳ್ಳಿ"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"ಕರೆಗಳು ಮತ್ತು ಅಲಾರಾಂಗಳು"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"ಜನರು ನಿಮ್ಮ ಜೊತೆಗೆ ನಿಮ್ಮ ಮೀಡಿಯಾವನ್ನು ಆಲಿಸಲು ಅವಕಾಶ ಮಾಡಿಕೊಡಿ. ಕೇಳುಗರಿಗೆ ತಮ್ಮದೇ ಆದ LE ಆಡಿಯೋ ಹೆಡ್‌ಫೋನ್‌ಗಳ ಅಗತ್ಯವಿದೆ."</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"ನಿಮ್ಮ ಜೊತೆಗೂಡಿ ಇತರರೂ ನಿಮ್ಮ ಆಡಿಯೋವನ್ನು ಆಲಿಸಲು ಅವಕಾಶ ನೀಡಿ. ಕೇಳುಗರಿಗೆ ತಮ್ಮದೇ ಆದ LE ಆಡಿಯೋ ಹೆಡ್‌ಫೋನ್‌ಗಳ ಅಗತ್ಯವಿದೆ."</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"ಸಕ್ರಿಯ ಮಾಧ್ಯಮ ಸಾಧನಗಳು"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"ಆಡಿಯೋ ಕರೆ ಮಾಡಿ"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> ಸಾಧನದಲ್ಲಿ ಮಾತ್ರ ಪ್ಲೇ ಮಾಡಿ"</string>

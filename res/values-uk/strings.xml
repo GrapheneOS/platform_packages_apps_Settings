@@ -348,9 +348,9 @@
     <string name="roaming_enable" msgid="7845716016861535340">"Підключатися до служб передавання даних у роумінгу"</string>
     <string name="roaming_disable" msgid="729512894708689604">"Підключатися до служб передавання даних у роумінгу"</string>
     <string name="roaming_warning" msgid="7703647889040229013">"Може стягуватися плата за роумінг."</string>
-    <string name="date_time_auto" msgid="1759599045100040686">"Автоматичні дата й час"</string>
+    <string name="date_time_auto" msgid="1759599045100040686">"Автоматичне визначення дати й часу"</string>
     <string name="date_time_auto_summary" msgid="8294938565417729698">"Визначати автоматично за допомогою мережі й бездротових сигналів"</string>
-    <string name="zone_auto_title" msgid="3520584257065861479">"Автоматичний часовий пояс"</string>
+    <string name="zone_auto_title" msgid="3520584257065861479">"Автоматичне визначення часового поясу"</string>
     <string name="zone_auto_title_summary" msgid="6540356783943375071">"Визначати автоматично на основі мобільних мереж поблизу"</string>
     <string name="auto_zone_requires_location_summary" msgid="2366567167956530124">"Визначати автоматично на основі геоданих пристрою (якщо доступно)"</string>
     <string name="date_time_24hour_auto" msgid="6583078135067804252">"Використовувати місцеві налаштування за умовчанням"</string>
@@ -368,7 +368,7 @@
     <string name="date_time_set_timezone_title" msgid="790404320569600222">"Часовий пояс"</string>
     <string name="home_time_zone_title" msgid="3824736095532816255">"Домашній часовий пояс"</string>
     <string name="home_time_zone_select_title" msgid="9158012099148340770">"Виберіть часовий пояс"</string>
-    <string name="home_time_zone_summary" msgid="1494773352044636274">"Укажіть домашній часовий пояс для періодів, коли ви не вдома"</string>
+    <string name="home_time_zone_summary" msgid="1494773352044636274">"Указати домашній часовий пояс на випадок поїздок"</string>
     <string name="use_home_time_zone_title" msgid="8026361707497256390">"Застосувати дом. часовий пояс"</string>
     <string name="suggestions_category_title" msgid="669819615912272575">"Пропозиції"</string>
     <string name="date_time_set_timezone" msgid="2915125337941495746">"Часовий пояс"</string>
@@ -388,12 +388,12 @@
     <string name="zone_menu_by_offset" msgid="543648951618438204">"За зміщенням від GMT"</string>
     <string name="time_feedback_category_title" msgid="5942621686512255208">"Відгук"</string>
     <string name="keywords_time_feedback_category" msgid="4553921538559830393">"відгук, помилка, час, пояс, часовий пояс"</string>
-    <string name="time_feedback_title" msgid="7720948068042783614">"Надіслати відгук про час"</string>
+    <string name="time_feedback_title" msgid="7720948068042783614">"Відгук про налаштування часу"</string>
     <string name="keywords_time_feedback" msgid="929965356597294030">"відгук, помилка, час, пояс, часовий пояс"</string>
     <string name="lock_after_timeout" msgid="8682769000437403444">"Блокувати після вимкнення екрана"</string>
     <string name="lock_after_timeout_summary" msgid="4869265514658147304">"За <xliff:g id="TIMEOUT_STRING">%1$s</xliff:g> після завершення часу очікування"</string>
     <string name="lock_immediately_summary_with_exception" msgid="40819611828339044">"Одразу після завершення часу очікування, якщо <xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g> не запобігає блокуванню"</string>
-    <string name="lock_after_timeout_summary_with_exception" msgid="3441806647509073124">"За <xliff:g id="TIMEOUT_STRING">%1$s</xliff:g> після завершення часу очікування, якщо <xliff:g id="TRUST_AGENT_NAME">%2$s</xliff:g> не запобігає блокуванню"</string>
+    <string name="lock_after_timeout_summary_with_exception" msgid="3441806647509073124">"За <xliff:g id="TIMEOUT_STRING">%1$s</xliff:g> після завершення часу очікування, якщо не діє <xliff:g id="TRUST_AGENT_NAME">%2$s</xliff:g>"</string>
     <string name="owner_info_settings_title" msgid="3555626140700093017">"Текст на заблокованому екрані"</string>
     <string name="owner_info_settings_summary" msgid="347238313388083297">"Немає"</string>
     <string name="owner_info_settings_edit_text_hint" msgid="841926875876050274">"Наприклад, \"Android Олега\"."</string>
@@ -417,7 +417,7 @@
     <string name="security_dashboard_summary" msgid="7571035662779425918">"Блокування екрана, сервіс Знайти пристрій, безпека додатків"</string>
     <string name="safety_center_title" msgid="7732397372178774777">"Безпека й конфіденційність"</string>
     <string name="safety_center_summary" msgid="3554867379951053869">"Безпека додатків, блокування пристрою, дозволи"</string>
-    <string name="security_settings_face_preference_summary" msgid="6675126437396914838">"Обличчя додано"</string>
+    <string name="security_settings_face_preference_summary" msgid="6675126437396914838">"Додано обличчя"</string>
     <string name="security_settings_face_preference_summary_none" msgid="523320857738436024">"Потрібно налаштувати"</string>
     <string name="security_settings_face_preference_summary_none_new" msgid="1963253146734002815">"Додайте обличчя"</string>
     <string name="security_settings_face_preference_title_new" msgid="7680231874730796331">"Обличчя"</string>
@@ -481,7 +481,7 @@
     <string name="security_settings_fingerprint_enroll_consent_introduction_title" msgid="2278592030102282364">"Розблокування відбитком"</string>
     <string name="security_settings_fingerprint_enroll_introduction_title_unlock_disabled" msgid="1911710308293783998">"Відбиток пальця"</string>
     <string name="security_settings_fingerprint_settings_footer_learn_more" msgid="2508322993726483601">"Докладніше про розблокування відбитком пальця"</string>
-    <string name="security_settings_fingerprint_enroll_introduction_footer_title_1" msgid="6808124116419325722">"Своїми налаштуваннями керуєте лише ви"</string>
+    <string name="security_settings_fingerprint_enroll_introduction_footer_title_1" msgid="6808124116419325722">"Усе під вашим контролем"</string>
     <string name="security_settings_fingerprint_enroll_introduction_footer_title_consent_1" msgid="1122676690472680734">"Ви та дитина керуєте налаштуваннями"</string>
     <string name="security_settings_fingerprint_enroll_introduction_footer_title_2" msgid="5663733424583416266">"Важливо"</string>
     <string name="security_settings_fingerprint_enroll_introduction_cancel" msgid="6086532316718920562">"Скасувати"</string>
@@ -494,7 +494,7 @@
     <string name="security_settings_fingerprint_v2_enroll_introduction_message_setup" msgid="6255210343107484206">"Цей значок свідчить про те, що ви можете пройти автентифікацію за відбитком пальця, наприклад, щоб увійти в обліковий запис у додатку або схвалити покупку"</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_title_1" msgid="4360262371633254407">"Важливо"</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_title_2" msgid="2580899232734177771">"Як це працює"</string>
-    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_2" msgid="5909924864816776516">"Функція розблокування відбитком пальця створює унікальну модель вашого відбитка, щоб підтверджувати вашу особу. Для цього під час налаштування потрібно створити зображення свого відбитка пальця в різних положеннях."</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_2" msgid="5909924864816776516">"Функція розблокування відбитком пальця створює унікальну модель відбитка, щоб підтверджувати вашу особу. Для цього вам потрібно відсканувати палець у різних положеннях."</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_2" msgid="3493356605815124807">"Функція розблокування відбитком пальця створює унікальну модель відбитка вашої дитини, щоб підтверджувати її особу. Для цього дитині потрібно зберегти зображення свого відбитка пальця в різних положеннях."</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_6" msgid="5314031490467481499">"Рекомендуємо використовувати захисну плівку чи скло, що мають позначку Made for Google. Пристрої з іншими захисними плівками чи склом можуть не розпізнавати відбиток пальця."</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_6" msgid="3563942520716110478">"Рекомендуємо використовувати захисну плівку чи скло, що мають позначку Made for Google. Пристрої з іншими захисними плівками чи склом можуть не розпізнавати відбиток пальця."</string>
@@ -1023,7 +1023,7 @@
     <string name="external_display_pause_topology_hint" msgid="1128908588539457600">"Призупинити анімацію циклічного показу підказок"</string>
     <string name="external_display_topology_hint" msgid="885396727047321347">"Щоб змінити порядок екранів, утримуйте й перетягуйте їх"</string>
     <string name="external_display_tap_to_show_arrows" msgid="1480025395601660444">"Виберіть, щоб показати стрілки навігації"</string>
-    <string name="external_display_tap_arrows_to_rearrange" msgid="3517265712470380313">"Щоб змінити порядок екранів, натискайте стрілки"</string>
+    <string name="external_display_tap_arrows_to_rearrange" msgid="3517265712470380313">"Натискайте стрілки, щоб змінити порядок екранів"</string>
     <string name="external_display_mirroring_title" msgid="2688288527687724603">"Дублювати вбудований дисплей"</string>
     <string name="external_display_resolution_change_dialog_title" msgid="8834095214420638411">"Використовувати нові налаштування?"</string>
     <string name="external_display_resolution_change_dialog_description" msgid="813174417182932956">"Якщо екран працюватиме не так, як вам потрібно, ви зможете відновити попередні налаштування"</string>
@@ -1644,7 +1644,7 @@
     <string name="hardware_revision" msgid="3454709180861965025">"Версія апаратного забезпечення"</string>
     <string name="manufactured_year" msgid="3401517138700926475">"Рік виробництва"</string>
     <string name="fcc_equipment_id" msgid="6596668314025646129">"Ідентифікатор обладнання"</string>
-    <string name="baseband_version" msgid="2600182227599835857">"Версія модуля зв’язку"</string>
+    <string name="baseband_version" msgid="2600182227599835857">"Версія каналу зв’язку"</string>
     <string name="kernel_version" msgid="3513538109381366881">"Версія ядра"</string>
     <string name="build_number" msgid="9009733242117579826">"Номер складання"</string>
     <string name="module_version" msgid="1787518340082046658">"Оновлення системи Google Play"</string>
@@ -1920,7 +1920,7 @@
     <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"Якщо дані про місцеположення пристрою доступні, на їх основі може визначатися ваш часовий пояс"</string>
     <string name="time_notifications_title" msgid="8654754577463543558">"Сповіщення"</string>
     <string name="time_zone_notifications_category_title" msgid="673306221965428960">"Загальні"</string>
-    <string name="time_notifications_summary" msgid="5669901692108499323">"Отримуйте сповіщення в разі автоматичної зміни часу"</string>
+    <string name="time_notifications_summary" msgid="5669901692108499323">"Отримувати сповіщення в разі автоматичної зміни часу"</string>
     <string name="time_zone_change_notifications_toggle_title" msgid="1043535997768918630">"Зміна часового поясу"</string>
     <string name="time_zone_change_notifications_toggle_summary" msgid="3262043415408639456">"Отримувати сповіщення, коли автоматично оновлюється ваш часовий пояс"</string>
     <string name="keywords_time_notification_category" msgid="2835103450233237372">"сповіщення, час, пояс, часовий пояс"</string>
@@ -2038,7 +2038,7 @@
     <string name="lockpattern_settings_enable_visible_pattern_title_profile" msgid="5138189101808127489">"Зробити ключ профілю видимим"</string>
     <string name="lockpattern_settings_enable_tactile_feedback_title" msgid="2273374883831956787">"Вібрація під час дотику"</string>
     <string name="lockpattern_settings_enable_power_button_instantly_locks" msgid="1638619728773344099">"Блокувати кнопкою живлення"</string>
-    <string name="lockpattern_settings_power_button_instantly_locks_summary" msgid="2202430156268094229">"Якщо <xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g> не запобігає блокуванню"</string>
+    <string name="lockpattern_settings_power_button_instantly_locks_summary" msgid="2202430156268094229">"Якщо не діє <xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g>"</string>
     <string name="lockpattern_settings_choose_lock_pattern" msgid="2193588309557281466">"Налашт. ключ розблок."</string>
     <string name="lockpattern_settings_change_lock_pattern" msgid="7614155083815661347">"Змінити ключ розблокув."</string>
     <string name="lockpattern_settings_help_how_to_record" msgid="2093801939046625774">"Як намалювати ключ розблокування"</string>
@@ -2261,7 +2261,7 @@
     <string name="mouse_keys_primary_keys_image_list_title" msgid="7470827693078490251">"Як використовувати основні клавіші"</string>
     <string name="mouse_keys_numpad_keys_image_list_title" msgid="6682341389811538017">"Як використовувати цифр. клавіатуру"</string>
     <string name="mouse_keys_numpad_keys_image_list_summary" msgid="2186017679302722178">"Цифрова клавіатура завжди використовуватиметься, коли ввімкнено Num Lock"</string>
-    <string name="mouse_reverse_vertical_scrolling_summary" msgid="4403637093982742165">"Прокручуючи сторінку вниз, ви переміщуєте контент угору"</string>
+    <string name="mouse_reverse_vertical_scrolling_summary" msgid="4403637093982742165">"Прокручуючи вниз, ви переміщуватимете вміст екрана вгору"</string>
     <string name="mouse_scrolling_category_title" msgid="2992126595687187296">"Прокручування"</string>
     <string name="mouse_scrolling_acceleration" msgid="7119758828203396430">"Контрольоване прокручування"</string>
     <string name="mouse_scrolling_speed" msgid="3999483025392860903">"Швидкість прокручування"</string>
@@ -2319,7 +2319,7 @@
     <string name="trackpad_touchpad_gesture_title" msgid="7568052847609914436">"Жести сенсорної панелі"</string>
     <string name="trackpad_touchpad_gesture_summary" msgid="6256074591395359124">"Налаштуйте жести для навігації на сенсорній панелі"</string>
     <string name="trackpad_reverse_scrolling_title" msgid="422877284529360866">"Зворотне прокручування"</string>
-    <string name="trackpad_reverse_scrolling_summary" msgid="6048648562887499036">"Якщо прокручувати вниз, вміст екрана переміщується вгору"</string>
+    <string name="trackpad_reverse_scrolling_summary" msgid="6048648562887499036">"Прокручуючи вниз, ви переміщуватимете вміст екрана вгору"</string>
     <string name="trackpad_bottom_right_tap_title" msgid="230337692279220068">"Дотик у правому нижньому куті"</string>
     <string name="trackpad_bottom_right_tap_summary" msgid="4467915480282133447">"Натисніть сенсорну панель справа внизу, щоб побачити інші опції"</string>
     <string name="trackpad_pointer_speed" msgid="5672221910698079303">"Швидкість руху курсора"</string>
@@ -2423,7 +2423,7 @@
     <string name="keyboard_layout_picker_category_title" msgid="2312103369489003202">"Розкладки"</string>
     <string name="user_dict_settings_title" msgid="680410651924276991">"Особистий словник"</string>
     <string name="user_dict_settings_for_work_title" msgid="1245315720684961770">"Особистий словник для роботи"</string>
-    <string name="user_dict_settings_summary" msgid="4939694372338975081">"Додайте слова, що використовуватимуться в таких додатках, як засіб перевірки правопису"</string>
+    <string name="user_dict_settings_summary" msgid="4939694372338975081">"Указати слова, що використовуватимуться в таких додатках, як засіб перевірки правопису"</string>
     <string name="user_dict_settings_add_menu_title" msgid="8046882347281382968">"Додати"</string>
     <string name="user_dict_settings_add_dialog_title" msgid="3485845465134083084">"Додати до словника"</string>
     <string name="user_dict_settings_add_screen_title" msgid="1866408024073475379">"Фраза"</string>
@@ -2528,13 +2528,13 @@
     <string name="bt_force_service_discovery_title" msgid="4035113413487236062">"Примусове виявлення сервісів"</string>
     <string name="bt_force_service_discovery_summary" msgid="6978752955602579845">"Записувати базу даних GATT у журнали бездротового трафіку"</string>
     <string name="talkback_title" msgid="8756080454514251327">"TalkBack"</string>
-    <string name="talkback_summary" msgid="5820927220378864281">"Програма зчитування з екрана для людей, які не бачать або мають слабкий зір"</string>
-    <string name="select_to_speak_summary" msgid="1995285446766920925">"Щоб почути назву елемента на екрані, торкніться його"</string>
+    <string name="talkback_summary" msgid="5820927220378864281">"Програма зчитування з екрана для незрячих і людей із поганим зором"</string>
+    <string name="select_to_speak_summary" msgid="1995285446766920925">"Торкніться елемента на екрані, щоб почути його назву"</string>
     <string name="accessibility_captioning_title" msgid="4561871958958925225">"Налаштування субтитрів"</string>
     <string name="accessibility_captioning_about_title" msgid="3542171637334191563">"Про параметри субтитрів"</string>
     <string name="accessibility_captioning_footer_learn_more_content_description" msgid="5730040700677017706">"Докладніше про налаштування субтитрів"</string>
     <string name="accessibility_screen_magnification_title" msgid="1211169976144629087">"Збільшення"</string>
-    <string name="accessibility_screen_magnification_shortcut_title" msgid="2387963646377987780">"Швидкий запуск збільшення"</string>
+    <string name="accessibility_screen_magnification_shortcut_title" msgid="2387963646377987780">"Збільшення: швидкий запуск"</string>
     <string name="accessibility_magnification_cursor_following_title" msgid="29531257984012743">"Слідування за курсором"</string>
     <string name="accessibility_magnification_cursor_following_header" msgid="7283095798622223509">"Виберіть, як лупа слідує за курсором."</string>
     <string name="accessibility_magnification_cursor_following_unavailable_summary" msgid="1683880243856242269">"Недоступно, коли збільшено лише частину екрана"</string>
@@ -2627,7 +2627,7 @@
     <string name="accessibility_tutorial_dialog_button" msgid="2031773187678948436">"OK"</string>
     <string name="accessibility_tutorial_dialog_link_button" msgid="13364319079385020">"Налаштувати кнопку"</string>
     <string name="accessibility_tutorial_dialog_configure_software_shortcut_type" msgid="8041105223988170653">"Інші опції"</string>
-    <string name="accessibility_shortcut_title" msgid="8125867833704517463">"<xliff:g id="SERVICE">%1$s</xliff:g>: швидкий доступ"</string>
+    <string name="accessibility_shortcut_title" msgid="8125867833704517463">"<xliff:g id="SERVICE">%1$s</xliff:g>: швидкий запуск"</string>
     <string name="accessibility_shortcut_edit_summary_software" msgid="48978719406821294">"кнопка функцій доступності"</string>
     <string name="accessibility_shortcut_edit_summary_software_gesture" msgid="7346399253904683940">"жест функцій доступності"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture" msgid="8078659880723370597">"Провести двома пальцями вгору"</string>
@@ -2704,7 +2704,7 @@
     <string name="accessibility_expanded_dark_theme_title_in_search" msgid="1504625269329894086">"Розширена темна тема"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_title_in_search" msgid="8550943565595277196">"Окремі додатки"</string>
     <string name="accessibility_expanded_dark_theme_summary" msgid="6706822433218670699">"Темна тема автоматично застосовуватиметься до більшості додатків, які її не підтримують, щоб покращити доступність"</string>
-    <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"Якщо у вас виникли проблеми з опцією \"Розширена темна тема\", використайте опцію \"Стандартна темна тема\"."</string>
+    <string name="accessibility_expanded_dark_theme_footer" msgid="4015739338153140109">"Якщо у вас виникли проблеми з розширеним варіантом темної теми, використовуйте стандартний."</string>
     <string name="keywords_expanded_dark_theme" msgid="8419778660848232172">"примусова інверсія, інверсія кольорів, контраст, розумна інверсія"</string>
     <string name="keywords_expanded_dark_theme_exceptions" msgid="8254362368701860666">"примусова інверсія, інверсія кольорів, контраст, розумна інверсія, для кожного додатка, винятки, окремі додатки, темний режим для додатків"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"Розширена темна тема"</string>
@@ -2739,7 +2739,7 @@
     <string name="accessibility_long_press_timeout_option_long" msgid="5174318185201698155">"Довга тривалість"</string>
     <string name="accessibility_display_inversion_preference_title" msgid="5476133104746207952">"Інверсія кольорів"</string>
     <string name="accessibility_display_inversion_switch_title" msgid="7458595722552743503">"Використовувати інверсію кольорів"</string>
-    <string name="accessibility_display_inversion_shortcut_title" msgid="6889624526691513462">"Швидкий запуск інверсії кольорів"</string>
+    <string name="accessibility_display_inversion_shortcut_title" msgid="6889624526691513462">"Інверсія кольорів: швидкий запуск"</string>
     <string name="accessibility_display_inversion_preference_intro_text" msgid="1159663288481145318">"Інверсія кольорів перетворює світлі кольори на темні й навпаки."</string>
     <string name="accessibility_display_inversion_preference_subtitle" msgid="8748527808247125417">"&lt;b&gt;Зверніть увагу&lt;/b&gt;&lt;br/&gt; &lt;ol&gt; &lt;li&gt; Інверсія також змінить кольори зображень і мультимедійного контенту&lt;/li&gt; &lt;li&gt; Інверсія кольорів вплине на всі додатки&lt;/li&gt; &lt;li&gt; Якщо потрібно зробити фон інтерфейсу не таким яскравим, натомість увімкніть темну тему&lt;/li&gt; &lt;/ol&gt;"</string>
     <string name="accessibility_action_label_panel_slice" msgid="1313725957071602932">"відкрити налаштування"</string>
@@ -2852,7 +2852,7 @@
     <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"Звуки відтворюватимуться через слухові апарати"</string>
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"Звуки відтворюватимуться через динамік пристрою"</string>
     <string name="accessibility_hearing_device_routing_duplicate_both_summary" msgid="2013193345937386772">"Звуки відтворюватимуться через слухові апарати й динамік пристрою"</string>
-    <string name="accessibility_hearing_device_shortcut_title" msgid="7645100199603031360">"Швидкий запуск слухового апарата"</string>
+    <string name="accessibility_hearing_device_shortcut_title" msgid="7645100199603031360">"Слуховий апарат: швидкий запуск"</string>
     <string name="accessibility_hac_mode_title" msgid="2037950424429555652">"Сумісність зі слуховими апаратами"</string>
     <string name="accessibility_hac_mode_summary" msgid="5198760061256669067">"Покращує сумісність з індукційними котушками й зменшує небажаний шум"</string>
     <string name="hac_disclaimer_message" msgid="5279579026956312543"></string>
@@ -4309,7 +4309,7 @@
     <string name="allow_interruption" msgid="5237201780159482716">"Дозволити сповіщення"</string>
     <string name="allow_interruption_summary" msgid="9044131663518112543">"Дозволити додатку подавати звуковий сигнал, відбосигнал і/або показувати спливаючі сповіщення на екрані"</string>
     <string name="notification_priority_title" msgid="5554834239080425229">"Пріоритетність"</string>
-    <string name="notification_channel_summary_priority" msgid="7225362351439076913">"З\'являється вгорі розділу розмов у спливаючому сповіщенні й показує зображення профілю на заблокованому екрані"</string>
+    <string name="notification_channel_summary_priority" msgid="7225362351439076913">"З’являється вгорі розділу розмов у спливаючому сповіщенні й показує зображення профілю на заблокованому екрані"</string>
     <string name="convo_not_supported_summary" msgid="4285471045268268048">"Додаток <xliff:g id="APP_NAME">%1$s</xliff:g> не підтримує більшість функцій розмов. Ви не можете встановити розмовам пріоритет, і вони не будуть з\'являтись у спливаючих чатах."</string>
     <string name="notification_channel_summary_min" msgid="8823399508450176842">"Сповіщення згортатимуться в один рядок на розкривній панелі"</string>
     <string name="notification_channel_summary_low" msgid="5549662596677692000">"Без звуку чи вібрації"</string>
@@ -4363,11 +4363,11 @@
     <string name="notification_bundle_title" msgid="6679586974995981433">"Органайзер сповіщень"</string>
     <string name="notification_bundle_summary" msgid="8924550009829960969">"Групувати сповіщення з низьким пріоритетом і вимкнути їх звук"</string>
     <string name="notification_bundle_main_control_title" msgid="6413211155343788835">"Використовувати органайзер сповіщень"</string>
-    <string name="notification_bundle_description" msgid="4202633316211056848">"Виберіть типи сповіщень, для яких ви хочете вимкнути звук, і групуйте їх, щоб менше відволікатися.\n\nОрганайзер використовує ШІ на вашому пристрої, тому іноді може помилятися. Ваші сповіщення ніколи не надсилаються в Google."</string>
+    <string name="notification_bundle_description" msgid="4202633316211056848">"Виберіть типи сповіщень, для яких хочете вимкнути звук, і групуйте їх, щоб менше відволікатися.\n\nДля роботи органайзера використовується ШІ на вашому пристрої, який іноді може помилятися. Ваші сповіщення ніколи не надсилаються в Google."</string>
     <string name="notification_app_level_bundle_title" msgid="2154075763770894707">"Органайзер сповіщень"</string>
     <string name="notification_app_level_bundle_subtext" msgid="8652218688050450291">"Групувати сповіщення з низьким пріоритетом і вимкнути їх звук"</string>
     <string name="notification_bundle_manage_excluded_apps_title" msgid="6825808714530730009">"Керуйте додатками для органайзера сповіщень"</string>
-    <string name="notification_bundle_expansion_category_title" msgid="3539828718885113409">"Розгортання пакетів"</string>
+    <string name="notification_bundle_expansion_category_title" msgid="3539828718885113409">"Розгортання груп"</string>
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"Автоматично"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"Завжди розгортати"</string>
     <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"Ніколи не розгортати"</string>
@@ -4759,7 +4759,7 @@
     <string name="unused_apps_switch_summary_v2" msgid="3182898279622036805">"Вилучити дозволи, видалити тимчасові файли, зупинити сповіщення й архівувати додаток"</string>
     <string name="task_continuity_category" msgid="3736049711007817178">"Неперервність виконання завдань"</string>
     <string name="continue_across_devices_switch" msgid="3276869201367526007">"Завдання в додатку"</string>
-    <string name="continue_across_devices_switch_summary" msgid="1967904656230859035">"Продовжуйте роботу з того місця, де зупинилися, на інших пристроях"</string>
+    <string name="continue_across_devices_switch_summary" msgid="1967904656230859035">"Продовжувати роботу з того місця, де ви зупинилися, на інших пристроях"</string>
     <string name="filter_all_apps" msgid="6645539744080251371">"Усі додатки"</string>
     <string name="filter_enabled_apps" msgid="8868356616126759124">"Установлені додатки"</string>
     <string name="filter_instant_apps" msgid="2292108467020380068">"Додатки з миттєвим запуском"</string>
@@ -4968,14 +4968,14 @@
     <string name="allow_media_routing_control" msgid="4907036637509360616">"Дозвол. змінюв. пристр. виводу мультимедіа"</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"Дозволити цьому додатку вибирати, на якому підключеному пристрої відтворюватиметься аудіо або відео з інших додатків. Якщо дозволено, цей додаток зможе мати доступ до списку доступних пристроїв (наприклад, навушників і колонок) і вибирати, який пристрій виведення використовуватиметься для трансляції аудіо або відео."</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"Доступ до всіх файлів"</string>
-    <string name="manage_assistant_audio_title" msgid="7004031577684565235">"Керування звуком помічника"</string>
+    <string name="manage_assistant_audio_title" msgid="7004031577684565235">"Керування аудіо помічника"</string>
     <string name="keywords_manage_assistant_audio" msgid="560527074921417030">"помічник, велика мовна модель"</string>
     <string name="allow_manage_assistant_audio" msgid="3206584003951861888">"Дозволити керування аудіо помічника"</string>
-    <string name="allow_manage_assistant_audio_description" msgid="3090517177803003151">"Дозволити цьому додатку керувати звуком помічника на цьому пристрої."</string>
+    <string name="allow_manage_assistant_audio_description" msgid="3090517177803003151">"Дозволити додатку керувати аудіо помічника на цьому пристрої."</string>
     <string name="manage_contacts_title" msgid="3597149426290234565">"Керування контактами"</string>
     <string name="keywords_manage_contacts" msgid="646928967965510697">"контакти, люди, адресна книга"</string>
     <string name="allow_manage_contacts" msgid="3015575000169009697">"Надати доступ до керування всіма контактами"</string>
-    <string name="allow_manage_contacts_description" msgid="9072918712533691064">"Дозволити цьому додатку переглядати, змінювати й видаляти всі контакти на цьому пристрої, зокрема на підключених носіях пам’яті. Цей додаток також може отримувати доступ до наданої іншими додатками інформації про людей, з якими ви спілкуєтеся. Якщо надати цей дозвіл, додаток матиме доступ до контактів у будь-який час."</string>
+    <string name="allow_manage_contacts_description" msgid="9072918712533691064">"Дозволити додатку переглядати, змінювати й видаляти всі контакти на цьому пристрої, зокрема на підключених носіях пам’яті. Цей додаток також може отримувати від інших додатків інформацію про людей, з якими ви спілкуєтеся. Якщо надати цей дозвіл, додаток матиме доступ до контактів у будь-який час."</string>
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Надати доступ до керування всіма файлами"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Дозволити цьому додатку переглядати, змінювати й видаляти всі файли на цьому пристрої або інших підключених носіях пам\'яті. Після надання дозволу додаток може отримувати доступ до файлів без вашого відома."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Мають доступ до всіх файлів"</string>
@@ -5046,7 +5046,7 @@
     <string name="external_source_ask_every_time" msgid="3903100749829747758">"Запитувати щоразу"</string>
     <string name="in_call_restricted_summary" msgid="714598201326562213">"Ці налаштування не можна змінити під час активного виклику."</string>
     <string name="install_apps_from_unknown_sources_warning" msgid="8425189713089905714">"Якщо дозволити встановлювати додатки із цього джерела, ваш пристрій і дані можуть опинитися під загрозою."</string>
-    <string name="install_apps" msgid="8377745566047304320">"Установити додатки"</string>
+    <string name="install_apps" msgid="8377745566047304320">"Встановлення додатків"</string>
     <string name="camera_gesture_title" msgid="5559439253128696180">"Відкривати Камеру, покрутивши зап’ястям"</string>
     <string name="camera_gesture_desc" msgid="7557645057320805328">"Додаток Камера відкриється, якщо двічі покрутити зап’ястям"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"Масштаб"</string>
@@ -5359,7 +5359,7 @@
     <string name="keywords_button_navigation_settings" msgid="7888812253110553920">"навігація, кнопка головного екрана"</string>
     <string name="one_handed_title" msgid="2584414010282746195">"Режим керування однією рукою"</string>
     <string name="one_handed_mode_enabled" msgid="3396864848786359651">"Використовувати режим керування однією рукою"</string>
-    <string name="one_handed_mode_shortcut_title" msgid="1847871530184067369">"Швидкий запуск режиму керування однією рукою"</string>
+    <string name="one_handed_mode_shortcut_title" msgid="1847871530184067369">"Режим керування однією рукою: швидкий запуск"</string>
     <string name="keywords_one_handed" msgid="969440592493034101">"доступність"</string>
     <string name="one_handed_mode_swipe_down_category" msgid="110178629274462484">"Провести пальцем униз, щоб:"</string>
     <string name="one_handed_mode_use_shortcut_category" msgid="1414714099339147711">"Використовувати комбінацію клавіш, щоб"</string>
@@ -6312,12 +6312,12 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"Надсилання аудіо"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"Дозволити надсилання аудіо"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"Дзвінки й будильники"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"Слухайте медіафайли разом з іншими людьми. Для цього їм потрібно мати власні навушники LE Audio."</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"Слухайте аудіо разом з іншими людьми. Для цього їм потрібно мати навушники з підтримкою LE Audio."</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"Активні медіапристрої"</string>
-    <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"Аудіопристрої для дзвінків"</string>
+    <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"Аудіо під час дзвінків"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"Відтворювати лише на пристрої \"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>\""</string>
     <string name="audio_sharing_test_sound_title" msgid="6438868185641027763">"Перевірити звук"</string>
-    <string name="audio_sharing_test_sound_description" msgid="4072462502371937399">"Усі, хто слухає, зможуть чути його"</string>
+    <string name="audio_sharing_test_sound_description" msgid="4072462502371937399">"Усі підключені користувачі почують тестовий звук"</string>
     <string name="audio_sharing_stream_settings_title" msgid="1374391898689242036">"Налаштування потокового аудіо"</string>
     <string name="audio_sharing_stream_name_title" msgid="8156859441897180940">"Назва"</string>
     <string name="audio_sharing_stream_password_title" msgid="7026649168165764602">"Пароль"</string>
@@ -6416,7 +6416,7 @@
     <string name="audio_streams_qr_code_page_description" msgid="1317961663706630428">"Щоб слухати <xliff:g id="STREAM_NAME">%1$s</xliff:g>, інші люди можуть підключити сумісні навушники до свого пристрою Android. А тоді відсканувати цей QR-код."</string>
     <string name="audio_streams_preference_subtitle" msgid="4098552511880220046">"Слухайте трансляції Auracast"</string>
     <string name="audio_streams_preference_subtitle_audio_sharing_on" msgid="2382924714414148028">"Щоб знаходити аудіопотоки, вимкніть надсилання аудіо"</string>
-    <string name="audio_streams_main_page_title" msgid="1838380471076527639">"Знайдіть аудіопотік"</string>
+    <string name="audio_streams_main_page_title" msgid="1838380471076527639">"Пошук аудіопотоку"</string>
     <string name="audio_streams_main_page_subtitle" msgid="3251995732921981539">"Слухайте пристрій, що надсилає аудіо, або трансляції Auracast поблизу"</string>
     <string name="audio_streams_main_page_device_title" msgid="2635744035523908253">"Ваш аудіопристрій"</string>
     <string name="audio_streams_main_page_no_device_summary" msgid="2936000845397406389">"Під’єднайте сумісні навушники"</string>
@@ -6443,7 +6443,7 @@
     <string name="contacts_storage_first_time_add_account_message" msgid="5161093169928132323">"Щоб почати, додайте обліковий запис"</string>
     <string name="contacts_storage_account_category_title" msgid="6427149157377815586">"Де зберігати контакти"</string>
     <string name="search_gesture_feature_title" msgid="7037117019612710960">"Обвести й знайти"</string>
-    <string name="search_gesture_feature_summary" msgid="1793056495030564014">"Натисніть і втримуйте кнопку головного екрана або маркер навігації, щоб здійснити пошук у контенті на екрані."</string>
+    <string name="search_gesture_feature_summary" msgid="1793056495030564014">"Натисніть і втримуйте кнопку головного екрана або панель навігації, щоб здійснити пошук у контенті на екрані"</string>
     <string name="search_gesture_feature_summary_desktop" msgid="6425486443697126983">"Утримуйте кнопку дії на панелі завдань або натисніть клавішу дії + A, щоб здійснити пошук за вмістом на екрані"</string>
     <string name="device_detail_icon_content_description" msgid="6699151424374841937">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>. Змінити налаштування пристрою."</string>
     <string name="supervision_settings_title" msgid="8507163323870367711">"Батьківський контроль"</string>
@@ -6792,7 +6792,7 @@
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"Аудіопотік закінчився"</string>
     <string name="personal_context_dashboard_title" msgid="4525710288122371983">"Проактивна допомога"</string>
     <string name="personal_context_dashboard_summary" msgid="8688449343344761879">"Персоналізовані пропозиції в потрібний момент"</string>
-    <string name="personal_context_settings_summary" msgid="9191666604626251274">"Завдяки функції проактивної допомоги можна отримувати персоналізовані пропозиції в потрібний момент. Проактивна допомога може отримувати доступ до переліченої нижче інформації."</string>
+    <string name="personal_context_settings_summary" msgid="9191666604626251274">"Завдяки функції проактивної допомоги можна отримувати персоналізовані пропозиції в потрібний момент. Для цього може використовуватися перелічена нижче інформація."</string>
     <string name="personal_context_intro_screen_content" msgid="7598453372161761748">"Вміст екрана"</string>
     <string name="personal_context_intro_notifications" msgid="927803858600066410">"Сповіщення"</string>
     <string name="personal_context_intro_location" msgid="3129592373001452293">"Місцезнаходження"</string>
@@ -6806,7 +6806,7 @@
     <string name="personal_context_default_assistant_title" msgid="910114882543691078">"Цифровий помічник за умовчанням"</string>
     <string name="personal_context_default_assistant_summary" msgid="5601414948287255906">"Змініть цифрового помічника за умовчанням"</string>
     <string name="personal_context_apps_category_title" msgid="1636842622935365016">"Інформація, яка використовується для пропозицій"</string>
-    <string name="personal_context_settings_footer_off" msgid="1308505122026732586">"Якщо проактивну допомогу вимкнено, вона не може використовувати ваші дані для пропозицій"</string>
+    <string name="personal_context_settings_footer_off" msgid="1308505122026732586">"Якщо функцію проактивної допомоги вимкнено, вона не може використовувати ваші дані для пропозицій"</string>
     <string name="ras_store_details_title" msgid="6596931503438352871">"Інформація про магазин"</string>
     <string name="ras_store_details_summary" msgid="4454827046530351388">"Умови використання, правила й підтримка магазину"</string>
     <string name="ras_store_description_text" msgid="2322267269546801065">"Цей магазин додатків зареєстровано в Android, і він може встановлювати додатки на вашому пристрої і керувати ними. Усіма відгуками, завантаженнями й оновленнями додатків керує розробник."</string>

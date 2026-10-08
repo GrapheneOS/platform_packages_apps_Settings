@@ -6191,7 +6191,7 @@
     <string name="bluetooth_details_head_tracking_title" msgid="5416972521040337799">"હેડ ટ્રૅકિંગ"</string>
     <string name="bluetooth_details_head_tracking_summary" msgid="3942238746595985395">"વધુ નૈસર્ગિક અવાજ માટે, જેમ તમે તમારું માથું હલાવશો તેમ અવાજમાં ફેરફાર થતો જશે"</string>
     <string name="bluetooth_details_audio_device_types_title" msgid="1889644189800180316">"ઑડિયો ડિવાઇસનો પ્રકાર"</string>
-    <string name="bluetooth_details_audio_device_type_unknown" msgid="5299284975435974206">"સેટ કરેલું નથી"</string>
+    <string name="bluetooth_details_audio_device_type_unknown" msgid="5299284975435974206">"સેટ કરેલો નથી"</string>
     <string name="bluetooth_details_audio_device_type_speaker" msgid="3706227767994792124">"સ્પીકર"</string>
     <string name="bluetooth_details_audio_device_type_headphones" msgid="7644588291215033798">"હૅડફોન"</string>
     <string name="bluetooth_details_audio_device_type_hearing_aid" msgid="6311786545025321187">"સાંભળવામાં મદદ આપતું ડિવાઇસ"</string>
@@ -6310,7 +6310,7 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"ઑડિયો શેરિંગ"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"ઑડિયો શેર કરો"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"કૉલ અને અલાર્મ"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"તમારી સાથે લોકોને પણ તમારા મીડિયાને સાંભળવાની સુવિધા આપો. સાંભળનારા શ્રોતાઓ પાસે તેમના પોતાના LE ઑડિયો હૅડફોન હોવા આવશ્યક છે."</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"તમારી સાથે લોકોને પણ તમારા ઑડિયોને સાંભળવાની સુવિધા આપો. સાંભળનારા શ્રોતાઓ પાસે તેમના પોતાના LE ઑડિયો હૅડફોન હોવા આવશ્યક છે."</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"ઍક્ટિવ મીડિયા ડિવાઇસ"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"કૉલ ઑડિયો"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"માત્ર <xliff:g id="DEVICE_NAME">%1$s</xliff:g> પર જ વગાડો"</string>
@@ -6804,7 +6804,7 @@
     <string name="personal_context_assistant_apps_category_title" msgid="4094106549653602173">"Assistant ઍપ"</string>
     <string name="personal_context_default_assistant_title" msgid="910114882543691078">"ડિફૉલ્ટ ડિજિટલ આસિસ્ટન્ટ"</string>
     <string name="personal_context_default_assistant_summary" msgid="5601414948287255906">"તમારું ડિફૉલ્ટ ડિજિટલ આસિસ્ટન્ટ બદલો"</string>
-    <string name="personal_context_apps_category_title" msgid="1636842622935365016">"સૂચનો માટે ઉપયોગમાં લેવાયેલી માહિતી"</string>
+    <string name="personal_context_apps_category_title" msgid="1636842622935365016">"સૂચનો માટે ઉપયોગમાં લેવાતી માહિતી"</string>
     <string name="personal_context_settings_footer_off" msgid="1308505122026732586">"જ્યારે પ્રોઍક્ટિવ આસિસ્ટન્સ બંધ હોય, ત્યારે તે સૂચનો માટે તમારા ડેટાનો ઉપયોગ કરી શકતું નથી"</string>
     <string name="ras_store_details_title" msgid="6596931503438352871">"સ્ટોરની વિગતો"</string>
     <string name="ras_store_details_summary" msgid="4454827046530351388">"સ્ટોરની શરતો, પૉલિસીઓ અને સપોર્ટ"</string>

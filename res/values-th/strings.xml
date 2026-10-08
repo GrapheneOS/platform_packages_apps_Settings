@@ -5878,7 +5878,7 @@
     <string name="bluetooth_header_battery_content_description" msgid="3804237436331504879">"แบตเตอรี่"</string>
     <string name="settings_panel_title" msgid="346363079938069215">"แผงควบคุมการตั้งค่า"</string>
     <string name="enable_desktop_mode" msgid="5644818402534562302">"เปิดใช้หน้าต่างรูปแบบอิสระ"</string>
-    <string name="enable_desktop_experience_features" msgid="7389235241021706660">"เปิดใช้ฟีเจอร์ที่ให้ประสบการณ์การใช้งาน​บนเดสก์ท็อป"</string>
+    <string name="enable_desktop_experience_features" msgid="7389235241021706660">"เปิดใช้ฟีเจอร์ที่ให้ประสบการณ์การใช้งาU+2060น​บนเดสก์ท็อป"</string>
     <string name="enable_desktop_experience_features_summary_with_desktop" msgid="8586716390362684564">"เปิดใช้หน้าต่างเดสก์ท็อปบนอุปกรณ์และจอแสดงผลสำรอง"</string>
     <string name="enable_desktop_experience_features_summary_without_desktop" msgid="7567963048658976895">"เปิดใช้หน้าต่างเดสก์ท็อปบนจอแสดงผลสำรอง"</string>
     <string name="enable_desktop_mode_on_secondary_display" msgid="2609567824593768780">"เปิดใช้หน้าต่างรูปแบบอิสระบนจอ​แสดงผลสำรอง"</string>
@@ -6310,7 +6310,7 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"การแชร์เสียง"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"แชร์เสียง"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"การโทรและการปลุก"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"ให้คนอื่นๆ ได้ฟังสื่อไปพร้อมกับคุณ ผู้ฟังจำเป็นต้องมีหูฟังที่รองรับ LE Audio ของตนเอง"</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"ให้คนอื่นๆ ได้ฟังเสียงไปพร้อมกับคุณ ผู้ฟังจำเป็นต้องมีหูฟังที่รองรับ LE Audio ของตนเอง"</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"อุปกรณ์สื่อที่ใช้งานอยู่"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"เสียงโทร"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"เล่นใน <xliff:g id="DEVICE_NAME">%1$s</xliff:g> เท่านั้น"</string>

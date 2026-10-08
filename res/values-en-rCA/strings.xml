@@ -6310,7 +6310,7 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"Audio sharing"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"Share audio"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"Calls and alarms"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"Let people listen to your media along with you. Listeners need their own LE Audio headphones."</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"Let people listen to your audio along with you. Listeners need their own LE Audio headphones."</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"Active media devices"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"Call audio"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"Play only on <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>

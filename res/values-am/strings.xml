@@ -663,7 +663,7 @@
     <string name="security_advanced_settings_no_work_profile_settings_summary" msgid="345336447137417638">"ምስጠራ፣ የመግቢያ ማስረጃዎች እና ሌሎችም"</string>
     <string name="security_advanced_settings_keywords" msgid="5294945170370974974">"ደህንነት፣ ተጨማሪ የደህንነት ቅንብሮች፣ ተጨማሪ ቅንብሮች፣ የላቁ የደህንነት ቅንብሮች"</string>
     <string name="privacy_advanced_settings" msgid="8828215456566937719">"ተጨማሪ የግላዊነት ቅንብሮች"</string>
-    <string name="more_security_privacy_settings" msgid="123465614090328851">"ተጨማሪ ደህንነት እና ግላዊነት"</string>
+    <string name="more_security_privacy_settings" msgid="123465614090328851">"ተጨማሪ ደኅንነት እና ግላዊነት"</string>
     <string name="security_header" msgid="961514795852103424">"ደህንነት"</string>
     <string name="privacy_header" msgid="5526002421324257007">"ግላዊነት"</string>
     <string name="work_profile_category_header" msgid="85707750968948517">"የሥራ መገለጫ"</string>
@@ -4128,9 +4128,9 @@
     <string name="sound_work_settings" msgid="752627453846309092">"የሥራ መገለጫ ድምፆች"</string>
     <string name="work_use_personal_sounds_title" msgid="7729428677919173609">"የግል መገለጫ ድምፆችን ይጠቀሙ"</string>
     <string name="work_use_personal_sounds_summary" msgid="608061627969077231">"እንደ የግል መገለጫዎ ያለ ተመሳሳይ ድምፆችን ይጠቀሙ"</string>
-    <string name="work_ringtone_title" msgid="4810802758746102589">"የስራ ማንቂያ ጥሪ ቅላጼ"</string>
-    <string name="work_notification_ringtone_title" msgid="2955312017013255515">"ነባሪ የስራ ማሳወቂያ ድምፅ"</string>
-    <string name="work_alarm_ringtone_title" msgid="3369293796769537392">"ነባሪ የስራ ማንቂያ ድምፅ"</string>
+    <string name="work_ringtone_title" msgid="4810802758746102589">"የሥራ ማንቂያ ጥሪ ቅላጼ"</string>
+    <string name="work_notification_ringtone_title" msgid="2955312017013255515">"ነባሪ የሥራ ማሳወቂያ ድምፅ"</string>
+    <string name="work_alarm_ringtone_title" msgid="3369293796769537392">"ነባሪ የሥራ ማንቂያ ድምፅ"</string>
     <string name="work_sound_same_as_personal" msgid="1836913235401642334">"ከግል መገለጫ ጋር ተመሳሳይ"</string>
     <string name="work_sync_dialog_title" msgid="7810248132303515469">"የግል መገለጫ ድምፆችን ይጠቀም?"</string>
     <string name="work_sync_dialog_yes" msgid="5785488304957707534">"አረጋግጥ"</string>
@@ -6310,7 +6310,7 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"ኦዲዮ ማጋራት"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"ኦዲዮ ያጋሩ"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"ጥሪዎች እና ማንቂያ ደወሎች"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"ሰዎች ሚዲያዎን ከእርስዎ ጋር እንዲሰሙ ያስችሉ አድማጮች የራሳቸው LE ኦዲዮ የራስ ላይ ማዳመጫዎች ያስፈልጋቸዋል።"</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"ሰዎች ኦዲዮዎን ከእርስዎ ጋር እንዲሰሙ ያስችሉ። አድማጮች የራሳቸው LE ኦዲዮ የራስ ላይ ማዳመጫዎች ያስፈልጋቸዋል።"</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"ገቢር የማህደረ መረጃ መሣሪያ"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"የጥሪ ኦዲዮ"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"በ<xliff:g id="DEVICE_NAME">%1$s</xliff:g> ላይ ብቻ አጫውት"</string>

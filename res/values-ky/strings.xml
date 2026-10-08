@@ -1998,12 +1998,12 @@
     <string name="lockpassword_confirm_your_pattern_header_frp" msgid="5641858015891896427">"Графикалык ачкычты ырастоо"</string>
     <string name="lockpassword_confirm_your_pin_header_frp" msgid="8285647793164729982">"PIN кодду ырастоо"</string>
     <string name="lockpassword_confirm_your_password_header_frp" msgid="7932240547542564033">"Сырсөздү ырастоо"</string>
-    <string name="lockpassword_remote_validation_header" msgid="4992647285784962073">"Өзүңүздү ырас-ңыз"</string>
+    <string name="lockpassword_remote_validation_header" msgid="4992647285784962073">"Өзүңүздү ырастаңыз"</string>
     <string name="lockpassword_remote_validation_pattern_details" msgid="8348747138206521324">"Google аккаунттарын, параметрлерди жана башкаларды өткөрүү үчүн башка түзмөгүңүздүн графикалык ачкычын киргизиңиз. Графикалык ачкычыңыз шифрленген."</string>
     <string name="lockpassword_remote_validation_pin_details" msgid="174386531179588449">"Google аккаунттарын, параметрлерди жана башкаларды өткөрүү үчүн башка түзмөгүңүздүн PIN кодун киргизиңиз. PIN кодуңуз шифрленген."</string>
     <string name="lockpassword_remote_validation_password_details" msgid="2015394005797749659">"Google аккаунттарын, параметрлерди жана башкаларды өткөрүү үчүн башка түзмөгүңүздүн сырсөзүн киргизиңиз. Сырсөзүңүз шифрленген."</string>
     <string name="lockpassword_remote_validation_set_pattern_as_screenlock" msgid="8904754912508423524">"Бул түзмөктүн кулпусун ачуу үчүн ошол эле графикалык ачкычты колдонуңуз"</string>
-    <string name="lockpassword_remote_validation_set_pin_as_screenlock" msgid="5342076966047671535">"Бул түзмөктүн кулпусун ачуу үчүн ошол эле PIN кодду колдонуңуз"</string>
+    <string name="lockpassword_remote_validation_set_pin_as_screenlock" msgid="5342076966047671535">"Бул түзмөктүн кулпусу ушул эле PIN код менен ачылсын"</string>
     <string name="lockpassword_remote_validation_set_password_as_screenlock" msgid="3576706480264804892">"Бул түзмөктүн кулпусун ачуу үчүн ошол эле сырсөздү колдонуңуз"</string>
     <string name="lockpassword_confirm_repair_mode_pattern_header" msgid="6669435143987988314">"Графикалык ачкычты ырастоо"</string>
     <string name="lockpassword_confirm_repair_mode_pin_header" msgid="2585263648322879131">"PIN кодду ырастоо"</string>
@@ -2462,7 +2462,7 @@
     <string name="accessibility_settings" msgid="4713215774904704682">"Атайын мүмкүнчүлүктөр"</string>
     <string name="accessibility_settings_title" msgid="6739115703615065716">"Атайын мүмкүнчүлүктөрдүн параметрлери"</string>
     <string name="accessibility_settings_summary" msgid="2366627644570558503">"Экран, башкаруу элементтери, аудио"</string>
-    <string name="vision_settings_title" msgid="8919983801864103069">"Атайын мүмкүнчүлүктөрдү тууралоо"</string>
+    <string name="vision_settings_title" msgid="8919983801864103069">"Көрүүсү начарлардын параметрлери"</string>
     <string name="vision_settings_suggestion_title" msgid="4689275412658803919">"Арип өлчөмүн өзгөртө аласыз"</string>
     <string name="screen_reader_category_title" msgid="5825700839731107803">"Экрандагыны окугуч"</string>
     <string name="captions_category_title" msgid="574490148949400274">"Коштомо жазуулар"</string>
@@ -6310,7 +6310,7 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"Чогуу угуу"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"Чогуу угуу"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"Чалуулар жана ойготкучтар"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"Башкаларга медиа файлдарды сиз менен чогуу угууга уруксат бериңиз. Угуу үчүн алардын LE Audio гарнитурасы болушу керек."</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"Башкаларга аудио файлдарды сиз менен чогуу угууга уруксат бериңиз. Угуу үчүн алардын LE Audio гарнитурасы болушу керек."</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"Активдүү медиа түзмөктөр"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"Аудио чалуу"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> түзмөгүндө гана ойнотуу"</string>

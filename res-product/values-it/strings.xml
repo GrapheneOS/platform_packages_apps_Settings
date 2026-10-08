@@ -676,7 +676,7 @@
     <string name="security_settings_face_preference_title" product="desktop" msgid="120316049914434185">"Sblocca con il volto"</string>
     <string name="security_settings_face_profile_preference_title" product="default" msgid="1915373190432876537">"Sblocco con il Volto per il lavoro"</string>
     <string name="security_settings_face_profile_preference_title" product="desktop" msgid="4371857798884456701">"Sblocca con il volto per il lavoro"</string>
-    <string name="security_settings_face_enroll_education_title" product="default" msgid="8682081307863421676">"Come configurare Sblocco con il Volto"</string>
+    <string name="security_settings_face_enroll_education_title" product="default" msgid="8682081307863421676">"Come configurare lo Sblocco con il Volto"</string>
     <string name="security_settings_face_enroll_education_title" product="desktop" msgid="8858193013681141921">"Come configurare lo sblocco con il volto"</string>
     <string name="security_settings_face_enroll_education_title_accessibility" product="default" msgid="3901871844780048667">"Configura Sblocco con il Volto"</string>
     <string name="security_settings_face_enroll_education_title_accessibility" product="desktop" msgid="5399523062928830699">"Configura lo sblocco con il volto"</string>

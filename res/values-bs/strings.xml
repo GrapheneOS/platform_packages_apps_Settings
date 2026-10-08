@@ -6311,7 +6311,7 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"Dijeljenje zvuka"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"Dijeli zvuk"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"Pozivi i alarmi"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"Omogućite drugima da slušaju vaš medijski sadržaj zajedno s vama. Slušaocima su potrebne slušalice s LE Audijem."</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"Omogućite drugima da slušaju vaš zvuk zajedno s vama. Slušaocima su potrebne slušalice s LE Audijem."</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"Aktivni medijski uređaji"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"Zvuk poziva"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"Reproduciranje samo na uređaju <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>

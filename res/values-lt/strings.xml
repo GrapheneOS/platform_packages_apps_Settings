@@ -798,7 +798,7 @@
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"Įtraukite kontrolinį atrakinimo kodą"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"Pasir. ekrano užrak."</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"Pasirinkite ekrano užraktą"</string>
-    <string name="lock_settings_picker_update_lock_title" msgid="536853138943415927">"Pasir. naują ekr. užraktą"</string>
+    <string name="lock_settings_picker_update_lock_title" msgid="536853138943415927">"Pasirinkti naują ekrano užraktą"</string>
     <string name="lock_settings_picker_new_profile_lock_title" msgid="2270462215256413800">"Pasir. darbo progr. užraktą"</string>
     <string name="lock_settings_picker_update_profile_lock_title" msgid="5929068163516308927">"Pasir. naują darbo užraktą"</string>
     <string name="lock_settings_picker_biometrics_added_security_message" msgid="1105247657304421299">"Kad dar labiau apsaugotumėte įrenginį, nustatykite atsarginį ekrano užraktą"</string>
@@ -949,7 +949,7 @@
     <string name="bluetooth_key_missing_device_settings" msgid="5512091368141961890">"Įrenginio nustatymai"</string>
     <string name="bluetooth_key_missing_close" msgid="6724520133374312040">"Uždaryti"</string>
     <string name="bluetooth_key_missing_toast" msgid="8692796546000643569">"„<xliff:g id="DEVICE_NAME">%1$s</xliff:g>“ nepavyko prisijungti"</string>
-    <string name="device_details_title" msgid="1155622417516195481">"Išsami įrenginio info."</string>
+    <string name="device_details_title" msgid="1155622417516195481">"Įrenginio informacija"</string>
     <string name="bluetooth_device_keyboard_settings_preference_title" msgid="3411693160917620519">"Klaviatūros nustatymai"</string>
     <string name="bluetooth_device_game_controller_settings_preference_title" msgid="291778307796320923">"Žaidimų valdiklio nustatymai"</string>
     <string name="bluetooth_device_more_settings_preference_title" msgid="6034482566541746500">"Daugiau nustatymų"</string>
@@ -1621,7 +1621,7 @@
     <string name="enter_sim_pin_to_continue_attempts_left" msgid="357697486792433603">"{count,plural, =1{Jei norite tęsti, įveskite SIM kortelės PIN kodą (liko # bandymas).}one{Jei norite tęsti, įveskite SIM kortelės PIN kodą (liko # bandymų).}few{Jei norite tęsti, įveskite SIM kortelės PIN kodą (liko # bandymai).}many{Jei norite tęsti, įveskite SIM kortelės PIN kodą (liko # bandymų).}other{Jei norite tęsti, įveskite SIM kortelės PIN kodą (liko # bandymų).}}"</string>
     <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"Įveskite naują SIM kortelės PIN kodą"</string>
     <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"Įveskite naują SIM PIN vėl"</string>
-    <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"Įveskite dabartinį SIM kortelės PIN kodą"</string>
+    <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"Įveskite dabartinį SIM PIN"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Pirmas SIM kortelės lizdas"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Antras SIM kortelės lizdas"</string>
     <string name="sim_pin_reset_to_original_success" msgid="8846298655251634781">"SIM kortelės PIN kodas nustatytas iš naujo į ankstesnį PIN kodą"</string>
@@ -2037,7 +2037,7 @@
     <string name="lockpattern_settings_enhanced_pin_privacy_summary" msgid="8639588868341114740">"Išjungti animacijas įvedant PIN kodą"</string>
     <string name="lockpattern_settings_enable_visible_pattern_title_profile" msgid="5138189101808127489">"Padaryti profilio atrakinimo piešinį matomą"</string>
     <string name="lockpattern_settings_enable_tactile_feedback_title" msgid="2273374883831956787">"Vibruoti palietus"</string>
-    <string name="lockpattern_settings_enable_power_button_instantly_locks" msgid="1638619728773344099">"Maitin. myg. iškart užrakin."</string>
+    <string name="lockpattern_settings_enable_power_button_instantly_locks" msgid="1638619728773344099">"Išsyk užrakinti mait. mygt."</string>
     <string name="lockpattern_settings_power_button_instantly_locks_summary" msgid="2202430156268094229">"Išskyrus atvejus, kai „<xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g>“ laiko jį atrakintą"</string>
     <string name="lockpattern_settings_choose_lock_pattern" msgid="2193588309557281466">"Nustatyti atrakinimo modelį"</string>
     <string name="lockpattern_settings_change_lock_pattern" msgid="7614155083815661347">"Keisti atrakinimo modelį"</string>
@@ -2227,7 +2227,7 @@
     <string name="keyboard_options_category" msgid="8040137073401152608">"Parinktys"</string>
     <string name="keyboard_a11y_category" msgid="8230758278046841469">"Pritaikomumas"</string>
     <string name="physical_keyboard_title" msgid="6597340453841961909">"Fizinės klaviatūros"</string>
-    <string name="physical_keyboard_summary" msgid="2751015358747795398">"<xliff:g id="PHYSICAL_KEYBOARDS_LIST">%1$s</xliff:g> aparatinės įrangos nustatymai"</string>
+    <string name="physical_keyboard_summary" msgid="2751015358747795398">"„<xliff:g id="PHYSICAL_KEYBOARDS_LIST">%1$s</xliff:g>“ aparatinės įrangos nustatymai"</string>
     <string name="physical_keyboard_layout_picker_title" msgid="6538070154297781081">"Išdėstymo parinkiklis"</string>
     <string name="bounce_keys" msgid="7419450970351743904">"Peradresavimo klavišai"</string>
     <string name="bounce_keys_summary" msgid="8890925059943636911">"Nepaisyti greitai kartojamų to paties klavišo paspaudimų"</string>
@@ -2459,7 +2459,7 @@
     <string name="last_time_used_never" msgid="2936073559267990034">"niekada"</string>
     <string name="usage_time_label" msgid="9105343335151559883">"Naudojimo laikas"</string>
     <string name="phone_information_v2_title" msgid="3373745314543222111">"Telefono informacija, 2 versija"</string>
-    <string name="accessibility_settings" msgid="4713215774904704682">"Pritaikymas neįgal."</string>
+    <string name="accessibility_settings" msgid="4713215774904704682">"Pritaikomumas"</string>
     <string name="accessibility_settings_title" msgid="6739115703615065716">"Pasiekiamumo nustatymai"</string>
     <string name="accessibility_settings_summary" msgid="2366627644570558503">"Ekranas, sąveika, garsas"</string>
     <string name="vision_settings_title" msgid="8919983801864103069">"Matomumo nustatymai"</string>
@@ -2627,7 +2627,7 @@
     <string name="accessibility_tutorial_dialog_button" msgid="2031773187678948436">"Supratau"</string>
     <string name="accessibility_tutorial_dialog_link_button" msgid="13364319079385020">"Tinkinti mygtuką"</string>
     <string name="accessibility_tutorial_dialog_configure_software_shortcut_type" msgid="8041105223988170653">"Daugiau parinkčių"</string>
-    <string name="accessibility_shortcut_title" msgid="8125867833704517463">"Spartusis klavišas: <xliff:g id="SERVICE">%1$s</xliff:g>"</string>
+    <string name="accessibility_shortcut_title" msgid="8125867833704517463">"„<xliff:g id="SERVICE">%1$s</xliff:g>“ šaukinys"</string>
     <string name="accessibility_shortcut_edit_summary_software" msgid="48978719406821294">"pritaikomumo mygtukas"</string>
     <string name="accessibility_shortcut_edit_summary_software_gesture" msgid="7346399253904683940">"pritaikomumo gestas"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture" msgid="8078659880723370597">"Perbraukimas aukštyn dviem pirštais"</string>
@@ -2728,13 +2728,13 @@
     <string name="accessibility_timeout_30secs" msgid="7814673496724760684">"30 sek."</string>
     <string name="accessibility_timeout_1min" msgid="4804644263166961262">"1 min."</string>
     <string name="accessibility_timeout_2mins" msgid="7901692984522708679">"2 min."</string>
-    <string name="accessibility_setting_item_control_timeout_title" msgid="440329006568158530">"Laikas, skirtas veiksmams atlikti"</string>
+    <string name="accessibility_setting_item_control_timeout_title" msgid="440329006568158530">"Laikas veiksmams atlikti"</string>
     <string name="accessibility_control_timeout_about_title" msgid="4623566336931917463">"Apie laiką, skirtą veiksmams atlikti"</string>
     <string name="accessibility_control_timeout_footer_learn_more_content_description" msgid="7670936958864741134">"Sužinokite daugiau apie laiką, skirtą veiksmams atlikti"</string>
     <string name="accessibility_control_timeout_preference_summary" msgid="4037051091059316310">"Ši skirtojo laiko nuostata palaikoma ne visose programose"</string>
     <string name="accessibility_control_timeout_preference_intro_text" msgid="1398116710556762245">"Pasirinkite, kiek laiko rodyti laikinus pranešimus, kuriuose prašoma atlikti veiksmus"</string>
     <string name="accessibility_long_press_timeout_preference_title" msgid="5237764682976688855">"„Paliesti ir laikyti“ delsa"</string>
-    <string name="accessibility_long_press_timeout_option_short" msgid="8850261347613740070">"Trumpa"</string>
+    <string name="accessibility_long_press_timeout_option_short" msgid="8850261347613740070">"Maža"</string>
     <string name="accessibility_long_press_timeout_option_medium" msgid="8887553723343603449">"Vidutinė"</string>
     <string name="accessibility_long_press_timeout_option_long" msgid="5174318185201698155">"Ilga"</string>
     <string name="accessibility_display_inversion_preference_title" msgid="5476133104746207952">"Spalvų inversija"</string>
@@ -2852,7 +2852,7 @@
     <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"Garsai bus leidžiami per klausos įrenginius"</string>
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"Garsai bus leidžiami per įrenginio garsiakalbį"</string>
     <string name="accessibility_hearing_device_routing_duplicate_both_summary" msgid="2013193345937386772">"Garsai bus leidžiami per klausos įrenginius ir įrenginio garsiakalbį"</string>
-    <string name="accessibility_hearing_device_shortcut_title" msgid="7645100199603031360">"Klausos įrenginio spartusis klavišas"</string>
+    <string name="accessibility_hearing_device_shortcut_title" msgid="7645100199603031360">"Klausos įrenginio šaukinys"</string>
     <string name="accessibility_hac_mode_title" msgid="2037950424429555652">"Klausos aparato suderinamumas"</string>
     <string name="accessibility_hac_mode_summary" msgid="5198760061256669067">"Pagerinamas suderinamumas su teleritėmis ir sumažinamas nepageidaujamas triukšmas"</string>
     <string name="hac_disclaimer_message" msgid="5279579026956312543"></string>
@@ -3277,7 +3277,7 @@
     <string name="network_security_item_timeline_summary" msgid="8963654287025742651">"Peržiūrėkite mobiliojo ryšio tinklo saugos įvykius"</string>
     <string name="cellular_security_security_timeline_learn_more" msgid="5961128398583430945">"Sužinokite apie tinklo saugos įvykius"</string>
     <string name="security_timeline_event_time_sim_name" msgid="6475530387969028537">"%1$s • %2$s"</string>
-    <string name="cellular_security_information_title" msgid="2597573792789527526">"Informacija apie <xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g> saugą"</string>
+    <string name="cellular_security_information_title" msgid="2597573792789527526">"Saugos inf.: <xliff:g id="CARRIER_PROVIDER_NAME">%s</xliff:g>"</string>
     <string name="cellular_security_information_summary" msgid="6431541288141393415">"Išsami dabartinio SIM ryšio šifravimo ir vientisumo patikros informacija. Rodomi tik ryšiai, užmegzti po paskutinio paleidimo iš naujo."</string>
     <string name="cellular_2g_encryption_title" msgid="2033965801156695973">"2G šifruotė"</string>
     <string name="cellular_3g_encryption_title" msgid="2756530714732644261">"3G šifruotė"</string>
@@ -4328,7 +4328,7 @@
     <string name="no_notification_assistant" msgid="2533323397091834096">"Nėra"</string>
     <string name="no_notification_listeners" msgid="2839354157349636000">"Jokios įdiegtos programos nepateikė pranešimo prieigos užklausos."</string>
     <string name="notification_access_detail_switch" msgid="46386786409608330">"Leisti prieigą prie pranešimų"</string>
-    <string name="notification_assistant_security_warning_summary" msgid="4846559755787348129">"12 versijos „Android“ patobulinti pranešimai pakeitė „Android“ prisitaikančius pranešimus. Ši funkcija rodo siūlomus veiksmus bei atsakymus ir tvarko jūsų pranešimus. \n\nPatobulintų pranešimų funkcija gali pasiekti pranešimų turinį, įskaitant asmens informaciją (pvz., kontaktų vardus ir pranešimus). Ši funkcija taip pat gali atsisakyti pranešimų arba į juos atsakyti, pvz., atsakyti į telefono skambučius ir valdyti netrukdymo režimą."</string>
+    <string name="notification_assistant_security_warning_summary" msgid="4846559755787348129">"12 versijos „Android“ patobulinti pranešimai pakeitė „Android“ prisitaikančius pranešimus. Ši funkcija rodo siūlomus veiksmus bei atsakymus ir tvarko jūsų pranešimus. \n\nPatobulintų pranešimų funkcija gali pasiekti pranešimų turinį, įskaitant asmens informaciją (pvz., kontaktų vardus ir pranešimus). Ši funkcija taip pat gali uždaryti pranešimus arba į juos atsakyti, pvz., atsakyti į telefono skambučius ir valdyti netrukdymo režimą."</string>
     <string name="notification_listener_security_warning_title" msgid="5791700876622858363">"Leisti „<xliff:g id="SERVICE">%1$s</xliff:g>“ prieigą prie pranešimų?"</string>
     <string name="nls_warning_prompt" msgid="1486887096703743841">"Programa „<xliff:g id="NOTIFICATION_LISTENER_NAME">%1$s</xliff:g>“ galės atlikti toliau nurodytus veiksmus."</string>
     <string name="nls_feature_read_title" msgid="7629713268744220437">"Pranešimų skaitymas"</string>
@@ -4355,7 +4355,7 @@
     <string name="notif_listener_not_migrated" msgid="6265206376374278226">"Ši programa nepalaiko išplėstinių nustatymų"</string>
     <string name="notif_listener_more_settings" msgid="1348409392307208921">"Daugiau nustatymų"</string>
     <string name="notif_listener_more_settings_desc" msgid="7995492074281663658">"Daugiau nustatymų pasiekiama šioje programoje"</string>
-    <string name="notification_polite_title" msgid="6121016426991791557">"Pranešimų neaktyvumo laikotarpis"</string>
+    <string name="notification_polite_title" msgid="6121016426991791557">"Pranešimų neaktyvumo laikas"</string>
     <string name="notification_polite_main_control_title" msgid="5812529809151927149">"Naudoti pranešimų neaktyvumo laikotarpį"</string>
     <string name="notification_polite_description" msgid="6137533404978878957">"Kai per trumpą laiką gaunate daug pranešimų, įrenginys sumažina garsumą ir įspėjimų skaičių ekrane ne daugiau nei vienai minutei. Skambučiai, signalai ir prioritetiniai pokalbiai nepaveikiami. \n\nNeaktyvumo laikotarpiu gautus pranešimus galima rasti perbraukus žemyn iš ekrano viršaus."</string>
     <string name="notification_polite_work" msgid="8823596456640216391">"Taikyti darbo profiliams"</string>
@@ -4759,7 +4759,7 @@
     <string name="unused_apps_switch_summary_v2" msgid="3182898279622036805">"Pašalinti leidimus, ištrinti laikinus failus, sustabdyti pranešimus ir archyvuoti programą"</string>
     <string name="task_continuity_category" msgid="3736049711007817178">"Užduoties tęstinumas"</string>
     <string name="continue_across_devices_switch" msgid="3276869201367526007">"Programos užduotys"</string>
-    <string name="continue_across_devices_switch_summary" msgid="1967904656230859035">"Sklandžiai tęskite ten, kur baigėte, kituose įrenginiuose"</string>
+    <string name="continue_across_devices_switch_summary" msgid="1967904656230859035">"Sklandžiai tęsti ten, kur baigta, kituose įrenginiuose"</string>
     <string name="filter_all_apps" msgid="6645539744080251371">"Visos programos"</string>
     <string name="filter_enabled_apps" msgid="8868356616126759124">"Įdiegtos programos"</string>
     <string name="filter_instant_apps" msgid="2292108467020380068">"Akimirksniu įkeliamos programos"</string>
@@ -4968,7 +4968,7 @@
     <string name="allow_media_routing_control" msgid="4907036637509360616">"Leisti programai perjungti medijos išvestį"</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"Leisti šiai programai pasirinkti, kuris prijungtas įrenginys leidžia garso ar vaizdo įrašą iš kitų programų. Jei leidžiama, ši programa gali pasiekti pasiekiamų įrenginių, pvz., ausinių ir garsiakalbių, sąrašą ir pasirinkti, kuris išvesties įrenginys naudojamas garso ar vaizdo įrašo srautui leisti ar įrašui perduoti."</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"Visų failų prieiga"</string>
-    <string name="manage_assistant_audio_title" msgid="7004031577684565235">"Tvarkyti pagelbiklio garsą"</string>
+    <string name="manage_assistant_audio_title" msgid="7004031577684565235">"Pagelbiklio garso tvarkymas"</string>
     <string name="keywords_manage_assistant_audio" msgid="560527074921417030">"pagelbiklis, LLM"</string>
     <string name="allow_manage_assistant_audio" msgid="3206584003951861888">"Leisti tvarkyti pagelbiklio garsą"</string>
     <string name="allow_manage_assistant_audio_description" msgid="3090517177803003151">"Leiskite šiai programai tvarkyti pagelbiklio garsą šiame įrenginyje."</string>
@@ -5019,7 +5019,7 @@
     <string name="full_screen_intent_title" msgid="5888548315628268674">"Pranešimai viso ekrano režimu"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"Leisti pranešimus viso ekrano režimu iš šios programos"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"Leiskite šiai programai rodyti pranešimus viso ekrano režimu, kai įrenginys užrakintas. Programos gali juos naudoti, kad paryškintų įspėjimus, gaunamuosius skambučius ar kitus skubius pranešimus."</string>
-    <string name="write_system_preferences_page_title" msgid="4775435310385611055">"Įrašyti sistemos nuostatas"</string>
+    <string name="write_system_preferences_page_title" msgid="4775435310385611055">"Sistemos nuostatų įrašymas"</string>
     <string name="write_system_preferences_switch_title" msgid="213522354119233085">"Leisti šiai programai keisti sistemos nuostatas jūsų vardu"</string>
     <string name="write_system_preferences_footer_description" msgid="8645052087619752514">"Šis leidimas leidžia programai keisti pagrindines sistemos nuostatas."</string>
     <string name="media_management_apps_title" msgid="8222942355578724582">"Medijos valdymo programos"</string>
@@ -5359,7 +5359,7 @@
     <string name="keywords_button_navigation_settings" msgid="7888812253110553920">"naršymas, pagrindinio puslapio mygtukas"</string>
     <string name="one_handed_title" msgid="2584414010282746195">"Vienos rankos režimas"</string>
     <string name="one_handed_mode_enabled" msgid="3396864848786359651">"Naudoti vienos rankos režimą"</string>
-    <string name="one_handed_mode_shortcut_title" msgid="1847871530184067369">"Vienos rankos režimo spartusis klavišas"</string>
+    <string name="one_handed_mode_shortcut_title" msgid="1847871530184067369">"Vienos rankos režimo šaukinys"</string>
     <string name="keywords_one_handed" msgid="969440592493034101">"pasiekiamumas"</string>
     <string name="one_handed_mode_swipe_down_category" msgid="110178629274462484">"Perbraukimas žemyn"</string>
     <string name="one_handed_mode_use_shortcut_category" msgid="1414714099339147711">"Naudokite spartųjį klavišą, norėdami"</string>
@@ -5392,7 +5392,7 @@
     <string name="web_action_enable_title" msgid="6654581786741216382">"Akimirksniu įkeliamos programos"</string>
     <string name="web_action_enable_summary" msgid="2658930257777545990">"Atidaryti nuorodas programose, net jei jos neįdiegtos"</string>
     <string name="web_action_section_title" msgid="994717569424234098">"Akimirksniu įkeliamos programos"</string>
-    <string name="instant_apps_settings" msgid="4280942494969957858">"„Android“ akimirksniu įkeliamų programų nuostatos"</string>
+    <string name="instant_apps_settings" msgid="4280942494969957858">"Akimirksniu įkeliamų programų nuostatos"</string>
     <string name="domain_url_section_title" msgid="9028890472923474958">"Įdiegtos programos"</string>
     <string name="automatic_storage_manager_activation_warning" msgid="170508173207142665">"Saugyklą dabar tvarko saugyklos valdytojas"</string>
     <string name="account_for_section_header" msgid="7466759342105251096">"<xliff:g id="USER_NAME">%1$s</xliff:g> – paskyros"</string>
@@ -5600,7 +5600,7 @@
     <string name="change_wifi_state_title" msgid="5629648102837821525">"„Wi-Fi“ valdymas"</string>
     <string name="change_wifi_state_app_detail_switch" msgid="1385358508267180745">"Leisti programai valdyti „Wi-Fi“"</string>
     <string name="change_wifi_state_app_detail_summary" msgid="8230854855584217111">"Leiskite šiai programai įjungti arba išjungti „Wi-Fi“, nuskaityti „Wi-Fi“ tinklus ir prisijungti prie jų, pridėti ar pašalinti tinklus arba paleisti tik vietinį viešosios interneto prieigos tašką"</string>
-    <string name="change_nfc_tag_apps_title" msgid="91514009058149617">"Paleisti per NFC"</string>
+    <string name="change_nfc_tag_apps_title" msgid="91514009058149617">"Paleidimas per NFC"</string>
     <string name="change_nfc_tag_apps_detail_switch" msgid="240286205725043561">"Leisti paleisti nuskaitant NFC"</string>
     <string name="change_nfc_tag_apps_detail_summary" msgid="3338220223868942195">"Leisti paleisti šią programą, kai nuskaitoma NFC žyma.\nJei šis leidimas įjungtas, programa bus pasiekiama kaip parinktis, kai žyma bus aptikta."</string>
     <string name="media_output_title" msgid="8283629315159510680">"Leisti mediją į"</string>
@@ -6312,7 +6312,7 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"Garso bendrinimas"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"Bendrinti garsą"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"Skambučiai ir signalai"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"Leiskite žmonėms klausyti jūsų medijos kartu su jumis. Klausytojams reikia atskirų „LE Audio“ ausinių."</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"Leiskite žmonėms klausytis garso kartu su jumis. Klausytojams reikia atskirų „LE Audio“ ausinių."</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"Aktyvūs medijos įrenginiai"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"Skambučio garsas"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"Leisti tik „<xliff:g id="DEVICE_NAME">%1$s</xliff:g>“"</string>
@@ -6805,7 +6805,7 @@
     <string name="personal_context_app_inclusion_summary" msgid="2751333015847548864">"Pasirinkite, kurios programos gali bendrinti ekrano turinį ir pranešimus su Proaktyvia pagalba, kad būtų teikiami pasiūlymai"</string>
     <string name="personal_context_assistant_apps_category_title" msgid="4094106549653602173">"Pagelbiklio programos"</string>
     <string name="personal_context_default_assistant_title" msgid="910114882543691078">"Numatytasis skaitmeninis pagelbiklis"</string>
-    <string name="personal_context_default_assistant_summary" msgid="5601414948287255906">"Numatytojo skaitmeninio pagelbiklio keitimas"</string>
+    <string name="personal_context_default_assistant_summary" msgid="5601414948287255906">"Pakeiskite numatytąjį skaitmeninį pagelbiklį"</string>
     <string name="personal_context_apps_category_title" msgid="1636842622935365016">"Informacija, naudojama pasiūlymams teikti"</string>
     <string name="personal_context_settings_footer_off" msgid="1308505122026732586">"Kai Proaktyvi pagalba išjungta, ji negali naudoti jūsų duomenų pasiūlymams teikti"</string>
     <string name="ras_store_details_title" msgid="6596931503438352871">"Išsami parduotuvės informacija"</string>

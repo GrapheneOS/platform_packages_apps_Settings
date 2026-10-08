@@ -2852,7 +2852,7 @@
     <string name="accessibility_hearing_device_routing_hearing_device_summary" msgid="7245587063709607168">"音效會透過助聽器播放"</string>
     <string name="accessibility_hearing_device_routing_device_speaker_summary" msgid="6744745201076934510">"音效會透過裝置喇叭播放"</string>
     <string name="accessibility_hearing_device_routing_duplicate_both_summary" msgid="2013193345937386772">"音效會透過助聽器和裝置喇叭播放"</string>
-    <string name="accessibility_hearing_device_shortcut_title" msgid="7645100199603031360">"助聽器捷徑"</string>
+    <string name="accessibility_hearing_device_shortcut_title" msgid="7645100199603031360">"「助聽器」捷徑"</string>
     <string name="accessibility_hac_mode_title" msgid="2037950424429555652">"助聽器相容性"</string>
     <string name="accessibility_hac_mode_summary" msgid="5198760061256669067">"提升與感應線圈的相容度，減少惱人噪音"</string>
     <string name="hac_disclaimer_message" msgid="5279579026956312543"></string>
@@ -4055,7 +4055,7 @@
     <string name="zen_mode_new_option_custom" msgid="1060993879440003341">"自訂"</string>
     <string name="zen_mode_action_activate" msgid="4832626715234966484">"立即開啟"</string>
     <string name="zen_mode_action_deactivate" msgid="5922468877447186921">"關閉"</string>
-    <string name="zen_mode_enable_switch" msgid="5294656516190730364">"允許「<xliff:g id="MODE">%1$s</xliff:g>」"</string>
+    <string name="zen_mode_enable_switch" msgid="5294656516190730364">"允許「<xliff:g id="MODE">%1$s</xliff:g>」模式"</string>
     <string name="zen_mode_not_found_text" msgid="692090778655810329">"找不到模式"</string>
     <string name="zen_mode_slice_subtitle" msgid="6849372107272604160">"降低干擾"</string>
     <string name="zen_mode_setup_page_summary" msgid="7568908001205193154">"封鎖干擾"</string>
@@ -4217,7 +4217,7 @@
     <string name="notification_system_highlight_no_apps_desc" msgid="7359346763448741067">"所有應用程式都必須遵守這項規則"</string>
     <string name="live_notifications" msgid="4650406646292963831">"即時通知"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"即時更新"</string>
-    <string name="live_notifications_desc" msgid="6857161077319125625">"在狀態列和螢幕鎖定畫面上顯示持續且具時效性的通知"</string>
+    <string name="live_notifications_desc" msgid="6857161077319125625">"在狀態列和螢幕鎖定畫面，顯示持續且具時效性的通知"</string>
     <string name="notification_bubbles_title" msgid="5681506665322329301">"對話框"</string>
     <string name="bubbles_app_toggle_title" msgid="5319021259954576150">"對話框"</string>
     <string name="bubbles_conversation_toggle_title" msgid="5225039214083311316">"以對話框形式顯示這個對話"</string>
@@ -4975,7 +4975,7 @@
     <string name="manage_contacts_title" msgid="3597149426290234565">"管理聯絡人"</string>
     <string name="keywords_manage_contacts" msgid="646928967965510697">"聯絡人,使用者,通訊錄"</string>
     <string name="allow_manage_contacts" msgid="3015575000169009697">"允許存取及管理所有聯絡人"</string>
-    <string name="allow_manage_contacts_description" msgid="9072918712533691064">"允許此應用程式讀取、修改及刪除這部裝置上的所有聯絡人資料，包括已連結的儲存空間磁碟區，也可能存取其他應用程式提供的聯絡人資訊。如果授予權限，則隨時可以存取聯絡人。"</string>
+    <string name="allow_manage_contacts_description" msgid="9072918712533691064">"允許此應用程式讀取、修改及刪除這部裝置上的所有聯絡人資料 (包括已連結的儲存空間磁碟區)，以及存取其他應用程式提供的聯絡人資訊。如果授予權限，則隨時可以存取聯絡人。"</string>
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"授予管理所有檔案的權限"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"授權給這個應用程式，允許讀取、修改及刪除這部裝置或任何已連結儲存空間的所有檔案。應用程式獲得授權後，可能會在你不知情的情況下存取檔案。"</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"可以存取所有檔案"</string>
@@ -5359,7 +5359,7 @@
     <string name="keywords_button_navigation_settings" msgid="7888812253110553920">"操作設定, 主畫面按鈕"</string>
     <string name="one_handed_title" msgid="2584414010282746195">"單手模式"</string>
     <string name="one_handed_mode_enabled" msgid="3396864848786359651">"使用單手模式"</string>
-    <string name="one_handed_mode_shortcut_title" msgid="1847871530184067369">"單手模式捷徑"</string>
+    <string name="one_handed_mode_shortcut_title" msgid="1847871530184067369">"「單手模式」捷徑"</string>
     <string name="keywords_one_handed" msgid="969440592493034101">"可單手操作"</string>
     <string name="one_handed_mode_swipe_down_category" msgid="110178629274462484">"向下滑動"</string>
     <string name="one_handed_mode_use_shortcut_category" msgid="1414714099339147711">"這個捷徑的用途"</string>
@@ -6310,7 +6310,7 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"音訊分享"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"分享音訊"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"通話與鬧鐘"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"讓他人一起聆聽你的媒體內容。每個人需使用各自的 LE Audio 耳機。"</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"讓其他人一起聆聽音訊，對方要自備 LE Audio 耳機。"</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"使用中的媒體裝置"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"通話音訊"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"只在「<xliff:g id="DEVICE_NAME">%1$s</xliff:g>」播放"</string>
@@ -6799,7 +6799,7 @@
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"裝置必須支援主動協助功能"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"這部裝置不支援主動協助功能"</string>
     <string name="personal_context_app_inclusion_title" msgid="3322663249668785785">"根據應用程式內容提供建議"</string>
-    <string name="personal_context_app_inclusion_summary" msgid="2751333015847548864">"請選擇哪些應用程式可與「主動協助」分享畫面內容和通知，讓系統能提供建議"</string>
+    <string name="personal_context_app_inclusion_summary" msgid="2751333015847548864">"請選擇哪些應用程式可與「主動協助」分享畫面內容和通知，以用於提供建議"</string>
     <string name="personal_context_assistant_apps_category_title" msgid="4094106549653602173">"小幫手應用程式"</string>
     <string name="personal_context_default_assistant_title" msgid="910114882543691078">"預設數位助理"</string>
     <string name="personal_context_default_assistant_summary" msgid="5601414948287255906">"變更預設數位助理"</string>

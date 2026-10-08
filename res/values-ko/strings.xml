@@ -368,7 +368,7 @@
     <string name="date_time_set_timezone_title" msgid="790404320569600222">"시간대"</string>
     <string name="home_time_zone_title" msgid="3824736095532816255">"기본 시간대"</string>
     <string name="home_time_zone_select_title" msgid="9158012099148340770">"시간대 선택"</string>
-    <string name="home_time_zone_summary" msgid="1494773352044636274">"외출 시 기본 시간대 설정"</string>
+    <string name="home_time_zone_summary" msgid="1494773352044636274">"다른 위치에서 사용할 기본 시간대를 설정합니다."</string>
     <string name="use_home_time_zone_title" msgid="8026361707497256390">"기본 시간대 사용"</string>
     <string name="suggestions_category_title" msgid="669819615912272575">"추천"</string>
     <string name="date_time_set_timezone" msgid="2915125337941495746">"시간대 선택"</string>
@@ -485,7 +485,7 @@
     <string name="security_settings_fingerprint_enroll_introduction_footer_title_consent_1" msgid="1122676690472680734">"부모와 자녀가 함께 설정"</string>
     <string name="security_settings_fingerprint_enroll_introduction_footer_title_2" msgid="5663733424583416266">"주의사항"</string>
     <string name="security_settings_fingerprint_enroll_introduction_cancel" msgid="6086532316718920562">"취소"</string>
-    <string name="security_settings_fingerprint_enroll_introduction_no_thanks" msgid="6104718999323591180">"취소"</string>
+    <string name="security_settings_fingerprint_enroll_introduction_no_thanks" msgid="6104718999323591180">"사용 안함"</string>
     <string name="security_settings_fingerprint_enroll_introduction_agree" msgid="4068276083536421828">"동의"</string>
     <string name="security_settings_fingerprint_rename_description" msgid="6301505700382531086">"이름을 바꾸려면 두 번 탭하세요."</string>
     <string name="security_settings_fingerprint_recognition_description" msgid="1805171116182647136">"<xliff:g id="FP_NAME">%1$s</xliff:g> 인식됨"</string>
@@ -770,13 +770,13 @@
     <string name="encryption_settings_title" msgid="2848716008695618360">"암호화"</string>
     <string name="encrypted_summary" msgid="545623487587251207">"암호화됨"</string>
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"화면 잠금 설정"</string>
-    <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"보안 강화를 위해 기기의 PIN, 패턴 또는 비밀번호를 설정하세요."</string>
+    <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"보안 강화를 위해 기기에 PIN, 패턴 또는 비밀번호를 설정하세요."</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"보안 강화를 위해 기기에 PIN 또는 비밀번호를 설정하세요."</string>
     <string name="no_screen_lock_issue_summary_elevated_severity" msgid="4775569698091040766">"보안을 위해 이 기기에 PIN, 패턴 또는 비밀번호를 설정하세요."</string>
     <string name="no_screen_lock_issue_summary_without_pattern_elevated_severity" msgid="1786566736418654172">"보안을 위해 이 기기에 PIN 또는 비밀번호를 설정하세요."</string>
     <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"화면 잠금 설정"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"화면 잠금 설정"</string>
-    <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"보안 강화를 위해 기기의 PIN, 패턴 또는 비밀번호를 설정하세요."</string>
+    <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"보안 강화를 위해 기기에 PIN, 패턴 또는 비밀번호를 설정하세요."</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"보안 강화를 위해 기기에 PIN 또는 비밀번호를 설정하세요."</string>
     <string name="biometric_safety_issue_enroll_fingerprint_face_title" msgid="9136483255627672503">"얼굴 또는 지문 설정"</string>
     <string name="biometric_safety_issue_enroll_fingerprint_face_text" msgid="9186632441465550995">"보안을 위해 얼굴로 잠금 해제 또는 지문 잠금 해제를 설정하여 이 기기를 잠금 해제하세요"</string>
@@ -837,7 +837,7 @@
     <string name="face_unlock_set_unlock_password" msgid="5874950853246424756">"비밀번호 • 얼굴"</string>
     <string name="biometrics_unlock_skip_biometrics" msgid="7399882488272450182">"지문 또는 얼굴 인식 설정 건너뛰기"</string>
     <string name="unlock_set_unlock_mode_off" msgid="4632139864722236359">"없음"</string>
-    <string name="unlock_set_unlock_mode_off_new" msgid="865396805830816266">"PIN, 패턴, 비밀번호 또는 스와이프 추가"</string>
+    <string name="unlock_set_unlock_mode_off_new" msgid="865396805830816266">"PIN, 패턴, 비밀번호 또는 스와이프 설정"</string>
     <string name="unlock_set_unlock_mode_off_new_without_pattern" msgid="1848366515765800557">"PIN, 비밀번호 또는 스와이프 추가"</string>
     <string name="unlock_set_unlock_mode_none" msgid="5596049938457028214">"스와이프"</string>
     <string name="unlock_set_unlock_mode_pattern" msgid="1926480143883094896">"패턴"</string>
@@ -882,7 +882,7 @@
     <string name="lockpassword_password_too_short" msgid="1938086368137797700">"{count,plural, =1{#자 이상이어야 합니다.}other{#자 이상이어야 합니다.}}"</string>
     <string name="lockpassword_password_too_short_all_numeric" msgid="4301294924022401502">"{count,plural, =1{숫자만 사용하는 경우 1자리 이상이어야 합니다.}other{숫자만 사용하는 경우 #자리 이상이어야 합니다.}}"</string>
     <string name="lockpassword_pin_too_short" msgid="8910105226463085689">"{count,plural, =1{PIN은 #자리 이상이어야 합니다.}other{PIN은 #자리 이상이어야 합니다.}}"</string>
-    <string name="lockpassword_pin_too_short_autoConfirm_extra_message" msgid="3271351502900762571">"{count,plural, =1{PIN은 #자리 이상이어야 하며, 보안 강화를 위해 {minAutoConfirmLen}자리 PIN이 권장됩니다.}other{PIN은 #자리 이상이어야 하며, 보안 강화를 위해 {minAutoConfirmLen}자리 PIN이 권장됩니다.}}"</string>
+    <string name="lockpassword_pin_too_short_autoConfirm_extra_message" msgid="3271351502900762571">"{count,plural, =1{PIN은 #자리 이상이어야 하지만, 보안 강화를 위해 {minAutoConfirmLen}자리 설정을 권장합니다.}other{PIN은 #자리 이상이어야 하지만, 보안 강화를 위해 {minAutoConfirmLen}자리 설정을 권장합니다.}}"</string>
     <string name="lockpassword_password_too_long" msgid="1940345313260498308">"{count,plural, =1{#자 미만이어야 합니다.}other{#자 미만이어야 합니다.}}"</string>
     <string name="lockpassword_pin_too_long" msgid="1678212054564388576">"{count,plural, =1{#자리 미만이어야 합니다.}other{#자리 미만이어야 합니다.}}"</string>
     <string name="lockpassword_pin_recently_used" msgid="6650277060998923465">"기기 관리자가 최근 PIN 사용을 허용하지 않습니다."</string>
@@ -961,7 +961,7 @@
     <string name="remove_association_button" msgid="5004208145998061135">"연결 삭제"</string>
     <string name="bluetooth_companion_app_remove_association_dialog_title" msgid="1344518601377991897">"앱 연결을 해제할까요?"</string>
     <string name="bluetooth_companion_app_body" msgid="8442643629075687761">"<xliff:g id="APP_NAME">%1$s</xliff:g> 앱이 더 이상 <xliff:g id="DEVICE_NAME">%2$s</xliff:g>에 연결되지 않습니다."</string>
-    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"오디오 공유, Auracast, 짧은 지연 시간 게이밍 지원"</string>
+    <string name="device_details_leaudio_toggle_summary" msgid="1951096861870908315">"오디오 공유, Auracast, 짧은 지연 시간 게이밍을 지원합니다."</string>
     <string name="device_details_battery" msgid="5466987755790847884">"배터리"</string>
     <string name="device_details_battery_charging" msgid="3464969346075775143">"배터리, 충전 중"</string>
     <string name="device_details_key_missing_title" msgid="3747991896959671040">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> 기기를 페어링 모드로 설정하고 다시 연결을 시도하세요.\n\n기기가 근처에 없다면 아무런 조치도 취할 필요가 없습니다."</string>
@@ -2529,7 +2529,7 @@
     <string name="bt_force_service_discovery_summary" msgid="6978752955602579845">"무선 업데이트 로그에서 GATT 데이터베이스 캡처"</string>
     <string name="talkback_title" msgid="8756080454514251327">"TalkBack"</string>
     <string name="talkback_summary" msgid="5820927220378864281">"주로 실명 및 저시력 사용자를 위한 스크린 리더"</string>
-    <string name="select_to_speak_summary" msgid="1995285446766920925">"화면에서 항목을 탭하여 읽는 소리 듣기"</string>
+    <string name="select_to_speak_summary" msgid="1995285446766920925">"화면의 항목을 탭하여 텍스트를 음성으로 듣기"</string>
     <string name="accessibility_captioning_title" msgid="4561871958958925225">"자막 환경설정"</string>
     <string name="accessibility_captioning_about_title" msgid="3542171637334191563">"자막 환경설정 정보"</string>
     <string name="accessibility_captioning_footer_learn_more_content_description" msgid="5730040700677017706">"자막 환경설정에 관해 자세히 알아보기"</string>
@@ -2733,7 +2733,7 @@
     <string name="accessibility_control_timeout_footer_learn_more_content_description" msgid="7670936958864741134">"조치를 취할 시간에 대해 자세히 알아보기"</string>
     <string name="accessibility_control_timeout_preference_summary" msgid="4037051091059316310">"시간 환경설정은 앱에 따라 지원되지 않을 수도 있습니다."</string>
     <string name="accessibility_control_timeout_preference_intro_text" msgid="1398116710556762245">"행동을 취하도록 요청하는 메시지가 표시되는 시간을 선택합니다."</string>
-    <string name="accessibility_long_press_timeout_preference_title" msgid="5237764682976688855">"길게 터치 지연"</string>
+    <string name="accessibility_long_press_timeout_preference_title" msgid="5237764682976688855">"길게 터치 지연 시간"</string>
     <string name="accessibility_long_press_timeout_option_short" msgid="8850261347613740070">"짧게"</string>
     <string name="accessibility_long_press_timeout_option_medium" msgid="8887553723343603449">"보통"</string>
     <string name="accessibility_long_press_timeout_option_long" msgid="5174318185201698155">"길게"</string>
@@ -3666,7 +3666,7 @@
     <string name="switch_to_dock_user_when_docked" msgid="2324395443311905635">"도킹 시 관리자로 전환"</string>
     <string name="user_deleted_confirmation_toast" msgid="3688607113581096800">"사용자가 삭제됨"</string>
     <string name="user_confirm_remove_self_title" msgid="926265330805361832">"본인을 삭제하시겠습니까?"</string>
-    <string name="user_confirm_remove_title" msgid="2451438397598327243">"사용자를 삭제하시겠습니까?"</string>
+    <string name="user_confirm_remove_title" msgid="2451438397598327243">"사용자를 삭제하시겠어요?"</string>
     <string name="user_profile_confirm_remove_title" msgid="3131574314149375354">"프로필을 삭제할까요?"</string>
     <string name="work_profile_confirm_remove_title" msgid="6229618888167176036">"직장 프로필을 삭제하시겠습니까?"</string>
     <string name="user_confirm_remove_message" msgid="5736520363045559017">"모든 앱과 데이터가 영구적으로 삭제됩니다"</string>
@@ -4581,7 +4581,7 @@
     <string name="zen_mode_trigger_title_schedule_calendar" msgid="9206609438617550331">"캘린더 일정"</string>
     <string name="zen_mode_trigger_title_bedtime" msgid="3287241454965736913">"취침 시간 루틴"</string>
     <string name="zen_mode_trigger_title_driving" msgid="7890990983453164403">"운전 중"</string>
-    <string name="zen_mode_trigger_title_transit" msgid="8057977953808989285">"이동 중"</string>
+    <string name="zen_mode_trigger_title_transit" msgid="8057977953808989285">"대중교통 이용 중"</string>
     <string name="zen_mode_trigger_title_generic" msgid="1347753445938095789">"앱 설정"</string>
     <string name="zen_mode_trigger_summary_settings_in_app" msgid="4860667191183702601">"<xliff:g id="APP_NAME">%1$s</xliff:g>의 정보 및 설정"</string>
     <string name="zen_mode_trigger_summary_managed_by_app" msgid="8631011868193102098">"관리자: <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
@@ -6310,7 +6310,7 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"오디오 공유"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"오디오 공유"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"통화 및 알람"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"다른 사용자와 함께 미디어를 감상하세요. 미디어를 들으려면 각자 LE 오디오 헤드폰이 있어야 합니다."</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"다른 사용자가 나와 함께 오디오를 들을 수 있도록 허용하세요. 오디오를 들으려면 각자 LE 오디오 헤드폰이 있어야 합니다."</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"사용 중인 미디어 기기"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"통화 오디오"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>에서만 재생합니다."</string>
@@ -6671,7 +6671,7 @@
     <string name="app_lock_page_summary" msgid="783594747523700805">"앱을 빠르게 잠가 무단 액세스 방지"</string>
     <string name="app_lock_search_terms" msgid="3290640182320591839">"앱 잠금, 앱 잠그기, 앱 보호"</string>
     <string name="app_lock_intro_auth_pin" msgid="8886566146357368266">"보안을 위해 사용자 본인만 PIN으로 잠긴 앱에 액세스할 수 있습니다"</string>
-    <string name="app_lock_intro_auth_pattern" msgid="5907952127652187424">"보안을 위해 사용자 본인만 패턴으로 잠긴 앱에 액세스할 수 있습니다"</string>
+    <string name="app_lock_intro_auth_pattern" msgid="5907952127652187424">"보안을 위해 사용자 본인만 잠긴 앱에 패턴으로 액세스할 수 있습니다"</string>
     <string name="app_lock_intro_auth_password" msgid="7352593945193107308">"보안을 위해 사용자 본인만 비밀번호로 잠긴 앱에 액세스할 수 있습니다"</string>
     <string name="app_lock_intro_auth_fp_pin" msgid="4910340564555577402">"보안을 위해 사용자 본인만 지문 잠금 해제 또는 PIN으로 잠긴 앱에 액세스할 수 있습니다"</string>
     <string name="app_lock_intro_auth_fp_pattern" msgid="963068479951041390">"보안을 위해 사용자 본인만 지문 잠금 해제 또는 패턴으로 잠긴 앱에 액세스할 수 있습니다"</string>
@@ -6802,7 +6802,7 @@
     <string name="personal_context_app_inclusion_summary" msgid="2751333015847548864">"화면 콘텐츠 및 알림을 능동적 지원과 공유하여 추천을 받을 수 있는 앱을 선택하세요."</string>
     <string name="personal_context_assistant_apps_category_title" msgid="4094106549653602173">"어시스턴트 앱"</string>
     <string name="personal_context_default_assistant_title" msgid="910114882543691078">"기본 디지털 어시스턴트"</string>
-    <string name="personal_context_default_assistant_summary" msgid="5601414948287255906">"기본 디지털 어시스턴트 변경"</string>
+    <string name="personal_context_default_assistant_summary" msgid="5601414948287255906">"기본 디지털 어시스턴트를 변경합니다."</string>
     <string name="personal_context_apps_category_title" msgid="1636842622935365016">"추천에 사용되는 정보"</string>
     <string name="personal_context_settings_footer_off" msgid="1308505122026732586">"능동적 지원이 사용 중지되어 있으면 데이터를 사용하여 추천을 제공할 수 없습니다"</string>
     <string name="ras_store_details_title" msgid="6596931503438352871">"스토어 세부정보"</string>

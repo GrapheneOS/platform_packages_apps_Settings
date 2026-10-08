@@ -461,7 +461,7 @@
     <string name="security_settings_face_settings_require_attention" msgid="4395309855914391104">"Gözlerin açık olması gerekli"</string>
     <string name="security_settings_face_settings_gaze" msgid="7539766717836085281"></string>
     <string name="security_settings_face_settings_gaze_details" msgid="1234235596091247119"></string>
-    <string name="security_settings_face_settings_require_confirmation" msgid="6603039421004198334">"Her zaman onay gerekli"</string>
+    <string name="security_settings_face_settings_require_confirmation" msgid="6603039421004198334">"Her zaman onay gerektir"</string>
     <string name="security_settings_face_settings_remove_face_model" msgid="812920481303980846">"Yüz modelini sil"</string>
     <string name="security_settings_face_settings_remove_dialog_title" msgid="2899669764446232715">"Yüz modeli silinsin mi?"</string>
     <string name="security_settings_face_add" msgid="3118249538477856897">"Yüz ekleyin"</string>
@@ -724,7 +724,7 @@
     <string name="private_space_setup_title" msgid="2272968244329821450">"Özel alan"</string>
     <string name="private_space_hide_apps_summary" msgid="4418722947376042418">"Özel uygulamaları ayrı bir alanda gizleyin veya kilitleyin. Daha fazla güvenlik için ayrı bir Google Hesabı kullanın."</string>
     <string name="private_space_setup_sub_header" msgid="550476876393954356">"İşleyiş şekli"</string>
-    <string name="private_space_separate_account_text" msgid="790319706810190320"><b>"Alanınız için bir Google Hesabı oluşturun"</b>\n"Özel bir hesap kullanıyorsanız bu hesap; senkronize edilen dosyaların, fotoğrafların ve e-postaların alanınızın dışında görünmesini engeller"</string>
+    <string name="private_space_separate_account_text" msgid="790319706810190320"><b>"Alanınız için bir Google Hesabı oluşturun"</b>\n"Özel bir hesap kullanırsanız senkronize edilen dosyaların, fotoğrafların ve e-postaların alanınızın dışında görünmesi engellenir"</string>
     <string name="private_space_protected_lock_text" msgid="9123250938334372735"><b>"Kilit ayarlayın"</b>\n"Alanınızı kilitleyerek diğer kullanıcıların açmasını önleyin"</string>
     <string name="private_space_install_apps_text" msgid="8072027796190028830"><b>"Uygulamaları yükleyin"</b>\n"Alanınızda gizli tutmak istediğiniz uygulamaları yükleyin"</string>
     <string name="private_space_keep_in_mind_text" msgid="7721081172657563800">"Hatırlatma"</string>
@@ -1523,7 +1523,7 @@
     <string name="lift_to_wake_title" msgid="8994218158737714046">"Kaldırarak uyandır"</string>
     <string name="screensaver_restrict_to_wireless_charging_title" msgid="8016059995446029358">"Yalnızca kablosuz şarj olurken"</string>
     <string name="blur_switch" msgid="1391073945502754948">"Bulanıklaştırma efektlerini azalt"</string>
-    <string name="blur_switch_summary" msgid="5025895302219948597">"Arka planları ve panelleri daha kolay görünür hale getirin"</string>
+    <string name="blur_switch_summary" msgid="5025895302219948597">"Arka planları ve panelleri daha kolay görünür hale getirir"</string>
     <string name="blur_switch_disabled_summary" msgid="4664341513589412290">"Pil Tasarrufu nedeniyle geçici olarak devre dışı bırakıldı"</string>
     <string name="low_light_display_behavior_main_switch_title" msgid="6496618581758790862">"Zayıf ışık modunu kullan"</string>
     <string name="low_light_display_behavior_subtitle" msgid="7210662444463577132">"Zayıf ışık modunda nelerin gösterileceğini seçin"</string>
@@ -2003,7 +2003,7 @@
     <string name="lockpassword_remote_validation_pin_details" msgid="174386531179588449">"Google Hesapları, ayarlar ve başka öğeleri aktarmak için diğer cihazınızın PIN\'ini girin. PIN\'iniz şifrelenir."</string>
     <string name="lockpassword_remote_validation_password_details" msgid="2015394005797749659">"Google Hesapları, ayarlar ve başka öğeleri aktarmak için diğer cihazınızın şifresini girin. Şifreniz şifrelenir."</string>
     <string name="lockpassword_remote_validation_set_pattern_as_screenlock" msgid="8904754912508423524">"Bu cihazın kilidini açmak için aynı deseni kullanın"</string>
-    <string name="lockpassword_remote_validation_set_pin_as_screenlock" msgid="5342076966047671535">"Bu cihazın kilidini açmak için aynı PIN\'i kullanın"</string>
+    <string name="lockpassword_remote_validation_set_pin_as_screenlock" msgid="5342076966047671535">"Bu cihazın kilidini açmak için aynı PIN\'i kullan"</string>
     <string name="lockpassword_remote_validation_set_password_as_screenlock" msgid="3576706480264804892">"Bu cihazın kilidini açmak için aynı şifreyi kullanın"</string>
     <string name="lockpassword_confirm_repair_mode_pattern_header" msgid="6669435143987988314">"Deseni doğrulayın"</string>
     <string name="lockpassword_confirm_repair_mode_pin_header" msgid="2585263648322879131">"PIN\'i doğrulayın"</string>
@@ -2733,7 +2733,7 @@
     <string name="accessibility_control_timeout_footer_learn_more_content_description" msgid="7670936958864741134">"İşlem yapma süresi hakkında daha fazla bilgi"</string>
     <string name="accessibility_control_timeout_preference_summary" msgid="4037051091059316310">"Bu zamanlama tercihi bazı uygulamalar tarafından desteklenmez"</string>
     <string name="accessibility_control_timeout_preference_intro_text" msgid="1398116710556762245">"İşlem yapmanızı isteyen ancak geçici olarak görüntülenen mesajların ne kadar süre gösterileceğini seçin"</string>
-    <string name="accessibility_long_press_timeout_preference_title" msgid="5237764682976688855">"Dokunma ve basılı tutma süresi"</string>
+    <string name="accessibility_long_press_timeout_preference_title" msgid="5237764682976688855">"Dokunup basılı tutma gecikmesi"</string>
     <string name="accessibility_long_press_timeout_option_short" msgid="8850261347613740070">"Kısa"</string>
     <string name="accessibility_long_press_timeout_option_medium" msgid="8887553723343603449">"Orta"</string>
     <string name="accessibility_long_press_timeout_option_long" msgid="5174318185201698155">"Uzun"</string>
@@ -4032,7 +4032,7 @@
     <string name="spatial_summary_on_two" msgid="4526919818832483883">"Açık/<xliff:g id="OUTPUT_DEVICE_0">%1$s</xliff:g> ve <xliff:g id="OUTPUT_DEVICE_1">%2$s</xliff:g>"</string>
     <string name="spatial_audio_footer_title" msgid="8775010547623606088">"Bluetooth cihazlar için de üç boyutlu sesi açabilirsiniz."</string>
     <string name="spatial_audio_footer_learn_more_text" msgid="3826811708094366301">"Bağlı cihaz ayarları"</string>
-    <string name="spatial_audio_multi_toggle_title" msgid="6175786400035541273">"Üç Boyutlu Ses"</string>
+    <string name="spatial_audio_multi_toggle_title" msgid="6175786400035541273">"Üç boyutlu ses"</string>
     <string name="spatial_audio_multi_toggle_off" msgid="2086359413991193164">"Kapalı"</string>
     <string name="spatial_audio_multi_toggle_on" msgid="4204808183659033003">"Sabit"</string>
     <string name="spatial_audio_multi_toggle_head_tracking_on" msgid="4156440073634867249">"Baş Takibi"</string>
@@ -4054,9 +4054,9 @@
     <string name="zen_mode_disabled_by_user" msgid="138592173630683253">"Devre dışı"</string>
     <string name="zen_mode_new_title" msgid="4934720193004330740">"Mod oluşturun"</string>
     <string name="zen_mode_new_option_custom" msgid="1060993879440003341">"Özel"</string>
-    <string name="zen_mode_action_activate" msgid="4832626715234966484">"Şimdi aç"</string>
+    <string name="zen_mode_action_activate" msgid="4832626715234966484">"Şimdi etkinleştir"</string>
     <string name="zen_mode_action_deactivate" msgid="5922468877447186921">"Kapat"</string>
-    <string name="zen_mode_enable_switch" msgid="5294656516190730364">"<xliff:g id="MODE">%1$s</xliff:g> moduna izin ver"</string>
+    <string name="zen_mode_enable_switch" msgid="5294656516190730364">"<xliff:g id="MODE">%1$s</xliff:g> Modu\'na izin ver"</string>
     <string name="zen_mode_not_found_text" msgid="692090778655810329">"Mod bulunamadı"</string>
     <string name="zen_mode_slice_subtitle" msgid="6849372107272604160">"Kesintileri sınırlayın"</string>
     <string name="zen_mode_setup_page_summary" msgid="7568908001205193154">"Kesintileri ve dikkat dağıtan unsurları engelleyin"</string>
@@ -4176,8 +4176,8 @@
     <string name="status_bar_settings_title" msgid="9023988059868782195">"Durum çubuğu"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"Durum çubuğundaki sistem ve bildirim simgelerini kontrol edin"</string>
     <string name="digital_assistant_category" msgid="2490362569798235944">"Dijital asistan"</string>
-    <string name="status_bar_agent_icon_title" msgid="3016174710167098611">"Durum çubuğundaki dijital asistan"</string>
-    <string name="status_bar_agent_icon_summary" msgid="4560844055289839351">"Ekranınızın üst kısmında varsayılan dijital asistanınızın simgesini ve güncellemelerini gösterin veya gizleyin"</string>
+    <string name="status_bar_agent_icon_title" msgid="3016174710167098611">"Durum çubuğunda dijital asistan"</string>
+    <string name="status_bar_agent_icon_summary" msgid="4560844055289839351">"Ekranın üst kısmında varsayılan dijital asistanın simgesini ve güncellemelerini göster veya gizle"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"Tümü"</string>
     <string name="status_bar_notification_icons_hide_silent" msgid="6975412228123743355">"Yalnızca öncelikliler"</string>
     <string name="status_bar_notification_icons_show_none" msgid="9208562166597915836">"Yok"</string>
@@ -4356,7 +4356,7 @@
     <string name="notif_listener_not_migrated" msgid="6265206376374278226">"Bu uygulama, gelişmiş ayarları desteklemiyor"</string>
     <string name="notif_listener_more_settings" msgid="1348409392307208921">"Diğer ayarlar"</string>
     <string name="notif_listener_more_settings_desc" msgid="7995492074281663658">"Bu uygulamada daha fazla ayar mevcut"</string>
-    <string name="notification_polite_title" msgid="6121016426991791557">"Bildirim şiddetini düşür"</string>
+    <string name="notification_polite_title" msgid="6121016426991791557">"Bildirim şiddetini düşürme"</string>
     <string name="notification_polite_main_control_title" msgid="5812529809151927149">"Bildirim şiddetini düşürmeyi kullan"</string>
     <string name="notification_polite_description" msgid="6137533404978878957">"Kısa süre içinde çok sayıda bildirim aldığınızda cihazınız 1 dakika boyunca sesi kısar ve uyarıları azaltır. Aramalar, alarmlar ve öncelikli görüşmeler bu durumdan etkilenmez. \n\nBildirim şiddeti düşürülürken aldığınız bildirimlere ekranın üst tarafından aşağı doğru çekerek ulaşabilirsiniz."</string>
     <string name="notification_polite_work" msgid="8823596456640216391">"İş profillerine uygula"</string>
@@ -4365,10 +4365,10 @@
     <string name="notification_bundle_summary" msgid="8924550009829960969">"Düşük öncelikli bildirimleri gruplandır ve sessize al"</string>
     <string name="notification_bundle_main_control_title" msgid="6413211155343788835">"Bildirim Düzenleyici\'yi kullan"</string>
     <string name="notification_bundle_description" msgid="4202633316211056848">"Kesintileri en aza indirmek için sesini kapatmak ve gruplandırmak istediğiniz bildirim türlerini seçin.\n\nDüzenleyici, cihazınızdaki yapay zekayı kullanır. Bu nedenle bazen hatalar olabilir. Bildirimleriniz hiçbir zaman Google\'a gönderilmez."</string>
-    <string name="notification_app_level_bundle_title" msgid="2154075763770894707">"Bildirim düzenleyici"</string>
+    <string name="notification_app_level_bundle_title" msgid="2154075763770894707">"Bildirim Düzenleyici"</string>
     <string name="notification_app_level_bundle_subtext" msgid="8652218688050450291">"Düşük öncelikli bildirimleri gruplandır ve sessize al"</string>
-    <string name="notification_bundle_manage_excluded_apps_title" msgid="6825808714530730009">"Bildirim düzenleyici için uygulamaları yönetin"</string>
-    <string name="notification_bundle_expansion_category_title" msgid="3539828718885113409">"Paket genişletme"</string>
+    <string name="notification_bundle_manage_excluded_apps_title" msgid="6825808714530730009">"Bildirim Düzenleyici için uygulamaları yönetin"</string>
+    <string name="notification_bundle_expansion_category_title" msgid="3539828718885113409">"Bildirim grubu genişletme"</string>
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"Otomatik"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"Her zaman genişlet"</string>
     <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"Hiçbir zaman genişletme"</string>
@@ -4599,7 +4599,7 @@
     <string name="zen_mode_blurb_immersive" msgid="5884004861848687869">"Odaklanmak için cihazınızdaki dikkat dağıtan veya araya girebilecek unsurları engelleyin"</string>
     <string name="zen_mode_blurb_theater" msgid="2999237960059524225">"Sessiz bir ortam için dikkat dağıtan tüm unsurları ortadan kaldırın"</string>
     <string name="zen_mode_blurb_managed" msgid="5473921634985032149">"Cihaz deneyimlerini ve ayarlarını farklı kullanıcılara göre kişiselleştirin"</string>
-    <string name="zen_mode_blurb_transit" msgid="2386017200578600792">"Ses seviyesi ayarı, Bluetooth ve diğer otomatik özellikler sayesinde toplu taşımada keyifle yolculuk yapın"</string>
+    <string name="zen_mode_blurb_transit" msgid="2386017200578600792">"Ses düzeyi ayarı, Bluetooth ve diğer otomatik özellikler sayesinde toplu taşımada keyifle yolculuk yapın"</string>
     <string name="zen_mode_blurb_generic" msgid="3041601339807075625">"Yalnızca önemli kişilerin ve uygulamaların size erişmesine izin vererek araya girmeleri en aza indirin"</string>
     <string name="zen_mode_inspiration_schedule_time" msgid="5596540503159096153">"Düzenli olarak belirli zamanlarda etkinleşen bir mod ayarlayın"</string>
     <string name="zen_mode_inspiration_schedule_calendar" msgid="3678727180860212700">"Cihazınızı günlük etkinliklerinizle senkronize tutun"</string>
@@ -4969,11 +4969,11 @@
     <string name="allow_media_routing_control" msgid="4907036637509360616">"Uygulamanın, medya çıkışını değiştirmesine izin verin"</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"Bu uygulamanın, diğer uygulamalardan ses veya video oynatabilecek bağlı cihazı seçmesine izin verin. İzin verildiği takdirde bu uygulama, kulaklık ve hoparlör gibi kullanılabilir cihazların listesine erişip ses veya video akışı ya da yayını için kullanılacak çıkış cihazını seçebilir."</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"Tüm dosyalara erişim"</string>
-    <string name="manage_assistant_audio_title" msgid="7004031577684565235">"Asistan sesini yönet"</string>
+    <string name="manage_assistant_audio_title" msgid="7004031577684565235">"Asistan sesini yönetme"</string>
     <string name="keywords_manage_assistant_audio" msgid="560527074921417030">"asistan, llm"</string>
     <string name="allow_manage_assistant_audio" msgid="3206584003951861888">"Asistan sesini yönetmeye izin ver"</string>
     <string name="allow_manage_assistant_audio_description" msgid="3090517177803003151">"Bu uygulamanın, bu cihazda asistan sesini yönetmesine izin verin."</string>
-    <string name="manage_contacts_title" msgid="3597149426290234565">"Kişileri yönet"</string>
+    <string name="manage_contacts_title" msgid="3597149426290234565">"Kişileri yönetme"</string>
     <string name="keywords_manage_contacts" msgid="646928967965510697">"kişiler, insanlar, adres defteri"</string>
     <string name="allow_manage_contacts" msgid="3015575000169009697">"Tüm kişileri yönetme erişimine izin ver"</string>
     <string name="allow_manage_contacts_description" msgid="9072918712533691064">"Bu uygulamanın, bağlı depolama birimleri de dahil olmak üzere bu cihazdaki tüm kişileri okumasına, değiştirmesine ve silmesine izin verin. Bu uygulama, uygulamalardan sağlanan ve bağlantıda olduğunuz kişilerle ilgili bilgilere de erişebilir. İzin verilirse bu uygulama, kişilere istediği zaman erişebilir."</string>
@@ -5042,12 +5042,12 @@
     <string name="permit_write_settings" msgid="3113056800709924871">"Sistem ayarlarının değiştirilmesine izin ver"</string>
     <string name="write_settings_description" msgid="1474881759793261146">"Bu izin, bir uygulamanın sistem ayarlarını değiştirmesine olanak sağlar."</string>
     <string name="external_source_switch_title" msgid="101571983954849473">"Bu kaynaktan izin ver"</string>
-    <string name="install_other_apps_summary" msgid="6008229173681761523">"Bu uygulamanın diğer uygulamaları yüklemesine izin ver"</string>
+    <string name="install_other_apps_summary" msgid="6008229173681761523">"Bu uygulamanın diğer uygulamaları yüklemesine izin verin"</string>
     <string name="external_source_always_allow" msgid="8295755876016144844">"Her zaman izin ver"</string>
     <string name="external_source_ask_every_time" msgid="3903100749829747758">"Her zaman sor"</string>
     <string name="in_call_restricted_summary" msgid="714598201326562213">"Etkin bir arama sırasında bu ayarlar değiştirilemez."</string>
     <string name="install_apps_from_unknown_sources_warning" msgid="8425189713089905714">"Bu kaynağın uygulama yüklemesine izin vermek cihazınızı ve verilerinizi riske atabilir."</string>
-    <string name="install_apps" msgid="8377745566047304320">"Uygulamaları yükleyin"</string>
+    <string name="install_apps" msgid="8377745566047304320">"Uygulama yükleme"</string>
     <string name="camera_gesture_title" msgid="5559439253128696180">"Kamera için iki kez bükün"</string>
     <string name="camera_gesture_desc" msgid="7557645057320805328">"Bileğinizi iki kez bükerek kamera uygulamasını açın"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"Görüntü boyutu"</string>
@@ -5868,7 +5868,7 @@
     <string name="network_connection_connecting_message" msgid="433189540877274889">"Cihaza bağlanıyor…"</string>
     <string name="bluetooth_left_name" msgid="7440064067910080502">"Sol"</string>
     <string name="bluetooth_right_name" msgid="7588088072444124949">"Sağ"</string>
-    <string name="bluetooth_middle_name" msgid="3909371955137442319">"Kılıf"</string>
+    <string name="bluetooth_middle_name" msgid="3909371955137442319">"Kutu"</string>
     <string name="bluetooth_left_name_expressive" msgid="7849821379224902789">"Sol: <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g>"</string>
     <string name="bluetooth_right_name_expressive" msgid="4275494318479565567">"Sağ: <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g>"</string>
     <string name="bluetooth_middle_name_expressive" msgid="1370173488986566538">"Kılıf: <xliff:g id="BATTERY_PERCENTAGE">%1$s</xliff:g>"</string>
@@ -6199,7 +6199,7 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Araba"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Diğer"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Kol saati"</string>
-    <string name="bluetooth_details_audio_device_type_glasses" msgid="316135771673671523">"Akıllı Gözlükler"</string>
+    <string name="bluetooth_details_audio_device_type_glasses" msgid="316135771673671523">"Akıllı gözlükler"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Cihaz türünü seçin"</string>
     <string name="bluetooth_pairing_device_type_info_subtitle" msgid="2746363013782622559">"Cihaz türü seçmek, birden fazla cihaz bağlıyken sesin yönlendirilmesine yardımcı olur"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Ağ indirme hızı sınırı"</string>
@@ -6221,7 +6221,7 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Son # ay içinde yüklenen uygulamalar}other{Son # ay içinde yüklenen uygulamalar}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{# aydan daha uzun süre önce yüklenen uygulamalar}other{# aydan daha uzun süre önce yüklenen uygulamalar}}"</string>
     <string name="ai_assist_category" msgid="3045843855759015186">"Proaktif Yardım"</string>
-    <string name="personal_context_title" msgid="3572588451312430079">"Öneriler için uygulama içeriğini kullanın"</string>
+    <string name="personal_context_title" msgid="3572588451312430079">"Öneriler için uygulama içeriğini kullan"</string>
     <string name="personal_context_switch_summary" msgid="1767089121898477343">"Bu uygulamanın, öneriler için ekran içeriğini ve bildirimleri Proaktif Yardım ile paylaşmasına izin verin"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"En boy oranı"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Bu uygulama <xliff:g id="DEVICE_NAME">%1$s</xliff:g> cihazınıza uyacak şekilde tasarlanmamışsa uygulamayı görüntülemek için yeni bir en boy oranı deneyin"</string>
@@ -6245,7 +6245,7 @@
     <string name="accessibility_fingerprint_label" msgid="5017431423168191733">"Parmak izi sensörü"</string>
     <string name="flash_notifications_title" msgid="4490438861180492311">"Işıklı Bildirim"</string>
     <string name="flash_notifications_about_title" msgid="9004351252928121214">"Işıklı bildirimler hakkında"</string>
-    <string name="flash_notifications_summary_off" msgid="5425509923465184385">"Kapalı / Bildirimler ve alarmlar için kamera veya yanıp sönen ekran ışığıyla uyarı alın"</string>
+    <string name="flash_notifications_summary_off" msgid="5425509923465184385">"Kapalı / Bildirimler ve alarmlar için kamera flaşı veya yanıp sönen ekran ışığıyla uyarı alın"</string>
     <string name="flash_notifications_summary_on" msgid="7750683903778104666">"Açık / Bildirimler ve alarmlar için kamera veya yanıp sönen ekran ışığıyla uyarı alın"</string>
     <string name="flash_notifications_intro_without_camera_flash" msgid="6297337174487793891">"Bildirim aldığınızda ya da alarm çaldığında ekran yanıp söner"</string>
     <string name="flash_notifications_note" msgid="2426125248448055075">"Işığa karşı hassasiyetiniz varsa Işıklı Bildirim\'i dikkatli kullanın"</string>
@@ -6311,7 +6311,7 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"Ses paylaşımı"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"Sesi paylaş"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"Aramalar ve alarmlar"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"Diğer kullanıcıların medya içeriklerinizi sizinle birlikte dinlemesine izin verin. Dinleyen kullanıcıların da LE Audio kulaklığı olması gerekir."</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"Diğer kullanıcıların ses içeriklerinizi sizinle birlikte dinlemesine izin verin. Dinleyen kullanıcıların da LE Audio kulaklığı olması gerekir."</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"Etkin medya cihazları"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"Görüşme sesi"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"Yalnızca <xliff:g id="DEVICE_NAME">%1$s</xliff:g> adlı cihazda çal"</string>
@@ -6442,7 +6442,7 @@
     <string name="contacts_storage_first_time_add_account_message" msgid="5161093169928132323">"Başlamak için hesap ekleyin"</string>
     <string name="contacts_storage_account_category_title" msgid="6427149157377815586">"Kişilerin kaydedileceği yer"</string>
     <string name="search_gesture_feature_title" msgid="7037117019612710960">"Seçerek Arat"</string>
-    <string name="search_gesture_feature_summary" msgid="1793056495030564014">"Ekranınızdaki içerikleri kullanarak arama yapmak için ana sayfa düğmesine veya gezinme tutma yerine dokunup basılı tutun."</string>
+    <string name="search_gesture_feature_summary" msgid="1793056495030564014">"Ekranınızdaki içerikleri kullanarak arama yapmak için ana sayfa düğmesine veya gezinme aracına dokunup basılı tutun."</string>
     <string name="search_gesture_feature_summary_desktop" msgid="6425486443697126983">"Ekranınızdaki içerikleri kullanarak arama yapmak için görev çubuğunuzdaki eylem düğmesini basılı tutun veya eylem + A tuşlarına basın"</string>
     <string name="device_detail_icon_content_description" msgid="6699151424374841937">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>. Cihaz ayrıntılarını yapılandırın."</string>
     <string name="supervision_settings_title" msgid="8507163323870367711">"Ebeveyn denetimleri"</string>
@@ -6799,7 +6799,7 @@
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"Proaktif Yardım\'ı kullan"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"Cihaz, Proaktif Yardım\'ı desteklemelidir"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"Proaktif Yardım bu cihazda kullanılamıyor"</string>
-    <string name="personal_context_app_inclusion_title" msgid="3322663249668785785">"Öneriler için uygulama içeriğini kullanın"</string>
+    <string name="personal_context_app_inclusion_title" msgid="3322663249668785785">"Öneriler için uygulama içeriğini kullan"</string>
     <string name="personal_context_app_inclusion_summary" msgid="2751333015847548864">"Öneriler için Proaktif Yardım ile ekran içeriği ve bildirim paylaşabilecek uygulamaları seçin"</string>
     <string name="personal_context_assistant_apps_category_title" msgid="4094106549653602173">"Asistan uygulamaları"</string>
     <string name="personal_context_default_assistant_title" msgid="910114882543691078">"Varsayılan dijital asistan"</string>

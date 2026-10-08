@@ -6310,7 +6310,7 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"ການແບ່ງປັນສຽງ"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"ແບ່ງປັນສຽງ"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"ການໂທ ແລະ ແຈ້ງປຸກ"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"ໃຫ້ຄົນອື່ນຟັງມີເດຍຂອງທ່ານໄປພ້ອມກັບທ່ານ. ຜູ້ຟັງຈຳເປັນຕ້ອງມີຫູຟັງສຽງ LE ຂອງຕົນເອງ."</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"ໃຫ້ຄົນອື່ນໆໄດ້ຟັງສຽງຂອງທ່ານໄປພ້ອມກັບທ່ານ. ຜູ້ຟັງຈຳເປັນຕ້ອງມີຫູຟັງສຽງ LE ຂອງຕົນເອງ."</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"ອຸປະກອນມີເດຍທີ່ໃຊ້ຢູ່"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"ສຽງການໂທ"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"ຫຼິ້ນສະເພາະຢູ່ <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>

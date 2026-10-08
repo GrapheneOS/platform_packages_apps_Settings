@@ -725,7 +725,7 @@
     <string name="private_space_hide_apps_summary" msgid="4418722947376042418">"Skjul eller lås private apps i et separat område. Anvend en dedikeret Google-konto for at få ekstra beskyttelse."</string>
     <string name="private_space_setup_sub_header" msgid="550476876393954356">"Sådan fungerer det"</string>
     <string name="private_space_separate_account_text" msgid="790319706810190320"><b>"Opret en Google-konto til dit område"</b>\n"Hvis du bruger en dedikeret konto, kan det være med til at forhindre, at synkroniserede filer, billeder og mails vises uden for dit område"</string>
-    <string name="private_space_protected_lock_text" msgid="9123250938334372735"><b>"Konfigurer en lås"</b>\n"Lås dit område for at forhindre andre i at åbne det."</string>
+    <string name="private_space_protected_lock_text" msgid="9123250938334372735"><b>"Konfigurer en lås"</b>\n"Lås dit område for at forhindre andre i at åbne det"</string>
     <string name="private_space_install_apps_text" msgid="8072027796190028830"><b>"Installer apps"</b>\n"Installer apps, du vil holde private i dit område"</string>
     <string name="private_space_keep_in_mind_text" msgid="7721081172657563800">"Husk!"</string>
     <string name="private_space_apps_stopped_text" msgid="4034574118911250169"><b>"Apps afbrydes, når du låser dit område"</b>\n"Hvis du låser dit område, afbrydes apps i området, og du modtager ikke notifikationer fra dem"</string>
@@ -953,7 +953,7 @@
     <string name="bluetooth_device_keyboard_settings_preference_title" msgid="3411693160917620519">"Tastaturindstillinger"</string>
     <string name="bluetooth_device_game_controller_settings_preference_title" msgid="291778307796320923">"Indstillinger for spilcontroller"</string>
     <string name="bluetooth_device_more_settings_preference_title" msgid="6034482566541746500">"Flere indstillinger"</string>
-    <string name="bluetooth_device_more_settings_preference_summary" msgid="7639584132778245426">"Firmwareopdateringer, om m.m."</string>
+    <string name="bluetooth_device_more_settings_preference_summary" msgid="7639584132778245426">"Firmwareopdateringer, om og andet"</string>
     <string name="bluetooth_device_tip_support" msgid="6072338493592606897">"Tips og support"</string>
     <string name="bluetooth_device_mac_address" msgid="4873325074786732703">"Enhedens Bluetooth-adresse: <xliff:g id="ADDRESS">%1$s</xliff:g>"</string>
     <string name="bluetooth_multuple_devices_mac_address" msgid="4974301550897923376">"Enhedens Bluetooth-adresse:\n<xliff:g id="ADDRESS">%1$s</xliff:g>"</string>
@@ -2492,7 +2492,7 @@
     <string name="color_contrast_about_title" msgid="5939566801408667867">"Om farvekontrast"</string>
     <string name="accessibility_turn_screen_darker_title" msgid="5986223133285858349">"Gør skærmen mørkere"</string>
     <string name="interaction_control_category_title" msgid="2696474616743882372">"Interaktionsstyring"</string>
-    <string name="accessibility_tap_assistance_title" msgid="1058913033421048284">"Tidsrelaterede styringselementer"</string>
+    <string name="accessibility_tap_assistance_title" msgid="1058913033421048284">"Timingindstillinger"</string>
     <string name="accessibility_tap_assistance_subtext" msgid="1805279944665087799">"Forsinkelse for Tryk og hold, tid til at foretage handling"</string>
     <string name="accessibility_system_controls_title" msgid="6403287349518987624">"Systemstyring"</string>
     <string name="accessibility_system_controls_subtext" msgid="2722046038429586174">"Navigationstilstand, enhåndstilstand, skærmrotation"</string>
@@ -2558,7 +2558,7 @@
     <string name="accessibility_screen_magnification_joystick_summary" msgid="4640300148573982720">"Aktivér luppen, og flyt den ved hjælp af et joystick på skærmen. Tryk på luppen, hold fingeren nede, og træk i joysticket for at flytte luppen. Tryk på selve joysticket for at trække i det."</string>
     <string name="accessibility_screen_magnification_about_title" msgid="8857919020223505415">"Om forstørrelse"</string>
     <string name="accessibility_screen_magnification_footer_learn_more_content_description" msgid="924848332575978463">"Få flere oplysninger om forstørrelse"</string>
-    <string name="accessibility_magnification_mode_title" msgid="8446475127807168063">"Type af forstørrelse"</string>
+    <string name="accessibility_magnification_mode_title" msgid="8446475127807168063">"Forstørrelsestype"</string>
     <string name="accessibility_screen_magnification_show_panel_button_title" msgid="8724717629938555111">"Vis svævende indstillingspanel"</string>
     <string name="accessibility_screen_magnification_show_panel_button_summary" msgid="5382371868338048031">"Vis panelet oven på det indhold, du forstørrer"</string>
     <string name="accessibility_screen_magnification_show_panel_button_unavailable_summary" msgid="5111030323090856888">"Utilgængelig, når kun en del af skærmen forstørres"</string>
@@ -2627,7 +2627,7 @@
     <string name="accessibility_tutorial_dialog_button" msgid="2031773187678948436">"OK"</string>
     <string name="accessibility_tutorial_dialog_link_button" msgid="13364319079385020">"Tilpas knap"</string>
     <string name="accessibility_tutorial_dialog_configure_software_shortcut_type" msgid="8041105223988170653">"Flere valgmuligheder"</string>
-    <string name="accessibility_shortcut_title" msgid="8125867833704517463">"Genvej for <xliff:g id="SERVICE">%1$s</xliff:g>"</string>
+    <string name="accessibility_shortcut_title" msgid="8125867833704517463">"Genvej til <xliff:g id="SERVICE">%1$s</xliff:g>"</string>
     <string name="accessibility_shortcut_edit_summary_software" msgid="48978719406821294">"knap til hjælpefunktioner"</string>
     <string name="accessibility_shortcut_edit_summary_software_gesture" msgid="7346399253904683940">"bevægelse for hjælpefunktioner"</string>
     <string name="accessibility_shortcut_edit_dialog_title_software_gesture" msgid="8078659880723370597">"Stryg op med to fingre"</string>
@@ -2731,7 +2731,7 @@
     <string name="accessibility_setting_item_control_timeout_title" msgid="440329006568158530">"Handlingstid"</string>
     <string name="accessibility_control_timeout_about_title" msgid="4623566336931917463">"Om Handlingstid"</string>
     <string name="accessibility_control_timeout_footer_learn_more_content_description" msgid="7670936958864741134">"Få flere oplysninger om Handlingstid"</string>
-    <string name="accessibility_control_timeout_preference_summary" msgid="4037051091059316310">"Denne tidsbaserede præference understøttes ikke af alle apps"</string>
+    <string name="accessibility_control_timeout_preference_summary" msgid="4037051091059316310">"Denne timingpræference understøttes ikke af alle apps"</string>
     <string name="accessibility_control_timeout_preference_intro_text" msgid="1398116710556762245">"Vælg, hvor længe der skal vises midlertidige meddelelser, som beder dig om at foretage en handling"</string>
     <string name="accessibility_long_press_timeout_preference_title" msgid="5237764682976688855">"Forsinkelse for Tryk og hold"</string>
     <string name="accessibility_long_press_timeout_option_short" msgid="8850261347613740070">"Kort"</string>
@@ -4038,7 +4038,7 @@
     <string name="zen_mode_settings_schedules_summary" msgid="2047688589286811617">"{count,plural, =0{Ingen}=1{1 tidsplan er angivet}one{# tidsplan er angivet}other{# tidsplaner er angivet}}"</string>
     <string name="zen_mode_settings_title" msgid="682676757791334259">"Forstyr ikke"</string>
     <string name="zen_modes_list_title" msgid="4796033710444068729">"Tilstande"</string>
-    <string name="zen_modes_list_intro" msgid="1879511587535247228">"Begræns distraktioner, og hold opmærksomheden på det vigtigste med tilstande for søvn, arbejde, kørsel osv."</string>
+    <string name="zen_modes_list_intro" msgid="1879511587535247228">"Begræns distraktioner, og hold opmærksomheden på det vigtigste med tilstande til søvn, arbejde, kørsel og alt derimellem"</string>
     <string name="zen_modes_add_mode" msgid="5926457160307593664">"Opret din egen tilstand"</string>
     <string name="zen_mode_settings_summary" msgid="6040862775514495191">"Få kun notifikationer fra vigtige personer og apps"</string>
     <string name="zen_mode_select_schedule" msgid="663163931596092952">"Angiv en tidsplan"</string>
@@ -4154,7 +4154,7 @@
     <string name="asst_importance_reset_summary" msgid="684794589254282667">"Nulstil brugerangivne indstillinger for vigtighed, og tillad, at notifikationsassistenten prioriterer."</string>
     <string name="asst_capabilities_actions_replies_title" msgid="4392470465646394289">"Foreslåede handlinger og svar"</string>
     <string name="asst_capabilities_actions_replies_summary" msgid="416234323365645871">"Vis automatisk foreslåede handlinger og svar"</string>
-    <string name="notification_history_summary" msgid="5434741516307706892">"Vis seneste notifikationer og notifikationer, der er udsat"</string>
+    <string name="notification_history_summary" msgid="5434741516307706892">"Vis de seneste notifikationer og notifikationer, der er udsat"</string>
     <string name="notification_history" msgid="8663811361243456201">"Notifikationshistorik"</string>
     <string name="notification_history_toggle" msgid="9093762294928569030">"Brug notifikationshistorik"</string>
     <string name="notification_history_off_title_extended" msgid="853807652537281601">"Notifikationshistorikken er deaktiveret"</string>
@@ -4182,8 +4182,8 @@
     <string name="status_bar_notification_icons_show_none" msgid="9208562166597915836">"Ingen"</string>
     <string name="status_bar_notification_icons_show_all_summary" msgid="7657814667987597765">"Vis alle notifikationsikoner"</string>
     <string name="status_bar_notification_icons_hide_silent_summary" msgid="8458442813922883870">"Vis kun prioriterede notifikationer"</string>
-    <string name="status_bar_notification_icons_show_none_summary" msgid="7361303283275468051">"Vis ingen notifikationsikoner"</string>
-    <string name="notification_icons_category" msgid="8289751970713488602">"Meddelelsesikoner"</string>
+    <string name="status_bar_notification_icons_show_none_summary" msgid="7361303283275468051">"Vis ikke notifikationsikoner"</string>
+    <string name="notification_icons_category" msgid="8289751970713488602">"Notifikationsikoner"</string>
     <string name="system_icons_category" msgid="6383912646003882949">"Systemikoner"</string>
     <string name="battery_percentage_summary_status_bar" msgid="3626401752228924701">"Vis batteriniveau"</string>
     <string name="mute_icon_title_status_bar" msgid="3473214880947118067">"Slå lyden fra"</string>
@@ -4316,7 +4316,7 @@
     <string name="notification_conversation_summary_low" msgid="6352818857388412326">"Ingen lyd eller vibration, og den vises længere nede i samtalesektionen"</string>
     <string name="notification_channel_summary_default" msgid="1168420867670390611">"Kan ringe eller vibrere baseret på enhedens indstillinger"</string>
     <string name="notification_switch_label" msgid="8029371325967501557">"Alle notifikationer fra \"<xliff:g id="APP_NAME">%1$s</xliff:g>\""</string>
-    <string name="notification_app_switch_label" msgid="4422902423925084193">"Alle notifikationer for <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
+    <string name="notification_app_switch_label" msgid="4422902423925084193">"Alle notifikationer fra <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
     <string name="notifications_sent_daily" msgid="10274479224185437">"{count,plural, =1{Ca. # notifikation om dagen}one{Ca. # notifikation om dagen}other{Ca. # notifikationer om dagen}}"</string>
     <string name="notifications_sent_weekly" msgid="7895656213187555346">"{count,plural, =1{Ca. # notifikation om ugen}one{Ca. # notifikation om ugen}other{Ca. # notifikationer om ugen}}"</string>
     <string name="notifications_sent_never" msgid="9081278709126812062">"Aldrig"</string>
@@ -4367,7 +4367,7 @@
     <string name="notification_app_level_bundle_title" msgid="2154075763770894707">"Notifikations­organisering"</string>
     <string name="notification_app_level_bundle_subtext" msgid="8652218688050450291">"Gruppér og ignorer notifikationer med lavere prioritet"</string>
     <string name="notification_bundle_manage_excluded_apps_title" msgid="6825808714530730009">"Administrer apps til notifikationsorganisering"</string>
-    <string name="notification_bundle_expansion_category_title" msgid="3539828718885113409">"Udvid pakker"</string>
+    <string name="notification_bundle_expansion_category_title" msgid="3539828718885113409">"Udvidelse af grupper"</string>
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"Automatisk"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"Udvid altid"</string>
     <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"Udvid aldrig"</string>
@@ -4752,7 +4752,7 @@
     <string name="permissions_usage_summary" msgid="6784310472062516454">"Vis, hvilke apps der har brugt tilladelser for nylig"</string>
     <string name="unused_apps" msgid="4566272194756830656">"Apps, du ikke bruger"</string>
     <string name="unused_apps_summary" msgid="4236371818881973021">"{count,plural, =1{# ubrugt app}one{# ubrugt app}other{# ubrugte apps}}"</string>
-    <string name="unused_apps_category" msgid="8954930958175500851">"Ubrugte appindstillinger"</string>
+    <string name="unused_apps_category" msgid="8954930958175500851">"Hvis du ikke bruger appen"</string>
     <string name="unused_apps_switch" msgid="7595419855882245772">"Sæt appaktivitet på pause ved inaktivitet"</string>
     <string name="unused_apps_switch_summary" msgid="2171098908014596802">"Fjern tilladelser, slet midlertidige filer, og stop notifikationer"</string>
     <string name="unused_apps_switch_v2" msgid="7464060328451454469">"Administrer appen, hvis den ikke bruges"</string>
@@ -6307,10 +6307,10 @@
     <string name="sim_category_converted_sim" msgid="8575548015816988908">"Konverteret til eSIM-kort. Fjern, og kassér."</string>
     <string name="sync_across_devices_title" msgid="3447757705383089345">"Synkroniser med andre enheder"</string>
     <string name="device_diagnostics_title" msgid="2914523189695727897">"Enhedsdiagnostik"</string>
-    <string name="audio_sharing_title" msgid="4144157137502923821">"Deling af lyd"</string>
+    <string name="audio_sharing_title" msgid="4144157137502923821">"Lyddeling"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"Del lyd"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"Opkald og alarmer"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"Lad andre lytte til dine medier sammen med dig. Lyttere skal have deres egne høretelefoner, der understøtter LE-lyd."</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"Lad andre lytte med, når du afspiller lyd. Lyttere skal have deres egne høretelefoner med LE-lyd."</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"Aktive medieenheder"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"Opkaldslyd"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"Afspil kun på <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>

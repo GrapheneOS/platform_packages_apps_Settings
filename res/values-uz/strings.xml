@@ -2723,7 +2723,7 @@
     <string name="accessibility_toggle_primary_balance_title" msgid="7332275200153366714">"Audio muvozanati"</string>
     <string name="accessibility_toggle_primary_balance_left_label" msgid="6415750010517682014">"Chap"</string>
     <string name="accessibility_toggle_primary_balance_right_label" msgid="2987443495390104935">"Oʻng"</string>
-    <string name="accessibility_timeout_default" msgid="1033702739376842824">"Asosiy"</string>
+    <string name="accessibility_timeout_default" msgid="1033702739376842824">"Standart"</string>
     <string name="accessibility_timeout_10secs" msgid="5072577454521239794">"10 soniya"</string>
     <string name="accessibility_timeout_30secs" msgid="7814673496724760684">"30 soniya"</string>
     <string name="accessibility_timeout_1min" msgid="4804644263166961262">"1 daqiqa"</string>
@@ -5570,7 +5570,7 @@
     <string name="graphics_driver_footer_text" msgid="5123754522284046790">"Bir nechta grafik drayveri borligi uchun qurilmada oʻrnatilgan ilovalar uchun yangilangan grafik draverdan foydalanishingiz mumkin."</string>
     <string name="graphics_driver_all_apps_preference_title" msgid="1343065382898127360">"Barcha ilovalar uchun yoqish"</string>
     <string name="graphics_driver_app_preference_title" msgid="3133255818657706857">"Grafik drayverni tanlang"</string>
-    <string name="graphics_driver_app_preference_default" msgid="764432460281859855">"Asosiy"</string>
+    <string name="graphics_driver_app_preference_default" msgid="764432460281859855">"Standart"</string>
     <string name="graphics_driver_app_preference_production_driver" msgid="1515874802568434915">"Game Driver"</string>
     <string name="graphics_driver_app_preference_prerelease_driver" msgid="7355929161805829480">"Ishlab chiquvchilar uchun drayver versiyasi"</string>
     <string name="graphics_driver_app_preference_system" msgid="3754748149113184126">"Tizim grafik drayveri"</string>
@@ -6310,7 +6310,7 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"Audio ulashuvi"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"Audioni ulashish"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"Chaqiruvlar va signallar"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"Media fayllarni yaqinlar bilan birga tinglang. Har bir tinglovchida LE Audio xususiyatli quloqliklar boʻlishi kerak."</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"Audioni yaqinlar bilan birga tinglang. Har bir tinglovchida LE Audio xususiyatli quloqliklar boʻlishi kerak."</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"Faol media qurilmalar"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"Audio chaqiruvlar"</string>
     <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"Faqat bu qurilmada ijro etish: <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>

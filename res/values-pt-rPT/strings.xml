@@ -66,7 +66,7 @@
     <string name="bluetooth_rename_device" msgid="4219655243836021443">"Mude o nome do dispositivo"</string>
     <string name="bluetooth_rename_button" msgid="9162500408570289545">"Mudar o nome"</string>
     <string name="bluetooth_disconnect_title" msgid="4581951246357823044">"Quer desl. o dispositivo?"</string>
-    <string name="bluetooth_pairing_pref_title" msgid="3497193027590444598">"Sincronizar novo dispositivo"</string>
+    <string name="bluetooth_pairing_pref_title" msgid="3497193027590444598">"Sincronize um novo dispositivo"</string>
     <string name="bluetooth_pairing_no_device_button_message" msgid="6429917002249666051">"Não encontra o seu dispositivo?"</string>
     <string name="keywords_add_bt_device" msgid="4533191164203174011">"Bluetooth"</string>
     <string name="bluetooth_screen_auto_on_title" msgid="2203993262483477532">"Ativar automaticamente amanhã"</string>
@@ -160,7 +160,7 @@
     <string name="bluetooth_off_footer" msgid="76578735660216295">"Ative o Bluetooth para ligar a outros dispositivos."</string>
     <string name="bluetooth_previously_connected_devices_off" msgid="6157044452496723671">"Ative o Bluetooth para ver todos os dispositivos guardados"</string>
     <string name="bluetooth_paired_device_title" msgid="3240639218362342026">"Os seus dispositivos"</string>
-    <string name="bluetooth_pairing_page_title" msgid="3403981358823707692">"Sincronizar novo dispositivo"</string>
+    <string name="bluetooth_pairing_page_title" msgid="3403981358823707692">"Sincronize um novo dispositivo"</string>
     <string name="bluetooth_disable_a2dp_hw_offload" msgid="5942913792817797541">"Desativar descarga de hardware de Bluetooth A2DP"</string>
     <string name="bluetooth_disable_le_audio_hw_offload" msgid="4656853795514691257">"Desativar descarga de hardware do Bluetooth LE audio"</string>
     <string name="bluetooth_disable_hw_offload_dialog_title" msgid="6001142380445276918">"Reiniciar dispositivo?"</string>
@@ -221,7 +221,7 @@
     <string name="language_picker_category_title" msgid="1792199453060454565">"Ordem dos idiomas preferidos"</string>
     <string name="desc_current_default_language" msgid="1901157141663662859">"Idioma do sistema"</string>
     <string name="locale_remove_menu" msgid="3521546263421387474">"Remover"</string>
-    <string name="add_a_language" msgid="2126220398077503271">"Adicionar um idioma"</string>
+    <string name="add_a_language" msgid="2126220398077503271">"Adicionar idioma"</string>
     <string name="app_locale_preference_title" msgid="5513627099300360232">"Idioma"</string>
     <string name="locale_picker_category_title" msgid="296835514014453679">"Idiomas preferidos"</string>
     <string name="app_locales_picker_menu_title" msgid="7617427959223831373">"Idiomas de apps"</string>
@@ -390,7 +390,7 @@
     <string name="keywords_time_feedback_category" msgid="4553921538559830393">"feedback, erro, hora, zona, fuso horário"</string>
     <string name="time_feedback_title" msgid="7720948068042783614">"Enviar feedback sobre a hora"</string>
     <string name="keywords_time_feedback" msgid="929965356597294030">"feedback, erro, hora, zona, fuso horário"</string>
-    <string name="lock_after_timeout" msgid="8682769000437403444">"Bloquear após limite do tempo de ecrã"</string>
+    <string name="lock_after_timeout" msgid="8682769000437403444">"Bloquear após limite de tempo do ecrã"</string>
     <string name="lock_after_timeout_summary" msgid="4869265514658147304">"<xliff:g id="TIMEOUT_STRING">%1$s</xliff:g> após a expiração do limite de tempo"</string>
     <string name="lock_immediately_summary_with_exception" msgid="40819611828339044">"Imediatamente após a expiração do limite de tempo, exceto quando mantido desbloqueado por <xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g>"</string>
     <string name="lock_after_timeout_summary_with_exception" msgid="3441806647509073124">"<xliff:g id="TIMEOUT_STRING">%1$s</xliff:g> após a expiração do limite de tempo, exceto quando mantido desbloqueado por <xliff:g id="TRUST_AGENT_NAME">%2$s</xliff:g>"</string>
@@ -419,8 +419,8 @@
     <string name="safety_center_summary" msgid="3554867379951053869">"Segurança das apps, bloqueio do dispositivo, autorizações"</string>
     <string name="security_settings_face_preference_summary" msgid="6675126437396914838">"Rosto adicionado"</string>
     <string name="security_settings_face_preference_summary_none" msgid="523320857738436024">"Configuração necessária"</string>
-    <string name="security_settings_face_preference_summary_none_new" msgid="1963253146734002815">"Adicione um rosto"</string>
-    <string name="security_settings_face_preference_title_new" msgid="7680231874730796331">"Rosto"</string>
+    <string name="security_settings_face_preference_summary_none_new" msgid="1963253146734002815">"Adicione uma cara"</string>
+    <string name="security_settings_face_preference_title_new" msgid="7680231874730796331">"Cara"</string>
     <string name="security_settings_face_profile_preference_title_new" msgid="685550153608106166">"Rosto para o trabalho"</string>
     <string name="private_space_face_unlock_title_new" msgid="2079622608951402509">"Rosto para o espaço privado"</string>
     <string name="security_settings_face_enroll_education_title_unlock_disabled" msgid="8810954233979716906">"Utilize o rosto para autenticação"</string>
@@ -456,15 +456,15 @@
     <string name="security_settings_face_enroll_done" msgid="3048687969498187442">"Concluído"</string>
     <string name="security_settings_face_enroll_must_re_enroll_subtitle" msgid="3584740139535177961">"Melhore a segurança e o desempenho."</string>
     <string name="security_settings_face_description" msgid="4978624729863151372"></string>
-    <string name="security_settings_face_settings_face_category" msgid="60058016983772899">"Rosto"</string>
-    <string name="security_settings_face_settings_use_face_to_category" msgid="3349153603335284583">"Use o rosto para:"</string>
+    <string name="security_settings_face_settings_face_category" msgid="60058016983772899">"Cara"</string>
+    <string name="security_settings_face_settings_use_face_to_category" msgid="3349153603335284583">"Use a cara para:"</string>
     <string name="security_settings_face_settings_require_attention" msgid="4395309855914391104">"Exigir olhos abertos"</string>
     <string name="security_settings_face_settings_gaze" msgid="7539766717836085281"></string>
     <string name="security_settings_face_settings_gaze_details" msgid="1234235596091247119"></string>
     <string name="security_settings_face_settings_require_confirmation" msgid="6603039421004198334">"Pedir sempre confirmação"</string>
     <string name="security_settings_face_settings_remove_face_model" msgid="812920481303980846">"Eliminar modelo de rosto"</string>
     <string name="security_settings_face_settings_remove_dialog_title" msgid="2899669764446232715">"Eliminar o modelo de rosto?"</string>
-    <string name="security_settings_face_add" msgid="3118249538477856897">"Adicione um rosto"</string>
+    <string name="security_settings_face_add" msgid="3118249538477856897">"Adicione uma cara"</string>
     <string name="security_settings_fingerprint" msgid="6387775386189204201">"Impressão digital"</string>
     <string name="security_settings_fingerprint_title" msgid="7564944192711394896">"Impressões digitais"</string>
     <string name="security_settings_category_use_fingerprint" msgid="4273932435979772330">"Use a impressão digital para"</string>
@@ -486,7 +486,7 @@
     <string name="security_settings_fingerprint_enroll_introduction_footer_title_2" msgid="5663733424583416266">"Tenha em atenção"</string>
     <string name="security_settings_fingerprint_enroll_introduction_cancel" msgid="6086532316718920562">"Cancelar"</string>
     <string name="security_settings_fingerprint_enroll_introduction_no_thanks" msgid="6104718999323591180">"Não"</string>
-    <string name="security_settings_fingerprint_enroll_introduction_agree" msgid="4068276083536421828">"Aceitar"</string>
+    <string name="security_settings_fingerprint_enroll_introduction_agree" msgid="4068276083536421828">"Aceito"</string>
     <string name="security_settings_fingerprint_rename_description" msgid="6301505700382531086">"Toque duas vezes para mudar o nome"</string>
     <string name="security_settings_fingerprint_recognition_description" msgid="1805171116182647136">"Impressão digital <xliff:g id="FP_NAME">%1$s</xliff:g> reconhecida"</string>
     <string name="setup_fingerprint_enroll_skip_title" msgid="2473807887676247264">"Ignorar impressão digital?"</string>
@@ -504,17 +504,17 @@
     <string name="security_settings_activeunlock_preference_title" msgid="4257580421087062228">"Desbloqueio com o relógio"</string>
     <string name="security_settings_activeunlock" msgid="8922823742770802651">"Relógio"</string>
     <string name="biometric_settings_use_fingerprint_or_watch_for" msgid="1160830065613858095">"Use a impressão digital ou o relógio para"</string>
-    <string name="biometric_settings_use_face_or_watch_for" msgid="1507077107150278532">"Use o rosto ou o relógio para"</string>
-    <string name="biometric_settings_use_face_fingerprint_or_watch_for" msgid="7495835723072020641">"Use o rosto, a impressão digital ou o relógio para:"</string>
+    <string name="biometric_settings_use_face_or_watch_for" msgid="1507077107150278532">"Use a cara ou o relógio para"</string>
+    <string name="biometric_settings_use_face_fingerprint_or_watch_for" msgid="7495835723072020641">"Use a cara, a impressão digital ou o relógio para:"</string>
     <string name="biometric_settings_use_watch_for" msgid="5454545622244040110">"Use o relógio para"</string>
-    <string name="biometric_settings_use_face_or_watch_preference_summary" msgid="4969685200340861744">"Usar o rosto ou o relógio"</string>
+    <string name="biometric_settings_use_face_or_watch_preference_summary" msgid="4969685200340861744">"Usar a cara ou o relógio"</string>
     <string name="biometric_settings_use_fingerprint_or_watch_preference_summary" msgid="2425628094194828407">"Usar a impressão digital ou o relógio"</string>
-    <string name="biometric_settings_use_face_fingerprint_or_watch_preference_summary" msgid="188805113048792007">"Usar o rosto, a impressão digital ou o relógio"</string>
+    <string name="biometric_settings_use_face_fingerprint_or_watch_preference_summary" msgid="188805113048792007">"Usar a cara, a impressão digital ou o relógio"</string>
     <string name="biometric_settings_use_watch_preference_summary" msgid="2311453276747908475">"Usar o relógio"</string>
-    <string name="security_settings_activeunlock_require_face_fingerprint_setup_message" msgid="1669326067732567911">"Pode desbloquear com o relógio quando o seu rosto ou impressão digital não forem reconhecidos"</string>
+    <string name="security_settings_activeunlock_require_face_fingerprint_setup_message" msgid="1669326067732567911">"Pode desbloquear com o relógio quando a sua cara ou impressão digital não forem reconhecidos"</string>
     <string name="security_settings_activeunlock_require_fingerprint_setup_title" msgid="6703703635881050623">"Configure primeiro o Desbloqueio por impressão digital"</string>
     <string name="security_settings_activeunlock_require_fingerprint_setup_message" msgid="4966813766409918392">"Pode desbloquear com o relógio quando a sua impressão digital não for reconhecida"</string>
-    <string name="security_settings_activeunlock_require_face_setup_message" msgid="8904070645721933399">"Pode desbloquear com o relógio quando o seu rosto não for reconhecido"</string>
+    <string name="security_settings_activeunlock_require_face_setup_message" msgid="8904070645721933399">"Pode desbloquear com o relógio quando a sua cara não for reconhecido"</string>
     <string name="security_settings_activeunlock_biometric_setup" msgid="8876454457817955475">"Configurar"</string>
     <string name="security_settings_fingerprint_single_watch_preference_summary" msgid="6464470096384164369">"Impressão digital e <xliff:g id="WATCH">%s</xliff:g> adicionados"</string>
     <string name="security_settings_fingerprint_multiple_watch_preference_summary" msgid="2259261786932097004">"Impressões digitais e <xliff:g id="WATCH">%s</xliff:g> adicionados"</string>
@@ -528,7 +528,7 @@
     <string name="identity_check_lockout_error_two_factor_auth_description_1" msgid="8369894114882274736">"Os dados biométricos falharam demasiadas vezes. Tente novamente."</string>
     <string name="identity_check_lockout_error_description_2" msgid="5512321457771307067">"Pode gerir a verificação de identidade nas definições de proteção contra roubo. Aceda às Definições"</string>
     <string name="identity_check_general_error_title" msgid="5073929400896102674">"Os dados biométricos são necessários para continuar"</string>
-    <string name="identity_check_general_error_description_1" msgid="5260846996256699095">"A verificação de identidade está ativada e requer dados biométricos, mas o sensor de rosto ou de impressões digitais não está disponível\n"<ul><li>"Verifique se a câmara está ativada e tente novamente"</li>\n<li>"Pode desativar a verificação de identidade através da sua Conta Google"</li></ul></string>
+    <string name="identity_check_general_error_description_1" msgid="5260846996256699095">"A verificação de identidade está ativada e requer dados biométricos, mas o sensor de cara ou de impressões digitais não está disponível\n"<ul><li>"Verifique se a câmara está ativada e tente novamente"</li>\n<li>"Pode desativar a verificação de identidade através da sua Conta Google"</li></ul></string>
     <string name="identity_check_biometric_error_cancel" msgid="3353689146211669291">"Cancelar"</string>
     <string name="identity_check_biometric_error_ok" msgid="4535306787363107304">"OK"</string>
     <string name="go_to_identity_check" msgid="5215846637575231800">"Aceder à verificação de identidade"</string>
@@ -557,11 +557,11 @@
     <string name="security_settings_biometric_preference_summary_none_enrolled" msgid="213377753727694575">"Configuração necessária"</string>
     <string name="security_settings_biometric_preference_summary_both_fp_multiple" msgid="4821859306609955966">"Rosto e impressões digitais adicionados"</string>
     <string name="security_settings_biometric_preference_summary_both_fp_single" msgid="684409535278676426">"Rosto e impressão digital adicionados"</string>
-    <string name="biometric_settings_category_use_face_fingerprint" msgid="4377659744376863913">"Use o rosto ou a impressão digital para:"</string>
+    <string name="biometric_settings_category_use_face_fingerprint" msgid="4377659744376863913">"Use a cara ou a impressão digital para:"</string>
     <string name="biometric_settings_use_biometric_for_apps" msgid="6201168728906364189">"Validar a sua identidade nas apps"</string>
-    <string name="biometric_settings_use_face_preference_summary" msgid="1821648836899408477">"Usar o rosto"</string>
+    <string name="biometric_settings_use_face_preference_summary" msgid="1821648836899408477">"Usar a cara"</string>
     <string name="biometric_settings_use_fingerprint_preference_summary" msgid="6077762097826050165">"Usar a impressão digital"</string>
-    <string name="biometric_settings_use_face_or_fingerprint_preference_summary" msgid="3029102492674234728">"Usar o rosto ou a impressão digital"</string>
+    <string name="biometric_settings_use_face_or_fingerprint_preference_summary" msgid="3029102492674234728">"Usar a cara ou a impressão digital"</string>
     <string name="biometric_settings_hand_back_to_guardian_ok" msgid="1763788801883247426">"OK"</string>
     <string name="biometric_settings_add_fingerprint_in_split_mode_title" msgid="9194670722730454903">"Não é possível configurar a impressão digital"</string>
     <string name="biometric_settings_add_fingerprint_in_split_mode_message" msgid="6960548382076629454">"Configure o Desbloqueio por impressão digital"</string>
@@ -623,17 +623,17 @@
     <string name="setup_fingerprint_enroll_enrolling_skip_title" msgid="352947044008973812">"Ignorar configur. de impressão digital?"</string>
     <string name="lock_screen_skip_setup_title" msgid="6979006375138175111">"Ignorar configuração para <xliff:g id="OPTIONS">%s</xliff:g>?"</string>
     <string name="lock_screen_pin_skip_title" msgid="6853866579893458111">"Quer ignorar a configuração do PIN?"</string>
-    <string name="lock_screen_pin_skip_face_title" msgid="8810770395309512358">"Ignorar configuração de PIN e rosto?"</string>
+    <string name="lock_screen_pin_skip_face_title" msgid="8810770395309512358">"Ignorar configuração de PIN e cara?"</string>
     <string name="lock_screen_pin_skip_fingerprint_title" msgid="371214283158750976">"Ignorar configuração de PIN e impressão digital?"</string>
-    <string name="lock_screen_pin_skip_biometrics_title" msgid="1082066572914073311">"Ignorar configuração de PIN, rosto e impressão digital?"</string>
+    <string name="lock_screen_pin_skip_biometrics_title" msgid="1082066572914073311">"Ignorar configuração de PIN, cara e impressão digital?"</string>
     <string name="lock_screen_password_skip_title" msgid="8891463713793185768">"Quer ignorar configuração da palavra-passe?"</string>
-    <string name="lock_screen_password_skip_face_title" msgid="8166210519462164998">"Ignorar configuração de palavra-passe e rosto?"</string>
+    <string name="lock_screen_password_skip_face_title" msgid="8166210519462164998">"Ignorar configuração de palavra-passe e cara?"</string>
     <string name="lock_screen_password_skip_fingerprint_title" msgid="2506392546016772170">"Ignorar configuração de palavra-passe e impressão digital?"</string>
     <string name="lock_screen_password_skip_biometrics_title" msgid="900281322095862009">"Não configurar pal.-passe, face e imp. digital?"</string>
     <string name="lock_screen_pattern_skip_title" msgid="7214938393640060932">"Quer ignorar a configuração do padrão?"</string>
-    <string name="lock_screen_pattern_skip_face_title" msgid="145100333454316334">"Ignorar configuração de padrão e rosto?"</string>
+    <string name="lock_screen_pattern_skip_face_title" msgid="145100333454316334">"Ignorar configuração de padrão e cara?"</string>
     <string name="lock_screen_pattern_skip_fingerprint_title" msgid="2513110208722100495">"Ignorar configuração de padrão e impressão digital?"</string>
-    <string name="lock_screen_pattern_skip_biometrics_title" msgid="2434258106825380187">"Ignorar configuração de padrão, rosto e impressão digital?"</string>
+    <string name="lock_screen_pattern_skip_biometrics_title" msgid="2434258106825380187">"Ignorar configuração de padrão, cara e impressão digital?"</string>
     <string name="resume_animation" msgid="5259729861893297887">"Retomar animação"</string>
     <string name="pause_animation" msgid="2209064682137909056">"Pausar animação"</string>
     <string name="security_settings_fingerprint_enroll_setup_screen_lock" msgid="3538784524778508018">"Configurar o bloqueio de ecrã"</string>
@@ -683,8 +683,8 @@
     <string name="private_space_fingerprint_enroll_introduction_title" msgid="5187730641333680942">"Configure o Desbloqueio por impressão digital para o espaço privado"</string>
     <string name="private_space_fingerprint_enroll_introduction_message" msgid="9092068873421435300">"Use a impressão digital para desbloquear o espaço privado ou validar a sua identidade, como quando inicia sessão em apps ou aprova uma compra."</string>
     <string name="private_space_fingerprint_enroll_finish_message" msgid="4754797926493316965">"Use a sua impressão digital para desbloquear o seu espaço privado ou aprovar compras"</string>
-    <string name="private_space_face_enroll_introduction_message" msgid="250239418499081821">"Use o seu rosto para desbloquear o espaço privado ou validar a sua identidade, como quando inicia sessão em apps ou aprova uma compra"</string>
-    <string name="private_space_face_enroll_introduction_info_less_secure" msgid="8460719783943533172">"A utilização do seu rosto para desbloquear o espaço privado pode ser menos segura do que um padrão, um PIN ou uma palavra-passe forte"</string>
+    <string name="private_space_face_enroll_introduction_message" msgid="250239418499081821">"Use a sua cara para desbloquear o espaço privado ou validar a sua identidade, como quando inicia sessão em apps ou aprova uma compra"</string>
+    <string name="private_space_face_enroll_introduction_info_less_secure" msgid="8460719783943533172">"A utilização da sua cara para desbloquear o espaço privado pode ser menos segura do que um padrão, um PIN ou uma palavra-passe forte"</string>
     <string name="private_space_face_settings_require_attention_details" msgid="2799569069549999689">"Para desbloquear o espaço privado, os olhos têm de estar abertos. Para ter os melhores resultados, tire os óculos de sol."</string>
     <string name="private_space_screen_lock_summary" msgid="394837965365561070">"O mesmo que o bloqueio de ecrã do dispositivo"</string>
     <string name="private_space_new_lock_title" msgid="9056139964133004094">"Escolher um novo bloqueio para o espaço privado?"</string>
@@ -835,7 +835,7 @@
     <string name="face_unlock_set_unlock_pattern" msgid="4206669838203096608">"Padrão • Rosto"</string>
     <string name="face_unlock_set_unlock_pin" msgid="9034912683791069602">"PIN • Rosto"</string>
     <string name="face_unlock_set_unlock_password" msgid="5874950853246424756">"Palavra-passe • Rosto"</string>
-    <string name="biometrics_unlock_skip_biometrics" msgid="7399882488272450182">"Continuar sem impressão digital ou rosto"</string>
+    <string name="biometrics_unlock_skip_biometrics" msgid="7399882488272450182">"Continuar sem impressão digital ou cara"</string>
     <string name="unlock_set_unlock_mode_off" msgid="4632139864722236359">"Nenhum"</string>
     <string name="unlock_set_unlock_mode_off_new" msgid="865396805830816266">"Adicione um PIN/padrão/palavra-passe/deslize"</string>
     <string name="unlock_set_unlock_mode_off_new_without_pattern" msgid="1848366515765800557">"Adicione PIN, palavra-passe ou deslize rápido"</string>
@@ -852,7 +852,7 @@
     <string name="unlock_disable_frp_warning_content_unknown" msgid="8903568674104115231">"As funcionalidades de proteção do dispositivo não funcionam sem o bloqueio de ecrã."</string>
     <string name="unlock_disable_frp_warning_content_unknown_face" msgid="4559917661432267841">"As funcionalidades de proteção do dispositivo não funcionam sem o bloqueio de ecrã.<xliff:g id="EMPTY_LINE">
 
-</xliff:g>O seu modelo de rosto também será eliminado de forma permanente e segura. Não poderá utilizar o seu rosto para autenticação em apps."</string>
+</xliff:g>O seu modelo de cara também será eliminado de forma permanente e segura. Não poderá utilizar a sua cara para autenticação em apps."</string>
     <string name="unlock_disable_frp_warning_content_authbound_keys" msgid="6397327696248819663">"O bloqueio de ecrã vai ser removido.<xliff:g id="EMPTY_LINE_0">
 
 </xliff:g>O pagamento sem contacto não vai estar disponível.<xliff:g id="EMPTY_LINE_1">
@@ -1022,7 +1022,7 @@
     <string name="external_display_navbar_mode_auto_summary" msgid="7528125189821901167">"Mostrar com base nas definições de navegação do trackpad e do ecrã integrado"</string>
     <string name="external_display_pause_topology_hint" msgid="1128908588539457600">"Pausar animação cíclica do texto da instrução"</string>
     <string name="external_display_topology_hint" msgid="885396727047321347">"Toque sem soltar e arraste para reorganizar os ecrãs"</string>
-    <string name="external_display_tap_to_show_arrows" msgid="1480025395601660444">"Selecionar para mostrar as setas de navegação"</string>
+    <string name="external_display_tap_to_show_arrows" msgid="1480025395601660444">"Selecione para mostrar as setas de navegação"</string>
     <string name="external_display_tap_arrows_to_rearrange" msgid="3517265712470380313">"Selecione as setas para reorganizar os ecrãs"</string>
     <string name="external_display_mirroring_title" msgid="2688288527687724603">"Espelhar ecrã integrado"</string>
     <string name="external_display_resolution_change_dialog_title" msgid="8834095214420638411">"Usar as novas definições?"</string>
@@ -1555,7 +1555,7 @@
     <string name="sim_protection_settings_title" msgid="4179808915618064531">"Proteção do SIM"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"Bloqueio do SIM"</string>
     <string name="sim_protection_title" msgid="5847083181754796539">"Proteção do SIM"</string>
-    <string name="sim_protection_page_header" msgid="8131451583870627303">"Pode proteger o seu SIM exigindo um PIN para o desbloquear quando este for removido deste dispositivo"</string>
+    <string name="sim_protection_page_header" msgid="8131451583870627303">"Pode proteger o seu SIM, pedindo um PIN para o desbloquear quando for removido deste dispositivo"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"Não é possível remover o eSIM deste dispositivo"</string>
     <string name="sim_protection_page_footer" msgid="5525323469714592526">"Quando protege o cartão SIM com um PIN, este é bloqueado quando reinicia, uma reposição de fábrica ou remove o SIM. Por predefinição, o dispositivo desbloqueia automaticamente o SIM quando desbloqueia o dispositivo.\n\nTambém pode optar por desbloquear manualmente o cartão SIM introduzindo um PIN. A proteção manual também está disponível para eSIMs.\n\nAs chamadas de emergência estão disponíveis mesmo que o SIM esteja bloqueado."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"Bloquear SIM"</string>
@@ -1644,7 +1644,7 @@
     <string name="hardware_revision" msgid="3454709180861965025">"Versão do hardware"</string>
     <string name="manufactured_year" msgid="3401517138700926475">"Ano de fabrico"</string>
     <string name="fcc_equipment_id" msgid="6596668314025646129">"ID do Equipamento"</string>
-    <string name="baseband_version" msgid="2600182227599835857">"Versão de banda base"</string>
+    <string name="baseband_version" msgid="2600182227599835857">"Versão da banda de base"</string>
     <string name="kernel_version" msgid="3513538109381366881">"Versão do kernel"</string>
     <string name="build_number" msgid="9009733242117579826">"Número de compilação"</string>
     <string name="module_version" msgid="1787518340082046658">"Atualização do sistema do Google Play"</string>
@@ -1975,9 +1975,9 @@
     <string name="lockpassword_password_set_toast" msgid="6615759749393973795">"A palavra-passe foi definida"</string>
     <string name="lockpassword_pin_set_toast" msgid="5415783847198570890">"O PIN foi definido"</string>
     <string name="lockpassword_pattern_set_toast" msgid="3090582314362416762">"O padrão foi definido"</string>
-    <string name="lockpassword_choose_your_password_header_for_biometrics" msgid="2053366309272487015">"Defina palavra-passe para usar rosto ou impressão digital"</string>
-    <string name="lockpassword_choose_your_pattern_header_for_biometrics" msgid="4038476475293734905">"Defina um padrão para usar o rosto ou a impressão digital"</string>
-    <string name="lockpassword_choose_your_pin_header_for_biometrics" msgid="9086039918921009380">"Defina um PIN para usar o rosto ou a impressão digital"</string>
+    <string name="lockpassword_choose_your_password_header_for_biometrics" msgid="2053366309272487015">"Defina palavra-passe para usar cara ou impressão digital"</string>
+    <string name="lockpassword_choose_your_pattern_header_for_biometrics" msgid="4038476475293734905">"Defina um padrão para usar a cara ou a impressão digital"</string>
+    <string name="lockpassword_choose_your_pin_header_for_biometrics" msgid="9086039918921009380">"Defina um PIN para usar a cara ou a impressão digital"</string>
     <string name="lockpassword_forgot_password" msgid="5730587692489737223">"Esqueceu-se da sua palavra-passe?"</string>
     <string name="lockpassword_forgot_pattern" msgid="1196116549051927516">"Esqueceu-se do seu padrão?"</string>
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"Esqueceu-se do seu PIN?"</string>
@@ -2528,7 +2528,7 @@
     <string name="bt_force_service_discovery_title" msgid="4035113413487236062">"Force a deteção de serviço"</string>
     <string name="bt_force_service_discovery_summary" msgid="6978752955602579845">"Capture a base de dados GATT nos registos via rede sem fios"</string>
     <string name="talkback_title" msgid="8756080454514251327">"Talkback"</string>
-    <string name="talkback_summary" msgid="5820927220378864281">"Leitor de ecrã principalmente para pessoas invisuais ou com visão reduzida"</string>
+    <string name="talkback_summary" msgid="5820927220378864281">"Leitor de ecrã principalmente para pessoas cegas ou com visão reduzida"</string>
     <string name="select_to_speak_summary" msgid="1995285446766920925">"Toque nos itens do ecrã para que sejam lidos em voz alta"</string>
     <string name="accessibility_captioning_title" msgid="4561871958958925225">"Preferências de legendas"</string>
     <string name="accessibility_captioning_about_title" msgid="3542171637334191563">"Acerca das preferências de legendas"</string>
@@ -2544,7 +2544,7 @@
     <string name="accessibility_magnification_cursor_following_continuous_full_screen" msgid="1591218331856433133">"Mova o ecrã continuamente à medida que o rato se move ao usar a ampliação de ecrã inteiro"</string>
     <string name="accessibility_magnification_cursor_following_center_full_screen" msgid="3538627346302616503">"Mova o ecrã mantendo o rato no centro do ecrã ao usar a ampliação de ecrã inteiro"</string>
     <string name="accessibility_magnification_cursor_following_edge_full_screen" msgid="1917891800108847319">"Mova o ecrã quando o rato tocar nos limites do ecrã ao usar a ampliação de ecrã inteiro"</string>
-    <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"Seguir a escrita"</string>
+    <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"Seguir escrita"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"A lupa segue o texto enquanto escreve"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"Seguir foco do teclado"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_summary" msgid="2379353603675828805">"A lupa segue o item focado à medida que navega com o teclado"</string>
@@ -2584,7 +2584,7 @@
     <string name="accessibility_screen_magnification_navbar_title" msgid="480853328665484528">"Amplie com um atalho"</string>
     <string name="accessibility_screen_magnification_state_navbar_gesture" msgid="8067042663897802231">"Amplie com um atalho e três toques"</string>
     <string name="accessibility_introduction_title" msgid="8834950581512452348">"Acerca de <xliff:g id="SERVICE">%1$s</xliff:g>"</string>
-    <string name="accessibility_text_reading_options_title" msgid="2059907327364152763">"Tamanho do ecrã e texto"</string>
+    <string name="accessibility_text_reading_options_title" msgid="2059907327364152763">"Tamanho da visualização e texto"</string>
     <string name="accessibility_text_reading_options_subtext" msgid="3480489973093251705">"Tamanho do tipo de letra, tamanho da visualização, texto em negrito, texto com contorno"</string>
     <string name="accessibility_text_reading_options_suggestion_title" msgid="2492155642665312733">"Alterar a forma como o texto aparece"</string>
     <string name="accessibility_text_reading_preview_mail_subject" msgid="4597374768612733616">"Assunto: Designs de balões de ar quente"</string>
@@ -2597,7 +2597,7 @@
     <string name="accessibility_text_reading_conversation_message_1" msgid="7883952203831957831">"Algum plano para o fim de semana?"</string>
     <string name="accessibility_text_reading_conversation_message_2" msgid="8112160435318635856">"Vou à praia. Queres vir?"</string>
     <string name="accessibility_screen_option" msgid="8465307075278878145">"Opções"</string>
-    <string name="accessibility_preference_magnification_summary" msgid="2875518904115896888">"Aumentar o zoom no ecrã"</string>
+    <string name="accessibility_preference_magnification_summary" msgid="2875518904115896888">"Aumente o zoom no ecrã"</string>
     <string name="accessibility_screen_magnification_short_summary" msgid="2207048420669939150">"Tocar três vezes para aumentar/diminuir o zoom"</string>
     <string name="accessibility_screen_magnification_navbar_short_summary" msgid="4885018322430052037">"Tocar num botão para utilizar o zoom"</string>
     <string name="accessibility_screen_magnification_intro_text" msgid="3856180549393526339">"Aumente o zoom rapidamente no ecrã para ampliar o tamanho do conteúdo"</string>
@@ -2712,7 +2712,7 @@
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"Abrir definições do tema escuro expandido"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_header_description" msgid="7803346084270796410">"O tema escuro expandido escurece automaticamente mais apps para melhorar a legibilidade.\n\nMantenha o botão de uma app ativado para usar o tema escuro expandido. Se uma app não tiver o aspeto correto, desative o respetivo botão para usar o tema da própria app."</string>
     <string name="accessibility_disable_animations" msgid="2993529829457179058">"Remover animações"</string>
-    <string name="accessibility_disable_animations_summary" msgid="5828228669556554565">"Reduz o movimento no ecrã"</string>
+    <string name="accessibility_disable_animations_summary" msgid="5828228669556554565">"Reduza o movimento no ecrã"</string>
     <string name="accessibility_text_cursor_blink_rate_title" msgid="2560387611012958520">"Cursor de texto intermitente"</string>
     <string name="accessibility_text_cursor_blink_rate_summary" msgid="6629885087638846245">"Ajuste a velocidade de intermitência do cursor de texto ou desative a intermitência. Pode não ser compatível com todas as apps ou Websites."</string>
     <string name="accessibility_text_cursor_blink_rate_slower_desc" msgid="5255697869959801747">"Diminuir velocidade de intermitência"</string>
@@ -2731,9 +2731,9 @@
     <string name="accessibility_setting_item_control_timeout_title" msgid="440329006568158530">"Tempo para tomar medidas"</string>
     <string name="accessibility_control_timeout_about_title" msgid="4623566336931917463">"Acerca do tempo para tomar medidas"</string>
     <string name="accessibility_control_timeout_footer_learn_more_content_description" msgid="7670936958864741134">"Saiba mais sobre o tempo para tomar medidas"</string>
-    <string name="accessibility_control_timeout_preference_summary" msgid="4037051091059316310">"Esta preferência de tempo não é suportada por todas as apps"</string>
+    <string name="accessibility_control_timeout_preference_summary" msgid="4037051091059316310">"Esta preferência de tempo não é compatível com todas as apps"</string>
     <string name="accessibility_control_timeout_preference_intro_text" msgid="1398116710556762245">"Escolha a duração de mensagens temporárias que lhe pedem que tome medidas"</string>
-    <string name="accessibility_long_press_timeout_preference_title" msgid="5237764682976688855">"Atraso ao manter pressionada a tecla"</string>
+    <string name="accessibility_long_press_timeout_preference_title" msgid="5237764682976688855">"Atraso ao tocar sem soltar"</string>
     <string name="accessibility_long_press_timeout_option_short" msgid="8850261347613740070">"Curto"</string>
     <string name="accessibility_long_press_timeout_option_medium" msgid="8887553723343603449">"Médio"</string>
     <string name="accessibility_long_press_timeout_option_long" msgid="5174318185201698155">"Longo"</string>
@@ -2783,7 +2783,7 @@
     <string name="accessibility_vibration_settings_state_off" msgid="113565506991847845">"Desativado/Controlar níveis de vibração para chamadas, notificações e alarmes"</string>
     <string name="accessibility_call_vibration_category_title" msgid="2545607568768192318">"Chamadas"</string>
     <string name="accessibility_notification_alarm_vibration_category_title" msgid="2683635252414849417">"Notificações e alarmes"</string>
-    <string name="accessibility_interactive_haptics_category_title" msgid="3162855291184592021">"Resposta interativa"</string>
+    <string name="accessibility_interactive_haptics_category_title" msgid="3162855291184592021">"Funcionalidade tátil interativa"</string>
     <string name="accessibility_vibration_primary_switch_title" msgid="6162579254864450592">"Usar vibração e funcionalidade tátil"</string>
     <string name="accessibility_alarm_vibration_title" msgid="4661294337828522745">"Vibração do alarme"</string>
     <string name="accessibility_media_vibration_title" msgid="1372073715403945428">"Vibração de multimédia"</string>
@@ -2909,7 +2909,7 @@
     <string name="daltonizer_mode_protanomaly_summary" msgid="877971556622350648">"Protanomalia"</string>
     <string name="color_correction_protanomaly_summary" msgid="4148826634585649924">"Aumente o brilho dos vermelhos escuros e separe-os dos verdes"</string>
     <string name="daltonizer_mode_tritanomaly_summary" msgid="2428218320118180070">"Tritanomalia"</string>
-    <string name="color_correction_tritanomaly_summary" msgid="2791971725081589145">"Separe os tons de azul, verde e amarelo sobrepostos"</string>
+    <string name="color_correction_tritanomaly_summary" msgid="2791971725081589145">"Separe os azuis, os verdes e os amarelos sobrepostos"</string>
     <string name="color_correction_grayscale_summary" msgid="5896613192123512654">"Remova toda a cor"</string>
     <string name="reduce_bright_colors_preference_title" msgid="2249314004651574997">"Escurecimento extra"</string>
     <string name="reduce_bright_colors_switch_title" msgid="1751678397884065312">"Ativar escurecimento extra"</string>
@@ -3867,7 +3867,7 @@
     <string name="cloned_app_created_summary" msgid="7277912971544890710">"Clonada"</string>
     <string name="cloned_app_creation_toast_summary" msgid="3854494347144867870">"A criar um clone de <xliff:g id="PACKAGE_LABEL">%1$s</xliff:g>"</string>
     <string name="cloned_app_created_toast_summary" msgid="755225403495544163">"Clone de <xliff:g id="PACKAGE_LABEL">%1$s</xliff:g> criado"</string>
-    <string name="system_dashboard_summary" msgid="1189068922734915013">"Idiomas, gestos e hora"</string>
+    <string name="system_dashboard_summary" msgid="1189068922734915013">"Idiomas, gestos, hora"</string>
     <string name="languages_setting_summary" msgid="2650807397396180351">"Idiomas do sistema, idiomas de apps, preferências regionais, voz"</string>
     <string name="keywords_wifi" msgid="8156528242318351490">"wifi, Wi-Fi, ligação de rede, Internet, sem fios, dados, wi fi"</string>
     <string name="keywords_wifi_notify_open_networks" msgid="6580896556389306636">"Notificação Wi‑Fi, notificação wifi"</string>
@@ -4055,7 +4055,7 @@
     <string name="zen_mode_new_option_custom" msgid="1060993879440003341">"Personalizado"</string>
     <string name="zen_mode_action_activate" msgid="4832626715234966484">"Ativar agora"</string>
     <string name="zen_mode_action_deactivate" msgid="5922468877447186921">"Desativar"</string>
-    <string name="zen_mode_enable_switch" msgid="5294656516190730364">"Permitir modo <xliff:g id="MODE">%1$s</xliff:g>"</string>
+    <string name="zen_mode_enable_switch" msgid="5294656516190730364">"Permitir Modo de <xliff:g id="MODE">%1$s</xliff:g>"</string>
     <string name="zen_mode_not_found_text" msgid="692090778655810329">"Modo não encontrado"</string>
     <string name="zen_mode_slice_subtitle" msgid="6849372107272604160">"Limite as interrupções"</string>
     <string name="zen_mode_setup_page_summary" msgid="7568908001205193154">"Bloqueie as interrupções e as distrações"</string>
@@ -4154,7 +4154,7 @@
     <string name="asst_importance_reset_summary" msgid="684794589254282667">"Reponha as definições de importância alteradas pelo utilizador e permita que o assistente de notificações defina prioridades."</string>
     <string name="asst_capabilities_actions_replies_title" msgid="4392470465646394289">"Respostas e ações sugeridas"</string>
     <string name="asst_capabilities_actions_replies_summary" msgid="416234323365645871">"São apresentadas automaticamente respostas e ações sugeridas."</string>
-    <string name="notification_history_summary" msgid="5434741516307706892">"Mostra as notificações recentes e suspensas"</string>
+    <string name="notification_history_summary" msgid="5434741516307706892">"Veja as notificações recentes e suspensas"</string>
     <string name="notification_history" msgid="8663811361243456201">"Histórico de notificações"</string>
     <string name="notification_history_toggle" msgid="9093762294928569030">"Usar histórico de notificações"</string>
     <string name="notification_history_off_title_extended" msgid="853807652537281601">"Histórico de notificações desativado"</string>
@@ -4163,7 +4163,7 @@
     <string name="history_toggled_on_summary" msgid="9034278971358282728">"As suas notificações recentes e suspensas são apresentadas aqui"</string>
     <string name="notification_history_view_settings" msgid="5269317798670449002">"ver definições de notificação"</string>
     <string name="notification_history_open_notification" msgid="2655071846911258371">"abrir notificação"</string>
-    <string name="snooze_options_title" msgid="2109795569568344617">"Permitir a suspensão de notificações"</string>
+    <string name="snooze_options_title" msgid="2109795569568344617">"Permitir suspensão de notificações"</string>
     <string name="notification_badging_title" msgid="5469616894819568917">"Ponto de notificação no ícone da app"</string>
     <string name="notification_bundles" msgid="496852738958148317">"Organizador de notificações"</string>
     <string name="notification_bundle_promotions_summary" msgid="3196830882575438887">"Vendas, novas funcionalidades e muito mais"</string>
@@ -4180,16 +4180,16 @@
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"Tudo"</string>
     <string name="status_bar_notification_icons_hide_silent" msgid="6975412228123743355">"Apenas prioridade"</string>
     <string name="status_bar_notification_icons_show_none" msgid="9208562166597915836">"Nenhum"</string>
-    <string name="status_bar_notification_icons_show_all_summary" msgid="7657814667987597765">"Mostre todos os ícones de notificações"</string>
-    <string name="status_bar_notification_icons_hide_silent_summary" msgid="8458442813922883870">"Mostre apenas notificações prioritárias"</string>
+    <string name="status_bar_notification_icons_show_all_summary" msgid="7657814667987597765">"Mostrar todos os ícones de notificações"</string>
+    <string name="status_bar_notification_icons_hide_silent_summary" msgid="8458442813922883870">"Mostrar apenas notificações prioritárias"</string>
     <string name="status_bar_notification_icons_show_none_summary" msgid="7361303283275468051">"Não mostrar ícones de notificações"</string>
-    <string name="notification_icons_category" msgid="8289751970713488602">"Ícones de notificação"</string>
+    <string name="notification_icons_category" msgid="8289751970713488602">"Ícones de notificações"</string>
     <string name="system_icons_category" msgid="6383912646003882949">"Ícones do sistema"</string>
-    <string name="battery_percentage_summary_status_bar" msgid="3626401752228924701">"Mostre o nível da bateria"</string>
+    <string name="battery_percentage_summary_status_bar" msgid="3626401752228924701">"Mostrar nível da bateria"</string>
     <string name="mute_icon_title_status_bar" msgid="3473214880947118067">"Desativar som"</string>
-    <string name="mute_icon_summary_status_bar" msgid="2076728506031865078">"Mostre quando o dispositivo tem o som desativado"</string>
+    <string name="mute_icon_summary_status_bar" msgid="2076728506031865078">"Mostrar quando o dispositivo tem o som desativado"</string>
     <string name="vibrate_icon_title_status_bar" msgid="2705698561165945205">"Vibrar"</string>
-    <string name="vibrate_icon_summary_status_bar" msgid="4677246160848986381">"Mostre quando o dispositivo está definido para vibrar"</string>
+    <string name="vibrate_icon_summary_status_bar" msgid="4677246160848986381">"Mostrar quando o dispositivo está definido para vibrar"</string>
     <string name="notification_summarization_title" msgid="1516039882005781529">"Resumos de notificações"</string>
     <string name="notification_summarization_summary" msgid="1963425736716175590">"Receba resumos rápidos de mensagens mais longas"</string>
     <string name="notification_summarization_main_control_title" msgid="3341727937605794607">"Use os resumos de notificações"</string>
@@ -4202,10 +4202,10 @@
     <string name="notification_app_level_summarize_title" msgid="488390574186154905">"Resumos de notificações"</string>
     <string name="notification_app_level_summarize_subtext" msgid="2064371198044287108">"Receba resumos rápidos de mensagens mais longas"</string>
     <string name="notification_summarization_no_apps_desc" msgid="6058658379217986963">"Todas as apps aplicáveis estão a usar os resumos de notificações"</string>
-    <string name="notification_intelligence_title" msgid="5107908098658839413">"Inteligência de Notificações"</string>
+    <string name="notification_intelligence_title" msgid="5107908098658839413">"Inteligência de notificações"</string>
     <string name="notification_intelligence_summary" msgid="2166340448797352206">"Resumos, organizador e outras funcionalidades de IA"</string>
     <string name="notification_intelligence_summary_long" msgid="5727610391094162043">"Resumos, organizador e outras funcionalidades de IA"</string>
-    <string name="notification_intelligence_switch" msgid="5706026906607197337">"Usar Inteligência de Notificações"</string>
+    <string name="notification_intelligence_switch" msgid="5706026906607197337">"Usar Inteligência de notificações"</string>
     <string name="notification_organizer_title" msgid="7890496007614798556">"Organizador de notificações"</string>
     <string name="notification_organizer_summary" msgid="6174732145552193241">"Agrupe e realce as notificações"</string>
     <string name="notification_organizer_summary_long" msgid="8745211402487325502">"Agrupe as notificações de prioridade mais baixa e realce as notificações urgentes"</string>
@@ -4356,7 +4356,7 @@
     <string name="notif_listener_more_settings" msgid="1348409392307208921">"Mais definições"</string>
     <string name="notif_listener_more_settings_desc" msgid="7995492074281663658">"Estão disponíveis mais definições dentro desta app"</string>
     <string name="notification_polite_title" msgid="6121016426991791557">"Repouso das notificações"</string>
-    <string name="notification_polite_main_control_title" msgid="5812529809151927149">"Usar o repouso das notificações"</string>
+    <string name="notification_polite_main_control_title" msgid="5812529809151927149">"Usar repouso das notificações"</string>
     <string name="notification_polite_description" msgid="6137533404978878957">"Quando recebe muitas notificações num curto espaço de tempo, o dispositivo diminui o volume e minimiza os alertas durante, no máximo, 1 minuto. As chamadas, os alarmes e as conversas com prioridade não são afetadas. \n\nPara encontrar as notificações recebidas durante o repouso, pode puxar o ecrã para baixo a partir da parte superior."</string>
     <string name="notification_polite_work" msgid="8823596456640216391">"Aplicar aos perfis de trabalho"</string>
     <string name="notification_polite_work_summary" msgid="5014189280132951378">"Aplique a apps de perfil de trabalho"</string>
@@ -4367,7 +4367,7 @@
     <string name="notification_app_level_bundle_title" msgid="2154075763770894707">"Organizador de notificações"</string>
     <string name="notification_app_level_bundle_subtext" msgid="8652218688050450291">"Agrupe e silencie as notificações de prioridade mais baixa"</string>
     <string name="notification_bundle_manage_excluded_apps_title" msgid="6825808714530730009">"Faça a gestão das apps para o organizador de notificações"</string>
-    <string name="notification_bundle_expansion_category_title" msgid="3539828718885113409">"Expansão de pacotes"</string>
+    <string name="notification_bundle_expansion_category_title" msgid="3539828718885113409">"Expansão de grupos"</string>
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"Automática"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"Expandir sempre"</string>
     <string name="notification_bundle_expand_never_title" msgid="7244439435307954523">"Nunca expandir"</string>
@@ -4843,7 +4843,7 @@
     <string name="open_supported_links_footer" msgid="3188808142432787933">"A app refere que consegue processar os seguintes links:"</string>
     <string name="assist_and_voice_input_title" msgid="6317935163145135914">"Assistência e entrada por voz"</string>
     <string name="default_assist_title" msgid="1182435129627493758">"App assistente digital"</string>
-    <string name="default_digital_assistant_title" msgid="5654663086385490838">"App de assistente digital predefinida"</string>
+    <string name="default_digital_assistant_title" msgid="5654663086385490838">"Assistente digital predefinido"</string>
     <string name="assistant_security_warning_agree" msgid="9013334158753473359">"Aceitar"</string>
     <string name="default_browser_title" msgid="8342074390782390458">"App de navegador"</string>
     <string name="default_phone_title" msgid="7616730756650803827">"Aplicação de telefone"</string>
@@ -4975,7 +4975,7 @@
     <string name="manage_contacts_title" msgid="3597149426290234565">"Gerir contactos"</string>
     <string name="keywords_manage_contacts" msgid="646928967965510697">"contactos, pessoas, agenda de contactos"</string>
     <string name="allow_manage_contacts" msgid="3015575000169009697">"Permitir acesso para gerir todos os contactos"</string>
-    <string name="allow_manage_contacts_description" msgid="9072918712533691064">"Permita que esta app leia, modifique e elimine todos os contactos neste dispositivo, incluindo volumes de armazenamento ligados. Esta app também pode aceder a informações sobre as pessoas associadas que foram disponibilizadas pelas apps. Se for concedido acesso, esta app pode aceder aos contactos em qualquer altura."</string>
+    <string name="allow_manage_contacts_description" msgid="9072918712533691064">"Permita que esta app leia, modifique e elimine todos os contactos neste dispositivo, incluindo volumes de armazenamento ligados. A app também pode aceder a informações sobre as pessoas associadas que foram disponibilizadas pelas apps. Se for concedido acesso, a app pode aceder aos contactos em qualquer altura."</string>
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Permitir acesso para gerir todos os ficheiros"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Permita que esta app leia, modifique e elimine todos os ficheiros neste dispositivo ou em qualquer volume de armazenamento ligado. Se a autorização for concedida, a app poderá aceder aos ficheiros sem o seu conhecimento explícito."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Pode aceder a todos os ficheiros"</string>
@@ -5046,7 +5046,7 @@
     <string name="external_source_ask_every_time" msgid="3903100749829747758">"Perguntar sempre"</string>
     <string name="in_call_restricted_summary" msgid="714598201326562213">"Não é possível alterar estas definições durante uma chamada ativa."</string>
     <string name="install_apps_from_unknown_sources_warning" msgid="8425189713089905714">"Permitir que esta origem instale apps pode colocar o seu dispositivo e dados em risco."</string>
-    <string name="install_apps" msgid="8377745566047304320">"Instale apps"</string>
+    <string name="install_apps" msgid="8377745566047304320">"Instalar apps"</string>
     <string name="camera_gesture_title" msgid="5559439253128696180">"Torção dupla para a câmara"</string>
     <string name="camera_gesture_desc" msgid="7557645057320805328">"Abrir a aplicação de câmara ao torcer o dispositivo no seu pulso"</string>
     <string name="screen_zoom_title" msgid="6928045302654960559">"Tamanho do ecrã"</string>
@@ -5082,7 +5082,7 @@
     <string name="admin_profile_owner_user_message" msgid="4929926887231544950">"O gestor pode monitorizar e gerir as aplicações e os dados associados a este utilizador, incluindo as definições, as autorizações, o acesso empresarial, a atividade da rede e as informações de localização do dispositivo."</string>
     <string name="admin_device_owner_message" msgid="5503131744126520590">"O gestor pode monitorizar e gerir as aplicações e os dados associados a este dispositivo, incluindo as definições, as autorizações, o acesso empresarial, a atividade da rede e as informações de localização do dispositivo."</string>
     <string name="admin_financed_message" msgid="1156197630834947884">"O administrador do seu dispositivo pode conseguir aceder aos dados associados a este dispositivo, gerir apps e alterar as definições do mesmo."</string>
-    <string name="disabled_by_advanced_protection_title" msgid="9051476417559262469">"Restringido pela Proteção avançada"</string>
+    <string name="disabled_by_advanced_protection_title" msgid="9051476417559262469">"Restringido pela Proteção Avançada"</string>
     <string name="disabled_by_advanced_protection_setting_is_on_message" msgid="4242986779932956593">"Para sua segurança, a Proteção avançada requer que esta definição permaneça ativada"</string>
     <string name="disabled_by_advanced_protection_setting_is_off_message" msgid="7777487013672230696">"Para sua segurança, a Proteção avançada requer que esta definição permaneça desativada"</string>
     <string name="disabled_by_advanced_protection_action_message" msgid="7164789633582857150">"Para sua segurança, a Proteção avançada impede esta ação"</string>
@@ -5523,7 +5523,7 @@
     <string name="account_dashboard_title_with_passkeys" msgid="648242372086733541">"Palavras-passe/chaves de acesso e contas"</string>
     <string name="dashboard_title_passwords_passkeys" msgid="1811104856434785799">"Palavras-passe e chaves de acesso"</string>
     <string name="accounts_and_backup_title" msgid="2841026269835953207">"Contas e cópia de segurança"</string>
-    <string name="accounts_and_backup_summary" msgid="4126659439608747174">"Faça uma cópia de segurança dos dados e copie dados de outro dispositivo"</string>
+    <string name="accounts_and_backup_summary" msgid="4126659439608747174">"Faça uma cópia de segurança dos dados, copie dados de outro dispositivo"</string>
     <string name="accounts_and_backup_manage_accounts_title" msgid="1034959782380418930">"Faça a gestão das contas"</string>
     <string name="accounts_and_backup_backup_category_title" msgid="807568201052547222">"Faça uma cópia de segurança/copie dados"</string>
     <string name="credman_confirmation_message_new_ui" msgid="6126274509951156460">"&lt;b&gt;Desativar todos os serviços?&lt;/b&gt; &lt;br/&gt; &lt;br/&gt; As palavras-passe, as chaves de acesso e outras informações guardadas não vão estar disponíveis para preenchimento automático quando iniciar sessão"</string>
@@ -6220,7 +6220,7 @@
     <string name="background_install_before" msgid="8608614957688912715">"{count,plural, =1{Apps instaladas há # mês}other{Apps instaladas nos últimos # meses}}"</string>
     <string name="background_install_after" msgid="7983488897570908149">"{count,plural, =1{Apps instaladas há mais de # mês}other{Apps instaladas há mais de # meses}}"</string>
     <string name="ai_assist_category" msgid="3045843855759015186">"Assistência proativa"</string>
-    <string name="personal_context_title" msgid="3572588451312430079">"Use conteúdo da app para sugestões"</string>
+    <string name="personal_context_title" msgid="3572588451312430079">"Use conteúdo das apps para sugestões"</string>
     <string name="personal_context_switch_summary" msgid="1767089121898477343">"Permita que esta app partilhe o conteúdo do ecrã e as notificações com a Assistência proativa para receber sugestões"</string>
     <string name="aspect_ratio_title" msgid="2451826875939676101">"Formato"</string>
     <string name="aspect_ratio_summary" msgid="4056406351663726494">"Experimente um novo formato para ver esta app se esta não tiver sido criada de forma a ajustar-se ao seu dispositivo <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
@@ -6244,8 +6244,8 @@
     <string name="accessibility_fingerprint_label" msgid="5017431423168191733">"Sensor de impressões digitais"</string>
     <string name="flash_notifications_title" msgid="4490438861180492311">"Notificações com flash"</string>
     <string name="flash_notifications_about_title" msgid="9004351252928121214">"Acerca das notificações com flash"</string>
-    <string name="flash_notifications_summary_off" msgid="5425509923465184385">"Desativadas/receba alertas de notificações e alarmes com um flash da câmara ou do ecrã"</string>
-    <string name="flash_notifications_summary_on" msgid="7750683903778104666">"Ativadas/receba alertas de notificações e alarmes com um flash da câmara ou do ecrã"</string>
+    <string name="flash_notifications_summary_off" msgid="5425509923465184385">"Desativadas/Receba alertas de notificações e alarmes com um flash da câmara ou do ecrã"</string>
+    <string name="flash_notifications_summary_on" msgid="7750683903778104666">"Ativadas/Receba alertas de notificações e alarmes com um flash da câmara ou do ecrã"</string>
     <string name="flash_notifications_intro_without_camera_flash" msgid="6297337174487793891">"Usar o flash do ecrã quando receber notificações ou quando os alarmes forem ativados"</string>
     <string name="flash_notifications_note" msgid="2426125248448055075">"Use as notificações com flash com precaução se for sensível à luz"</string>
     <string name="flash_notifications_keywords" msgid="2458759275318514836">"flash, luz, dificuldade de audição, perda de audição"</string>
@@ -6310,10 +6310,10 @@
     <string name="audio_sharing_title" msgid="4144157137502923821">"Partilha de áudio"</string>
     <string name="audio_sharing_switch_title" msgid="7052827328670825701">"Partilhar áudio"</string>
     <string name="calls_and_alarms_device_title" msgid="6993559028175454198">"Chamadas e alarmes"</string>
-    <string name="audio_sharing_description" msgid="1660255584523640628">"Permita que as pessoas ouçam o seu conteúdo multimédia consigo. Os ouvintes precisam dos seus próprios auscultadores com LE Audio."</string>
+    <string name="audio_sharing_description" msgid="2140851939207093907">"Permita que as pessoas ouçam o seu áudio consigo. Os ouvintes precisam dos seus próprios auscultadores com LE Audio."</string>
     <string name="audio_sharing_device_group_title" msgid="3019780581643956943">"Dispositivos multimédia ativos"</string>
     <string name="audio_sharing_call_audio_title" msgid="7978867452289583929">"Áudio da chamada"</string>
-    <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"Tocar apenas em <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
+    <string name="audio_sharing_call_audio_description" msgid="6573621048260616924">"Toca apenas em <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
     <string name="audio_sharing_test_sound_title" msgid="6438868185641027763">"Ouvir som de teste"</string>
     <string name="audio_sharing_test_sound_description" msgid="4072462502371937399">"Todas as pessoas por perto podem ouvir"</string>
     <string name="audio_sharing_stream_settings_title" msgid="1374391898689242036">"Definições da stream de áudio"</string>
@@ -6441,7 +6441,7 @@
     <string name="contacts_storage_first_time_add_account_message" msgid="5161093169928132323">"Adicione uma conta para começar"</string>
     <string name="contacts_storage_account_category_title" msgid="6427149157377815586">"Onde guardar os contactos"</string>
     <string name="search_gesture_feature_title" msgid="7037117019612710960">"Circundar para Pesquisar"</string>
-    <string name="search_gesture_feature_summary" msgid="1793056495030564014">"Toque sem soltar no botão do ecrã principal ou no indicador de navegação para pesquisar usando o conteúdo no ecrã."</string>
+    <string name="search_gesture_feature_summary" msgid="1793056495030564014">"Toque sem soltar no botão do ecrã principal ou na barra de navegação para pesquisar usando o conteúdo no ecrã."</string>
     <string name="search_gesture_feature_summary_desktop" msgid="6425486443697126983">"Mantenha premido o botão de ação na Barra de tarefas ou prima a tecla de ação + A para pesquisar com o conteúdo no ecrã"</string>
     <string name="device_detail_icon_content_description" msgid="6699151424374841937">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>. Configure o detalhe do dispositivo."</string>
     <string name="supervision_settings_title" msgid="8507163323870367711">"Controlos parentais"</string>
@@ -6592,7 +6592,7 @@
     <string name="safety_center_system_component_update_search_terms" msgid="3110390275537109543"></string>
     <string name="safety_center_android_lock_screen_search_terms" msgid="4741569259158180141">"Bloqueio do dispositivo, bloqueio de ecrã, ecrã de bloqueio, palavra-passe, PIN, padrão, bloquear, desbloquear"</string>
     <string name="safety_center_fingerprint_unlock_search_terms" msgid="954519907845160433">"Impressão digital, dedo, adicionar impressão digital"</string>
-    <string name="safety_center_face_unlock_search_terms" msgid="2994457346086700870">"Desbloqueio facial, rosto"</string>
+    <string name="safety_center_face_unlock_search_terms" msgid="2994457346086700870">"Desbloqueio facial, cara"</string>
     <string name="safety_center_wear_unlock_search_terms" msgid="6289459571308806285">"Relógio, Desbloqueio com o relógio"</string>
     <string name="safety_center_backup_search_terms" msgid="5652327131910333830">"Cópia de segurança"</string>
     <string name="safety_center_permission_manager_search_terms" msgid="1303866079616216426">"Autorizações, Gestor de autorizações"</string>
@@ -6659,7 +6659,7 @@
     <string name="unprovisioned_device_warning" msgid="1275456484320369400">"O seu dispositivo não está registado para utilização do Satélite SOS. Certifique-se de que estabeleceu ligação à Internet para que o seu dispositivo conclua automaticamente o registo"</string>
     <string name="enable_webapp_minter_title" msgid="1814043991443158736">"Ativar serviço de instalador de apps Web"</string>
     <string name="enable_webapp_minter_summary" msgid="333269694933213570">"Ative este serviço para instalar Websites diretamente no ecrã principal e usá-los como apps normais."</string>
-    <string name="access_hid_title" msgid="3937436196813998587">"Acesso a disposit. de interface humana"</string>
+    <string name="access_hid_title" msgid="3937436196813998587">"Acesso a dispositivo de interface humana"</string>
     <string name="permit_access_hid" msgid="870824396872060949">"Permitir que a app descubra dispositivos de interface humana (HIDs)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Se permitir o acesso, as apps maliciosas podem reprogramar os seus HIDs para comprometer o sistema. Por exemplo, as apps podem simular as entradas de rato ou teclado para controlar o sistema quando não estão abertas. Certifique-se de que confia nas apps quando permite o acesso."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"HID, humano, acesso, dispositivo"</string>
@@ -6798,9 +6798,9 @@
     <string name="personal_context_main_switch_title" msgid="8180045818716974016">"Usar Assistência proativa"</string>
     <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"O dispositivo tem de ser compatível com a Assistência proativa"</string>
     <string name="personal_context_settings_unavailable" msgid="453894449118181064">"A Assistência proativa não está disponível neste dispositivo"</string>
-    <string name="personal_context_app_inclusion_title" msgid="3322663249668785785">"Use conteúdo da app para sugestões"</string>
+    <string name="personal_context_app_inclusion_title" msgid="3322663249668785785">"Use conteúdo das apps para sugestões"</string>
     <string name="personal_context_app_inclusion_summary" msgid="2751333015847548864">"Escolha as apps que podem partilhar conteúdo do ecrã e notificações com a Assistência proativa para sugestões"</string>
-    <string name="personal_context_assistant_apps_category_title" msgid="4094106549653602173">"Apps do Assistente"</string>
+    <string name="personal_context_assistant_apps_category_title" msgid="4094106549653602173">"Apps do assistente"</string>
     <string name="personal_context_default_assistant_title" msgid="910114882543691078">"Assistente digital predefinido"</string>
     <string name="personal_context_default_assistant_summary" msgid="5601414948287255906">"Altere o assistente digital predefinido"</string>
     <string name="personal_context_apps_category_title" msgid="1636842622935365016">"Informações usadas para as sugestões"</string>
