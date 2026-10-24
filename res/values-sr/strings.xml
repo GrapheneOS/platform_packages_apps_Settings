@@ -6001,8 +6001,8 @@
       <item quantity="few"><xliff:g id="FIRST_1">%1$s</xliff:g>, <xliff:g id="SECOND">%2$s</xliff:g></item>
       <item quantity="other"><xliff:g id="FIRST_1">%1$s</xliff:g>, <xliff:g id="SECOND">%2$s</xliff:g></item>
     </plurals>
-    <string name="lockscreen_privacy_tiles_switch_title" msgid="2339324121750467219">"Тражи откључавање за Брза подешавања"</string>
-    <string name="lockscreen_privacy_tiles_switch_summary" msgid="4977048475311445110">"Да бисте спречили неовлашћене промене, морате да откључате уређај како бисте користили WiFi, Bluetooth, мобилне податке и режим рада у авиону."</string>
+    <string name="lockscreen_privacy_tiles_switch_title" msgid="8462929291112889880">"Закључај повезивање у Брзим подешавањима"</string>
+    <string name="lockscreen_privacy_tiles_switch_summary" msgid="3282678207138160818">"Захтевај откључавање за промену плочица за WiFi, Bluetooth, режим рада у авиону или мобилне податке"</string>
     <string name="rtt_settings_title" msgid="7049259598645966354"></string>
     <string name="rtt_settings_summary" msgid="9011338875202712756">"Користите текст да бисте комуницирали током позива"</string>
     <string name="rtt_settings_no_visible" msgid="7440356831140948382"></string>

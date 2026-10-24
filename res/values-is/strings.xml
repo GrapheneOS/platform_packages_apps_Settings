@@ -6000,8 +6000,8 @@
       <item quantity="one"><xliff:g id="FIRST_1">%1$s</xliff:g>, <xliff:g id="SECOND">%2$s</xliff:g></item>
       <item quantity="other"><xliff:g id="FIRST_1">%1$s</xliff:g>, <xliff:g id="SECOND">%2$s</xliff:g></item>
     </plurals>
-    <string name="lockscreen_privacy_tiles_switch_title" msgid="2339324121750467219">"Krefjast aflæsingar fyrir flýtistillingar"</string>
-    <string name="lockscreen_privacy_tiles_switch_summary" msgid="4977048475311445110">"Til að koma í veg fyrir óheimilar breytingar verður þú að taka tækið þitt úr lás til að nota Wi-Fi, Bluetooth, farsímagögn og flugstillingu."</string>
+    <string name="lockscreen_privacy_tiles_switch_title" msgid="8462929291112889880">"Læsa tengingu flýtistillinga"</string>
+    <string name="lockscreen_privacy_tiles_switch_summary" msgid="3282678207138160818">"Krefjast þess að tækið sé tekið úr lás til að breyta reitum fyrir Wi-Fi, Bluetooth, flugstillingu eða farsímagögn"</string>
     <string name="rtt_settings_title" msgid="7049259598645966354"></string>
     <string name="rtt_settings_summary" msgid="9011338875202712756">"Notaðu skilaboð til að eiga í samskiptum á meðan á símtali stendur"</string>
     <string name="rtt_settings_no_visible" msgid="7440356831140948382"></string>

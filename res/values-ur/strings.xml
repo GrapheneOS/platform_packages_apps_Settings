@@ -6000,8 +6000,8 @@
       <item quantity="other"><xliff:g id="FIRST_1">%1$s</xliff:g>، <xliff:g id="SECOND">%2$s</xliff:g></item>
       <item quantity="one"><xliff:g id="FIRST_0">%1$s</xliff:g></item>
     </plurals>
-    <string name="lockscreen_privacy_tiles_switch_title" msgid="2339324121750467219">"فوری ترتیبات کے لیے غیر مقفل کرنے کی ضرورت ہے"</string>
-    <string name="lockscreen_privacy_tiles_switch_summary" msgid="4977048475311445110">"‏غیر مجاز تبدیلیوں کو روکنے کی خاطر، آپ کو Wi-Fi، بلوٹوتھ، موبائل ڈیٹا اور ہوائی جہاز وضع استعمال کرنے کے لیے اپنے آلے کو غیر مقفل کرنا ہوگا۔"</string>
+    <string name="lockscreen_privacy_tiles_switch_title" msgid="8462929291112889880">"فوری ترتیبات کی کنیکٹیوٹی کو مقفل کریں"</string>
+    <string name="lockscreen_privacy_tiles_switch_summary" msgid="3282678207138160818">"‏‫Wi-Fi، بلوٹوتھ، ہوائی جہاز وضع یا موبائل ڈیٹا ٹائلز کو تبدیل کرنے کے لیے غیر مقفل کرنے کی ضرورت ہے"</string>
     <string name="rtt_settings_title" msgid="7049259598645966354"></string>
     <string name="rtt_settings_summary" msgid="9011338875202712756">"کال کے دوران مواصلت کرنے کے لیے ٹیکسٹ کا استعمال کریں"</string>
     <string name="rtt_settings_no_visible" msgid="7440356831140948382"></string>

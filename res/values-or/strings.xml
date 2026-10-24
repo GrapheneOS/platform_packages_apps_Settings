@@ -6000,8 +6000,8 @@
       <item quantity="other"><xliff:g id="FIRST_1">%1$s</xliff:g>, <xliff:g id="SECOND">%2$s</xliff:g></item>
       <item quantity="one"><xliff:g id="FIRST_0">%1$s</xliff:g></item>
     </plurals>
-    <string name="lockscreen_privacy_tiles_switch_title" msgid="2339324121750467219">"କ୍ୱିକ ସେଟିଂସ ପାଇଁ ଅନଲକ କରିବା ଆବଶ୍ୟକ"</string>
-    <string name="lockscreen_privacy_tiles_switch_summary" msgid="4977048475311445110">"ଅଥୋରାଇଜ ହୋଇନଥିବା ପରିବର୍ତ୍ତନଗୁଡ଼ିକୁ ପ୍ରତିରୋଧ କରିବା ପାଇଁ ୱାଇ-ଫାଇ, ବ୍ଲୁଟୁଥ, ମୋବାଇଲ ଡାଟା ଏବଂ ଏୟାରପ୍ଲେନ ମୋଡକୁ ବ୍ୟବହାର କରିବା ନିମନ୍ତେ ଆପଣଙ୍କୁ ଆପଣଙ୍କର ଡିଭାଇସକୁ ଅନଲକ କରିବା ଆବଶ୍ୟକ।"</string>
+    <string name="lockscreen_privacy_tiles_switch_title" msgid="8462929291112889880">"କ୍ୱିକ ସେଟିଂସ କନେକ୍ଟିଭିଟିକୁ ଲକ କରନ୍ତୁ"</string>
+    <string name="lockscreen_privacy_tiles_switch_summary" msgid="3282678207138160818">"ୱାଇ-ଫାଇ, ବ୍ଲୁଟୁଥ, ଏୟାରପ୍ଲେନ ମୋଡ କିମ୍ବା ମୋବାଇଲ ଡାଟା ଟାଇଲଗୁଡ଼ିକୁ ପରିବର୍ତ୍ତନ କରିବା ପାଇଁ ଅନଲକ କରିବା ଆବଶ୍ୟକ"</string>
     <string name="rtt_settings_title" msgid="7049259598645966354"></string>
     <string name="rtt_settings_summary" msgid="9011338875202712756">"କଲ ସମୟରେ ଯୋଗାଯୋଗ କରିବାକୁ ଟେକ୍ସଟ ବ୍ୟବହାର କରନ୍ତୁ"</string>
     <string name="rtt_settings_no_visible" msgid="7440356831140948382"></string>

@@ -6000,8 +6000,8 @@
       <item quantity="other"><xliff:g id="FIRST_1">%1$s</xliff:g>, <xliff:g id="SECOND">%2$s</xliff:g></item>
       <item quantity="one"><xliff:g id="FIRST_0">%1$s</xliff:g></item>
     </plurals>
-    <string name="lockscreen_privacy_tiles_switch_title" msgid="2339324121750467219">"द्रुत सेटिङ प्रयोग गर्न डिभाइस अनलक गर्नु पर्ने बनाउनुहोस्"</string>
-    <string name="lockscreen_privacy_tiles_switch_summary" msgid="4977048475311445110">"अनधिकृत परिवर्तनहरू हुन नदिन तपाईंले अनिवार्य रूपमा Wi-Fi, ब्लुटुथ, मोबाइल डेटा र हवाइजहाज मोड प्रयोग गर्नका निम्ति आफ्नो डिभाइस अनलक गर्नु पर्छ।"</string>
+    <string name="lockscreen_privacy_tiles_switch_title" msgid="8462929291112889880">"द्रुत सेटिङको कनेक्टिभिटी लक गर्नुहोस्"</string>
+    <string name="lockscreen_privacy_tiles_switch_summary" msgid="3282678207138160818">"Wi-Fi, ब्लुटुथ, हवाइजहाज मोड वा मोबाइल डेटाका टाइलहरू परिवर्तन गर्न अनलक गर्नु पर्ने हुन्छ"</string>
     <string name="rtt_settings_title" msgid="7049259598645966354"></string>
     <string name="rtt_settings_summary" msgid="9011338875202712756">"कुनै कल भइरहेका बेला कुराकानी गर्नका निम्ति टेक्स्ट प्रयोग गर्नुहोस्"</string>
     <string name="rtt_settings_no_visible" msgid="7440356831140948382"></string>

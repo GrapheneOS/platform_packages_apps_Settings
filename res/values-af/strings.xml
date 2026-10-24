@@ -6000,8 +6000,8 @@
       <item quantity="other"><xliff:g id="FIRST_1">%1$s</xliff:g>, <xliff:g id="SECOND">%2$s</xliff:g></item>
       <item quantity="one"><xliff:g id="FIRST_0">%1$s</xliff:g></item>
     </plurals>
-    <string name="lockscreen_privacy_tiles_switch_title" msgid="2339324121750467219">"Vereis ontsluiting vir Kitsinstellings"</string>
-    <string name="lockscreen_privacy_tiles_switch_summary" msgid="4977048475311445110">"Jy moet jou toestel ontsluit om wi-fi, Bluetooth, mobiele data en vliegtuigmodus te gebruik ten einde ongemagtigde veranderinge te voorkom."</string>
+    <string name="lockscreen_privacy_tiles_switch_title" msgid="8462929291112889880">"Sluit Kitsinstellingskonnektiwiteit"</string>
+    <string name="lockscreen_privacy_tiles_switch_summary" msgid="3282678207138160818">"Vereis ontsluiting om wi-fi-, Bluetooth-, vliegtuigmodus- of mobieldatateëls te verander"</string>
     <string name="rtt_settings_title" msgid="7049259598645966354"></string>
     <string name="rtt_settings_summary" msgid="9011338875202712756">"Gebruik teks om tydens ’n oproep te kommunikeer"</string>
     <string name="rtt_settings_no_visible" msgid="7440356831140948382"></string>
