@@ -6000,8 +6000,8 @@
       <item quantity="other"><xliff:g id="FIRST_1">%1$s</xliff:g>, <xliff:g id="SECOND">%2$s</xliff:g></item>
       <item quantity="one"><xliff:g id="FIRST_0">%1$s</xliff:g></item>
     </plurals>
-    <string name="lockscreen_privacy_tiles_switch_title" msgid="2339324121750467219">"விரைவு அமைப்புகளுக்கு அன்லாக் செய்ய வேண்டும்"</string>
-    <string name="lockscreen_privacy_tiles_switch_summary" msgid="4977048475311445110">"அங்கீகரிக்கப்படாத மாற்றங்களைத் தடுக்க வைஃபை, புளூடூத், மொபைல் டேட்டா, விமான மோட் ஆகியவற்றை நீங்கள் பயன்படுத்துவதற்கு உங்கள் சாதனத்தை அன்லாக் செய்ய வேண்டும்."</string>
+    <string name="lockscreen_privacy_tiles_switch_title" msgid="8462929291112889880">"விரைவு அமைப்புகள் இணைப்புநிலையைப் பூட்டுதல்"</string>
+    <string name="lockscreen_privacy_tiles_switch_summary" msgid="3282678207138160818">"வைஃபை, புளூடூத், விமான மோட் அல்லது மொபைல் டேட்டா கட்டங்களை மாற்ற அன்லாக் செய்ய வேண்டும்"</string>
     <string name="rtt_settings_title" msgid="7049259598645966354"></string>
     <string name="rtt_settings_summary" msgid="9011338875202712756">"அழைப்பின்போது திரையில் வார்த்தைகள் மூலம் உரையாடலாம்"</string>
     <string name="rtt_settings_no_visible" msgid="7440356831140948382"></string>

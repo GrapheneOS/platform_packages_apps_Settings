@@ -6000,8 +6000,8 @@
       <item quantity="one"><xliff:g id="FIRST_1">%1$s</xliff:g>, <xliff:g id="SECOND">%2$s</xliff:g></item>
       <item quantity="other"><xliff:g id="FIRST_1">%1$s</xliff:g>, <xliff:g id="SECOND">%2$s</xliff:g></item>
     </plurals>
-    <string name="lockscreen_privacy_tiles_switch_title" msgid="2339324121750467219">"Exigir desbloqueio para as Configurações Rápidas"</string>
-    <string name="lockscreen_privacy_tiles_switch_summary" msgid="4977048475311445110">"Para evitar mudanças não autorizadas, você precisa desbloquear o dispositivo para usar Wi-Fi, Bluetooth, dados móveis e modo avião."</string>
+    <string name="lockscreen_privacy_tiles_switch_title" msgid="8462929291112889880">"Bloquear conectividade das Configurações Rápidas"</string>
+    <string name="lockscreen_privacy_tiles_switch_summary" msgid="3282678207138160818">"Solicitar desbloqueio para mudar os blocos de Wi-Fi, Bluetooth, modo avião ou dados móveis"</string>
     <string name="rtt_settings_title" msgid="7049259598645966354"></string>
     <string name="rtt_settings_summary" msgid="9011338875202712756">"Use mensagens de texto para se comunicar durante uma ligação"</string>
     <string name="rtt_settings_no_visible" msgid="7440356831140948382"></string>

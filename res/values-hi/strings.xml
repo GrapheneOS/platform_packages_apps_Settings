@@ -6000,8 +6000,8 @@
       <item quantity="one"><xliff:g id="FIRST_1">%1$s</xliff:g>, <xliff:g id="SECOND">%2$s</xliff:g></item>
       <item quantity="other"><xliff:g id="FIRST_1">%1$s</xliff:g>, <xliff:g id="SECOND">%2$s</xliff:g></item>
     </plurals>
-    <string name="lockscreen_privacy_tiles_switch_title" msgid="2339324121750467219">"क्विक सेटिंग के लिए डिवाइस को अनलॉक करना ज़रूरी है"</string>
-    <string name="lockscreen_privacy_tiles_switch_summary" msgid="4977048475311445110">"बिना अनुमति के बदलावों को रोकने के लिए, वाई-फ़ाई, ब्लूटूथ, मोबाइल डेटा, और फ़्लाइट मोड का इस्तेमाल करने से पहले, आपको अपना डिवाइस अनलॉक करना होगा."</string>
+    <string name="lockscreen_privacy_tiles_switch_title" msgid="8462929291112889880">"क्विक सेटिंग में कनेक्टिविटी टाइल को लॉक करें"</string>
+    <string name="lockscreen_privacy_tiles_switch_summary" msgid="3282678207138160818">"वाई-फ़ाई, ब्लूटूथ, फ़्लाइट मोड या मोबाइल डेटा की टाइल बदलने के लिए, डिवाइस को अनलॉक करना ज़रूरी है"</string>
     <string name="rtt_settings_title" msgid="7049259598645966354"></string>
     <string name="rtt_settings_summary" msgid="9011338875202712756">"कॉल के दौरान, मैसेज के ज़रिए बातचीत करें"</string>
     <string name="rtt_settings_no_visible" msgid="7440356831140948382"></string>
