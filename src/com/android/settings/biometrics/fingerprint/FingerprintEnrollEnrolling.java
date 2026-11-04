@@ -246,6 +246,11 @@ public class FingerprintEnrollEnrolling extends BiometricsEnrollEnrolling {
         mAccessibilityManager = getSystemService(AccessibilityManager.class);
         mIsAccessibilityEnabled = mAccessibilityManager.isEnabled();
 
+        // On non-SFPS devices, only show the lottie if the current display density is the default
+        // density. Otherwise, the lottie will overlap with the settings header text.
+        // Needs to be set before adjustScrollableHeaderHeight() call below.
+        mShouldShowLottie = shouldShowLottie();
+
         listenOrientationEvent();
         if (mCanAssumeUdfps) {
             final int rotation = getApplicationContext().getDisplay().getRotation();
@@ -293,9 +298,6 @@ public class FingerprintEnrollEnrolling extends BiometricsEnrollEnrolling {
             setHeaderText(R.string.security_settings_fingerprint_enroll_repeat_title);
         }
 
-        mShouldShowLottie = shouldShowLottie();
-        // On non-SFPS devices, only show the lottie if the current display density is the default
-        // density. Otherwise, the lottie will overlap with the settings header text.
         boolean isLandscape = BiometricUtils.isReverseLandscape(getApplicationContext())
                 || BiometricUtils.isLandscape(getApplicationContext());
 
