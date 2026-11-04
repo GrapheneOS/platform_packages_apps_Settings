@@ -225,6 +225,20 @@ Duress PIN works the same way duress password does."</string>
     <string name="duress_pwd_delete_error">Duress PIN and password were not deleted.\n\nDetails:\n%1$s</string>
     <string name="duress_pwd_error_dialog_dismiss">Dismiss</string>
 
+    <string name="biometric_second_factor_pin_title">Second factor PIN</string>
+    <string name="biometric_second_factor_pin_description">"When a second factor PIN is set, unlocking the device with a fingerprint also requires entering this PIN within a few seconds after the fingerprint is recognized.
+
+After too many wrong attempts, your screen lock is required instead."</string>
+    <string name="biometric_second_factor_pin_set_title">Set PIN</string>
+    <string name="biometric_second_factor_pin_change_title">Change PIN</string>
+    <string name="biometric_second_factor_pin_delete_title">Delete PIN</string>
+    <string name="biometric_second_factor_pin_delete_dialog_title">Delete second factor PIN?</string>
+    <string name="biometric_second_factor_pin_delete_dialog_message">It’s recommended to always have a second factor PIN when fingerprint unlock is used. Deleting it makes your device less secure.</string>
+    <string name="biometric_second_factor_pin_setup_title">Set a second factor PIN</string>
+    <string name="biometric_second_factor_pin_enter">Enter second factor PIN</string>
+    <string name="biometric_second_factor_pin_confirm">Confirm second factor PIN</string>
+    <string name="biometric_second_factor_pin_change_failed">Couldn’t change the second factor PIN</string>
+
     <string name="alt_touchscreen_mode_title">Alternative touchscreen mode</string>
     <string name="alt_touchscreen_mode_summary">This mode is less susceptible to ghost touches. Don’t enable it unless you are experiencing touchscreen issues.</string>
     <string name="alt_touchscreen_mode_confirm_message">Confirm that the touchscreen is working. Without confirmation, alternative touchscreen mode will be disabled after several seconds.</string>

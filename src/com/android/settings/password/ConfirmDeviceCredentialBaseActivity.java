@@ -17,6 +17,7 @@
 package com.android.settings.password;
 
 import android.app.KeyguardManager;
+import android.content.Intent;
 import android.os.Bundle;
 import android.os.Handler;
 import android.os.Looper;
@@ -162,6 +163,11 @@ public abstract class ConfirmDeviceCredentialBaseActivity extends SettingsActivi
         final boolean foregroundOnly = getIntent().getBooleanExtra(
                 ChooseLockSettingsHelper.EXTRA_KEY_FOREGROUND_ONLY, false);
         if (!isChangingConfigurations() && foregroundOnly) {
+            if (!isFinishing()) {
+                // Lets the caller tell this apart from the user cancelling the confirmation.
+                setResult(RESULT_CANCELED, new Intent().putExtra(
+                        ChooseLockSettingsHelper.EXTRA_KEY_FOREGROUND_ONLY_STOPPED, true));
+            }
             finish();
         }
     }

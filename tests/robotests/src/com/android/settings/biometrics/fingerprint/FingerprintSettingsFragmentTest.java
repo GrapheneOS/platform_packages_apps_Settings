@@ -26,6 +26,7 @@ import static com.android.settings.biometrics.BiometricEnrollBase.CONFIRM_REQUES
 import static com.android.settings.biometrics.BiometricEnrollBase.RESULT_FINISHED;
 import static com.android.settings.biometrics.fingerprint.FingerprintSettings.FingerprintSettingsFragment;
 import static com.android.settings.biometrics.fingerprint.FingerprintSettings.FingerprintSettingsFragment.CHOOSE_LOCK_GENERIC_REQUEST;
+import static com.android.settings.biometrics.fingerprint.FingerprintSettings.FingerprintSettingsFragment.KEY_BIOMETRIC_SECOND_FACTOR_PIN;
 import static com.android.settings.biometrics.fingerprint.FingerprintSettings.FingerprintSettingsFragment.KEY_FINGERPRINT_UNLOCK_CATEGORY;
 import static com.android.settings.biometrics.fingerprint.FingerprintSettings.FingerprintSettingsFragment.KEY_REQUIRE_SCREEN_ON_TO_AUTH;
 import static com.android.settings.biometrics.fingerprint.FingerprintSettings.FingerprintSettingsFragment.KEY_SCREEN_OFF_FINGERPRINT_UNLOCK;
@@ -77,6 +78,9 @@ import androidx.fragment.app.FragmentTransaction;
 import androidx.preference.Preference;
 import androidx.test.core.app.ApplicationProvider;
 
+import com.android.internal.widget.LockPatternUtils;
+import com.android.settings.R;
+import com.android.settings.SettingsActivity;
 import com.android.settings.biometrics.fingerprint.feature.FingerprintExtPreferencesProvider;
 import com.android.settings.biometrics.fingerprint.feature.PrimarySwitchIntentPreference;
 import com.android.settings.msds.MSDLPlayerWrapper;
@@ -156,6 +160,8 @@ public class FingerprintSettingsFragmentTest {
 
     @Mock
     private MSDLPlayer mMSDLPlayer;
+    @Mock
+    private LockPatternUtils mLockPatternUtils;
 
     private FingerprintSettingsFeatureProvider mFingerprintSettingsFeatureProvider;
 
@@ -187,6 +193,8 @@ public class FingerprintSettingsFragmentTest {
                 .getExtPreferenceProvider(mContext))
                 .thenReturn(mExtPreferencesProvider);
         when(mExtPreferencesProvider.getSize()).thenReturn(0);
+        when(mFakeFeatureFactory.securityFeatureProvider.getLockPatternUtils(any()))
+                .thenReturn(mLockPatternUtils);
         MSDLPlayerWrapper.INSTANCE.setPlayer(mMSDLPlayer);
     }
 
@@ -530,6 +538,99 @@ public class FingerprintSettingsFragmentTest {
                 mFragment.findPreference(KEY_FINGERPRINT_UNLOCK_CATEGORY);
         assertThat(fingerprintUnlockCategoryPerf).isNotNull();
         assertThat(fingerprintUnlockCategoryPerf.isVisible()).isFalse();
+    }
+
+    @Test
+    public void testBiometricSecondFactorPinPreference_supported_isShownWithState() {
+        when(mLockPatternUtils.isBiometricSecondFactorSupported(PRIMARY_USER_ID)).thenReturn(true);
+        when(mLockPatternUtils.isBiometricSecondFactorEnabled(PRIMARY_USER_ID)).thenReturn(true);
+        final Fingerprint fingerprint = new Fingerprint("Test", 0, 0);
+        doReturn(List.of(fingerprint)).when(mFingerprintManager).getEnrolledFingerprints(anyInt());
+        setUpFragment(false, PRIMARY_USER_ID, TYPE_UDFPS_OPTICAL, 5);
+
+        shadowOf(Looper.getMainLooper()).idle();
+
+        final Preference preference = mFragment.findPreference(KEY_BIOMETRIC_SECOND_FACTOR_PIN);
+        assertThat(preference.isVisible()).isTrue();
+        assertThat(preference.getSummary().toString())
+                .isEqualTo(mContext.getString(R.string.switch_on_text));
+        assertThat(mFragment.findPreference(KEY_FINGERPRINT_UNLOCK_CATEGORY).isVisible()).isTrue();
+    }
+
+    @Test
+    public void testBiometricSecondFactorPinPreference_fingerprintsEnrolled_isEnabled() {
+        when(mLockPatternUtils.isBiometricSecondFactorSupported(PRIMARY_USER_ID)).thenReturn(true);
+        when(mFingerprintManager.hasEnrolledTemplates(anyInt())).thenReturn(true);
+        final Fingerprint fingerprint = new Fingerprint("Test", 0, 0);
+        doReturn(List.of(fingerprint)).when(mFingerprintManager).getEnrolledFingerprints(anyInt());
+        setUpFragment(false, PRIMARY_USER_ID, TYPE_UDFPS_OPTICAL, 5);
+
+        shadowOf(Looper.getMainLooper()).idle();
+
+        final Preference preference = mFragment.findPreference(KEY_BIOMETRIC_SECOND_FACTOR_PIN);
+        assertThat(preference.isVisible()).isTrue();
+        assertThat(preference.isEnabled()).isTrue();
+    }
+
+    @Test
+    public void testBiometricSecondFactorPinPreference_noFingerprintsPinSet_isEnabled() {
+        when(mLockPatternUtils.isBiometricSecondFactorSupported(PRIMARY_USER_ID)).thenReturn(true);
+        when(mLockPatternUtils.isBiometricSecondFactorEnabled(PRIMARY_USER_ID)).thenReturn(true);
+        when(mFingerprintManager.hasEnrolledTemplates(anyInt())).thenReturn(false);
+        setUpFragment(false, PRIMARY_USER_ID, TYPE_UDFPS_OPTICAL, 5);
+
+        shadowOf(Looper.getMainLooper()).idle();
+
+        final Preference preference = mFragment.findPreference(KEY_BIOMETRIC_SECOND_FACTOR_PIN);
+        assertThat(preference.isVisible()).isTrue();
+        assertThat(preference.isEnabled()).isTrue();
+        assertThat(mFragment.findPreference(KEY_FINGERPRINT_UNLOCK_CATEGORY).isVisible()).isTrue();
+    }
+
+    @Test
+    public void testBiometricSecondFactorPinPreference_noFingerprintsNoPin_isDisabled() {
+        when(mLockPatternUtils.isBiometricSecondFactorSupported(PRIMARY_USER_ID)).thenReturn(true);
+        when(mLockPatternUtils.isBiometricSecondFactorEnabled(PRIMARY_USER_ID)).thenReturn(false);
+        when(mFingerprintManager.hasEnrolledTemplates(anyInt())).thenReturn(false);
+        setUpFragment(false, PRIMARY_USER_ID, TYPE_UDFPS_OPTICAL, 5);
+
+        shadowOf(Looper.getMainLooper()).idle();
+
+        final Preference preference = mFragment.findPreference(KEY_BIOMETRIC_SECOND_FACTOR_PIN);
+        assertThat(preference.isVisible()).isTrue();
+        assertThat(preference.isEnabled()).isFalse();
+    }
+
+    @Test
+    public void testBiometricSecondFactorPinPreference_notSupported_isHidden() {
+        final Fingerprint fingerprint = new Fingerprint("Test", 0, 0);
+        doReturn(List.of(fingerprint)).when(mFingerprintManager).getEnrolledFingerprints(anyInt());
+        setUpFragment(false, PRIMARY_USER_ID, TYPE_UDFPS_OPTICAL, 5);
+
+        shadowOf(Looper.getMainLooper()).idle();
+
+        assertThat(mFragment.findPreference(KEY_BIOMETRIC_SECOND_FACTOR_PIN).isVisible())
+                .isFalse();
+    }
+
+    @Test
+    public void testBiometricSecondFactorPinPreferenceClick_launchesSettings() {
+        when(mLockPatternUtils.isBiometricSecondFactorSupported(PRIMARY_USER_ID)).thenReturn(true);
+        final Fingerprint fingerprint = new Fingerprint("Test", 0, 0);
+        when(mFingerprintManager.hasEnrolledFingerprints(anyInt())).thenReturn(true);
+        doReturn(List.of(fingerprint)).when(mFingerprintManager).getEnrolledFingerprints(anyInt());
+        setUpFragment(false, PRIMARY_USER_ID, TYPE_UDFPS_OPTICAL, 5);
+
+        shadowOf(Looper.getMainLooper()).idle();
+        clearInvocations(mFragment);
+
+        mFragment.onPreferenceTreeClick(mFragment.findPreference(KEY_BIOMETRIC_SECOND_FACTOR_PIN));
+
+        // LAUNCH_EXT_PREF_REQUEST = 12
+        final ArgumentCaptor<Intent> intentCaptor = ArgumentCaptor.forClass(Intent.class);
+        verify(mFragment).startActivityForResult(intentCaptor.capture(), eq(12));
+        assertThat(intentCaptor.getValue().getStringExtra(SettingsActivity.EXTRA_SHOW_FRAGMENT))
+                .isEqualTo(BiometricSecondFactorPinSettings.class.getName());
     }
 
     private void ensureScreenOffUnlockConfigEnabled() {

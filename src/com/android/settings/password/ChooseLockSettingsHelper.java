@@ -69,6 +69,12 @@ public final class ChooseLockSettingsHelper {
     // For the paths where setup biometrics in suw flow
     public static final String EXTRA_KEY_IS_SUW = "is_suw";
     public static final String EXTRA_KEY_FOREGROUND_ONLY = "foreground_only";
+    /**
+     * Boolean extra in the result of a confirmation that was launched with
+     * EXTRA_KEY_FOREGROUND_ONLY: set when it was cancelled by going to the background, and not by
+     * the user. The result code is RESULT_CANCELED in both cases.
+     */
+    public static final String EXTRA_KEY_FOREGROUND_ONLY_STOPPED = "foreground_only_stopped";
     public static final String EXTRA_KEY_REQUEST_GK_PW_HANDLE = "request_gk_pw_handle";
     // Gatekeeper password handle, which can subsequently be used to generate Gatekeeper
     // HardwareAuthToken(s) via LockSettingsService#verifyGatekeeperPasswordHandle

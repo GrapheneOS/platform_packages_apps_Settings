@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.setupdesign.GlifLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/glif_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:icon="@drawable/ic_lock"
+    android:importantForAutofill="noExcludeDescendants">
+
+    <LinearLayout
+        style="@style/SudContentFrame"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <!-- The PIN isn't saved in the instance state. -->
+        <EditText
+            android:id="@+id/pin_entry"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/biometric_second_factor_pin_enter"
+            android:imeOptions="actionNext|flagNoExtractUi"
+            android:inputType="numberPassword"
+            android:saveEnabled="false" />
+
+        <!-- Shown for a PIN that can be auto-confirmed, like when setting the primary PIN. It's
+             next to the PIN that it's shown for, to not be missed below the confirmation. -->
+        <CheckBox
+            android:id="@+id/auto_confirm"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/auto_pin_confirm_user_message"
+            android:saveEnabled="false"
+            android:visibility="gone" />
+
+        <EditText
+            android:id="@+id/pin_confirmation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:hint="@string/biometric_second_factor_pin_confirm"
+            android:imeOptions="actionDone|flagNoExtractUi"
+            android:inputType="numberPassword"
+            android:saveEnabled="false" />
+
+        <TextView
+            android:id="@+id/auto_confirm_security_message"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/auto_pin_confirm_opt_in_security_message"
+            android:visibility="gone" />
+
+    </LinearLayout>
+</com.google.android.setupdesign.GlifLayout>

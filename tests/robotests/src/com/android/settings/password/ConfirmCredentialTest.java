@@ -29,6 +29,7 @@ import static com.android.settings.password.TestUtils.getConfirmDeviceCredential
 import static com.google.common.truth.Truth.assertThat;
 
 import android.Manifest;
+import android.app.Activity;
 import android.app.KeyguardManager;
 import android.app.admin.ManagedSubscriptionsPolicy;
 import android.content.ComponentName;
@@ -60,7 +61,9 @@ import org.mockito.MockitoAnnotations;
 import org.robolectric.Robolectric;
 import org.robolectric.RobolectricTestRunner;
 import org.robolectric.Shadows;
+import org.robolectric.android.controller.ActivityController;
 import org.robolectric.annotation.Config;
+import org.robolectric.shadows.ShadowActivity;
 import org.robolectric.shadows.ShadowApplicationPackageManager;
 
 @RunWith(RobolectricTestRunner.class)
@@ -187,6 +190,46 @@ public class ConfirmCredentialTest {
                         KeyguardManager.PASSWORD, NO_MORE_REMAINING_ATTEMPTS));
 
         assertThat(activity.isFinishing()).isTrue();
+    }
+
+    @Test
+    public void onStop_foregroundOnly_finishesWithStoppedExtra() {
+        ActivityController<ConfirmLockPassword> controller = Robolectric.buildActivity(
+                ConfirmLockPassword.class, new Intent().putExtra(
+                        ChooseLockSettingsHelper.EXTRA_KEY_FOREGROUND_ONLY, true)).setup();
+
+        controller.pause().stop();
+
+        ShadowActivity shadowActivity = Shadows.shadowOf(controller.get());
+        assertThat(controller.get().isFinishing()).isTrue();
+        assertThat(shadowActivity.getResultCode()).isEqualTo(Activity.RESULT_CANCELED);
+        assertThat(shadowActivity.getResultIntent().getBooleanExtra(
+                ChooseLockSettingsHelper.EXTRA_KEY_FOREGROUND_ONLY_STOPPED, false)).isTrue();
+    }
+
+    @Test
+    public void onStop_foregroundOnly_finishedByUser_noStoppedExtra() {
+        ActivityController<ConfirmLockPassword> controller = Robolectric.buildActivity(
+                ConfirmLockPassword.class, new Intent().putExtra(
+                        ChooseLockSettingsHelper.EXTRA_KEY_FOREGROUND_ONLY, true)).setup();
+
+        controller.get().finish();
+        controller.pause().stop();
+
+        ShadowActivity shadowActivity = Shadows.shadowOf(controller.get());
+        assertThat(shadowActivity.getResultCode()).isEqualTo(Activity.RESULT_CANCELED);
+        assertThat(shadowActivity.getResultIntent()).isNull();
+    }
+
+    @Test
+    public void onStop_notForegroundOnly_doesNotFinish() {
+        ActivityController<ConfirmLockPassword> controller = Robolectric.buildActivity(
+                ConfirmLockPassword.class, new Intent()).setup();
+
+        controller.pause().stop();
+
+        assertThat(controller.get().isFinishing()).isFalse();
+        assertThat(Shadows.shadowOf(controller.get()).getResultIntent()).isNull();
     }
 
     @Test

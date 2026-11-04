@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:settings="http://schemas.android.com/apk/res-auto"
+    android:title="@string/biometric_second_factor_pin_title"
+    settings:searchable="false">
+
+    <Preference
+        android:key="set_pin"
+        android:title="@string/biometric_second_factor_pin_set_title" />
+
+    <Preference
+        android:key="delete_pin"
+        android:visible="false"
+        android:title="@string/biometric_second_factor_pin_delete_title" />
+
+    <PreferenceCategory
+        android:visible="false"
+        android:key="pin_options">
+
+        <SwitchPreferenceCompat
+            android:key="scramble_pin_layout"
+            android:title="@string/scramble_pin_title" />
+
+        <SwitchPreferenceCompat
+            android:key="enhanced_pin_privacy"
+            android:title="@string/lockpattern_settings_enhanced_pin_privacy_title"
+            android:summary="@string/lockpattern_settings_enhanced_pin_privacy_summary" />
+
+    </PreferenceCategory>
+
+    <com.android.settingslib.widget.FooterPreference
+        android:title="@string/biometric_second_factor_pin_description"
+        android:selectable="false" />
+
+</PreferenceScreen>

@@ -18,8 +18,13 @@ package com.android.settings.password;
 
 import static android.Manifest.permission.REQUEST_PASSWORD_COMPLEXITY;
 import static android.app.admin.DevicePolicyManager.PASSWORD_COMPLEXITY_HIGH;
+import static android.app.admin.DevicePolicyManager.PASSWORD_QUALITY_NUMERIC;
 
+import static com.android.settings.password.ChooseLockGeneric.ChooseLockGenericFragment.CHOOSE_LOCK_REQUEST;
+import static com.android.settings.password.ChooseLockGeneric.ChooseLockGenericFragment.EXTRA_CHOOSE_LOCK_GENERIC_EXTRAS;
+import static com.android.settings.password.ChooseLockSettingsHelper.EXTRA_KEY_PASSWORD;
 import static com.android.settings.password.ChooseLockSettingsHelper.EXTRA_KEY_REQUESTED_MIN_COMPLEXITY;
+import static com.android.settings.password.ChooseLockSettingsHelper.EXTRA_KEY_RETURN_CREDENTIALS;
 
 import static com.google.android.setupcompat.util.WizardManagerHelper.EXTRA_IS_SETUP_FLOW;
 import static com.google.common.truth.Truth.assertThat;
@@ -28,7 +33,9 @@ import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.when;
 import static org.robolectric.RuntimeEnvironment.application;
+import static org.robolectric.Shadows.shadowOf;
 
+import android.app.Activity;
 import android.content.Context;
 import android.content.Intent;
 import android.hardware.face.FaceManager;
@@ -40,7 +47,9 @@ import android.widget.FrameLayout;
 import androidx.annotation.NonNull;
 import androidx.fragment.app.Fragment;
 
+import com.android.internal.widget.LockscreenCredential;
 import com.android.settings.R;
+import com.android.settings.SettingsActivity;
 import com.android.settings.password.LockSettingsOnboardingProto.OnboardingAction;
 import com.android.settings.password.SetupChooseLockGeneric.SetupChooseLockGenericFragment;
 import com.android.settings.password.metrics.LockSettingsLogger;
@@ -242,6 +251,104 @@ public class SetupChooseLockGenericTest {
 
         final FrameLayout glifLayout = (FrameLayout) activity.findViewById(R.id.main_content);
         assertThat(glifLayout).isNotNull();
+    }
+
+    @Test
+    @Config(shadows = {ShadowPasswordUtils.class})
+    public void returnCredentialsExtra_launchedByAnotherApp_notPassedOn() {
+        ShadowPasswordUtils.setCallingAppPackageName("com.example.app");
+        Intent intent = new Intent("com.android.settings.SETUP_LOCK_SCREEN");
+        intent.putExtra(EXTRA_KEY_RETURN_CREDENTIALS, true);
+
+        Intent passwordIntent = getStartedChooseLockPasswordIntent(intent);
+
+        assertThat(passwordIntent.getBooleanExtra(EXTRA_KEY_RETURN_CREDENTIALS, false)).isFalse();
+        // these extras are used for relaunching SetupChooseLockGeneric from Settings
+        assertThat(passwordIntent.getBundleExtra(EXTRA_CHOOSE_LOCK_GENERIC_EXTRAS)
+                .containsKey(EXTRA_KEY_RETURN_CREDENTIALS)).isFalse();
+    }
+
+    @Test
+    @Config(shadows = {ShadowPasswordUtils.class})
+    public void returnCredentialsExtra_launchedBySettingsForAnotherApp_notPassedOn() {
+        ShadowPasswordUtils.setCallingAppPackageName(application.getPackageName());
+        Intent intent = new Intent("com.android.settings.SETUP_LOCK_SCREEN");
+        intent.putExtra(EXTRA_KEY_RETURN_CREDENTIALS, true);
+        intent.putExtra(SettingsActivity.EXTRA_INITIAL_CALLING_PACKAGE, "com.example.app");
+
+        Intent passwordIntent = getStartedChooseLockPasswordIntent(intent);
+
+        assertThat(passwordIntent.getBooleanExtra(EXTRA_KEY_RETURN_CREDENTIALS, false)).isFalse();
+        assertThat(passwordIntent.getBundleExtra(EXTRA_CHOOSE_LOCK_GENERIC_EXTRAS)
+                .containsKey(EXTRA_KEY_RETURN_CREDENTIALS)).isFalse();
+    }
+
+    @Test
+    @Config(shadows = {ShadowPasswordUtils.class})
+    public void returnCredentialsExtra_launchedBySettings_passedOn() {
+        ShadowPasswordUtils.setCallingAppPackageName(application.getPackageName());
+        Intent intent = new Intent(application, SetupChooseLockGeneric.class);
+        intent.putExtra(EXTRA_KEY_RETURN_CREDENTIALS, true);
+
+        Intent passwordIntent = getStartedChooseLockPasswordIntent(intent);
+
+        assertThat(passwordIntent.getBooleanExtra(EXTRA_KEY_RETURN_CREDENTIALS, false)).isTrue();
+        assertThat(passwordIntent.getBundleExtra(EXTRA_CHOOSE_LOCK_GENERIC_EXTRAS)
+                .getBoolean(EXTRA_KEY_RETURN_CREDENTIALS)).isTrue();
+    }
+
+    @Test
+    @Config(shadows = {ShadowPasswordUtils.class})
+    public void chooseLockResult_launchedByAnotherApp_credentialRemoved() {
+        ShadowPasswordUtils.setCallingAppPackageName("com.example.app");
+        Intent intent = new Intent("com.android.settings.SETUP_LOCK_SCREEN");
+        intent.putExtra(EXTRA_KEY_RETURN_CREDENTIALS, true);
+        SetupChooseLockGenericFragment fragment = getFragmentOfSetupChooseLockGeneric(intent);
+
+        // the result of a ChooseLockPassword that was asked to return the credential
+        fragment.onActivityResult(CHOOSE_LOCK_REQUEST, Activity.RESULT_FIRST_USER,
+                new Intent().putExtra(EXTRA_KEY_PASSWORD, LockscreenCredential.createPin("1234")));
+
+        Intent result = shadowOf(fragment.getActivity()).getResultIntent();
+        assertThat(result.hasExtra(EXTRA_KEY_PASSWORD)).isFalse();
+    }
+
+    @Test
+    @Config(shadows = {ShadowPasswordUtils.class})
+    public void chooseLockResult_launchedBySettings_credentialReturned() {
+        ShadowPasswordUtils.setCallingAppPackageName(application.getPackageName());
+        Intent intent = new Intent("com.android.settings.SETUP_LOCK_SCREEN");
+        intent.putExtra(EXTRA_KEY_RETURN_CREDENTIALS, true);
+        SetupChooseLockGenericFragment fragment = getFragmentOfSetupChooseLockGeneric(intent);
+
+        fragment.onActivityResult(CHOOSE_LOCK_REQUEST, Activity.RESULT_FIRST_USER,
+                new Intent().putExtra(EXTRA_KEY_PASSWORD, LockscreenCredential.createPin("1234")));
+
+        Intent result = shadowOf(fragment.getActivity()).getResultIntent();
+        assertThat(result.hasExtra(EXTRA_KEY_PASSWORD)).isTrue();
+    }
+
+    private Intent getStartedChooseLockPasswordIntent(Intent setupChooseLockGenericIntent) {
+        SetupChooseLockGenericFragment fragment =
+                getFragmentOfSetupChooseLockGeneric(setupChooseLockGenericIntent);
+
+        fragment.updateUnlockMethodAndFinish(PASSWORD_QUALITY_NUMERIC, false /* disabled */,
+                true /* chooseLockSkipped */);
+
+        Intent intent = shadowOf(fragment.getActivity()).getNextStartedActivityForResult().intent;
+        assertThat(intent.getComponent().getClassName())
+                .isEqualTo(SetupChooseLockPassword.class.getName());
+        return intent;
+    }
+
+    private SetupChooseLockGenericFragment getFragmentOfSetupChooseLockGeneric(Intent intent) {
+        intent.putExtra(EXTRA_IS_SETUP_FLOW, true);
+        SetupChooseLockGeneric activity = ActivityController.of(
+                new SetupChooseLockGeneric(), intent).setup().get();
+
+        List<Fragment> fragments = activity.getSupportFragmentManager().getFragments();
+        assertThat(fragments.size()).isEqualTo(1);
+        return (SetupChooseLockGenericFragment) fragments.get(0);
     }
 
     private SetupChooseLockGenericFragment getFragmentOfSetupChooseLockGeneric(

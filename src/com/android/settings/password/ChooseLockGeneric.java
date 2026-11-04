@@ -193,6 +193,7 @@ public class ChooseLockGeneric extends SettingsActivity {
         private LockPatternUtils mLockPatternUtils;
         private DevicePolicyManager mDpm;
         private boolean mRequestGatekeeperPasswordHandle = false;
+        private boolean mReturnCredentials = false;
         private boolean mPasswordConfirmed = false;
         private boolean mBiometricsAuthSuccessful = false;
         private boolean mWaitingForConfirmation = false;
@@ -300,6 +301,10 @@ public class ChooseLockGeneric extends SettingsActivity {
 
             mRequestGatekeeperPasswordHandle = intent.getBooleanExtra(
                     ChooseLockSettingsHelper.EXTRA_KEY_REQUEST_GK_PW_HANDLE, false);
+            // The chosen credential is returned in the result of this activity, which is exported
+            // as SetupChooseLockGeneric: only Settings itself is allowed to request it.
+            mReturnCredentials = isLaunchedBySettings(activity) && intent.getBooleanExtra(
+                    ChooseLockSettingsHelper.EXTRA_KEY_RETURN_CREDENTIALS, false);
             mForFingerprint = intent.getBooleanExtra(
                     ChooseLockSettingsHelper.EXTRA_KEY_FOR_FINGERPRINT, false);
             mForFace = intent.getBooleanExtra(
@@ -419,6 +424,16 @@ public class ChooseLockGeneric extends SettingsActivity {
                             requireActivity().finish();
                         }
                     });
+        }
+
+        /**
+         * Returns whether the activity was launched by Settings itself, and not by or on behalf
+         * of another app.
+         */
+        private static boolean isLaunchedBySettings(Activity activity) {
+            return activity instanceof SettingsActivity settingsActivity
+                    && TextUtils.equals(settingsActivity.getInitialCallingPackage(),
+                            activity.getPackageName());
         }
 
         @Override
@@ -653,6 +668,11 @@ public class ChooseLockGeneric extends SettingsActivity {
                 }
             } else if (requestCode == CHOOSE_LOCK_REQUEST) {
                 if (resultCode != RESULT_CANCELED) {
+                    if (!mReturnCredentials && data != null) {
+                        // The launcher of this activity isn't allowed to get the chosen credential,
+                        // whoever requested it from the activity that this result comes from.
+                        data.removeExtra(ChooseLockSettingsHelper.EXTRA_KEY_PASSWORD);
+                    }
                     getActivity().setResult(resultCode, data);
                 } else {
                     // If PASSWORD_TYPE_KEY is set, this activity is used as a trampoline to start
@@ -1010,6 +1030,7 @@ public class ChooseLockGeneric extends SettingsActivity {
                             .setForFace(mForFace)
                             .setForBiometrics(mForBiometrics)
                             .setUserId(mUserId)
+                            .setReturnCredentials(mReturnCredentials)
                             .setRequestGatekeeperPasswordHandle(mRequestGatekeeperPasswordHandle);
             builder.setForSupervisionReset(
                     getIntent().getBooleanExtra(
@@ -1069,13 +1090,18 @@ public class ChooseLockGeneric extends SettingsActivity {
                     intent.putExtra(EXTRA_KEY_REQUEST_WRITE_REPAIR_MODE_PW, true);
                     mWaitingForActivityResult = true;
                 }
-                intent.putExtra(EXTRA_CHOOSE_LOCK_GENERIC_EXTRAS, getIntent().getExtras());
+                final Bundle extras = getIntent().getExtras();
+                if (!mReturnCredentials && extras != null) {
+                    // Settings relaunches this activity with these extras, see
+                    // ChooseLockTypeDialogFragment, which must not make the request trusted.
+                    extras.remove(ChooseLockSettingsHelper.EXTRA_KEY_RETURN_CREDENTIALS);
+                }
+                intent.putExtra(EXTRA_CHOOSE_LOCK_GENERIC_EXTRAS, extras);
 
                 if (mOnboardingHelper != null) {
                     intent = mOnboardingHelper.intentWithOnBoardingEvent(intent);
                     mWaitingForActivityResult = true;
                 }
-
                 // If the caller requested Gatekeeper Password Handle to be returned, we assume it
                 // came from biometric enrollment. onActivityResult will put the LockSettingsService
                 // into the extras and launch biometric enrollment. This should be cleaned up,

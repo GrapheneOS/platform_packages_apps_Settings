@@ -3629,6 +3629,11 @@
             android:enableOnBackInvokedCallback="false"
             android:windowSoftInputMode="stateVisible|adjustResize"/>
 
+        <activity android:name=".biometrics.fingerprint.BiometricSecondFactorPinSetupActivity"
+            android:exported="false"
+            android:theme="@style/GlifTheme.Light"
+            android:windowSoftInputMode="stateVisible|adjustResize"/>
+
         <activity
             android:name=".Settings$StorageDashboardActivity"
             android:label="@string/storage_settings"
