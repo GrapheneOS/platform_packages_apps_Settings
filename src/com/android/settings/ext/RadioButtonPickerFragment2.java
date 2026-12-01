@@ -154,7 +154,7 @@ public class RadioButtonPickerFragment2 extends RadioButtonPickerFragment {
             return true;
         }
 
-        if (!userCredentialConfirmed && prefController.isCredentialConfirmationRequired()) {
+        if (!userCredentialConfirmed && prefController.isCredentialConfirmationRequired(Integer.parseInt(key))) {
             Context ctx = requireContext();
             LockPatternUtils lpu = FeatureFactory.getFeatureFactory()
                 .getSecurityFeatureProvider()
