@@ -43,7 +43,8 @@ public class AutoRebootPrefController extends IntSettingPrefController {
     }
 
     @Override
-    protected boolean isCredentialConfirmationRequired() {
-        return true;
+    protected boolean isCredentialConfirmationRequired(int val) {
+        int cur = getCurrentValue();
+        return cur != 0 && (val == 0 || val > cur);
     }
 }

@@ -239,4 +239,8 @@ public abstract class AbstractListPreferenceController extends BasePreferenceCon
     protected boolean isCredentialConfirmationRequired() {
         return false;
     }
+
+    protected boolean isCredentialConfirmationRequired(int val) {
+        return isCredentialConfirmationRequired();
+    }
 }
