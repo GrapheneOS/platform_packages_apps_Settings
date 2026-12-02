@@ -1,23 +1,25 @@
 package com.android.settings.security;
 
-import android.app.Activity;
 import android.os.Bundle;
 import android.view.WindowManager;
 
 import androidx.annotation.Nullable;
+import androidx.fragment.app.FragmentActivity;
 
 import com.android.internal.widget.LockPatternUtils;
 import com.android.settings.SetupWizardUtils;
 import com.android.settings.overlay.FeatureFactory;
+import com.android.settingslib.core.lifecycle.HideNonSystemOverlayMixin;
 import com.google.android.setupdesign.GlifLayout;
 import com.google.android.setupdesign.template.DescriptionMixin;
 import com.google.android.setupdesign.util.ThemeHelper;
 
-public class DuressPasswordActivity extends Activity {
+public class DuressPasswordActivity extends FragmentActivity {
 
     @Override
     protected void onCreate(@Nullable Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+        getLifecycle().addObserver(new HideNonSystemOverlayMixin(this));
         getWindow().addFlags(WindowManager.LayoutParams.FLAG_SECURE);
 
         setTheme(SetupWizardUtils.getTheme(this, getIntent()));
