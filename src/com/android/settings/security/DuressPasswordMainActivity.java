@@ -151,6 +151,7 @@ public class DuressPasswordMainActivity extends DuressPasswordActivity implement
 
     @Override
     protected void onActivityResult(int requestCode, int resultCode, Intent data) {
+        super.onActivityResult(requestCode, resultCode, data);
         if (requestCode == REQ_CODE_SETUP) {
             if (resultCode == RESULT_CANCELED) {
                 finish();
