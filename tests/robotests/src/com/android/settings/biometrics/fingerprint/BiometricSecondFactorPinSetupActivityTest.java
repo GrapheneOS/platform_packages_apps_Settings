@@ -1,5 +1,7 @@
 package com.android.settings.biometrics.fingerprint;
 
+import static android.view.WindowManager.LayoutParams.SYSTEM_FLAG_HIDE_NON_SYSTEM_OVERLAY_WINDOWS;
+
 import static com.android.settings.biometrics.BiometricEnrollBase.RESULT_TIMEOUT;
 
 import static com.google.common.truth.Truth.assertThat;
@@ -65,6 +67,13 @@ public class BiometricSecondFactorPinSetupActivityTest {
         mController = Robolectric.buildActivity(BiometricSecondFactorPinSetupActivity.class,
                 intent).setup();
         mActivity = mController.get();
+    }
+
+    @Test
+    public void started_hidesNonSystemOverlayWindows() {
+        assertThat(mActivity.getWindow().getAttributes().privateFlags
+                & SYSTEM_FLAG_HIDE_NON_SYSTEM_OVERLAY_WINDOWS)
+                .isEqualTo(SYSTEM_FLAG_HIDE_NON_SYSTEM_OVERLAY_WINDOWS);
     }
 
     @Test

@@ -5,7 +5,6 @@ import static android.app.admin.DevicePolicyManager.PASSWORD_COMPLEXITY_NONE;
 import static com.android.internal.widget.LockPatternUtils.CREDENTIAL_TYPE_NONE;
 import static com.android.settings.biometrics.BiometricEnrollBase.RESULT_TIMEOUT;
 
-import android.app.Activity;
 import android.app.admin.PasswordMetrics;
 import android.content.Context;
 import android.content.Intent;
@@ -21,6 +20,7 @@ import android.widget.CheckBox;
 import android.widget.EditText;
 
 import androidx.annotation.NonNull;
+import androidx.fragment.app.FragmentActivity;
 
 import com.android.internal.widget.LockPatternUtils;
 import com.android.internal.widget.LockscreenCredential;
@@ -30,6 +30,7 @@ import com.android.settings.SetupWizardUtils;
 import com.android.settings.password.ChooseLockPassword.ChooseLockPasswordFragment.PasswordValidationErrorConverter;
 import com.android.settings.password.ChooseLockPassword.ChooseLockPasswordFragment.ProfileType;
 import com.android.settings.password.ChooseLockSettingsHelper;
+import com.android.settingslib.core.lifecycle.HideNonSystemOverlayMixin;
 
 import com.google.android.setupcompat.template.FooterBarMixin;
 import com.google.android.setupcompat.template.FooterButton;
@@ -43,7 +44,7 @@ import java.util.Objects;
  * Sets the biometric second factor PIN of a user, which is entered twice. Saving it requires the
  * primary credential of the user, which the caller has confirmed.
  */
-public class BiometricSecondFactorPinSetupActivity extends Activity {
+public class BiometricSecondFactorPinSetupActivity extends FragmentActivity {
 
     private int mUserId;
     private LockscreenCredential mUserPassword;
@@ -68,6 +69,9 @@ public class BiometricSecondFactorPinSetupActivity extends Activity {
         setTheme(SetupWizardUtils.getTheme(this, getIntent()));
         ThemeHelper.trySetDynamicColor(this);
         super.onCreate(savedInstanceState);
+        // Like the other Settings pages, including the one that sets the primary PIN, don't let
+        // apps draw over the PIN entry.
+        getLifecycle().addObserver(new HideNonSystemOverlayMixin(this));
         getWindow().addFlags(WindowManager.LayoutParams.FLAG_SECURE);
         setContentView(R.layout.biometric_second_factor_pin_setup);
 
