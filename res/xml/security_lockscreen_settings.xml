@@ -83,13 +83,6 @@
             android:summary="@string/lockscreen_trivial_controls_summary"
             settings:controller="com.android.settings.display.ControlsTrivialPrivacyPreferenceController"/>
 
-        <com.android.settingslib.RestrictedSwitchPreference
-            android:key="lockscreen_privacy_tiles_switch"
-            android:featureFlag="com.android.settingslib.flags.qs_global_lock"
-            android:title="@string/lockscreen_privacy_tiles_switch_title"
-            android:summary="@string/lockscreen_privacy_tiles_switch_summary"
-            settings:controller="com.android.settings.display.LockscreenTileAccessPreferenceController" />
-
         <!-- Shortcuts -->
         <Preference
             android:key="customizable_lock_screen_quick_affordances"
