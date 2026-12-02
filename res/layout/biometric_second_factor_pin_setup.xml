@@ -19,7 +19,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:hint="@string/biometric_second_factor_pin_enter"
-            android:imeOptions="actionNext|flagNoExtractUi"
+            android:imeOptions="actionNext|flagNoExtractUi|flagForceAscii"
             android:inputType="numberPassword"
             android:saveEnabled="false" />
 
@@ -40,7 +40,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="16dp"
             android:hint="@string/biometric_second_factor_pin_confirm"
-            android:imeOptions="actionDone|flagNoExtractUi"
+            android:imeOptions="actionDone|flagNoExtractUi|flagForceAscii"
             android:inputType="numberPassword"
             android:saveEnabled="false" />
 
