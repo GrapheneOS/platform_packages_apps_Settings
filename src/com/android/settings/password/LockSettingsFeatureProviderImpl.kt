@@ -17,9 +17,12 @@
 package com.android.settings.password
 
 import com.android.settings.password.metrics.LockSettingsLogger
+import com.android.settings.password.metrics.LockSettingsOnboardingEvent
 
 open class LockSettingsFeatureProviderImpl : LockSettingsFeatureProvider {
-    override fun getLockSettingsLogger(): LockSettingsLogger? {
-        return null
+    override fun getLockSettingsLogger(): LockSettingsLogger? = Logger
+
+    private object Logger : LockSettingsLogger {
+        override fun logSettingsLskfOnboarding(event: LockSettingsOnboardingEvent) {}
     }
 }

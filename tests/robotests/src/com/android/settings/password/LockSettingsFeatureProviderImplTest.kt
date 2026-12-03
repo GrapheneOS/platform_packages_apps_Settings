@@ -33,7 +33,7 @@ class LockSettingsFeatureProviderImplTest {
     }
 
     @Test
-    fun getLockSettingsLogger_shouldReturnNull() {
-        assertThat(provider.getLockSettingsLogger()).isNull()
+    fun getLockSettingsLogger_shouldReturnLogger() {
+        assertThat(provider.getLockSettingsLogger()).isNotNull()
     }
 }
