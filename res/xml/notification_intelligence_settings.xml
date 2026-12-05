@@ -20,19 +20,6 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:title="@string/notification_intelligence_title">
 
-    <com.android.settingslib.widget.TopIntroPreference
-        android:key="feature_description"
-        settings:searchable="false"
-        android:title="@string/notification_intelligence_summary_long"/>
-
-    <com.android.settingslib.widget.IllustrationPreference
-        android:key="notification_intelligence_illustration"
-        settings:searchable="false"
-        android:selectable="false"
-        app:lottie_cacheComposition="false"
-        settings:lottie_rawRes="@drawable/notification_intelligence_static"
-        settings:dynamicColor="true"/>
-
     <PreferenceCategory
         android:key="enabled_settings">
 
