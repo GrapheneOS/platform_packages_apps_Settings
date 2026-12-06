@@ -153,6 +153,13 @@ public class BiometricSecondFactorPinSettings extends DashboardFragment {
     }
 
     @Override
+    public void onCreatePreferences(Bundle savedInstanceState, String rootKey) {
+        super.onCreatePreferences(savedInstanceState, rootKey);
+        // A change made after the list is created, e.g. by onResume(), is animated.
+        updatePreferences();
+    }
+
+    @Override
     public void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         mCredentialState = new ViewModelProvider(this).get(CredentialState.class);

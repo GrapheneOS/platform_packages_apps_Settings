@@ -11,11 +11,9 @@
 
     <Preference
         android:key="delete_pin"
-        android:visible="false"
         android:title="@string/biometric_second_factor_pin_delete_title" />
 
     <PreferenceCategory
-        android:visible="false"
         android:key="pin_options">
 
         <SwitchPreferenceCompat
