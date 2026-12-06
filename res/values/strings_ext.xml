@@ -348,6 +348,8 @@ May cause unreliable service. Use at your own risk.
     <string name="carrier_settings_override_wfc_availability_enabled_roaming_not_editable">Available but roaming not editable</string>
     <string name="carrier_settings_override_cross_sim">Cross SIM calling / backup calling availability</string>
     <string name="carrier_settings_override_cross_sim_description">Only for dual SIM setups. If enabled, then when the SIM is roaming or out of service and Wi‑Fi isn\’t available, calls can be made over another SIM’s data connection. Wi-Fi calling should be set to available to use this.</string>
+    <string name="carrier_settings_override_ut_availability">IMS supplementary services (Ut / XCAP)</string>
+    <string name="carrier_settings_override_ut_availability_description">Depends on carrier provisioning, availability, etc. VoLTE / Vo4G should be set to available to use this. Allows managing call forwarding and call waiting over IMS instead of falling back to 2G/3G.</string>
     
     <string name="exploit_protection_title">Exploit protection</string>
     <string name="exploit_protection_summary">Device and app security improvements</string>
