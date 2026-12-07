@@ -16,12 +16,16 @@
 
 package com.android.settings.privacy;
 
+import static com.android.settings.utils.SensorPrivacyManagerHelper.SENSOR_CAMERA;
+
 import android.content.Context;
+import android.os.UserManager;
 import android.provider.DeviceConfig;
 
 import androidx.annotation.VisibleForTesting;
 import androidx.lifecycle.LifecycleObserver;
 import androidx.lifecycle.OnLifecycleEvent;
+import androidx.preference.Preference;
 import androidx.preference.PreferenceScreen;
 
 import com.android.settings.R;
@@ -89,8 +93,29 @@ public abstract class SensorToggleController extends TogglePreferenceController 
 
     @Override
     public boolean setChecked(boolean isChecked) {
+        if (isBlockedPermanently()) {
+            return false;
+        }
         mSensorPrivacyManagerHelper.setSensorBlocked(getSensor(), !isChecked);
         return true;
+    }
+
+    @Override
+    public void updateState(Preference preference) {
+        super.updateState(preference);
+        if (isBlockedPermanently()) {
+            // The sensor can't be unblocked.
+            preference.setEnabled(false);
+            preference.setSummary(R.string.user_disable_permissions_disabled);
+        }
+    }
+
+    private boolean isBlockedPermanently() {
+        String permanentRestriction = getSensor() == SENSOR_CAMERA
+                ? UserManager.DISALLOW_CAMERA_PERMANENTLY
+                : UserManager.DISALLOW_MICROPHONE_PERMANENTLY;
+        return mContext.getSystemService(UserManager.class).hasUserRestriction(
+                permanentRestriction);
     }
 
     @Override
