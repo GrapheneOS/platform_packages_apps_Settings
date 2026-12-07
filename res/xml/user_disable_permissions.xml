@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+        android:key="user_disable_permissions_screen"
+        android:title="@string/user_disable_permissions">
+
+    <com.android.settingslib.widget.TopIntroPreference
+            android:key="user_disable_permissions_intro"
+            android:persistent="false" />
+    <SwitchPreferenceCompat
+            android:key="disable_camera"
+            android:icon="@drawable/ic_camera_blocked"
+            android:persistent="false"
+            android:title="@string/camera_toggle_title"
+            android:summaryOn="@string/user_disable_permissions_disabled"
+            android:summaryOff="@string/user_disable_permissions_allowed" />
+    <SwitchPreferenceCompat
+            android:key="disable_location"
+            android:icon="@drawable/ic_location_blocked"
+            android:persistent="false"
+            android:title="@string/location_settings_title"
+            android:summaryOn="@string/user_disable_permissions_disabled"
+            android:summaryOff="@string/user_disable_permissions_allowed" />
+    <SwitchPreferenceCompat
+            android:key="disable_microphone"
+            android:icon="@drawable/ic_mic_blocked"
+            android:persistent="false"
+            android:title="@string/mic_toggle_title"
+            android:summaryOn="@string/user_disable_permissions_disabled"
+            android:summaryOff="@string/user_disable_permissions_allowed" />
+
+</PreferenceScreen>

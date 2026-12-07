@@ -98,6 +98,7 @@ public class UserDetailsSettings extends SettingsPreferenceFragment
 
     private static final String KEY_APP_INSTALLS = "app_installs";
     private static final String KEY_RUN_IN_BACKGROUND = "allow_run_in_background";
+    private static final String KEY_DISABLE_PERMISSIONS = "disable_permissions";
 
     /** Integer extra containing the userId to manage */
     static final String EXTRA_USER_ID = "user_id";
@@ -137,6 +138,7 @@ public class UserDetailsSettings extends SettingsPreferenceFragment
     TwoStatePreference mGrantAdminPref;
     Preference mAppsInstallsPref;
     private SwitchPreferenceCompat mRunInBackgroundPref;
+    private Preference mDisablePermissionsPref;
 
     @VisibleForTesting
     UserPreference mSelectedUserPref;
@@ -254,6 +256,9 @@ public class UserDetailsSettings extends SettingsPreferenceFragment
             return true;
         } else if (preference == mAppsInstallsPref) {
             UserAppsInstallSettings.launch(preference, mUserInfo.id);
+            return true;
+        } else if (preference == mDisablePermissionsPref) {
+            UserDisablePermissionsSettings.launch(preference, mUserInfo.id);
             return true;
         }
         return false;
@@ -594,6 +599,7 @@ public class UserDetailsSettings extends SettingsPreferenceFragment
         mGrantAdminPref.setChecked(mUserInfo.isAdmin());
         mAppsInstallsPref = findPreference(KEY_APP_INSTALLS);
         mRunInBackgroundPref = findPreference(KEY_RUN_IN_BACKGROUND);
+        mDisablePermissionsPref = findPreference(KEY_DISABLE_PERMISSIONS);
 
         mSwitchUserPref.setVisible(mUserCaps.mUserSwitchingUiEnabled
                 && UserHandle.myUserId() != mUserInfo.id);
@@ -687,6 +693,12 @@ public class UserDetailsSettings extends SettingsPreferenceFragment
             mAppAndContentAccessPref.setOnPreferenceClickListener(this);
             mAppCopyingPref.setOnPreferenceClickListener(this);
             mRunInBackgroundPref.setOnPreferenceChangeListener(this);
+        }
+
+        if (UserDisablePermissionsSettings.isAvailable(mUserManager, mUserInfo)) {
+            mDisablePermissionsPref.setOnPreferenceClickListener(this);
+        } else {
+            removePreference(KEY_DISABLE_PERMISSIONS);
         }
     }
 
