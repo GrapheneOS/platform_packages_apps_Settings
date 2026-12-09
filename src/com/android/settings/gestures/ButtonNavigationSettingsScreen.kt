@@ -63,6 +63,7 @@ class ButtonNavigationSettingsScreen : PreferenceScreenMixin {
 
     override fun getPreferenceHierarchy(context: Context, coroutineScope: CoroutineScope) =
         preferenceHierarchy(context) {
+            +ButtonNavigationSettingsAssistPreference()
             +OrderPreferenceCategory() += {
                 +DefaultButtonNavigationSettingsOrderPreference(
                     ButtonNavigationSettingsOrderStore(context)
