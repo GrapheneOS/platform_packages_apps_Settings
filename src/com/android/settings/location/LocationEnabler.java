@@ -169,6 +169,14 @@ public class LocationEnabler implements LifecycleObserver, OnStart, OnStop {
                 mContext, UserManager.DISALLOW_SHARE_LOCATION, userId);
     }
 
+    /**
+     * Check if location has been permanently disabled for the user
+     */
+    public boolean hasPermanentLocationRestriction(int userId) {
+        return RestrictedLockUtilsInternal.hasBaseUserRestriction(
+                mContext, UserManager.DISALLOW_LOCATION_PERMANENTLY, userId);
+    }
+
     private boolean isRestricted() {
         return mUserManager.hasUserRestriction(UserManager.DISALLOW_SHARE_LOCATION);
     }

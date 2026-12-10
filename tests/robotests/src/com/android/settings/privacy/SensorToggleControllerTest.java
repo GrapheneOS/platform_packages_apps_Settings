@@ -36,9 +36,12 @@ import static org.mockito.Mockito.times;
 import static org.mockito.Mockito.verify;
 
 import android.content.Context;
+import android.os.UserManager;
 
 import androidx.preference.PreferenceScreen;
+import androidx.preference.TwoStatePreference;
 
+import com.android.settings.R;
 import com.android.settings.utils.SensorPrivacyManagerHelper;
 
 import org.junit.After;
@@ -64,6 +67,8 @@ public class SensorToggleControllerTest {
     private Context mContext;
     @Mock
     private SensorPrivacyManagerHelper mSensorPrivacyManagerHelper;
+    @Mock
+    private UserManager mUserManager;
 
     @Before
     public void setUp() {
@@ -73,6 +78,7 @@ public class SensorToggleControllerTest {
                 .startMocking();
 
         doReturn((Executor) r -> r.run()).when(mContext).getMainExecutor();
+        doReturn(mUserManager).when(mContext).getSystemService(UserManager.class);
     }
 
     @After
@@ -261,6 +267,66 @@ public class SensorToggleControllerTest {
     }
 
     /**
+     * Test the mic controller doesn't request to unblock the mic when it's blocked permanently.
+     */
+    @Test
+    public void blockedPermanently_checkMicToggle_returnFalse() {
+        // Starts off blocked permanently
+        doReturn(true).when(mSensorPrivacyManagerHelper).isSensorBlocked(SENSOR_MICROPHONE);
+        doReturn(true).when(mUserManager)
+                .hasUserRestriction(UserManager.DISALLOW_MICROPHONE_PERMANENTLY);
+
+        MicToggleController micToggleController = new MicToggleController(mContext, "mic_toggle",
+                mSensorPrivacyManagerHelper);
+
+        // User set unblocked
+        assertFalse(micToggleController.setChecked(true));
+
+        // Verify no attempt to unblock
+        verify(mSensorPrivacyManagerHelper, never()).setSensorBlocked(anyInt(), anyBoolean());
+    }
+
+    /**
+     * Test the mic controller still requests to unblock the mic when only the cam is blocked
+     * permanently.
+     */
+    @Test
+    public void camBlockedPermanently_checkMicToggle_returnTrue() {
+        // Starts off blocked, with the cam blocked permanently
+        doReturn(true).when(mSensorPrivacyManagerHelper).isSensorBlocked(SENSOR_MICROPHONE);
+        doReturn(true).when(mUserManager)
+                .hasUserRestriction(UserManager.DISALLOW_CAMERA_PERMANENTLY);
+
+        MicToggleController micToggleController = new MicToggleController(mContext, "mic_toggle",
+                mSensorPrivacyManagerHelper);
+
+        // User set unblocked
+        assertTrue(micToggleController.setChecked(true));
+
+        // Verify attempt to unblock
+        verify(mSensorPrivacyManagerHelper, times(1)).setSensorBlocked(SENSOR_MICROPHONE, false);
+    }
+
+    /**
+     * Test the mic preference is disabled when the mic is blocked permanently.
+     */
+    @Test
+    public void updateState_micBlockedPermanently_disablesPreference() {
+        doReturn(true).when(mSensorPrivacyManagerHelper).isSensorBlocked(SENSOR_MICROPHONE);
+        doReturn(true).when(mUserManager)
+                .hasUserRestriction(UserManager.DISALLOW_MICROPHONE_PERMANENTLY);
+        TwoStatePreference preference = mock(TwoStatePreference.class);
+
+        MicToggleController micToggleController = new MicToggleController(mContext, "mic_toggle",
+                mSensorPrivacyManagerHelper);
+        micToggleController.updateState(preference);
+
+        verify(preference).setChecked(false);
+        verify(preference).setEnabled(false);
+        verify(preference).setSummary(R.string.user_disable_permissions_disabled);
+    }
+
+    /**
      * Test the availability status when cam toggle is not supported.
      */
     @Test
@@ -437,5 +503,60 @@ public class SensorToggleControllerTest {
 
         // Verify attempt to unblock
         assertFalse(blockedResult.getValue());
+    }
+
+    /**
+     * Test the cam controller doesn't request to unblock the cam when it's blocked permanently.
+     */
+    @Test
+    public void blockedPermanently_checkCamToggle_returnFalse() {
+        // Starts off blocked permanently
+        doReturn(true).when(mSensorPrivacyManagerHelper).isSensorBlocked(SENSOR_CAMERA);
+        doReturn(true).when(mUserManager)
+                .hasUserRestriction(UserManager.DISALLOW_CAMERA_PERMANENTLY);
+
+        CameraToggleController cameraToggleController = new CameraToggleController(mContext,
+                "cam_toggle", mSensorPrivacyManagerHelper);
+
+        // User set unblocked
+        assertFalse(cameraToggleController.setChecked(true));
+
+        // Verify no attempt to unblock
+        verify(mSensorPrivacyManagerHelper, never()).setSensorBlocked(anyInt(), anyBoolean());
+    }
+
+    /**
+     * Test the cam preference is disabled when the cam is blocked permanently.
+     */
+    @Test
+    public void updateState_camBlockedPermanently_disablesPreference() {
+        doReturn(true).when(mSensorPrivacyManagerHelper).isSensorBlocked(SENSOR_CAMERA);
+        doReturn(true).when(mUserManager)
+                .hasUserRestriction(UserManager.DISALLOW_CAMERA_PERMANENTLY);
+        TwoStatePreference preference = mock(TwoStatePreference.class);
+
+        CameraToggleController cameraToggleController = new CameraToggleController(mContext,
+                "cam_toggle", mSensorPrivacyManagerHelper);
+        cameraToggleController.updateState(preference);
+
+        verify(preference).setChecked(false);
+        verify(preference).setEnabled(false);
+        verify(preference).setSummary(R.string.user_disable_permissions_disabled);
+    }
+
+    /**
+     * Test the cam preference stays enabled when the cam is blocked but not permanently.
+     */
+    @Test
+    public void updateState_camBlocked_keepsPreferenceEnabled() {
+        doReturn(true).when(mSensorPrivacyManagerHelper).isSensorBlocked(SENSOR_CAMERA);
+        TwoStatePreference preference = mock(TwoStatePreference.class);
+
+        CameraToggleController cameraToggleController = new CameraToggleController(mContext,
+                "cam_toggle", mSensorPrivacyManagerHelper);
+        cameraToggleController.updateState(preference);
+
+        verify(preference).setChecked(false);
+        verify(preference, never()).setEnabled(anyBoolean());
     }
 }
