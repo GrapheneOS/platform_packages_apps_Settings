@@ -140,6 +140,21 @@ class DoubleTapScreenToSleepApiScreenTest {
     }
 
     @Test
+    fun combinedSwitchUpdatesHomeAndLockOnly() {
+        val resolver = context.contentResolver
+        Settings.Secure.putInt(resolver, Settings.Secure.DOUBLE_TAP_TO_SLEEP_HOME_SCREEN, 1)
+        Settings.Secure.putInt(resolver, Settings.Secure.DOUBLE_TAP_TO_SLEEP_LOCK_SCREEN, 0)
+        Settings.Secure.putInt(resolver, Settings.Secure.DOUBLE_TAP_TO_SLEEP_STATUS_BAR, 0)
+
+        assertThat(tester.get<Boolean>(DoubleTapScreenToSleepApiScreen.MAIN_SWITCH_KEY)).isFalse()
+        tester.set(DoubleTapScreenToSleepApiScreen.MAIN_SWITCH_KEY, true)
+        assertThat(Settings.Secure.getInt(resolver, Settings.Secure.DOUBLE_TAP_TO_SLEEP_LOCK_SCREEN))
+            .isEqualTo(1)
+        assertThat(Settings.Secure.getInt(resolver, Settings.Secure.DOUBLE_TAP_TO_SLEEP_STATUS_BAR))
+            .isEqualTo(0)
+    }
+
+    @Test
     fun setMainSwitchPreference_noPermission_throwsException() {
         shadowApplication.denyPermissions(WRITE_SECURE_SETTINGS)
 

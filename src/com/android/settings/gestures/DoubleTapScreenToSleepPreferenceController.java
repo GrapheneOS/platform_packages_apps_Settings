@@ -15,6 +15,7 @@
  */
 package com.android.settings.gestures;
 
+import android.content.ContentResolver;
 import android.content.Context;
 import android.provider.Settings;
 import android.text.TextUtils;
@@ -39,7 +40,7 @@ public class DoubleTapScreenToSleepPreferenceController extends GesturePreferenc
     public int getAvailabilityStatus() {
         if (!mContext.getResources().getBoolean(
                 com.android.internal.R.bool.config_supportDoubleTapSleep)
-                || !com.android.systemui.Flags.doubleTapToSleep()) {
+                || (isSliceable() && !com.android.systemui.Flags.doubleTapToSleep())) {
             return UNSUPPORTED_ON_DEVICE;
         }
         return AVAILABLE;
@@ -52,13 +53,16 @@ public class DoubleTapScreenToSleepPreferenceController extends GesturePreferenc
 
     @Override
     public boolean isPublicSlice() {
-        return true;
+        return isSliceable();
     }
 
     @Override
     public boolean setChecked(boolean isChecked) {
-        return Settings.Secure.putInt(mContext.getContentResolver(),
-                Settings.Secure.DOUBLE_TAP_TO_SLEEP, isChecked ? ON : OFF);
+        String key = getPreferenceKey();
+        if (isSurfaceKey(key)) {
+            return Settings.Secure.putInt(mContext.getContentResolver(), key, isChecked ? ON : OFF);
+        }
+        return PREF_KEY_SLICEABLE.equals(key) && setCombined(mContext, isChecked);
     }
 
     @Override
@@ -68,8 +72,44 @@ public class DoubleTapScreenToSleepPreferenceController extends GesturePreferenc
 
     @Override
     public boolean isChecked() {
-        return Settings.Secure.getInt(mContext.getContentResolver(),
-                Settings.Secure.DOUBLE_TAP_TO_SLEEP, OFF) == ON;
+        ContentResolver resolver = mContext.getContentResolver();
+        boolean legacy = com.android.systemui.Flags.doubleTapToSleep()
+                && Settings.Secure.getInt(resolver, Settings.Secure.DOUBLE_TAP_TO_SLEEP, OFF) == ON;
+        String key = getPreferenceKey();
+        if (isSurfaceKey(key)) {
+            return isEnabled(resolver, key, legacy);
+        }
+        if (PREF_KEY_SLICEABLE.equals(key)) {
+            return isCombinedEnabled(resolver, legacy);
+        }
+        return isEnabled(resolver, Settings.Secure.DOUBLE_TAP_TO_SLEEP_HOME_SCREEN, legacy)
+                || isEnabled(resolver, Settings.Secure.DOUBLE_TAP_TO_SLEEP_LOCK_SCREEN, legacy)
+                || isEnabled(resolver, Settings.Secure.DOUBLE_TAP_TO_SLEEP_STATUS_BAR, false);
+    }
+
+    private static boolean isSurfaceKey(String key) {
+        return Settings.Secure.DOUBLE_TAP_TO_SLEEP_HOME_SCREEN.equals(key)
+                || Settings.Secure.DOUBLE_TAP_TO_SLEEP_LOCK_SCREEN.equals(key)
+                || Settings.Secure.DOUBLE_TAP_TO_SLEEP_STATUS_BAR.equals(key);
+    }
+
+    private static boolean isEnabled(ContentResolver resolver, String key, boolean legacy) {
+        int fallback = legacy && !Settings.Secure.DOUBLE_TAP_TO_SLEEP_STATUS_BAR.equals(key)
+                ? ON : OFF;
+        return Settings.Secure.getInt(resolver, key, fallback) == ON;
+    }
+
+    static boolean isCombinedEnabled(ContentResolver resolver, boolean legacy) {
+        return isEnabled(resolver, Settings.Secure.DOUBLE_TAP_TO_SLEEP_HOME_SCREEN, legacy)
+                && isEnabled(resolver, Settings.Secure.DOUBLE_TAP_TO_SLEEP_LOCK_SCREEN, legacy);
+    }
+
+    static boolean setCombined(Context context, boolean enabled) {
+        ContentResolver resolver = context.getContentResolver();
+        int value = enabled ? ON : OFF;
+        return Settings.Secure.putInt(resolver, Settings.Secure.DOUBLE_TAP_TO_SLEEP, value)
+                && Settings.Secure.putInt(resolver, Settings.Secure.DOUBLE_TAP_TO_SLEEP_HOME_SCREEN, value)
+                && Settings.Secure.putInt(resolver, Settings.Secure.DOUBLE_TAP_TO_SLEEP_LOCK_SCREEN, value);
     }
 }
 // LINT.ThenChange(DoubleTapScreenToSleepApiScreen.kt)

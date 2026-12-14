@@ -388,4 +388,7 @@ For compatibility, this app can still see clipboard metadata, such as whether an
     <string name="app_clipboard_read_shared_uid_warning">"The clipboard access setting, blocked access message setting, and temporary Paste access are shared among these apps:
 %1$s"</string>
 
+    <string name="double_tap_to_sleep_home_screen">Empty space on the home screen</string>
+    <string name="double_tap_to_sleep_lock_screen">Empty space on the lock screen</string>
+    <string name="double_tap_to_sleep_status_bar">Empty space on the status bar</string>
 </resources>
