@@ -148,7 +148,9 @@ class DoubleTapScreenToSleepApiScreenTest {
 
         assertThat(tester.get<Boolean>(DoubleTapScreenToSleepApiScreen.MAIN_SWITCH_KEY)).isFalse()
         tester.set(DoubleTapScreenToSleepApiScreen.MAIN_SWITCH_KEY, true)
-        assertThat(Settings.Secure.getInt(resolver, Settings.Secure.DOUBLE_TAP_TO_SLEEP_LOCK_SCREEN))
+        assertThat(
+                Settings.Secure.getInt(resolver, Settings.Secure.DOUBLE_TAP_TO_SLEEP_LOCK_SCREEN)
+            )
             .isEqualTo(1)
         assertThat(Settings.Secure.getInt(resolver, Settings.Secure.DOUBLE_TAP_TO_SLEEP_STATUS_BAR))
             .isEqualTo(0)

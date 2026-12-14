@@ -108,8 +108,12 @@ public class DoubleTapScreenToSleepPreferenceController extends GesturePreferenc
         ContentResolver resolver = context.getContentResolver();
         int value = enabled ? ON : OFF;
         return Settings.Secure.putInt(resolver, Settings.Secure.DOUBLE_TAP_TO_SLEEP, value)
-                && Settings.Secure.putInt(resolver, Settings.Secure.DOUBLE_TAP_TO_SLEEP_HOME_SCREEN, value)
-                && Settings.Secure.putInt(resolver, Settings.Secure.DOUBLE_TAP_TO_SLEEP_LOCK_SCREEN, value);
+                && Settings.Secure.putInt(resolver,
+                        Settings.Secure.DOUBLE_TAP_TO_SLEEP_HOME_SCREEN,
+                        value)
+                && Settings.Secure.putInt(resolver,
+                        Settings.Secure.DOUBLE_TAP_TO_SLEEP_LOCK_SCREEN,
+                        value);
     }
 }
 // LINT.ThenChange(DoubleTapScreenToSleepApiScreen.kt)

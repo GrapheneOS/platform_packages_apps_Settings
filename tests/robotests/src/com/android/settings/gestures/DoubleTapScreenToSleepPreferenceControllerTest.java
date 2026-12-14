@@ -142,7 +142,8 @@ public class DoubleTapScreenToSleepPreferenceControllerTest {
         var legacySlice = new DoubleTapScreenToSleepPreferenceController(mContext,
                 "gesture_double_tap_screen_to_sleep");
 
-        assertThat(mController.getAvailabilityStatus()).isEqualTo(BasePreferenceController.AVAILABLE);
+        assertThat(mController.getAvailabilityStatus()).isEqualTo(
+                BasePreferenceController.AVAILABLE);
         assertThat(legacySlice.getAvailabilityStatus()).isEqualTo(
                 BasePreferenceController.UNSUPPORTED_ON_DEVICE);
     }
