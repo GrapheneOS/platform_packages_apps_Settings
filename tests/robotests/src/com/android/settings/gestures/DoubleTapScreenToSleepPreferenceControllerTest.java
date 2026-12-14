@@ -46,7 +46,7 @@ public class DoubleTapScreenToSleepPreferenceControllerTest {
 
     private Context mContext;
 
-    private static final String KEY = "double_tap_screen";
+    private static final String KEY = Settings.Secure.DOUBLE_TAP_TO_SLEEP_LOCK_SCREEN;
 
     private DoubleTapScreenToSleepPreferenceController mController;
 
@@ -59,8 +59,42 @@ public class DoubleTapScreenToSleepPreferenceControllerTest {
     }
 
     @Test
-    public void isChecked_settingEnabled_returnsTrue() {
+    public void switchesAreIndependentAndOffByDefault() {
+        var home = new DoubleTapScreenToSleepPreferenceController(mContext,
+                Settings.Secure.DOUBLE_TAP_TO_SLEEP_HOME_SCREEN);
+        var bar = new DoubleTapScreenToSleepPreferenceController(mContext,
+                Settings.Secure.DOUBLE_TAP_TO_SLEEP_STATUS_BAR);
+        assertThat(home.isChecked()).isFalse();
+        assertThat(mController.isChecked()).isFalse();
+        assertThat(bar.isChecked()).isFalse();
+        for (int mask = 0; mask < 8; mask++) {
+            boolean homeEnabled = (mask & 1) != 0;
+            boolean lockEnabled = (mask & 2) != 0;
+            boolean barEnabled = (mask & 4) != 0;
+            home.setChecked(homeEnabled);
+            mController.setChecked(lockEnabled);
+            bar.setChecked(barEnabled);
+            assertThat(home.isChecked()).isEqualTo(homeEnabled);
+            assertThat(mController.isChecked()).isEqualTo(lockEnabled);
+            assertThat(bar.isChecked()).isEqualTo(barEnabled);
+        }
+    }
+
+    @Test
+    @EnableFlags(FLAG_DOUBLE_TAP_TO_SLEEP)
+    public void explicitLockScreenChoiceOverridesCombinedSetting() {
         Settings.Secure.putInt(mContext.getContentResolver(), Settings.Secure.DOUBLE_TAP_TO_SLEEP,
+                1);
+        assertThat(mController.isChecked()).isTrue();
+        mController.setChecked(false);
+        assertThat(mController.isChecked()).isFalse();
+        assertThat(Settings.Secure.getInt(mContext.getContentResolver(),
+                Settings.Secure.DOUBLE_TAP_TO_SLEEP, 0)).isEqualTo(1);
+    }
+
+    @Test
+    public void isChecked_settingEnabled_returnsTrue() {
+        Settings.Secure.putInt(mContext.getContentResolver(), KEY,
                 1);
 
         assertThat(mController.isChecked()).isTrue();
@@ -68,7 +102,7 @@ public class DoubleTapScreenToSleepPreferenceControllerTest {
 
     @Test
     public void isChecked_settingDisabled_returnsFalse() {
-        Settings.Secure.putInt(mContext.getContentResolver(), Settings.Secure.DOUBLE_TAP_TO_SLEEP,
+        Settings.Secure.putInt(mContext.getContentResolver(), KEY,
                 0);
 
         assertThat(mController.isChecked()).isFalse();
@@ -80,7 +114,7 @@ public class DoubleTapScreenToSleepPreferenceControllerTest {
         mController.setChecked(true);
 
         assertThat(Settings.Secure.getInt(mContext.getContentResolver(),
-                Settings.Secure.DOUBLE_TAP_TO_SLEEP, 0)).isEqualTo(1);
+                KEY, 0)).isEqualTo(1);
     }
 
     @Test
@@ -88,7 +122,7 @@ public class DoubleTapScreenToSleepPreferenceControllerTest {
         mController.setChecked(false);
 
         assertThat(Settings.Secure.getInt(mContext.getContentResolver(),
-                Settings.Secure.DOUBLE_TAP_TO_SLEEP, 0)).isEqualTo(0);
+                KEY, 0)).isEqualTo(0);
 
     }
 
@@ -103,11 +137,14 @@ public class DoubleTapScreenToSleepPreferenceControllerTest {
 
     @Test
     @DisableFlags(FLAG_DOUBLE_TAP_TO_SLEEP)
-    public void getAvailability_gestureSupported_flagDisabled_isUnsupported() {
+    public void getAvailability_gestureSupported_flagDisabled_onlySurfaceControlsAvailable() {
         SettingsShadowResources.overrideResource(R.bool.config_supportDoubleTapSleep, true);
-
+        var legacySlice = new DoubleTapScreenToSleepPreferenceController(mContext,
+                "gesture_double_tap_screen_to_sleep");
 
         assertThat(mController.getAvailabilityStatus()).isEqualTo(
+                BasePreferenceController.AVAILABLE);
+        assertThat(legacySlice.getAvailabilityStatus()).isEqualTo(
                 BasePreferenceController.UNSUPPORTED_ON_DEVICE);
     }
 

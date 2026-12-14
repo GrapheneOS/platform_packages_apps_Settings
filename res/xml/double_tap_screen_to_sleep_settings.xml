@@ -25,10 +25,36 @@
         settings:lottie_rawRes="@raw/lottie_tap_to_sleep"/>
 
     <SwitchPreferenceCompat
-        android:key="gesture_double_tap_screen_to_sleep"
-        android:title="@string/double_tap_screen_to_sleep_title"
-        android:summary="@string/double_tap_screen_to_sleep_summary"
+        android:key="double_tap_to_sleep_home_screen"
+        android:title="@string/double_tap_to_sleep_home_screen"
+        android:persistent="false"
         settings:keywords="@string/keywords_double_tap_screen_to_sleep"
         settings:controller="com.android.settings.gestures.DoubleTapScreenToSleepPreferenceController" />
+
+    <SwitchPreferenceCompat
+        android:key="double_tap_to_sleep_lock_screen"
+        android:title="@string/double_tap_to_sleep_lock_screen"
+        android:persistent="false"
+        settings:keywords="@string/keywords_double_tap_screen_to_sleep"
+        settings:controller="com.android.settings.gestures.DoubleTapScreenToSleepPreferenceController" />
+
+    <SwitchPreferenceCompat
+        android:key="double_tap_to_sleep_status_bar"
+        android:title="@string/double_tap_to_sleep_status_bar"
+        android:persistent="false"
+        settings:keywords="@string/keywords_double_tap_screen_to_sleep"
+        settings:controller="com.android.settings.gestures.DoubleTapScreenToSleepPreferenceController" />
+
+    <PreferenceCategory
+        settings:isPreferenceVisible="false"
+        settings:searchable="false">
+        <SwitchPreferenceCompat
+            android:key="gesture_double_tap_screen_to_sleep"
+            android:title="@string/double_tap_screen_to_sleep_title"
+            android:summary="@string/double_tap_screen_to_sleep_summary"
+            android:persistent="false"
+            settings:searchable="false"
+            settings:controller="com.android.settings.gestures.DoubleTapScreenToSleepPreferenceController" />
+    </PreferenceCategory>
 
 </PreferenceScreen>
