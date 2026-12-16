@@ -17,7 +17,9 @@
 package com.android.settings.fuelgauge;
 
 import android.content.Context;
+import android.ext.power.BatteryChargeLimit;
 import android.net.Uri;
+import android.provider.Settings;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
@@ -78,7 +80,7 @@ public class BatterySettingsFeatureProviderImpl implements BatterySettingsFeatur
 
     @Override
     public boolean isChargingOptimizationMode(@NonNull Context context, boolean isLongLife) {
-        return false;
+        return isLongLife && BatteryChargeLimit.isMotorolaDevice();
     }
 
     @Nullable
@@ -89,7 +91,11 @@ public class BatterySettingsFeatureProviderImpl implements BatterySettingsFeatur
             int pluggedStatus,
             long chargeRemainingTimeMs,
             long currentTimeMs) {
-        return null;
+        if (!BatteryChargeLimit.isMotorolaDevice()) {
+            return null;
+        }
+        return context.getString(
+                com.android.settingslib.R.string.battery_info_status_charging_on_hold);
     }
 
     @Nullable
@@ -100,7 +106,12 @@ public class BatterySettingsFeatureProviderImpl implements BatterySettingsFeatur
             String batteryPercentageString,
             long chargeRemainingTimeMs,
             long currentTimeMs) {
-        return null;
+        if (!BatteryChargeLimit.isMotorolaDevice()) {
+            return null;
+        }
+        return context.getString(
+                com.android.settingslib.R.string.power_charging_on_hold_settings_home_page,
+                batteryPercentageString);
     }
 
     @Override
@@ -117,6 +128,9 @@ public class BatterySettingsFeatureProviderImpl implements BatterySettingsFeatur
     @Nullable
     @Override
     public Uri getBatteryStatusUri() {
+        if (BatteryChargeLimit.isMotorolaDevice()) {
+            return Settings.Global.getUriFor(Settings.Global.BATTERY_CHARGE_LIMIT);
+        }
         return null;
     }
 

@@ -17,6 +17,7 @@
 package com.android.settings.fuelgauge.batteryusage
 
 import android.content.Context
+import android.ext.power.BatteryChargeLimit
 import android.os.BatteryManager
 import android.util.Log
 import androidx.annotation.VisibleForTesting
@@ -215,7 +216,6 @@ class PowerUsageSummaryApiScreen :
     companion object {
         const val TAG = "PowerUsageSummaryApiScreen"
         const val KEY = "api_power_usage_summary_screen"
-        private const val CHARGE_LIMIT_PERCENTAGE = 80
 
         @VisibleForTesting const val BATTERY_LEVEL_KEY = "prf_battery_level"
         @VisibleForTesting const val BATTERY_STATUS_KEY = "prf_battery_status"
@@ -227,7 +227,8 @@ class PowerUsageSummaryApiScreen :
             !this.discharging &&
                 FeatureFactory.featureFactory.batterySettingsFeatureProvider
                     .isChargingOptimizationMode(context, this.isLongLife) &&
-                this.batteryLevel >= CHARGE_LIMIT_PERCENTAGE
+                // Motorola reports the hold itself, including below the upper threshold.
+                (BatteryChargeLimit.isMotorolaDevice() || batteryLevel >= BatteryChargeLimit.CHARGE_LEVEL)
 
         fun BatteryInfo.isChargingOnHoldByDefender(context: Context): Boolean {
             val dockDefenderMode = BatteryUtils.getCurrentDockDefenderMode(context, this)
