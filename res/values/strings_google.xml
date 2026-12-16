@@ -20,6 +20,6 @@
     <string name="charge_limit_indexing_keywords"/>
     <string name="charging_optimization_footer_message_charging_limit"/>
     <string name="charging_optimization_entry_summary_charge_limit"/>
-    <string name="charging_optimization_summary_off"/>
-    <string name="charging_optimization_title"/>
+    <string name="charging_optimization_summary_off">@string/switch_off_text</string>
+    <string name="charging_optimization_title">@string/battery_protection_title</string>
 </resources>

@@ -18,6 +18,7 @@ import android.content.Context;
 import android.content.Intent;
 import android.content.IntentFilter;
 import android.content.res.Resources;
+import android.ext.power.BatteryChargeLimit;
 import android.os.AsyncTask;
 import android.os.BatteryManager;
 import android.os.BatteryStats.HistoryItem;
@@ -321,7 +322,7 @@ public class BatteryInfo {
         info.isFastCharging =
                 BatteryStatus.getChargingSpeed(context, batteryBroadcast)
                         == BatteryStatus.CHARGING_FAST;
-        if (info.isLongLife) {
+        if (info.isLongLife && !BatteryChargeLimit.isMotorolaDevice()) {
             info.isBatteryDefender =
                     FeatureFactory.getFeatureFactory()
                             .getPowerUsageFeatureProvider()
@@ -383,7 +384,10 @@ public class BatteryInfo {
             boolean compactStatus,
             long currentTimeMs) {
         final Resources resources = context.getResources();
-        final long chargeTimeMs = stats.getChargeTimeRemainingMs();
+        // Motorola reports time to 100% even with a lower limit.
+        final long chargeTimeMs = BatteryChargeLimit.isMotorolaDevice()
+                && BatteryChargeLimit.isChargeLimitEnabled(context)
+                ? -1 : stats.getChargeTimeRemainingMs();
         if (getSettingsChargeTimeRemaining(context) != chargeTimeMs) {
             Settings.Global.putLong(
                     context.getContentResolver(),

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MotoActionsSyntheticOverlay -->
+    <string name="battery_protection_summary"/>
+    <string name="battery_protection_title"/>
+    <string name="battery_protection_use_toggle_title"/>
+    <string name="european_union_smart_battery_aosp_overcharge_protection_settings_summary"/>
+</resources>

@@ -17,6 +17,10 @@ public class BatteryChargingOptimizationPrefController extends BoolSettingFragme
 
     @Override
     protected CharSequence getSummaryOn() {
+        if (BatteryChargeLimit.isMotorolaDevice()) {
+            return mContext.getText(
+                    R.string.european_union_smart_battery_aosp_overcharge_protection_settings_summary);
+        }
         return mContext.getString(R.string.charging_optimization_entry_summary_charge_limit,
                         NumberFormat.getPercentInstance().format(BatteryChargeLimit.CHARGE_LEVEL / 100f));
     }
@@ -27,7 +31,7 @@ public class BatteryChargingOptimizationPrefController extends BoolSettingFragme
     }
 
     static int getAvailabilityStatus(Context ctx) {
-        if (!BatteryChargeLimit.isGoogleDevice()) {
+        if (!BatteryChargeLimit.isSupported()) {
             return UNSUPPORTED_ON_DEVICE;
         }
         return ExtSettingControllerHelper.getGlobalSettingAvailability(ctx);

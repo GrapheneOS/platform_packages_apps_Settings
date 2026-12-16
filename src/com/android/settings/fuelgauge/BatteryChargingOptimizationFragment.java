@@ -18,6 +18,10 @@ public class BatteryChargingOptimizationFragment extends BoolSettingFragment {
 
     @Override
     protected boolean interceptMainSwitchChange(boolean newValue) {
+        if (BatteryChargeLimit.isMotorolaDevice()) {
+            // BatteryService observes the global setting and applies it through IMotoHealth.
+            return false;
+        }
         int policy = newValue ?
                 IGoogleBattery.BatteryChargingPolicy.LONGLIFE :
                 IGoogleBattery.BatteryChargingPolicy.DEFAULT;
@@ -53,6 +57,9 @@ public class BatteryChargingOptimizationFragment extends BoolSettingFragment {
 
     @Override
     protected CharSequence getMainSwitchTitle() {
+        if (BatteryChargeLimit.isMotorolaDevice()) {
+            return getText(R.string.battery_protection_use_toggle_title);
+        }
         return requireContext().getString(
                 R.string.charging_optimization_entry_summary_charge_limit,
                 NumberFormat.getPercentInstance().format(BatteryChargeLimit.CHARGE_LEVEL / 100f));
@@ -60,19 +67,24 @@ public class BatteryChargingOptimizationFragment extends BoolSettingFragment {
 
     @Override
     protected void onMainSwitchChanged(boolean state) {
-        footer.setVisible(getSetting().get(requireContext()));
+        if (footer != null) {
+            footer.setVisible(state);
+        }
     }
 
     private FooterPreference footer;
 
     @Override
     protected FooterPreference makeFooterPref(FooterPreference.Builder builder) {
-        String text = requireContext().getString(
+        if (BatteryChargeLimit.isMotorolaDevice()) {
+            // The switch title omits the threshold, so show the explanation in both states.
+            return builder.setTitle(getText(R.string.battery_protection_summary)).build();
+        }
+
+        builder.setTitle(requireContext().getString(
                 R.string.charging_optimization_footer_message_charging_limit,
                 NumberFormat.getPercentInstance().format(BatteryChargeLimit.CHARGE_LEVEL / 100f),
-                NumberFormat.getPercentInstance().format(1f));
-
-        builder.setTitle(text);
+                NumberFormat.getPercentInstance().format(1f)));
 
         FooterPreference pref = builder.build();
         pref.setVisible(getSetting().get(requireContext()));
