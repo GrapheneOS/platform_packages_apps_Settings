@@ -90,6 +90,22 @@ public class LocationEnablerTest {
     }
 
     @Test
+    public void hasPermanentLocationRestriction_restricted_shouldReturnTrue() {
+        when(mUserManager.hasBaseUserRestriction(UserManager.DISALLOW_LOCATION_PERMANENTLY,
+                UserHandle.of(10))).thenReturn(true);
+
+        assertThat(mEnabler.hasPermanentLocationRestriction(10)).isTrue();
+    }
+
+    @Test
+    public void hasPermanentLocationRestriction_shareLocationRestricted_shouldReturnFalse() {
+        when(mUserManager.hasBaseUserRestriction(UserManager.DISALLOW_SHARE_LOCATION,
+                UserHandle.of(10))).thenReturn(true);
+
+        assertThat(mEnabler.hasPermanentLocationRestriction(10)).isFalse();
+    }
+
+    @Test
     public void onStart_shouldSetActiveAndRegisterListener() {
         mEnabler.onStart();
 

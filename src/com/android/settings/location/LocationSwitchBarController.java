@@ -74,7 +74,10 @@ public class LocationSwitchBarController implements OnCheckedChangeListener,
                 mLocationEnabler.hasShareLocationRestriction(userId);
         // Disable the whole switch bar instead of the switch itself. If we disabled the switch
         // only, it would be re-enabled again if the switch bar is not disabled.
-        if (!hasBaseUserRestriction && admin != null) {
+        if (mLocationEnabler.hasPermanentLocationRestriction(userId)) {
+            // This isn't set by an admin.
+            mSwitchBar.setEnabled(false);
+        } else if (!hasBaseUserRestriction && admin != null) {
             mSwitchBar.setDisabledByAdmin(admin);
         } else if (restricted) {
             RestrictedLockUtils.EnforcedAdmin enforcedAdmin = RestrictedLockUtils.EnforcedAdmin
