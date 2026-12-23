@@ -53,6 +53,10 @@
                android:key="app_copying"
                android:icon="@drawable/ic_apps"
                android:title="@string/user_copy_apps_menu_title" />
+       <Preference
+               android:key="disable_permissions"
+               android:icon="@drawable/ic_block"
+               android:title="@string/user_disable_permissions" />
        <com.android.settingslib.RestrictedPreference
                android:key="remove_user"
                android:icon="@drawable/ic_delete"
