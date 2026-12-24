@@ -388,4 +388,6 @@ For compatibility, this app can still see clipboard metadata, such as whether an
     <string name="app_clipboard_read_shared_uid_warning">"The clipboard access setting, blocked access message setting, and temporary Paste access are shared among these apps:
 %1$s"</string>
 
+    <string name="assistant_long_press_home_gesture_purpose" translatable="false">Whether pressing and holding the Home button of button navigation invokes the default digital assistant app.</string>
+
 </resources>

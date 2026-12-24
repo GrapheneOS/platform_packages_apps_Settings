@@ -51,14 +51,18 @@ public class ButtonNavigationSettingsAssistController extends TogglePreferenceCo
 
     @Override
     public int getAvailabilityStatus() {
+        return getAvailabilityStatus(mContext);
+    }
+
+    public static int getAvailabilityStatus(Context context) {
         // Hide the existing assistant UI elements when contextual search is available.
-        if (mContext.getPackageManager().hasSystemFeature(FEATURE_CONTEXTUAL_SEARCH)) {
+        if (context.getPackageManager().hasSystemFeature(FEATURE_CONTEXTUAL_SEARCH)) {
             return UNSUPPORTED_ON_DEVICE;
         }
 
-        if (SystemNavigationPreferenceController.isOverlayPackageAvailable(mContext,
+        if (SystemNavigationPreferenceController.isOverlayPackageAvailable(context,
                 NAV_BAR_MODE_2BUTTON_OVERLAY)
-                || SystemNavigationPreferenceController.isOverlayPackageAvailable(mContext,
+                || SystemNavigationPreferenceController.isOverlayPackageAvailable(context,
                 NAV_BAR_MODE_3BUTTON_OVERLAY)) {
             return AVAILABLE;
         }
