@@ -388,4 +388,11 @@ For compatibility, this app can still see clipboard metadata, such as whether an
     <string name="app_clipboard_read_shared_uid_warning">"The clipboard access setting, blocked access message setting, and temporary Paste access are shared among these apps:
 %1$s"</string>
 
+    <string name="pref_gnss_iono_title">Ionospheric corrections</string>
+    <string name="gnss_iono_grapheneos">GrapheneOS server</string>
+    <string name="gnss_iono_standard">Standard</string>
+    <string name="gnss_iono_footer">
+"If ionospheric corrections are turned on, your device downloads data to correct for delays in satellite signals and improve location accuracy.
+Each request identifies a region typically a few hundred kilometers across. TLS is required for both server options."
+</string>
 </resources>

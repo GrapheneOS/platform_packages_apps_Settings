@@ -87,6 +87,11 @@
             android:title="@string/pref_gnss_psds_title"
             settings:controller="com.android.settings.location.GnssPsdsPrefController"/>
 
+        <Preference
+            android:key="gnss_iono_proxy"
+            android:title="@string/pref_gnss_iono_title"
+            settings:controller="com.android.settings.location.GnssIonoProxyPrefController"/>
+
     </com.android.settingslib.widget.UntitledPreferenceCategory>
 
     <com.android.settingslib.widget.FooterPreference
