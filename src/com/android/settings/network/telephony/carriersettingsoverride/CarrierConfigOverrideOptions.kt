@@ -44,7 +44,8 @@ val allowedUserChangeableCarrierConfigOptions: List<ChangeableCarrierConfigOptio
         VoNREnabled,
         Enable5G,
         WiFiCallingAvailable,
-        CrossSIMAvailable
+        CrossSIMAvailable,
+        UtSupplementaryServicesAvailable
 
     ).also { list ->
        list.onEach { flag ->
@@ -322,4 +323,15 @@ data object CrossSIMAvailable : ChangeableCarrierConfigOption(
     override val titleStringRes = R.string.carrier_settings_override_cross_sim
     override val dialogDescriptionStringRes: Int
         get() = R.string.carrier_settings_override_cross_sim_description
+}
+
+data object UtSupplementaryServicesAvailable : ChangeableCarrierConfigOption(
+    keysWithType = listOf(
+        CarrierConfigManager.KEY_CARRIER_SUPPORTS_SS_OVER_UT_BOOL to KeyType.BOOLEAN,
+    ),
+    allPossibleConfigStates = simpleUniformBoolStates,
+) {
+    override val titleStringRes = R.string.carrier_settings_override_ut_availability
+    override val dialogDescriptionStringRes =
+        R.string.carrier_settings_override_ut_availability_description
 }
