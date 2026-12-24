@@ -16,6 +16,8 @@
 
 package com.android.settings.slices;
 
+import static com.android.systemui.Flags.FLAG_DOUBLE_TAP_TO_SLEEP;
+
 import static com.google.common.truth.Truth.assertThat;
 
 import static org.mockito.ArgumentMatchers.any;
@@ -28,19 +30,25 @@ import android.content.Context;
 import android.content.pm.PackageManager;
 import android.content.pm.ResolveInfo;
 import android.content.pm.ServiceInfo;
+import android.platform.test.annotations.DisableFlags;
+import android.platform.test.annotations.EnableFlags;
+import android.platform.test.flag.junit.SetFlagsRule;
 import android.text.TextUtils;
 
 import com.android.settings.R;
 import com.android.settings.accessibility.AccessibilitySettings;
 import com.android.settings.accessibility.AccessibilitySlicePreferenceController;
+import com.android.settings.gestures.DoubleTapScreenToSleepSettings;
 import com.android.settings.search.SearchFeatureProvider;
 import com.android.settings.search.SearchFeatureProviderImpl;
 import com.android.settings.testutils.FakeFeatureFactory;
 import com.android.settings.testutils.FakeIndexProvider;
+import com.android.settings.testutils.shadow.SettingsShadowResources;
 import com.android.settingslib.search.SearchIndexableData;
 
 import org.junit.After;
 import org.junit.Before;
+import org.junit.Rule;
 import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.robolectric.RobolectricTestRunner;
@@ -67,6 +75,9 @@ public class SliceDataConverterTest {
     private static final String FAKE_A11Y_SERVICE_NAME =
             FAKE_ACCESSIBILITY_PACKAGE + "/" + FAKE_SERVICE_NAME;
     private static final int FAKE_ICON = 1234;
+
+    @Rule
+    public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
 
     private Context mContext;
 
@@ -112,6 +123,38 @@ public class SliceDataConverterTest {
             assertFakeSlice(fakeSlice1);
             assertFakeA11ySlice(fakeSlice0);
         }
+    }
+
+    @Test
+    @EnableFlags(FLAG_DOUBLE_TAP_TO_SLEEP)
+    @Config(shadows = SettingsShadowResources.class)
+    public void doubleTapToSleepIndexesOnlyOriginalSlice() {
+        List<SliceData> slices = indexDoubleTapToSleep();
+        assertThat(slices).hasSize(1);
+        SliceData slice = slices.get(0);
+        assertThat(slice.getKey()).isEqualTo("gesture_double_tap_screen_to_sleep");
+        assertThat(slice.getUri().toString()).isEqualTo(
+                "content://com.android.settings.slices/action/gesture_double_tap_screen_to_sleep");
+        assertThat(slice.isPublicSlice()).isTrue();
+        assertThat(slice.getSliceType()).isEqualTo(SliceData.SliceType.SWITCH);
+    }
+
+    @Test
+    @DisableFlags(FLAG_DOUBLE_TAP_TO_SLEEP)
+    @Config(shadows = SettingsShadowResources.class)
+    public void doubleTapToSleepDoesNotIndexSliceWhenFlagIsOff() {
+        assertThat(indexDoubleTapToSleep()).isEmpty();
+    }
+
+    private List<SliceData> indexDoubleTapToSleep() {
+        SettingsShadowResources.overrideResource(
+                com.android.internal.R.bool.config_supportDoubleTapSleep, true);
+        var providers = mSearchFeatureProvider.getSearchIndexableResources().getProviderValues();
+        providers.clear();
+        providers.add(new SearchIndexableData(DoubleTapScreenToSleepSettings.class,
+                DoubleTapScreenToSleepSettings.SEARCH_INDEX_DATA_PROVIDER));
+        doReturn(List.of()).when(mSliceDataConverter).getAccessibilityServiceInfoList();
+        return mSliceDataConverter.getSliceData();
     }
 
     private void assertFakeSlice(SliceData fakeSlice) {

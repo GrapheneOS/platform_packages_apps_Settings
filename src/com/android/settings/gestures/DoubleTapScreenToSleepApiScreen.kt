@@ -63,17 +63,17 @@ class DoubleTapScreenToSleepApiScreen :
 
             get {
                 execute {
-                    Secure.getInt(context.contentResolver, Secure.DOUBLE_TAP_TO_SLEEP, OFF) == ON
+                    val resolver = context.contentResolver
+                    DoubleTapScreenToSleepPreferenceController.isCombinedEnabled(
+                        resolver,
+                        Secure.getInt(resolver, Secure.DOUBLE_TAP_TO_SLEEP, OFF) == ON,
+                    )
                 }
             }
             set {
                 permissions(WRITE_SECURE_SETTINGS)
                 execute { value ->
-                    Secure.putInt(
-                        context.contentResolver,
-                        Secure.DOUBLE_TAP_TO_SLEEP,
-                        if (value) ON else OFF,
-                    )
+                    DoubleTapScreenToSleepPreferenceController.setCombined(context, value)
                 }
             }
         }
