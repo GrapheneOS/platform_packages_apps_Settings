@@ -8,10 +8,18 @@ import android.ext.PackageId;
 import android.os.PowerManager;
 import android.os.UserHandle;
 import android.permission.PermissionManager;
+import android.telephony.SubscriptionInfo;
+import android.telephony.SubscriptionManager;
+import android.telephony.TelephonyManager;
+import android.telephony.UiccCardInfo;
+
+import androidx.annotation.VisibleForTesting;
 
 import com.android.settings.R;
 import com.android.settings.ext.AbstractTogglePrefController;
 import com.android.settings.ext.ExtSettingControllerHelper;
+
+import java.util.List;
 
 import static java.util.Objects.requireNonNull;
 
@@ -88,6 +96,14 @@ public class GoogleEuiccLpaController extends AbstractTogglePrefController {
     public boolean setChecked(boolean isChecked) {
         var b = new AlertDialog.Builder(mContext);
 
+        if (!isChecked && hasEsims()) {
+            b.setTitle(R.string.g_euicc_lpa_esims_present_dialog_title);
+            b.setMessage(R.string.g_euicc_lpa_esims_present_dialog_msg);
+            b.setPositiveButton(android.R.string.ok, null);
+            b.show();
+            return false;
+        }
+
         int msg;
         int btnText;
         if (isChecked) {
@@ -104,5 +120,24 @@ public class GoogleEuiccLpaController extends AbstractTogglePrefController {
         b.show();
 
         return false;
+    }
+
+    // eSIMs can't be turned off or removed without eUICC LPA, including a locked eSIM from the
+    // lockscreen, which makes the device unusable if the eSIM PIN and PUK are forgotten
+    private boolean hasEsims() {
+        var subManager = requireNonNull(mContext.getSystemService(SubscriptionManager.class));
+        var telManager = requireNonNull(mContext.getSystemService(TelephonyManager.class));
+        var subs = subManager.getAvailableSubscriptionInfoList();
+        return subs != null && hasEsims(subs, telManager.getUiccCardsInfo());
+    }
+
+    // SubscriptionInfo.isEmbedded() is set only by eUICC LPA, it might not be set yet for active
+    // eSIMs after eUICC LPA is enabled for the first time
+    @VisibleForTesting
+    static boolean hasEsims(List<SubscriptionInfo> subs, List<UiccCardInfo> cards) {
+        return subs.stream().anyMatch(sub -> sub.isEmbedded()
+                || (sub.getCardId() > TelephonyManager.UNSUPPORTED_CARD_ID
+                        && cards.stream().anyMatch(card -> card.isEuicc()
+                                && card.getCardId() == sub.getCardId())));
     }
 }
