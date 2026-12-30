@@ -337,6 +337,8 @@ public class BluetoothDeviceDetailsFragment extends BluetoothDetailsConfigurable
             controllers.add(new BluetoothDetailsProfilesController(context, this,
                     localBluetoothManager,
                     cachedDevice, lifecycle));
+            controllers.add(new BluetoothDeviceAutoConnectController(context, this, cachedDevice,
+                    lifecycle));
             controllers.add(new BluetoothDetailsMacAddressController(context, this, cachedDevice,
                     lifecycle));
             controllers.add(new StylusDevicesController(context, mInputDevice, cachedDevice,

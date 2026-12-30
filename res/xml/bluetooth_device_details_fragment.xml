@@ -84,7 +84,15 @@
         android:key="spatial_audio_group"/>
 
     <com.android.settingslib.widget.ChainedPreferenceGroup
-        android:key="bluetooth_profiles"/>
+        android:key="bluetooth_profiles">
+        <SwitchPreferenceCompat
+            android:key="bluetooth_device_auto_connect"
+            android:order="100"
+            android:persistent="false"
+            android:summary="@string/bluetooth_device_auto_connect_summary"
+            android:title="@string/bluetooth_device_auto_connect_title"
+            settings:searchable="false"/>
+    </com.android.settingslib.widget.ChainedPreferenceGroup>
 
     <com.android.settingslib.widget.ChainedPreferenceGroup
         android:key="bluetooth_audio_device_type_group"
