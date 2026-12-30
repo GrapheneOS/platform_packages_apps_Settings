@@ -69,8 +69,9 @@ abstract class SupervisionWebContentFilterSupportedAppsScreen :
 
     override fun isEnabled(context: Context): Boolean = isFilterEnabled()
 
+    // unavailable on GrapheneOS, see SupervisionDashboardScreen.indexable
     override val indexable
-        get() = true
+        get() = false
 
     override val highlightMenuKey: Int
         get() = R.string.menu_key_supervision
