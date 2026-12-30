@@ -42,6 +42,7 @@ val allowedUserChangeableCarrierConfigOptions: List<ChangeableCarrierConfigOptio
 
         VoLTEAvailable,
         VoNREnabled,
+        ImsUserAgent,
         Enable5G,
         WiFiCallingAvailable,
         CrossSIMAvailable
@@ -161,6 +162,32 @@ data object VoNREnabled : ChangeableCarrierConfigOption(
     override val titleStringRes = R.string.carrier_settings_override_vonr_enable
     override val dialogDescriptionStringRes =
         R.string.carrier_settings_override_vonr_enable_description
+}
+
+data object ImsUserAgent : ChangeableCarrierConfigOption(
+    keysWithType = listOf(
+        CarrierConfigManager.Ims.KEY_IMS_USER_AGENT_STRING to KeyType.STRING,
+    ),
+    allPossibleConfigStates = listOf(
+        // Keep the model and build placeholders for the IMS stack to expand.
+        ConfigState.Uniform(
+            CarrierConfigTypedValue.Str(
+                "TTA-VoLTE/3.0 #MODEL#/#BUILD# Device-Type/Android_Phone OMD"
+            ),
+            R.string.carrier_settings_override_ims_user_agent_korea,
+            R.string.carrier_settings_override_ims_user_agent_korea,
+        ),
+        ConfigState.Uniform(
+            CarrierConfigTypedValue.AnyMatcher,
+            R.string.carrier_settings_default_ims_user_agent,
+            R.string.carrier_settings_default_ims_user_agent,
+            isUserSelectable = false,
+        ),
+    )
+) {
+    override val titleStringRes = R.string.carrier_settings_override_ims_user_agent
+    override val dialogDescriptionStringRes =
+        R.string.carrier_settings_override_ims_user_agent_description
 }
 
 data object Enable5G : ChangeableCarrierConfigOption(

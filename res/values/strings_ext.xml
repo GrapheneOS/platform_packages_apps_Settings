@@ -331,6 +331,10 @@ May cause unreliable service. Use at your own risk.
     <string name="carrier_settings_override_volte_availability_description">Depends on carrier provisioning, availability, etc.</string>
     <string name="carrier_settings_override_vonr_enable">VoNR / Vo5G availability</string>
     <string name="carrier_settings_override_vonr_enable_description">Depends on carrier provisioning, availability, etc.</string>
+    <string name="carrier_settings_override_ims_user_agent">IMS user agent</string>
+    <string name="carrier_settings_override_ims_user_agent_description">Use the TTA-VoLTE format only if your carrier requires it for IMS registration. An incompatible format can prevent calls and SMS.</string>
+    <string name="carrier_settings_override_ims_user_agent_korea">South Korea (TTA-VoLTE 3.0, OMD)</string>
+    <string name="carrier_settings_default_ims_user_agent">Other format</string>
     <string name="carrier_settings_override_5g_title">5G capabilities</string>
     <string name="carrier_settings_override_5g_description">Override carrier 5G NR availability for the non-standalone (NSA) and the standalone (SA) modes of 5G NR</string>
     <string name="carrier_settings_override_5g_enabled_all_modes">Force NSA and SA</string>
