@@ -242,6 +242,19 @@ class DarkModeSchedulePreferenceTest {
     }
 
     @Test
+    fun onPreferenceChange_locationEnabledWithoutLastLocation_acceptsAutoMode() {
+        mockUiModeManager.stub { on { nightMode } doReturn UiModeManager.MODE_NIGHT_NO }
+        mockLocationManager.stub { on { lastLocation } doReturn null }
+        val widget = preference.createAndBindWidget<DropDownPreference>(context)
+        val autoMode = context.getString(R.string.dark_ui_auto_mode_auto)
+
+        assertThat(preference.onPreferenceChange(widget, autoMode)).isTrue()
+
+        assertThat(widget.value).isEqualTo(autoMode)
+        verify(mockUiModeManager).nightMode = UiModeManager.MODE_NIGHT_AUTO
+    }
+
+    @Test
     fun onPreferenceChange_dropDownValueIsAuto_isLocationDisabled_nightModeNonChangeToAuto() {
         mockUiModeManager.stub { on { nightMode } doReturn UiModeManager.MODE_NIGHT_CUSTOM }
         mockLocationManager.stub {

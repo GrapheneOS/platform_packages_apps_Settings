@@ -125,14 +125,14 @@ class DarkModeSchedulePreference(
         val context = preference.context
         if (newValue == context.getString(R.string.dark_ui_auto_mode_auto)) {
             val locationManager = context.getSystemService(LocationManager::class.java)
-            if (locationManager?.isLocationEnabled == false) {
+            if (locationManager?.isLocationEnabled != true) {
                 TwilightLocationDialog.showLocationOff(context)
                 return false
             }
 
-            if (locationManager?.lastLocation == null) {
+            // Enabling auto mode lets TwilightService request the first location.
+            if (locationManager.lastLocation == null) {
                 TwilightLocationDialog.showLocationPending(context)
-                return false
             }
         }
         preference.setValue(newValue as String)
