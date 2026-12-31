@@ -172,6 +172,18 @@ class DarkModeScheduleStorageTest {
     }
 
     @Test
+    fun setValue_locationEnabledWithoutLastLocation_setsAutoMode() {
+        mockLocationManager.stub {
+            on { isLocationEnabled } doReturn true
+            on { lastLocation } doReturn null
+        }
+
+        dataStore.setString(KEY, context.getString(R.string.dark_ui_auto_mode_auto))
+
+        verify(mockUiModeManager).nightMode = UiModeManager.MODE_NIGHT_AUTO
+    }
+
+    @Test
     fun setValue_isAuto_isLocationDisabled_nightModeNonChangeToAuto() {
         mockLocationManager.stub {
             on { isLocationEnabled } doReturn false
